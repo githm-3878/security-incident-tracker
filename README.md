@@ -56,12 +56,13 @@ supabase/schema.sql     DB 테이블·중복방지 키·보안 정책(RLS)
 ## Supabase 연결 (DB)
 
 1. Supabase 에서 프로젝트를 만든 뒤 **SQL Editor** 에서 `supabase/schema.sql` → `supabase/seed.sql` 순서로 실행한다.
-2. 관리자 계정 만들기: Authentication > Users 에서 이메일 사용자를 추가하고, SQL Editor 에서 다음을 실행한다.
+2. **회원가입 끄기**: Authentication > Sign In / Providers 에서 "Allow new users to sign up" 을 끈다. 이 서비스에는 회원가입이 없으며, 방문자는 로그인 없이 열람만 한다. (현재 운영 DB 는 꺼져 있음)
+3. 관리자 계정 만들기: Authentication > Users 에서 이메일 사용자를 직접 추가하고, SQL Editor 에서 다음을 실행한다.
    `insert into public.admin_users (email) values ('본인 이메일');`
-3. Project Settings > API 에서 **Project URL** 과 **anon public key** 를 복사해 `js/config.js` 에 넣는다.
+4. Project Settings > API 에서 **Project URL** 과 **anon public key** 를 복사해 `js/config.js` 에 넣는다.
    - anon key 는 공개용이라 웹에 올려도 된다. 읽기만 허용되고, 쓰기는 RLS 정책이 관리자에게만 허용한다.
    - **service_role key 와 개인 액세스 토큰(sbp_...)은 절대 코드에 넣지 않는다.**
-4. 헤더의 표시가 `STATIC DATA` 에서 `LIVE DB` 로 바뀌면 연결된 것이다.
+5. 헤더의 표시가 `STATIC DATA` 에서 `LIVE DB` 로 바뀌면 연결된 것이다.
 
 ## 로컬에서 보기
 
