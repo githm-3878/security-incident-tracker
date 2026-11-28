@@ -34,11 +34,8 @@ create table if not exists public.incidents (
                    check (jsonb_typeof(sources) = 'array' and jsonb_array_length(sources) >= 1),
   last_verified    date not null default current_date,
 
-  -- 중복 방지 키: 같은 기관 + 같은 날짜는 하나의 사고
-  dedupe_key       text generated always as (
-                     regexp_replace(lower(regexp_replace(org_name, '\(.*?\)', '', 'g')), '[^0-9a-z가-힣]', '', 'g')
-                     || ':' || occurred_date::text
-                   ) stored,
+  -- 중복 방지 키: 같은 기관 + 같은 날짜는 하나의 사고 (아래 트리거가 자동 계산)
+  dedupe_key       text,
 
   created_at       timestamptz not null default now(),
   updated_at       timestamptz not null default now(),
@@ -50,11 +47,16 @@ create index if not exists incidents_occurred_idx on public.incidents (occurred_
 create index if not exists incidents_sector_idx on public.incidents (org_sector);
 create index if not exists incidents_type_idx on public.incidents (incident_type);
 
--- updated_at 자동 갱신
+-- updated_at 자동 갱신 + dedupe_key 계산 (기관명 정규화 + 날짜)
 create or replace function public.touch_updated_at() returns trigger language plpgsql as $$
-begin new.updated_at := now(); return new; end $$;
+begin
+  new.dedupe_key := regexp_replace(lower(regexp_replace(new.org_name, '\(.*?\)', '', 'g')), '[^0-9a-z가-힣]', '', 'g')
+                    || ':' || to_char(new.occurred_date, 'YYYY-MM-DD');
+  if tg_op = 'UPDATE' then new.updated_at := now(); end if;
+  return new;
+end $$;
 drop trigger if exists trg_incidents_touch on public.incidents;
-create trigger trg_incidents_touch before update on public.incidents
+create trigger trg_incidents_touch before insert or update on public.incidents
   for each row execute function public.touch_updated_at();
 
 -- 관리자 목록 (여기에 등록된 이메일만 쓰기 가능)

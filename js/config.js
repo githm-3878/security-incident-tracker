@@ -9,8 +9,8 @@
  * ※ service_role key 나 개인 액세스 토큰(sbp_...)은 절대 여기에 넣지 마세요.
  */
 window.SIT_CONFIG = {
-  SUPABASE_URL: "",
-  SUPABASE_ANON_KEY: "",
+  SUPABASE_URL: "https://kehkxvcgwjvaajehibxz.supabase.co",
+  SUPABASE_ANON_KEY: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtlaGt4dmNnd2p2YWFqZWhpYnh6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4ODIzMjUsImV4cCI6MjExMTQ1ODMyNX0.6iCMnEDGPi_G65Jacy-4YWJep-MON-bZG0IGvVGIDvI",
   TABLE: "incidents",
 
   // 수집 범위 시작일 — 차트/통계 기준
