@@ -9,7 +9,7 @@
 - 이미 등록된 사고의 출처 URL·같은 제목은 자동으로 걸러 중복을 막습니다.
 
 실행: python scripts/collect.py
-(GitHub Actions 가 매일 자동 실행 — .github/workflows/collect.yml)
+(GitHub Actions 가 1시간마다 자동 실행 — .github/workflows/collect.yml)
 """
 from __future__ import annotations
 

@@ -27,7 +27,7 @@ data/candidates.js      자동 수집된 '검토 대기' 후보 (대시보드 �
 scripts/collect.py      후보 수집기 (뉴스 RSS)
 scripts/build_seed_sql.py  incidents.js → supabase/seed.sql 변환
 supabase/schema.sql     DB 테이블·중복방지 키·보안 정책(RLS)
-.github/workflows/collect.yml  매일 08:00 KST 후보 자동 수집
+.github/workflows/collect.yml  1시간마다 후보 자동 수집
 ```
 
 빌드 과정이 없습니다. 파일을 더블클릭해 브라우저로 열면 바로 동작하고, GitHub Pages 에 그대로 올리면 배포됩니다.
@@ -45,7 +45,7 @@ supabase/schema.sql     DB 테이블·중복방지 키·보안 정책(RLS)
 
 ## 새 사고가 생겼을 때 (운영 흐름)
 
-1. **자동 수집**: GitHub Actions 가 매일 아침 뉴스에서 후보를 모아 `data/candidates.js` 를 갱신한다. 후보는 대시보드에 나타나지 않는다.
+1. **자동 수집**: GitHub Actions 가 1시간마다 뉴스에서 후보를 모아 `data/candidates.js` 를 갱신한다. 후보는 대시보드에 나타나지 않는다.
 2. **사람이 검토**: `admin.html` 의 '검토 대기 후보'에서 기사 원문을 확인한다.
    - 새 사고라면 → '사고로 등록'을 누르고, 확인된 정보만 채운다. 구글 뉴스 링크 대신 원문 URL 을 넣는다.
    - 이미 등록된 사고의 후속 보도라면 → '기존 사고에 출처 추가'를 누르고, 규모나 원인이 바뀌었으면 함께 고친다.
