@@ -25,7 +25,7 @@
       const pad = { t: 22, r: 4, b: 28, l: 26 };
       const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
       const max = niceMax(Math.max(1, ...months.map((m) => m.count)));
-      const ticks = [0, max / 2, max];
+      const ticks = [0, Math.round(max / 2), max];
       const band = iw / months.length;
       const bw = Math.min(44, band * 0.56);
       const y = (v) => pad.t + ih - (v / max) * ih;
