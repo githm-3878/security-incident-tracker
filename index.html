@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SECURITY INCIDENT TRACKER · 국내 보안사고 모니터</title>
+  <meta name="description" content="2026년 9월 이후 국내 기업·기관의 개인정보 유출·해킹·랜섬웨어 사고를 출처와 함께 기록하는 보안 인텔리전스 대시보드">
+  <meta name="theme-color" content="#070b14">
+  <meta property="og:title" content="SECURITY INCIDENT TRACKER">
+  <meta property="og:description" content="Korea Cyber Security Incident Monitor — 국내 보안사고 현황">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2322d3ee' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hdr">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="SECURITY INCIDENT TRACKER 홈">
+        <span class="brand-mark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg></span>
+        <span class="brand-text">
+          <span class="brand-name">SECURITY INCIDENT TRACKER</span>
+          <span class="brand-sub" style="display:block">Korea Cyber Security Incident Monitor</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#overview" class="active">개요</a>
+        <a href="#incidents">사고 목록</a>
+        <a href="#trend">월별 추이</a>
+        <a href="#method">데이터 기준</a>
+      </nav>
+      <div class="hdr-meta">
+        <span class="live" id="live"><span class="live-dot"></span><span>CONNECTING</span></span>
+        <div class="meta-stack"><span>데이터 기준일</span><strong data-basis>—</strong></div>
+        <div class="meta-stack"><span>최종 업데이트</span><strong data-updated>—</strong></div>
+      </div>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+  <div class="drawer" id="drawer">
+    <a href="#overview">개요 <span>›</span></a>
+    <a href="#incidents">사고 목록 <span>›</span></a>
+    <a href="#trend">월별 추이 <span>›</span></a>
+    <a href="#method">데이터 기준 <span>›</span></a>
+    <div class="meta-row"><span>데이터 기준일 <strong data-basis>—</strong></span><span>업데이트 <strong data-updated>—</strong></span></div>
+  </div>
+
+  <main class="wrap">
+    <section class="hero" id="overview">
+      <div>
+        <p class="eyebrow">Threat Intelligence · Since 2026.09.01</p>
+        <h1>국내 보안사고 현황</h1>
+        <p>2026년 9월 1일 이후 국내 기업·기관에서 확인된 개인정보 유출, 해킹, 랜섬웨어 사고를 출처와 함께 기록합니다. 사고 발생일과 보도일을 구분하고, 공개되지 않은 피해 규모는 추정하지 않습니다.</p>
+      </div>
+      <div class="hero-note">
+        <span class="pill"><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>모든 사고에 출처 URL 첨부</span>
+        <span class="pill"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>KST 기준</span>
+      </div>
+    </section>
+
+    <section class="stats" id="stats" aria-label="주요 통계"></section>
+
+    <div class="grid">
+      <section class="panel" id="incidents" aria-labelledby="t-inc">
+        <div class="panel-hd">
+          <h2 class="panel-title" id="t-inc">최근 보안사고 <span class="tag">FEED</span></h2>
+        </div>
+        <div class="filters" id="filters" style="margin-top:12px"></div>
+        <div class="feed" id="feed" aria-live="polite"></div>
+      </section>
+
+      <aside class="side">
+        <section class="panel" id="trend" aria-labelledby="t-trend">
+          <div class="panel-hd"><h2 class="panel-title" id="t-trend">월별 사고 추이 <span class="tag">MONTHLY</span></h2></div>
+          <div class="panel-bd"><div id="chart"></div></div>
+        </section>
+        <section class="panel" aria-labelledby="t-type">
+          <div class="panel-hd"><h2 class="panel-title" id="t-type">유형별 분포</h2></div>
+          <div class="panel-bd"><div id="dist-type"></div></div>
+        </section>
+        <section class="panel" aria-labelledby="t-sector">
+          <div class="panel-hd"><h2 class="panel-title" id="t-sector">기관 분류별</h2></div>
+          <div class="panel-bd"><div id="dist-sector"></div></div>
+        </section>
+        <section class="panel" id="method" aria-labelledby="t-method">
+          <div class="panel-hd"><h2 class="panel-title" id="t-method">데이터 기준</h2></div>
+          <div class="panel-bd notice">
+            <ul>
+              <li><strong>사고 일자</strong>: 발생일이 확인되면 발생일, 아니면 기관이 밝힌 <strong>인지일</strong>로 표기하며 카드에 구분해 보여줍니다. 보도일은 별도 항목입니다.</li>
+              <li><strong>유출 규모</strong>: 공개되지 않으면 <strong>'미공개'</strong>로 표기하고, 기관이 '약'으로 밝힌 수치는 추정으로 표시합니다.</li>
+              <li><strong>확인 상태</strong>: 당사자·당국이 확인하면 <strong>공식 확인</strong>, 언론 보도만 있으면 <strong>언론 보도</strong>, 피해 범위를 조사 중이면 <strong>조사 중</strong>입니다.</li>
+              <li>다크웹 게시 주장만 있고 당사자가 부인한 건은 등록하지 않습니다.</li>
+              <li>여러 언론이 같은 사고를 보도해도 1건으로 관리하고, 출처를 모두 남깁니다.</li>
+            </ul>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="ftr">
+    <div class="wrap">
+      <span>SECURITY INCIDENT TRACKER · 공개된 보도와 기관 공지를 바탕으로 정리한 참고 자료입니다. 최종 사실관계는 각 출처에서 확인하세요.</span>
+      <span>데이터 기준일 <span class="mono" data-basis>—</span></span>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="data/incidents.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/components/stats.js"></script>
+  <script src="js/components/filters.js"></script>
+  <script src="js/components/feed.js"></script>
+  <script src="js/components/charts.js"></script>
+  <script src="js/components/modal.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
