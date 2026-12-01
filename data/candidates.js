@@ -1,6 +1,6 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-02T01:57:46+09:00",
+ "generated_at": "2026-12-02T03:58:20+09:00",
  "items": [
   {
    "id": "9fb908dd3c52",
@@ -141,6 +141,18 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "침해사고 신고"
+  },
+  {
+   "id": "5f8668806665",
+   "title": "인터넷우체국 해킹 사고…73만명 개인정보 털렸다 - 메디컬투데이",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4VkRpZHpmV19BWTJZRVFyVjE3dEV0bTRRUVlOajltOHBxR1U4WERVWHNKWXZMUEhGLXF4TjgtWmI3TnhpYi1FVHJ0TlVkUzgxeFZTZGd2WFU5bmliZEFVVTVkVmlTSnBTbjNEVw?oc=5",
+   "source": "메디컬투데이",
+   "published": "2026-12-01 20:04",
+   "keywords": [
+    "해킹",
+    "개인정보"
+   ],
+   "query": "공공기관 해킹 개인정보"
   },
   {
    "id": "e56c37167c81",
@@ -1147,6 +1159,18 @@ window.SIT_CANDIDATES = {
    "keywords": [
     "유출",
     "해킹"
+   ],
+   "query": "증권사 해킹 유출"
+  },
+  {
+   "id": "27d6b418ae72",
+   "title": "NH투자증권도 털렸다…고객·임직원 등 5102명 정보 유출 - 금융소비자뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBySHhiRzBsUTlpdG1RUnRzS2VuRHVxdTB0M0MyZkdLR2I4UGlEaTVKOWhWSjlWcEV0blFmSTFYYUo3QWZvQ0E2d0NhaE1IbGM4NzQ1aUVPYzlmb2hVWVRNVVA1QzVGY3R1Mnc?oc=5",
+   "source": "금융소비자뉴스",
+   "published": "2026-12-01 14:50",
+   "keywords": [
+    "유출",
+    "금융"
    ],
    "query": "증권사 해킹 유출"
   },
@@ -2408,29 +2432,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
-  },
-  {
-   "id": "b4853ce57908",
-   "title": "아비즈, 개인정보 유출···외부서 퍼블로그 DB 불법 접근 - 내외경제TV",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93ZzBCa2k3cG91cE14ZXM2SEQ0SDBBRDNGQ3FYZEhQX1laM3cxZ3QtcWx1NDROMVFaNWstTjNWT1lsZF8xT0pNWmZlRm9UQ1dzQlRsZEh0aFVxLWJPOEstbG16XzN2M0xPWHRF?oc=5",
-   "source": "내외경제TV",
-   "published": "2026-11-30 23:15",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "404294ecb51a",
-   "title": "“AI해킹, 100% 방어는 불가”⋯사이버 방어체계 다 바꿔야 - 국민일보",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92QTJDbHJ4blpib2pFMVB3U01UQmZzRl9WTGlwTFJuZ3lZSGN6MDktSGNwcmVNLVd2RnRvVG9NMWU1YmxzbjFMSkhITDIwNElhaUNvV3NVaTg?oc=5",
-   "source": "국민일보",
-   "published": "2026-11-30 23:13",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "사이버 공격 서비스 장애 해킹"
   }
  ]
 };

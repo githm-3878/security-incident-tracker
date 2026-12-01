@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-02T01:57:46+09:00",
+ "generated_at": "2026-12-02T03:58:20+09:00",
  "incidents": [
   {
    "id": "auto-2026-12-01-62a809a1",
@@ -735,6 +735,14 @@ window.SIT_AUTO = {
      "aid": "ae160c265d80"
     },
     {
+     "title": "NH투자증권도 털렸다…고객·임직원 등 5102명 정보 유출",
+     "publisher": "금융소비자뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBySHhiRzBsUTlpdG1RUnRzS2VuRHVxdTB0M0MyZkdLR2I4UGlEaTVKOWhWSjlWcEV0blFmSTFYYUo3QWZvQ0E2d0NhaE1IbGM4NzQ1aUVPYzlmb2hVWVRNVVA1QzVGY3R1Mnc?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 14:50",
+     "aid": "27d6b418ae72"
+    },
+    {
      "title": "NH투자증권도 사이버 공격 받아…5042명 고객 정보 유출",
      "publisher": "더나은미래",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlaDNMb1VvMEZGVUlzZFRjeVFPaTFaa1MyQnJqcWU1TlM4NWhDcDlUQ0xKVHVMQXEyUVAxOXdJYS1GNkNUWjBaOEh3dXZZVUlSY1E?oc=5",
@@ -829,14 +837,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-01",
      "published_at": "2026-12-01 14:15",
      "aid": "6e4c3844342f"
-    },
-    {
-     "title": "NH투자증권, 해킹으로 5102명 개인정보 유출",
-     "publisher": "아시아에이",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14S0RNLVNVQTd4Vi0wR25SakpYalp1TFdwaHhuQ3BwSzNCV1psLVM2Si0zZC1TYnVyLU1QVVdDa1JCWkVoUl9UOWJkTjRLV2NaYTdCTF9GZUxFOGJiTkdBc0xzUWFPTGQ1YVHSAW5BVV95cUxPeWRUczRlNzBsNllPQ0xnWXlPX01PYTU2eVY2Wm9PZDBIaGhkQThfd0ViVjJ0alpoVUFPNk9WOGVldjZWWFRadEdFaGVJTkRIMUROZTlXZXFlTWFYZkYtMm9HYnRGR3BZZWxqNEN0QQ?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 14:09",
-     "aid": "f1a30d17100b"
     }
    ],
    "org_sector": "finance",
@@ -855,7 +855,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "이번엔 NH투자증권·한화생명 해킹…5390명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 76건을 하나의 사고로 묶었습니다. 최신 보도: “이번엔 NH투자증권·한화생명 해킹…5390명 정보 유출” (국제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 78건을 하나의 사고로 묶었습니다. 최신 보도: “이번엔 NH투자증권·한화생명 해킹…5390명 정보 유출” (국제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-01"
   },
   {
@@ -1787,6 +1787,14 @@ window.SIT_AUTO = {
      "aid": "e0b4055757b0"
     },
     {
+     "title": "CJ올리브영, 임직원·고객 개인정보 유출",
+     "publisher": "부산일보",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zMlMtSDlONU82YVFFRUNQcGdXWXVyREZvYXJJVWxwTUJLZXV4SVJNcW40Q2VPYnJPV2ZHOEszUmd0M254dGVoblZQTDFDNThBaHJYQXRXSnFiVl9icUJ2dDhEa0tib1FhdHFnVk1od20zampKOXNFdzdoVWQ?oc=5",
+     "published_date": "2026-11-27",
+     "published_at": "2026-11-27 09:29",
+     "aid": "8f733db05f65"
+    },
+    {
      "title": "CJ올리브영 “업무 시스템 해킹으로 일부 임직원·고객 정보 유출”",
      "publisher": "KBS 뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45TnB4SHlvdHA3NDZqZnhtWHlCVnVaYm5KcUR6TjJBUEc2RlVQV19zR05FTkNEQmZ4V3U4UzVXUDc5TXA4eTJOMUduM0ZYa1FMODhDTVNuMjdaUlE?oc=5",
@@ -1875,7 +1883,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 13건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함” (쿠키뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 14건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함” (쿠키뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -1909,6 +1917,14 @@ window.SIT_AUTO = {
      "published_date": "2026-11-30",
      "published_at": "2026-11-30 18:00",
      "aid": "6046183546bd"
+    },
+    {
+     "title": "거래소 이어 금투협도 해킹 피해···16명 개인정보 유출",
+     "publisher": "서울파이낸스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsSXZzZmpjeXc0ZThBRm43THI4eHBrcnVRSWlnRkEwYWdJTHhVeUgyclJGNE1uTU9ubV9rOFRfV1J3MHdiRGlKMGJsdU5xMXA0R3RMNHJWSmJBdWNIQXZVTS1LRHN3SmZsRUE?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 17:53",
+     "aid": "517033d0aaaf"
     },
     {
      "title": "한국거래소 이어 금투협도 해킹…16명 개인정보 유출",
@@ -1959,7 +1975,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 8건을 하나의 사고로 묶었습니다. 최신 보도: “거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -1977,6 +1993,14 @@ window.SIT_AUTO = {
      "published_date": "2026-11-30",
      "published_at": "2026-11-30 17:24",
      "aid": "68dd989ef672"
+    },
+    {
+     "title": "신한금융 신한은행·베트남법인 이어 제주은행서도 해킹",
+     "publisher": "스포탈코리아",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUTk1UlR5YkRKS0VDVDlKTFJ5SmFWdDI0dldYMW40Q3FROHAteUcya0dJdWEwM3JNS2tSaFRUbERicUVLcmJ6RjV0bmJYbTZuU3hUcFM1bDUyU1pvSm9Pcy1FVUtRNVY0eEcxZFQ4Q0xuQzByTUZKNzBKSUxfaWl1dzJn?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 17:24",
+     "aid": "56a26b12747b"
     }
    ],
    "org_sector": "finance",
@@ -1995,7 +2019,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "신한금융 '해킹악재'..신한은행·베트남법인 이어 제주은행까지",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “신한금융 '해킹악재'..신한은행·베트남법인 이어 제주은행까지” (머니투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “신한금융 '해킹악재'..신한은행·베트남법인 이어 제주은행까지” (머니투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -2064,6 +2088,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "25억 해킹 피해 이나인페이 “고객 돈 아닌 운영자금”",
    "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “25억 해킹 피해 이나인페이 “고객 돈 아닌 운영자금”” (IT조선). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-11-30"
+  },
+  {
+   "id": "auto-2026-11-30-aec130f5",
+   "org_name": "신한베트남",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30 15:52",
+   "sources": [
+    {
+     "title": "신한베트남 해킹 시도에 인터넷뱅킹 중단…고객정보 유출 없어",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GSXppZmJoVEc1cW1KcVllWlNVWkxoSjBZNFlGRGxBUmo1d3BWSXBFNDR5QUhiclJhYWVNYmtRVWhiMTVoZlJNT1hnUUxMOHc2SFd1S0NieFh0d2FKb015QUFB?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 15:52",
+     "aid": "f9b1683e6600"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-11-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-11-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "신한베트남 해킹 시도에 인터넷뱅킹 중단…고객정보 유출 없어",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “신한베트남 해킹 시도에 인터넷뱅킹 중단…고객정보 유출 없어” (뉴스1). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -4308,6 +4368,14 @@ window.SIT_AUTO = {
     "aid": "8941d096987a"
    },
    {
+    "title": "과학기술인공제회 해킹…회원 주민번호·비밀번호 등 개인정보 유출",
+    "publisher": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsY1hLeERnVkQtM0MwRUpwcE4xTEEyVDE5QnF2cC14TXpTR1laMkpjR0JIZGFZZl9ldjRxT0l1UjY3TDZEWHdFc1NDZFJDQQ?oc=5",
+    "published_date": "2026-11-27",
+    "published_at": "2026-11-27 10:15",
+    "aid": "2c82cd001353"
+   },
+   {
     "title": "과기공제회, 사이버 침해사고로 주민번호 등 개인정보 유출",
     "publisher": "연합뉴스",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44dkRnNDR1Tm9ybFZXT0R2TEpwdnBac3R1VWdSVzZQMUtCVkh2WFpvVzYzMndkODhUTXdIQ0tzeTRNUE0waVdfMUNvNEIyYl8wOXJzYXZQTmxReVHSAWBBVV95cUxPemJLUGlSTzE0SGthUENwQmxwT3RaQnF4dERYVUlBczk5Z0RTNUNYZUVpbzhRUXBzdmsxYmNqeG1hUVZ5NjNJbGF3RVliRjZvN1V1dEtMSzhIVzVvNjQySGg?oc=5",
@@ -4541,6 +4609,14 @@ window.SIT_AUTO = {
    }
   ],
   "2026-11-koreapost-delivery-change": [
+   {
+    "title": "인터넷우체국 해킹 사고…73만명 개인정보 털렸다",
+    "publisher": "메디컬투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4VkRpZHpmV19BWTJZRVFyVjE3dEV0bTRRUVlOajltOHBxR1U4WERVWHNKWXZMUEhGLXF4TjgtWmI3TnhpYi1FVHJ0TlVkUzgxeFZTZGd2WFU5bmliZEFVVTVkVmlTSnBTbjNEVw?oc=5",
+    "published_date": "2026-12-01",
+    "published_at": "2026-12-01 20:04",
+    "aid": "5f8668806665"
+   },
    {
     "title": "인터넷우체국서 73만여 명 개인정보 유출…사칭 문자 주의",
     "publisher": "www.kyongbuk.co.kr",
@@ -4846,20 +4922,12 @@ window.SIT_AUTO = {
     "aid": "622a1a418e6f"
    },
    {
-    "title": "인터넷우체국 해킹에 73만명 개인정보 유출… 이름·주소·전화번호 포함",
-    "publisher": "Chosunbiz",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkZPZVoxbW9qQjNDdkZ5WE1IcnJ1blhMSzVqeVJzTmo4S1QxdUpXanZsb25PMnlma3FwOUUzRnZ5S051dmd5TDhGbENUcGNqdFFVOHNqcHF6UW52OUF1S3BiWFhNQWY3Y0NzLWFncVZnMjlLU1R2NHhfVnBPdENkTDVIVVU3aXlyLWfSAZ4BQVVfeXFMUEFZb2JJOHh3V1MweVlZTm1VeHBPTGRyQzAyRVc4cWdwZUg1Z0ZGdDBES3BQcmt5QjVrWWNvVXhUd08xeVVsN1B3WU5tWFV4b2ZOVzB0bEdPc01OSERHaUpid2oxVmtOQWFMNXhzZzVwNHpXN3NPdTZuSjV2alNTa2ZwekxCQ1B5a0JNMW5kOG15SkNza0xCZVNmQlVxMkE?oc=5",
+    "title": "인터넷우체국 해킹으로 73만여 명 이름·주소·전화번호 유출",
+    "publisher": "MBC 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlbS03T21QUWYxMmJCMTcyYW1vSUt5NzhpSW45R2VGZEUwT3ZVdFNxRF9GMkFrQ3hiS1hJSTJEVjNlUEQtak9WcXc1ZDcyN3dCaHlJaXprd0YtZDdtTUhsYTB2SjlPc0tMOTJld2dpZ1M5RFg2cGpj0gF3QVVfeXFMTnVhOExNV1BpNVZnVEFNZEVmUUVZVGoyZlBfSG1aSERyLU13eEEzVzV4aWJ4TVc2YVQyQnhoMEh3elVoYzRuV2lFYkZWRW5GOEJZZ0l6bUJuOGNqcVVnWHZXQzZMSzNRTDZNdGpxQ0FEVjZVZk9yMVk?oc=5",
     "published_date": "2026-11-30",
-    "published_at": "2026-11-30 20:09",
-    "aid": "ed529c63db1f"
-   },
-   {
-    "title": "우체국 해킹에 '73만명 개인정보' 유출…법원·경찰 사칭 주의",
-    "publisher": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWjduNTZBVVVaTGNJeHpLQjVGX1JTTEd4ZU1LcGFEN3lQemdINmt2eWFad245VWtqVFVPcGY3LUtuWFpXMlBfWGlhaDRMR09pNWloMml2S2YteEdwRm5KSXM3WGNvODAxRmVyUVBmRXY4QndJV19Rb1JSMURHLTBxUA?oc=5",
-    "published_date": "2026-11-30",
-    "published_at": "2026-11-30 20:03",
-    "aid": "dec05c8c26e0"
+    "published_at": "2026-11-30 20:10",
+    "aid": "b1b648670dc7"
    }
   ],
   "2026-10-hana-bank": [
