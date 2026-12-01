@@ -314,8 +314,22 @@ svg.i { width: 18px; height: 18px; flex: none; stroke: currentColor; fill: none;
 .yt td.yt-na { color: var(--ink-3); }
 .yt td.yt-sum { font-weight: 700; background: var(--surface-2); }
 .yt tr.diff td { font-size: 12px; color: var(--ink-3); }
+.yt-chart .ybar { transition: opacity .2s; }
+.yt-chart .ybar.prev { fill: var(--yt-prev); }
+.yt-chart .ybar.cur { fill: var(--yt-cur); }
+.yt-chart .ybar.partial { fill-opacity: .45; stroke: var(--yt-cur); stroke-width: 1; stroke-dasharray: 3 2; }
+.yt-chart .val-lbl.dim { fill: var(--ink-2); }
+.yt-chart .axis-lbl.now { fill: var(--cyan); }
+.yt-chart.hovering g[data-m] .ybar { opacity: .3; }
+.yt-chart.hovering g[data-m].hot .ybar { opacity: 1; }
+.yt-chart .tooltip .sw { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 6px; }
+.yt-chart .tooltip .sw.prev { background: var(--yt-prev); }
+.yt-chart .tooltip .sw.cur { background: var(--yt-cur); }
+.yt-chart .tt-orgs { margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--line); color: var(--ink-2); max-width: 220px; white-space: normal; font-size: 11.5px; }
+.yoy .table-toggle { margin-top: 6px; }
+.yoy .yt-scroll { margin-top: 8px; }
 .yt-note { font-size: 12px; color: var(--ink-3); margin: 12px 0 0; line-height: 1.6; }
-@media (max-width: 760px) { .yt-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); } .yt-legend { display: none; } }
+@media (max-width: 760px) { .yt-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); } .yoy .panel-hd { flex-wrap: wrap; } }
 
 .empty { padding: 56px 24px; text-align: center; color: var(--ink-3); }
 .empty svg.i { width: 32px; height: 32px; margin-bottom: 8px; color: var(--ink-3); }
