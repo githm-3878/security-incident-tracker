@@ -17,7 +17,7 @@
       const pct = (n) => (s.total ? Math.round((n / s.total) * 100) : 0);
       el.innerHTML = [
         card({ label: "전체 사고", value: s.total, unit: "건", ico: "activity", accent: "var(--cyan)",
-          foot: `유출 규모 미공개 <b>${s.undisclosed}건</b>` }),
+          foot: `유출 규모 미공개 <b>${s.undisclosed}건</b>${s.auto ? ` · 자동 수집(미검증) <b>${s.auto}건</b> 포함` : ""}` }),
         card({ label: "개인정보 유출 사고", value: s.pii, unit: "건", ico: "userX", accent: "var(--t-privacy)",
           foot: `전체의 <b>${pct(s.pii)}%</b>${s.piiPossible ? ` · 유출 가능성 ${s.piiPossible}건 별도` : ""}` }),
         card({ label: "금융권 사고", value: s.finance, unit: "건", ico: "landmark", accent: "var(--blue)",

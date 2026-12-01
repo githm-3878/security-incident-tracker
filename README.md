@@ -23,11 +23,12 @@ js/components/          화면 컴포넌트
 js/app.js               대시보드 조립
 js/admin.js             관리자 로직
 data/incidents.js       사고 데이터 (시드 / DB 장애 시 대체)
-data/candidates.js      자동 수집된 '검토 대기' 후보 (대시보드 미표시)
-scripts/collect.py      후보 수집기 (뉴스 RSS)
+data/auto_incidents.js  자동 수집 사고 (구글 뉴스 → 기관별로 묶어 대시보드에 바로 표시, 누적)
+data/candidates.js      자동 수집된 '검토 대기' 후보 (관리자 화면용)
+scripts/collect.py      뉴스 수집기 (구글 뉴스 RSS → 위 두 파일 생성)
 scripts/build_seed_sql.py  incidents.js → supabase/seed.sql 변환
 supabase/schema.sql     DB 테이블·중복방지 키·보안 정책(RLS)
-.github/workflows/collect.yml  1시간마다 후보 자동 수집
+.github/workflows/collect.yml  1시간마다 자동 수집
 ```
 
 빌드 과정이 없습니다. 파일을 더블클릭해 브라우저로 열면 바로 동작하고, GitHub Pages 에 그대로 올리면 배포됩니다.
@@ -45,9 +46,14 @@ supabase/schema.sql     DB 테이블·중복방지 키·보안 정책(RLS)
 
 ## 새 사고가 생겼을 때 (운영 흐름)
 
-1. **자동 수집**: GitHub Actions 가 1시간마다 뉴스에서 후보를 모아 `data/candidates.js` 를 갱신한다. 후보는 대시보드에 나타나지 않는다.
+1. **자동 수집 → 바로 표시**: GitHub Actions 가 1시간마다 구글 뉴스에서 보안사고 기사를 모은다.
+   - 기사 제목에서 기관명을 찾아 같은 기관 기사를 1건으로 묶고, 유형·분류·유출 규모를 자동 분류해 `data/auto_incidents.js` 에 저장한다.
+   - **기사가 1건이라도 대시보드에 '자동 수집 · 미검증' 배지로 바로 표시**되고, 새 기사가 나오면 같은 사고에 계속 쌓인다(지우지 않고 누적).
+   - 이미 등록된 사고의 새 기사는 그 사고의 **'최신 보도'** 로 붙는다 (예: 피해 규모가 늘었다는 후속 보도).
+   - 기관명을 특정할 수 없는 기사(일반 동향 등)는 대시보드에 올리지 않고 관리자 후보(`data/candidates.js`)에만 남긴다.
+   - 잘못 묶이거나 해외 기사가 섞이면 `scripts/collect.py` 의 `EXCLUDE`(제외 단어)·`STOP`(기관 아님)·`ALIASES`(같은 기관 별칭)에 추가한다.
 2. **사람이 검토**: `admin.html` 의 '검토 대기 후보'에서 기사 원문을 확인한다.
-   - 새 사고라면 → '사고로 등록'을 누르고, 확인된 정보만 채운다. 구글 뉴스 링크 대신 원문 URL 을 넣는다.
+   - 새 사고라면 → '사고로 등록'을 누르고, 확인된 정보만 채운다. 등록하면 같은 기관의 자동 수집 사고는 화면에서 자동으로 합쳐진다. 구글 뉴스 링크 대신 원문 URL 을 넣는다.
    - 이미 등록된 사고의 후속 보도라면 → '기존 사고에 출처 추가'를 누르고, 규모나 원인이 바뀌었으면 함께 고친다.
 3. **반영**
    - DB 연결 후: 저장하는 즉시 대시보드에 반영된다.

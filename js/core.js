@@ -24,9 +24,10 @@
   SIT.VERIFICATION = {
     official:      { label: "공식 확인", icon: "check" },
     press:         { label: "언론 보도", icon: "news" },
-    investigating: { label: "조사 중",   icon: "clock" }
+    investigating: { label: "조사 중",   icon: "clock" },
+    auto:          { label: "자동 수집 · 미검증", icon: "radar" }
   };
-  SIT.DATE_BASIS = { occurred: "발생일", detected: "인지일" };
+  SIT.DATE_BASIS = { occurred: "발생일", detected: "인지일", reported: "첫 보도" };
 
   /* ---------------- 아이콘 (Lucide 기반 인라인 SVG) ---------------- */
   const P = {
@@ -58,6 +59,7 @@
     edit: '<path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>',
     trash: '<path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>',
     download: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/>',
+    radar: '<path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"/><path d="M4 6h.01"/><path d="M2.29 9.62A10 10 0 1 0 21.31 8.35"/><path d="M16.24 7.76A6 6 0 1 0 8.23 16.67"/><path d="M12 18h.01"/><path d="M17.99 11.66A6 6 0 0 1 15.77 16.67"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59 5.66-5.66"/>',
     inbox: '<polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/>'
   };
   SIT.icon = (name, cls) => `<svg class="i ${cls || ""}" viewBox="0 0 24 24" aria-hidden="true">${P[name] || P.help}</svg>`;
@@ -108,7 +110,7 @@
     r.org_sector = SIT.SECTORS[r.org_sector] ? r.org_sector : "enterprise";
     r.incident_type = SIT.TYPES[r.incident_type] ? r.incident_type : "unknown";
     r.verification = SIT.VERIFICATION[r.verification] ? r.verification : "press";
-    r.date_basis = r.date_basis === "detected" ? "detected" : "occurred";
+    r.date_basis = SIT.DATE_BASIS[r.date_basis] ? r.date_basis : "occurred";
     r.cause_status = r.cause_status === "confirmed" ? "confirmed" : "investigating";
     r.pii = ["confirmed", "possible", "none"].includes(r.pii) ? r.pii : "none";
     r.leak_count = r.leak_count === "" || r.leak_count == null || isNaN(Number(r.leak_count)) ? null : Number(r.leak_count);
@@ -117,6 +119,8 @@
     r.leaked_items = Array.isArray(r.leaked_items) ? r.leaked_items : [];
     r.sources = Array.isArray(r.sources) ? r.sources.filter((s) => s && s.url) : [];
     r.cause = (r.cause || "").trim();
+    r.auto = r.verification === "auto";
+    r.news = Array.isArray(r.news) ? r.news : [];   // 자동 수집된 후속 보도 (정식 사고에 붙음)
     return r;
   };
 
@@ -180,11 +184,8 @@
     return res.status === 204 ? null : res.json();
   };
 
-  /**
-   * 사고 목록 로드. 우선순위: Supabase → 시드 파일.
-   * 반환: { incidents, source: 'supabase'|'seed', updatedAt, error? }
-   */
-  D.load = async () => {
+  /** 정식 사고 목록 로드. 우선순위: Supabase → 시드 파일. */
+  D.loadRegistered = async () => {
     const seed = window.SIT_SEED || { incidents: [] };
     if (D.hasRemote()) {
       try {
@@ -199,6 +200,60 @@
     return { incidents: seed.incidents.map(M.normalize), source: "seed", updatedAt: seed.generated_at };
   };
 
+  /**
+   * 자동 수집 데이터(data/auto_incidents.js) 로드.
+   * 1시간마다 갱신되므로 브라우저 캐시를 피하려고 매번 새 주소(?v=시각)로 읽는다.
+   * file:// 로 열어도 동작하도록 fetch 대신 <script> 태그를 쓴다.
+   */
+  D.loadAuto = () => new Promise((resolve) => {
+    const s = document.createElement("script");
+    s.src = `data/auto_incidents.js?v=${Date.now()}`;
+    s.onload = () => resolve(window.SIT_AUTO || null);
+    s.onerror = () => resolve(window.SIT_AUTO || null);
+    document.head.appendChild(s);
+    setTimeout(() => resolve(window.SIT_AUTO || null), 8000);
+  });
+
+  /** 두 기관명이 같은 기관인지 (정규화 후 같거나, 3글자 이상이 서로 포함) */
+  M.sameOrg = (a, b) => {
+    const x = U.normOrg(a).replace(/[^0-9a-z가-힣]/g, ""), y = U.normOrg(b).replace(/[^0-9a-z가-힣]/g, "");
+    if (!x || !y) return false;
+    if (x === y) return true;
+    const [s, l] = x.length <= y.length ? [x, y] : [y, x];
+    return s.length >= 3 && l.includes(s);
+  };
+
+  /**
+   * 사고 목록 로드 = 정식 사고 + 자동 수집 사고.
+   * - 자동 사고가 이미 등록된 정식 사고와 같은 기관·시기면 숨기고, 그 기사들을 정식 사고의 '최신 보도'로 붙인다.
+   * 반환: { incidents, source, updatedAt, autoAt, autoCount, error? }
+   */
+  D.load = async () => {
+    const [reg, auto] = await Promise.all([D.loadRegistered(), D.loadAuto()]);
+    const list = reg.incidents.slice();
+    const byId = new Map(list.map((r) => [r.id, r]));
+    let autoCount = 0;
+    if (auto) {
+      Object.entries(auto.updates || {}).forEach(([id, news]) => { const r = byId.get(id); if (r) r.news = r.news.concat(news); });
+      (auto.incidents || []).forEach((raw) => {
+        const a = M.normalize(raw);
+        const dup = list.find((r) => !r.auto && M.sameOrg(r.org_name, a.org_name)
+          && U.daysBetween(r.occurred_date, a.occurred_date) >= -7 && U.daysBetween(r.occurred_date, a.occurred_date) <= 60);
+        if (dup) { dup.news = dup.news.concat(a.sources); return; }
+        list.push(a); autoCount++;
+      });
+      list.forEach((r) => {   // 중복 기사 제거 + 최신순
+        const seen = new Set();
+        r.news = r.news.filter((n) => !seen.has(n.aid || n.url) && seen.add(n.aid || n.url))
+          .sort((p, q) => (q.published_at || q.published_date || "").localeCompare(p.published_at || p.published_date || ""));
+      });
+    }
+    const autoAt = auto && auto.generated_at;
+    const t = (iso) => (iso ? Date.parse(iso) || 0 : 0);
+    return Object.assign({}, reg, { incidents: list, autoAt, autoCount,
+      updatedAt: t(autoAt) > t(reg.updatedAt) ? autoAt : reg.updatedAt });
+  };
+
   /* ---------------- 집계 ---------------- */
   const A = (SIT.agg = {});
   A.stats = (list) => {
@@ -210,6 +265,7 @@
       piiPossible: list.filter((r) => r.pii === "possible").length,
       finance: list.filter((r) => r.org_sector === "finance").length,
       latest,
+      auto: list.filter((r) => r.auto).length,
       latestOrg: latestItems.map((r) => r.org_name.replace(/\s*\(.*\)$/, "")).join(", "),
       totalLeak: list.reduce((s, r) => s + (r.leak_count || 0), 0),
       undisclosed: list.filter((r) => r.leak_count == null).length

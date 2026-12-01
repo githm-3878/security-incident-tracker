@@ -27,11 +27,16 @@
           <span class="sector">${SIT.SECTORS[r.org_sector].label}</span>
           <span class="badge ${r.verification}">${icon(V.icon)}${V.label}</span>
         </span>
-        <p class="cause">${r.cause_status === "investigating" ? '<span class="badge investigating" style="margin-right:6px">원인 조사 중</span>' : ""}${U.esc(M.causeText(r))}</p>
+        ${r.auto
+          ? `<p class="cause">${U.esc(r.summary || "")}</p>`
+          : `<p class="cause">${r.cause_status === "investigating" ? '<span class="badge investigating" style="margin-right:6px">원인 조사 중</span>' : ""}${U.esc(M.causeText(r))}</p>`}
         <span class="card-meta">
           <span class="m type-label">${T.label}</span>
           <span class="m">${icon("calendar")}${SIT.DATE_BASIS[r.date_basis]} <span class="mono">${U.fmtDate(r.occurred_date)}</span></span>
-          ${r.disclosed_date ? `<span class="m">${icon("news")}공개 <span class="mono">${U.fmtDateShort(r.disclosed_date)}</span></span>` : ""}
+          ${r.auto
+            ? `<span class="m">${icon("news")}보도 <span class="mono">${r.sources.length}</span>건 · 최근 <span class="mono">${U.fmtDateShort((r.last_seen || "").slice(0, 10))}</span></span>`
+            : r.disclosed_date ? `<span class="m">${icon("news")}공개 <span class="mono">${U.fmtDateShort(r.disclosed_date)}</span></span>` : ""}
+          ${!r.auto && r.news.length ? `<span class="m news-up">${icon("radar")}최신 보도 <span class="mono">${r.news.length}</span>건 · <span class="mono">${U.fmtDateShort(r.news[0].published_date)}</span></span>` : ""}
         </span>
       </span>
       ${leakBlock(r)}

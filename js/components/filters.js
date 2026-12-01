@@ -4,7 +4,7 @@
   const SIT = window.SIT;
   const { icon, util: U } = SIT;
 
-  const DEFAULT = { q: "", from: "", to: "", types: [], sector: "all", sort: "desc" };
+  const DEFAULT = { q: "", from: "", to: "", types: [], sector: "all", sort: "desc", auto: true };
 
   function readHash() {
     const p = new URLSearchParams(location.hash.replace(/^#\??/, ""));
@@ -14,7 +14,8 @@
       to: p.get("to") || "",
       types: (p.get("type") || "").split(",").filter((t) => SIT.TYPES[t]),
       sector: SIT.SECTORS[p.get("sector")] ? p.get("sector") : "all",
-      sort: p.get("sort") === "asc" ? "asc" : "desc"
+      sort: p.get("sort") === "asc" ? "asc" : "desc",
+      auto: p.get("auto") !== "0"
     };
   }
   function writeHash(s) {
@@ -25,6 +26,7 @@
     if (s.types.length) p.set("type", s.types.join(","));
     if (s.sector !== "all") p.set("sector", s.sector);
     if (s.sort !== "desc") p.set("sort", s.sort);
+    if (!s.auto) p.set("auto", "0");
     const h = p.toString();
     history.replaceState(null, "", h ? `#${h}` : location.pathname + location.search);
   }
@@ -41,6 +43,7 @@
         if (s.to && r.occurred_date > s.to) return false;
         if (s.types.length && !s.types.includes(r.incident_type)) return false;
         if (s.sector !== "all" && r.org_sector !== s.sector) return false;
+        if (!s.auto && r.auto) return false;
         return true;
       });
       out.sort((a, b) => {
@@ -52,7 +55,7 @@
 
     isActive() {
       const s = this.state;
-      return !!(s.q || s.from || s.to || s.types.length || s.sector !== "all");
+      return !!(s.q || s.from || s.to || s.types.length || s.sector !== "all" || !s.auto);
     },
 
     mount(el, all, onChange) {
@@ -90,6 +93,7 @@
         </div>
         <div class="result-bar" aria-live="polite">
           <span id="f-count"></span>
+          <label class="auto-toggle"><input type="checkbox" id="f-auto" ${s.auto ? "checked" : ""}> 자동 수집(미검증) 포함</label>
           <button type="button" class="link-btn" id="f-reset" hidden>필터 초기화</button>
         </div>`;
 
@@ -101,6 +105,7 @@
       $("#f-from").addEventListener("change", (e) => { this.state.from = e.target.value; emit(); });
       $("#f-to").addEventListener("change", (e) => { this.state.to = e.target.value; emit(); });
       $("#f-sort").addEventListener("change", (e) => { this.state.sort = e.target.value; emit(); });
+      $("#f-auto").addEventListener("change", (e) => { this.state.auto = e.target.checked; emit(); });
       el.querySelectorAll("[data-type]").forEach((b) => b.addEventListener("click", () => {
         const t = b.dataset.type;
         const on = this.state.types.includes(t);
@@ -115,7 +120,7 @@
       }));
       $("#f-reset").addEventListener("click", () => {
         this.state = Object.assign({}, DEFAULT, { sort: this.state.sort });
-        $("#f-q").value = ""; $("#f-from").value = ""; $("#f-to").value = "";
+        $("#f-q").value = ""; $("#f-from").value = ""; $("#f-to").value = ""; $("#f-auto").checked = true;
         el.querySelectorAll("[data-type]").forEach((x) => x.setAttribute("aria-pressed", "false"));
         el.querySelectorAll("[data-sector]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.sector === "all")));
         emit();

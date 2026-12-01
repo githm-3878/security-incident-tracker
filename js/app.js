@@ -43,11 +43,12 @@
     const basis = U.fmtDate(U.todayYMD());
     document.querySelectorAll("[data-basis]").forEach((n) => (n.textContent = basis));
     document.querySelectorAll("[data-updated]").forEach((n) => (n.textContent = updated));
+    document.querySelectorAll("[data-auto-at]").forEach((n) => (n.textContent = res.autoAt ? fmtUpdated(res.autoAt) : "—"));
     const live = $("#live");
     const remote = res.source === "supabase";
     live.classList.toggle("offline", !remote);
     live.querySelector("span:last-child").textContent = remote ? "LIVE DB" : "STATIC DATA";
-    live.title = remote ? "Supabase 실시간 데이터" : res.error ? `DB 연결 실패 — 시드 데이터 표시 중 (${res.error})` : "시드 데이터(data/incidents.js) 표시 중";
+    live.title = remote ? `Supabase 실시간 데이터 · 뉴스 자동 수집 ${res.autoAt ? fmtUpdated(res.autoAt) : "없음"}` : res.error ? `DB 연결 실패 — 시드 데이터 표시 중 (${res.error})` : "시드 데이터(data/incidents.js) 표시 중";
   }
 
   function wireNav() {

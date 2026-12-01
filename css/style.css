@@ -35,6 +35,7 @@
   --s-official: #34d399;
   --s-press: #94a3b8;
   --s-investigating: #fbbf24;
+  --s-auto: #a78bfa;
 
   /* Type & radius */
   --font: "Noto Sans KR", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -271,6 +272,15 @@ svg.i { width: 18px; height: 18px; flex: none; stroke: currentColor; fill: none;
 .badge.press { --sc: var(--s-press); }
 .badge.investigating { --sc: var(--s-investigating); }
 .badge.est { --sc: var(--s-investigating); }
+.badge.auto { --sc: var(--s-auto); border-style: dashed; }
+.card-meta .news-up { color: var(--s-auto); }
+.note-box.auto-note { border-color: color-mix(in srgb, var(--s-auto) 35%, transparent); background: color-mix(in srgb, var(--s-auto) 8%, transparent); }
+.note-box.auto-note svg.i { color: var(--s-auto); }
+.note-box.auto-note { color: #d9d0ff; }
+.sec-hint { font-size: 12.5px; color: var(--ink-3); margin: -4px 0 10px; }
+.auto-toggle { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--ink-3); cursor: pointer; margin-left: auto; }
+.auto-toggle input { accent-color: var(--s-auto); }
+.ftr-meta { display: flex; gap: 14px; flex-wrap: wrap; }
 
 .empty { padding: 56px 24px; text-align: center; color: var(--ink-3); }
 .empty svg.i { width: 32px; height: 32px; margin-bottom: 8px; color: var(--ink-3); }
