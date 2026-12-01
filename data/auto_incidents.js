@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-02T06:05:10+09:00",
+ "generated_at": "2026-12-02T07:45:42+09:00",
  "incidents": [
   {
    "id": "auto-2026-12-01-62a809a1",
@@ -8,8 +8,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-02 00:49",
+   "last_seen": "2026-12-02 05:48",
    "sources": [
+    {
+     "title": "한화생명서도 해킹 사고…고객·설계사 288명 정보 유출",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHbG5GbWxtSkFQYmQ4cjRLdXItOWJUcF9GRGRfX2ZiX010SGxxMXBtWm81MndsSGFfNklialJyUU1FbExyNmtiTzI3MDVwSHByVzl3VndfY1FzNEVQQzZta0hmOERXV2c?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 05:48",
+     "aid": "9ff59b0808b3"
+    },
     {
      "title": "금융권 해킹 피해 확산 … 한화생명·NH투자증권서 개인정보 5천명 이상 유출",
      "publisher": "워크투데이",
@@ -89,6 +97,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-01",
      "published_at": "2026-12-01 18:19",
      "aid": "64fa8a5b6918"
+    },
+    {
+     "title": "한화생명도 뚫렸다…고객·설계사 288명 개인정보 유출",
+     "publisher": "1코노미뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1VnREUGdtaENHV3hfb1l1SDhsWVdFT3lvMHVCYldUZWJzVFNneUdkaDBjenlxcW1aSjl5X2JVUlc0bUtWdnBId0NjejdQdU5zdGdwYTh3RHR0UlJmUTdKdVFkdXJhcjh1MTU4NnItZDE?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 18:14",
+     "aid": "8be5cbb0e6fb"
     },
     {
      "title": "한화생명, 외부 공격으로 해킹 사고… “재발 방지 최선”",
@@ -313,22 +329,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-01",
      "published_at": "2026-12-01 16:25",
      "aid": "7b3b1e957299"
-    },
-    {
-     "title": "한화생명, 해킹 공격에 288명 개인정보 유출",
-     "publisher": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BaEZIOW9ZcU9OeERERC1uS1JyMUlldnp1NDlBek5haDRCTDU4dFQzLUV6YWt6SERHZEwzSmdEZXpPdGdUb2hTejFoN2NhS2t2dlY3SXFfSi1JSGNUaklKVjRHWFowdnl0YVI3cUUwNmHSAXRBVV95cUxPSmh3VThhdWU2SVVRU3JvNXlsYWxzbzlQVnV5djExRUZNSndISS1CQ1RrbUxHRTdPVVRpRVIwS0hpU3hHc24zUkJwVGpZV01ZM2t2SURVNmc4a0pNMkxwVnlNM2pxWk92M25uUFREODhzWjE3bg?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 16:11",
-     "aid": "846c071ca995"
-    },
-    {
-     "title": "한화생명, 고객·설계사 288명 개인정보 유출…홈페이지 접속 중단",
-     "publisher": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZU0tmTXowSFI1ZzZTdnpHdnhPSEpWbUJQY0hTWDFod1I3RDUwQ2lGd3JDYW1WSG9vemlmN0JsYVlINUxLTUpzYjJiWWstdw?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 15:50",
-     "aid": "87f99aec4b92"
     }
    ],
    "org_sector": "finance",
@@ -343,11 +343,11 @@ window.SIT_AUTO = {
    "leak_count": 288,
    "leak_unit": "명",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (뉴스핌 2026-12-01). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (연합뉴스TV 2026-12-02). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "금융권 해킹 피해 확산 … 한화생명·NH투자증권서 개인정보 5천명 이상 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 41건을 하나의 사고로 묶었습니다. 최신 보도: “금융권 해킹 피해 확산 … 한화생명·NH투자증권서 개인정보 5천명 이상 유출” (워크투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "한화생명서도 해킹 사고…고객·설계사 288명 정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 43건을 하나의 사고로 묶었습니다. 최신 보도: “한화생명서도 해킹 사고…고객·설계사 288명 정보 유출” (연합뉴스TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -516,6 +516,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "에프앤가이드 고객정보 유출…증권 유관기관 해킹 확산",
    "description": "구글 뉴스에서 자동 수집한 보도 13건을 하나의 사고로 묶었습니다. 최신 보도: “에프앤가이드 고객정보 유출…증권 유관기관 해킹 확산” (재경일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-01"
+  },
+  {
+   "id": "auto-2026-12-01-11daa46a",
+   "org_name": "국민의힘",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01 20:43",
+   "sources": [
+    {
+     "title": "국민의힘, 개인정보 유출에 정부 ‘뒷북 대응’ 비판",
+     "publisher": "한국투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxMzhqR2NyZU5fSTlnX09IRXA3dkl1SmNjbVRqdHZ6TE85SmNTVjk1WlpuVnNuRTl6UkRhUXFkWm1hYUt3cy0xMDZveGNGWW5wQnp3M2t2MndsZzFEVzFaTEZzTm5sdlB6bWfSAW5BVV95cUxQYXFYbklUX0VtTDNxSEhsaVhSeVpyeGN3TDlzNlhDZVU4b1JDUHNpdDlsZmdybFRGMjU4eUNiekIxWWJCTG1laEF3NUgzSTJTNWVFeUJ3QXZpWkEtbDZqYTJXWV8weFpNUDVpRDl2QQ?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 20:43",
+     "aid": "9a5bd5378985"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-01",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-01",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "국민의힘, 개인정보 유출에 정부 ‘뒷북 대응’ 비판",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “국민의힘, 개인정보 유출에 정부 ‘뒷북 대응’ 비판” (한국투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-01"
   },
   {
@@ -850,10 +886,10 @@ window.SIT_AUTO = {
    "org_sector": "finance",
    "incident_type": "hacking",
    "pii": "confirmed",
-   "occurred_date": "2026-12-01",
+   "occurred_date": "2026-11-29",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-01",
+   "disclosed_date": "2026-11-29",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": 5102,
@@ -863,7 +899,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "이번엔 NH투자증권·한화생명 해킹…5390명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 80건을 하나의 사고로 묶었습니다. 최신 보도: “이번엔 NH투자증권·한화생명 해킹…5390명 정보 유출” (국제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 84건을 하나의 사고로 묶었습니다. 최신 보도: “이번엔 NH투자증권·한화생명 해킹…5390명 정보 유출” (국제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-01"
   },
   {
@@ -1887,6 +1923,14 @@ window.SIT_AUTO = {
      "aid": "a11e7eef201d"
     },
     {
+     "title": "CJ올리브영, 해킹으로 임직원·소비자 등 790명 개인정보 유출",
+     "publisher": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRldyY0NwdEFYUV9oeUNaVDRqRmZZUzlZOXk0bWhjQlJxZWZNN0hIcmJnSzhLXzcxUXIwR2dJd0dJd01faEVaVEJvZ3c3Zy1IaWRYa01IVlltc0hPdV9ETTc1Q1dXN1Z0endSTzZDMmhUd1lscXJEYXRPNS11d3M0Z3VqUlhPai1rUEE?oc=5",
+     "published_date": "2026-11-26",
+     "published_at": "2026-11-26 22:02",
+     "aid": "57ddb3eab907"
+    },
+    {
      "title": "CJ올리브영 해킹, 고객 개인정보 유출…업무시스템 비인가 접근 확인",
      "publisher": "데일리시큐",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TQXdvSWZzaExrODhfd2RzSVZXWk5KMkZ2c1NRV1pyNC12ZjlnMWhmZU1OeU5NSVFlbjh3Mmwwb0NGaHJ2ejdvSW8tUnVtNS0xRjJOeUNuckd5ekc5d19mRWVuUGFqcWZtMW9HSQ?oc=5",
@@ -1943,7 +1987,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 14건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함” (쿠키뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 15건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함” (쿠키뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -3488,6 +3532,14 @@ window.SIT_AUTO = {
     "aid": "58d0bc518a33"
    },
    {
+    "title": "한전, 정보유출 고객에 최대 1천만 원 금융 사기 보상 보험 제공",
+    "publisher": "KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tMkFxcWRGME5lUURfb3A4bjZ3dXdhQ2h2N3lBTm10Y1RZdTVYdVd3NXBPTXhfZUJEaXNkdVA1eXdodllQbWh6S3E5bDVZemh4SENDeFJyZXd4NjQ?oc=5",
+    "published_date": "2026-11-25",
+    "published_at": "2026-11-25 16:48",
+    "aid": "973dfc1e72ca"
+   },
+   {
     "title": "한전, 개인정보 유출 2차 피해 막는다",
     "publisher": "세이프타임즈",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kWWRjY1J2YXlsQjMwdGl1UHZ2VkhMLUQzeGYtQ1hqZnVJcWV6R2xzYlJ2MERoVzNidTJWclZVY0hoUEprUUVCWXNyN08yVkNZX1FoU1l1NzhJVDJUcmJoTVlWbGdLeU4yNkhFV3J3WdIBc0FVX3lxTFBIcm4ybEFzbXFtRWlmdmQ0UDJaRUxXMlhEM3BwUU9OdERmX2U4RUNKbExycDJlZ0ZjTS02MFBBeXlyRUVfb0dRbWpzQnZXZUZOekNKT3lCT254OEcxZkxSUURXUFhaTTItVEpwRTl0dWFHQms?oc=5",
@@ -3558,14 +3610,6 @@ window.SIT_AUTO = {
     "published_date": "2026-11-25",
     "published_at": "2026-11-25 12:22",
     "aid": "3d767c0fb43c"
-   },
-   {
-    "title": "[심층기획] 한전 개인정보 152만 명 유출…스마트폰 이용 어려운 고객은 어떻게 보호받나",
-    "publisher": "산업종합저널",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sOUFFZFV3ODdOU1BPNmM3OWx4N2pKb3lnMmhIcnU3RVIxS1lBVWV4R1dPQnFROTdxMU1fM3REVS1TeXUyQzF6cGNSRFJ6a21nckRZ?oc=5",
-    "published_date": "2026-11-25",
-    "published_at": "2026-11-25 12:19",
-    "aid": "286ed11973f4"
    }
   ],
   "2026-11-korea-investment-savings": [
@@ -4412,6 +4456,14 @@ window.SIT_AUTO = {
     "aid": "d06520938b69"
    },
    {
+    "title": "과학기술인공제회도 뚫렸다…전·현 회원 개인정보 20만건 유출",
+    "publisher": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HN0VLek5mRmdYSDI1dXRvUWx2S2FTMGM2Z0hFY0RHNmhjdEYySnFCZmxBU0tiZ1NwVVNUT0dUaF84ellRQkFTOFhtS0hLMFhoYWEtb1BKbDVXeTBDREU5NGNPS1VsYUnSAWxBVV95cUxNWldYcFdRRGJtb3MySFRRNU4yakw3cnR1ZV91Mmp2QWp3QzJtRVE4NUVvekt4eC0xbXdTa19tTG1IXzVEc0VyLUN2cG1xRmV0QjFYR1RDMUVlaGZGcGJSYmNwMGVJR2JNT3RFN3M?oc=5",
+    "published_date": "2026-11-27",
+    "published_at": "2026-11-27 13:56",
+    "aid": "27cb3d56ddd0"
+   },
+   {
     "title": "과학기술인공제회 해킹으로 회원정보 21만 건 유출… 탈퇴 회원도 포함",
     "publisher": "Chosunbiz",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaWlWVzVaenlmODNGamZlT0lQN0Vkcm1uZXNJNXM1RUNsWlZCODctTzNDbDM4MnpuWkp5NWdtNEVqaTRJQTdIUjhTeVpJRmdObnV0SFVSY0U1My1lWHRDN1pqcnNOdjYxZTVJWjNtYklKWWxTdE9KZm9BVHM5bWJzbGhFbkxLaHplbUlYR9IBoAFBVV95cUxOekhZX25JeGRyM0trUHZuWEtUdVBSQUVXbHpUd0g3WHBWNmE1VURNOVVETGxKTnM0b3VJWGlKUVpaQ0V3SFlPbG13dEtaNktYX0tSQm9pd1o5MnNfclNpLUVycDh6c3JoakdMSFlUS1ZDemFUdGdfcGFlUlN1ODFfUXFOdFlJNEhpV29DYTNIUHdhUWFKd09jRWVoYzM1N2o5?oc=5",
@@ -4590,6 +4642,14 @@ window.SIT_AUTO = {
     "published_date": "2026-11-27",
     "published_at": "2026-11-27 17:18",
     "aid": "d644b9d8b596"
+   },
+   {
+    "title": "삼성증권, 고객정보 유출 1만2천명으로 늘어…정밀검증서 3927명 추가 확인",
+    "publisher": "뉴스락",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TdW1pTDlRQ2dPZkY2U21KVFI2czhDWnF6QUNPNVBQMlRDUHQwUzZlbDhoMnNrOUJlcjg1VFhYRzBtdHZYZmRDd0VHemxFc2cyRTRQUjdMUVJSNEdFXzVwSWhIbUJ6ZUhxU1FSNQ?oc=5",
+    "published_date": "2026-11-27",
+    "published_at": "2026-11-27 17:13",
+    "aid": "28a90b07dbda"
    },
    {
     "title": "삼성증권 고객정보 유출 총 1만 2168명…정밀검증 후 추가 확인",
