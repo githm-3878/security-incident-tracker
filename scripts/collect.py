@@ -110,7 +110,14 @@ STOP = {
     "포티넷", "포티넷코리아", "신한금융", "금융지주", "중학교", "고등학교", "초등학교", "해외법인", "공공부문", "줄잇", "MMORPG", "본부", "법인", "자회사", "계열사",
     "서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종", "경기", "강원", "충북", "충남", "전북", "전남", "경북",
     "경남", "제주", "수도권", "지방", "전국",
+    "지난해", "작년", "신종", "온라인몰", "취업사이트", "대응센터", "해외송금업체", "대학병원", "CVE", "FIFA",
+    "다크웹", "텔레그램", "보름넘게",
+    # 해외 기업·기관 (국내 사고만 다룸)
+    "소니", "오라클", "머스크", "도이체뱅크", "아마데우스", "앤트로픽", "오픈AI", "구글", "애플", "마이크로소프트", "MS",
+    "메타", "아마존", "테슬라", "엔비디아", "시스코", "닛산", "도요타", "니토리", "오사키전기공업", "산토스항", "디즈니",
+    "넷플릭스", "우버", "에어비앤비", "삼성전자서비스센터",
 }
+FOREIGN_MARK = re.compile(r"[日中美英獨佛露]|^[A-Za-z]{5,}$")   # 해외 표기·영문 전용 긴 이름(국내 기관은 대개 한글)
 INCIDENT_WORDS = ["유출", "해킹", "고객", "개인정보", "회원", "랜섬웨어", "침해", "서버", "시스템", "홈페이지", "사이버",
                   "외부", "정보", "공격", "피해", "전산", "앱", "누리집"]
 PARTICLES = ["에서도", "에서는", "에서", "서도", "으로", "에게", "까지", "마저", "조차", "에도", "에선", "도", "서", "은", "는",
@@ -139,6 +146,8 @@ def strip_particle(tok: str) -> list[str]:
 
 
 def is_orgish(tok: str, known: list[str]) -> bool:
+    if FOREIGN_MARK.search(tok) and tok not in known:
+        return False
     if tok in STOP or tok.upper() in STOP or re.fullmatch(r"[\d,.만천억명건여%]+", tok):
         return False
     if any(w in tok for w in ("유출", "해킹", "개인정보", "고객정보", "랜섬웨어", "피해", "사고")):
@@ -168,12 +177,13 @@ def extract_org(title: str, known: list[str]) -> str | None:
     # 2) 제목 첫 단어 + (쉼표 또는 사고 관련 단어가 바로 뒤따름) → 기관명으로 본다
     if words:
         first = words[0]
-        for p in ("에서도", "에서", "서도", "도", "서", "은", "는", "의"):   # '이/가'는 이름 끝일 수 있어 떼지 않음
+        for p in ("에서도", "에서는", "에서", "에선", "서도", "까지", "마저", "조차", "도", "서", "은", "는", "의"):   # '이/가'는 이름 끝일 수 있어 떼지 않음
             if first.endswith(p) and len(first) - len(p) >= 2:
                 first = first[: -len(p)]
                 break
         after = toks[1] if len(toks) > 1 else ""
-        if (2 <= len(first) <= 20 and first not in STOP and not re.search(r"\d", first)
+        if (2 <= len(first) <= 20 and first not in STOP and first.upper() not in STOP
+                and not FOREIGN_MARK.search(first) and not re.search(r"\d", first)
                 and not any(w in first for w in INCIDENT_WORDS)
                 and not re.search(r"(는|던|된|한|운|인|된|을|를)$", words[0])
                 and (after == "," or any(w in after for w in INCIDENT_WORDS))):

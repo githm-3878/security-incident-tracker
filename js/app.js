@@ -66,6 +66,7 @@
   async function init() {
     wireNav();
     SIT.IncidentFeed.skeleton($("#feed"));
+    SIT.YearTrend.render($("#yoy"));
     const res = await SIT.data.load();
     ALL = res.incidents.filter((r) => r.occurred_date >= window.SIT_CONFIG.RANGE_START);
     setMeta(res);
