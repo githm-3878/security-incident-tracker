@@ -1,6 +1,6 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-01T22:51:51+09:00",
+ "generated_at": "2026-12-01T23:07:52+09:00",
  "items": [
   {
    "id": "16af8cb7370e",
@@ -1483,6 +1483,18 @@ window.SIT_CANDIDATES = {
    "query": "증권사 해킹 유출"
   },
   {
+   "id": "df58dc263e9d",
+   "title": "NH투자증권도 털렸다···외부 해킹에 고객·임직원 5102명 정보 유출 - 한국일보",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sQjYwaHhfbzc0ZWNWenlkUzJwRlBka1ZoXzkyUDFXWGZIU19fRlBsVEtkdHFKai1hYU5FYVJndlZiNGl1VDhfenl3VWVQRGV2M3hqWk5CNHN5LXZWbnR6ckRNcmVmNzZfRWxLUG9aNEZuM03SAXNBVV95cUxPbEI2MGh4X283NGVjVnp5ZFMycEZQZGtWaF85MlAxV1hmSFNfX0ZQbFRLZHRxSmotYWFORWFSZ3ZWYjRpdVQ4X3p5d1VlUERldjN4alpOQjRzeS12Vm50enJETXJlZjc2X0VsS1BvWjRGbjNN?oc=5",
+   "source": "한국일보",
+   "published": "2026-12-01 13:13",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "해킹 피해 고객"
+  },
+  {
    "id": "0642cc56d1ab",
    "title": "영어 교육 ‘민병철유폰’서도 개인정보 유출 - Chosunbiz",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQWJ4ZElWbVBLVDJUbWJlUENOc0pWbUdEWUs2UXBDcy1fZFdnb1ZseklYNjlZZ3pTM21iYkJGWVp4cjVVa2dlTGo2Rl9MLV9GU1BEcHBWdmJ6N3l1OVVhWUhUUGx0LW5ta3NtMFZMdVlPa01ZczdOMnlMU1hoY2dpZG5fWTg1enJYRnfSAZ4BQVVfeXFMTkhrZUdzM28wa0xYc1BvSUx4eUpReUVjTzZXTExZeXZ3MkVkcFphTndfU0ZOMmZVaXJ0cEhXT2hIUzhHY2xIVk5NanhFYXRycVlsSXFXRWM5TnlhNVdmcmtfWHpvUkthWDFoRFBQZTg3X203akFDWU5XcXRScVdoYkt2Z2wtLTJFTXhMVHFHQnFoc2pONkIwX0ZHVjV2cUE?oc=5",
@@ -2417,19 +2429,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
-  },
-  {
-   "id": "6e7c597229a3",
-   "title": "한국거래소 상장공시시스템 해킹…개인정보 138명 유출 - 국제뉴스",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2cXJwLU52M0FxS1FKY2NlTmhOdmdCRjU3U3V1WHRlakZNQ0hobGdQOEZkNng2dWhKZkVQSWpTM2ExMlR3bC1DT28wM3lOWmZIYWZjLTBSWGJCaW4yVkc5MTNMNVVSX2tLcnF5dmhR?oc=5",
-   "source": "국제뉴스",
-   "published": "2026-11-30 21:19",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "침해사고 신고"
   }
  ]
 };
