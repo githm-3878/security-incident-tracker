@@ -7,8 +7,10 @@
 1) data/auto_incidents.js  → 대시보드에 '바로' 표시
    - 기사 제목에서 기관명을 찾아 같은 기관의 기사를 1건의 사고로 묶습니다.
    - 유형(해킹·랜섬웨어 …)·분류(금융·공공·일반)·유출 규모를 제목에서 자동 분류합니다.
-   - 기사가 단 1건이라도 사고로 표시하고, 새 기사가 나오면 같은 사고에 계속 쌓습니다.
-     (한 번 만든 자동 사고는 지우지 않고 누적합니다)
+   - ★ 표시 기준: 기사 제목에 '유출 규모(○○명/○○건)'가 함께 보도된 사고만 대시보드에 표시합니다.
+     (예: "한화생명 … 288명 개인정보 유출" → 표시 / "KB국민은행, 해킹 방지 위해 IT 투자 강화" → 숨김)
+     규모가 아직 없는 기사는 'pending'(보류)에 쌓아 두었다가, 나중에 규모가 보도되면 자동으로 표시됩니다.
+   - 새 기사가 나오면 같은 사고에 계속 쌓습니다. (한 번 만든 자동 사고는 지우지 않고 누적합니다)
    - 이미 관리자가 등록한 사고와 같은 기관이면 새 사고를 만들지 않고
      그 사고의 '최신 보도'로 붙입니다.
    - 화면에는 '자동 수집 · 미검증' 배지가 붙습니다. 관리자가 확인해 정식 등록하면
@@ -193,6 +195,7 @@ def extract_org(title: str, known: list[str]) -> str | None:
 
 def org_key(name: str) -> str:
     n = re.sub(r"\(.*?\)", "", name or "")
+    n = n.replace("銀", "은행").replace("證", "증권").replace("保", "보험")   # 한투저축銀 → 한투저축은행
     n = re.sub(r"주식회사|㈜|\(주\)", "", n).lower()
     n = re.sub(r"[^0-9a-z가-힣]", "", n)
     n = re.sub(r"^sh", "", n)
@@ -264,8 +267,14 @@ def classify_pii(titles: list[str]) -> str:
 NUM_RE = re.compile(r"((?:\d[\d,]*(?:\.\d+)?\s*[억만천]?\s*)+)(여\s*)?(만\s*)?(명|건)")
 
 
+LEAK_WORD = re.compile(r"유출|털렸|털려|노출|탈취|빠져나|새어|피해")
+
+
 def parse_count(title: str) -> tuple[int, bool, str] | None:
-    best = None
+    """제목에서 유출 규모(명/건)를 찾는다. 유출을 말하는 제목에서, 맨 앞에 나온 수치를 쓴다.
+    (뒤쪽 수치는 '두 달 새 13만건' 같은 업계 누적·다른 사고 수치인 경우가 많다)"""
+    if not LEAK_WORD.search(title) or NEGATION.search(title):
+        return None
     for m in NUM_RE.finditer(title):
         raw = m.group(1).replace(",", "").replace(" ", "")
         total, cur = 0.0, ""
@@ -284,9 +293,8 @@ def parse_count(title: str) -> tuple[int, bool, str] | None:
                 or re.match(r"\s*(규모|가입자|교인|회원사|고객사)", title[m.end():]) \
                 or re.search(r"(만에|이어|이후|에 이어)", title[m.end(): m.end() + 14]):   # 앞선 다른 사고의 수치   # "교인 7만 명 규모" 같은 조직 규모는 제외
             continue
-        if best is None or n > best[0]:
-            best = (n, bool(m.group(2)), m.group(4))
-    return best
+        return (n, bool(m.group(2)), m.group(4))
+    return None
 
 
 # ---------------- 입출력 ----------------
@@ -446,6 +454,11 @@ def build_auto(inc: dict) -> dict:
     return inc
 
 
+def is_reportable(x: dict) -> bool:
+    """대시보드 표시 여부: 유출이 확인/의심되고 유출 규모(명·건)가 보도된 사고만"""
+    return bool(x.get("leak_count")) and x.get("pii") != "none"
+
+
 def main() -> int:
     now = datetime.now(KST)
     registered = load_registered()
@@ -485,7 +498,8 @@ def main() -> int:
 
     # --- 3. 자동 사고 (대시보드 표시, 누적) ---
     prev = read_js_object(OUT_AUTO, "SIT_AUTO") or {}
-    autos: list[dict] = prev.get("incidents", [])
+    # 표시 중(incidents) + 규모 미보도로 보류 중(pending)을 함께 이어서 관리
+    autos: list[dict] = prev.get("incidents", []) + prev.get("pending", [])
     updates: dict[str, list] = prev.get("updates", {})
     seen = {s["aid"] for x in autos for s in x["sources"]} | {s["aid"] for v in updates.values() for s in v}
 
@@ -528,14 +542,18 @@ def main() -> int:
 
     autos = [build_auto(x) for x in autos]
     autos.sort(key=lambda x: x["last_seen"], reverse=True)
+    # ★ 표시 기준: 유출 규모가 보도된 사고만 대시보드에 표시, 나머지는 보류
+    shown = [x for x in autos if is_reportable(x)]
+    pending = [x for x in autos if not is_reportable(x)]
     for k in list(updates):
         uniq = {s["aid"]: s for s in updates[k]}
         updates[k] = sorted(uniq.values(), key=lambda s: s["published_at"], reverse=True)[:MAX_ARTICLES]
 
     write_js(OUT_AUTO, "SIT_AUTO",
              "구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성",
-             {"generated_at": now.isoformat(timespec="seconds"), "incidents": autos, "updates": updates})
-    print(f"auto incidents: {len(autos)}, updates on registered: {sum(len(v) for v in updates.values())} "
+             {"generated_at": now.isoformat(timespec="seconds"), "criteria": "leak_count_reported",
+              "incidents": shown, "pending": pending, "updates": updates})
+    print(f"auto incidents shown: {len(shown)}, pending(no leak size): {len(pending)}, updates on registered: {sum(len(v) for v in updates.values())} "
           f"(new placed this run: {added}, no-org skipped: {unplaced}), candidates: {len(cand)}")
     return 0
 
