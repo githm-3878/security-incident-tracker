@@ -1,8 +1,44 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-02T21:13:44+09:00",
+ "generated_at": "2026-12-03T00:20:05+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
+  {
+   "id": "auto-2026-12-03-286e336f",
+   "org_name": "원익그룹",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03 00:10",
+   "sources": [
+    {
+     "title": "220억 수혈한 굿닥, 9만명 정보 털렸다…원익그룹 책임론",
+     "publisher": "위메이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fQktjN0E3VlVRNFNDSjVzY1JTZFRIdGNOOXdDOVRaYnJRdUZ5aWwzSm1nYzZBMm4zcXpMSzI5QlZNRHV5T2xBYjF6Mk5KcVRJZVh5SktRcVBSSHM?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 00:10",
+     "aid": "57309a11ca59"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-03",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-03",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 90000,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (위메이크뉴스 2026-12-03). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "220억 수혈한 굿닥, 9만명 정보 털렸다…원익그룹 책임론",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “220억 수혈한 굿닥, 9만명 정보 털렸다…원익그룹 책임론” (위메이크뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
   {
    "id": "auto-2026-12-02-d771ff88",
    "org_name": "삼성화재",
@@ -60,12 +96,28 @@ window.SIT_AUTO = {
      "aid": "8801be09bb6f"
     },
     {
+     "title": "삼성화재 위탁업체서 고객정보 유출…보험업계 해킹 피해 잇따라",
+     "publisher": "라이센스뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRczJ3VWlhUlBnSEU3X2E4VVJhbE9CVlNHNUpXckdxLUw1eG1ZNFdxYzJTMG4yUkI2T3lYdG10RW16Z0tfNTBpdWFJdjFaWHI0RkZZd29Wb1Jqd1A2ZDg1Q1UxWmdiVmtMa01R?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 17:20",
+     "aid": "a4fa976e9efc"
+    },
+    {
      "title": "삼성화재, 상담 위탁업체 메타엠 해킹으로 고객 휴대전화번호 18건 유출",
      "publisher": "알파경제",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YeEdhMXRpcHdEUy1ZQ2JNQVp4MmJXZk9KYzZpVW5MT3hTZVVQYmI3NWYxa3A5QU1kNnAtSE5xQnRlS2QzQjYzQUJMT3dfV3Byd3RRemY2czY3Nlc4Zk91UWdIdDFVZUZwcXlKcWxB?oc=5",
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 16:56",
      "aid": "260e25a593d7"
+    },
+    {
+     "title": "미래에셋부터 삼성화재까지 털렸다…외부 수탁업체가 '보안 취약고리'",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xRW45QXBKNndOMjgwTWJTQkQxQ0ZCQjhMSFR0VFdDaVU5b2R6M19oNk1VSmpZcnBZTWdFOTRyNFU1UmhUTmgtMURmc2hETUl6OG13dDgyQXgxWVdnUU1hbw?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 16:56",
+     "aid": "0dc9746a6896"
     },
     {
      "title": "“유출 없다”던 삼성화재 고객정보, 정밀 조사서 18건 확인",
@@ -90,6 +142,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 16:31",
      "aid": "6eb1e927b95a"
+    },
+    {
+     "title": "삼성화재, 위탁업체 해킹에 고객 전화번호 18건 유출",
+     "publisher": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2Rlcya2FsSGVTZmIxVFFDZFNLdF9WOXlDcDZEWDUtc1NmdXlmOTYtTzJVX2NVclZZcV9xZjhoekcyV3g2NHhuMFNEWC1XZGZkYjJDY1JkUTBFWVBVSFZhMWJYM2Q?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 16:27",
+     "aid": "1f2a8c815107"
     },
     {
      "title": "삼성화재 고객 18명 개인정보 노출…외주 상담망 보안 허점 드러나",
@@ -140,6 +200,22 @@ window.SIT_AUTO = {
      "aid": "6800e130348d"
     },
     {
+     "title": "삼성화재 고객 18명 휴대전화번호 유출…메타엠 포렌식서 뒤늦게 확인",
+     "publisher": "소셜밸류",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42dVBKZnc5aVliZi1UZXF5bV84SExzUkNnTUVRVTlDZzVkeFhmdHJ0STdlb1VEWk9ZdGluU2hpTndOcGpkR2xCYlB0QWZJcmlLMUVjb19sNnFFZy13bWI2RW5OQdIBbEFVX3lxTE0tVWFUT00yMWRoQTVRWXhDX1JRSUd4VnlaU2JORmxKajNyVkhZSEJnYkNFQzRJZElsTW1kTk1TMWZOclR4OWtwMEJMb2JlWDZjRG5GYUEzSHJfOWU1VlFoRDVsVFdxYVF0Vk1YcQ?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 16:04",
+     "aid": "b87ebdbedbbb"
+    },
+    {
+     "title": "삼성화재, \"상담 위탁업체 해킹사고로 고객 18명 전화번호 유출\"",
+     "publisher": "소비자가 만드는 신문",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10SXhETWFWd0thcXpOWlJDZkxMYVJmNVVCMzE3RzN5UkV0QVNWS2Rvd296dF90YXZVSFZ5c3k3SEFsRTNmd2NzME9WSldab21PRElWZmlGV0VhcEdmU1o5VFhHa3MwaVFqbVVkYnRaWW9YRDA?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 16:01",
+     "aid": "3a098866b387"
+    },
+    {
      "title": "삼성화재, 위탁사 해킹에 고객정보 18건 유출",
      "publisher": "서울경제",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLdHhmZWpmSnNsN3NUTlBpN0IzUzRRd1VOaDl2MUtvcW5VakVTZTRiRnRGN19YckM1QlZuTDQ0MDF2Qmx0c3Yxbm8xb1pIX0xhR2c?oc=5",
@@ -186,6 +262,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 15:49",
      "aid": "f48a2ac201fb"
+    },
+    {
+     "title": "삼성화재 위탁업체서 고객정보 18건 유출",
+     "publisher": "한국금융경제신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6OC1zR2NuckY1LWRaS082UHIyZ09NZnVpUnZzT2M0bXBMZktLbWFweHRQYlF1RXJZSlhYaEFqeTdXNER2ZGlFVS1LakU0WWphNzJmNkQxUy13cHVnejFjaE0zWkRZLTE4QzFXLdIBcEFVX3lxTE1OS1lrMXBqN3BFUDVOYUdVdDBfY2FQN1NCOEJyT1ZUT2dnZHhnc1k1cUZDMDVKNmF3elNvanNQbVhGRk1idnZoMmx0dkJxeXlTdm56ZXFBTEpxNTdiSHNXUEtzRjhwTzRXV3BQaTVtT0M?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 15:46",
+     "aid": "76be6a280a4c"
     },
     {
      "title": "삼성화재, 위탁업체 해킹사고로에 고객 정보 18건 유출",
@@ -282,54 +366,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 15:30",
      "aid": "71a78887f681"
-    },
-    {
-     "title": "삼성화재 상담업무 위탁업체 해킹 피해, 고객 휴대전화 번호 18건 유출",
-     "publisher": "비즈니스포스트",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84UnFyWWlCLVFoQUN0SFc1SjZJZmY0cnlHSmpRZFhWX0R1NUlGTlhFLS1tNFgtM0w0QVNtM0lGUWRKZWJsaHhjclJEVEVWVFJRMVViLUtzdVZObzV4Q0ZMUi1vS25zcER4cUM5aWFxNGF4Y1E?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:28",
-     "aid": "1dd390f8429e"
-    },
-    {
-     "title": "삼성화재 위탁업체 해킹으로 고객 18명 '정보유출'",
-     "publisher": "세이프타임즈",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KclFGSG5XcXFDVmUtblBFUTFDanJQY3lpRVpqRzJCSVlhYl9HRUhvclFBTFJ1MjdnUFBkRUpja3k2RlNXZWtrLUdCX3ZjNzdxOFE1a0pkQXVDN3dhaEVXLXJnTm5rbWpFUGN5UkFDY9IBc0FVX3lxTE8xNnM5S3ZaSm9Fd0lHVGRQeGZMVE9yU25DMGxoZGoxbURUVmpfZVpuVDlLMnR6OUdXSHlBcVA5Q2F4Vi01Y2JSU19MTGk5UWlPcXYyUU1zcWxmNGxIQ1o0WVFpVlBKcTBYSWlDNHYzeEZLVWc?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:27",
-     "aid": "35f2a142b4a0"
-    },
-    {
-     "title": "삼성화재, 고객 정보 18건 유출… 위탁업체 해킹",
-     "publisher": "IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DLUhDOERlRnFlZVNra0pnTERPRksxNjhyejU4MVF2SUJzNVZqTDFLUGFsOGstMXdvX2FzUmprSjJrSm41VFV5RkxteXNncGVRYmRCMTJHLTJYY1pBTlZTZE81ckQxdWdOMTNzcHllMknSAXRBVV95cUxOSUVPMVlwZ0ViYkotUlZkM0pTakNyVFVmT0VWdEdBR3RLdS1lbjF0S0FYNzFyOUtEVF9HMFd0eVpCZjB1TkdzUXBJcE05M2RDdDk2MlV4ZnRNdjk5YWktWFlJVjFGb2JXNDRVZm1ydVlISGhJVA?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:27",
-     "aid": "ec111dce7488"
-    },
-    {
-     "title": "삼성화재 고객정보 18건 유출…위탁업체 메타엠 해킹 여파",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KQ19SUDBjS0lETHBjX2RBd1pVZjBsX0J2Q0tNY0NaNjB4a3FtTG9mREhMUEctcW1FZkZGdDZZdG5COGhvRWtVamZlM3JGTjYzdUw1TVlIbG5HWkFEV3pUY9IBeEFVX3lxTE9VOHlqZ2dHOWZiMEtlcmhCQW5hTU52c19Za1ZIOUVJUk5fbFBGc05TMVhpY3YxaEJ6LVJyYTF6R2hPQWlsNnlOUlkwaml0QkRONTd3V1VnMnFFZGFLdXE4ZTBmcHFfdkpuWV9iaC1OdWtlU2NoYXBqVQ?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:26",
-     "aid": "ceb04af4c59b"
-    },
-    {
-     "title": "삼성화재 고객 18명 전화번호 유출…상담 위탁업체 해킹",
-     "publisher": "보험매일",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01bnVDOHphb3BWS251SVJRbUE5Y1h1ZmcyZlMwNnMxbzB0TXEwbDliMzhENFpDd3FIX2JTTWVaMDJCdG9KXzRENTJ2dnVJVGtkS2pUU29JUW5GU3hKQzhnaDdGTGpUMVVw?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:21",
-     "aid": "463ee71de0b5"
-    },
-    {
-     "title": "삼성화재, 위탁업체 해킹 고객정보 유출…휴대전화번호 18건",
-     "publisher": "메가경제",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zVUZSSUZ3aEdCUXFuTjR1MnV2cEtkRU9CRFBzaGxKMUVvNGhCSk9hOFJ0QnZCcEVHc1pHd2h1VG0xb3UyX3NqSUluQ1hrVEdzNk9raDBWZmhWSERWR1RxN3FWWVozOEdGUmdBeVA5YXkza0o30gFyQVVfeXFMT1VpSnVZN2dQeVZuNk1veVZRdHl0MEpaT1pSTlI2NWstMXMzUXhGdFotVXJKWkRxZU84MUJkZEQwRjdnazhjT3lXUkotYktkbnRwVXZYLUxxYTJJdVhveEdDcWJKbXdCdVRTZmNHVFIxLWdn?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:20",
-     "aid": "678e6922b46d"
     }
    ],
    "org_sector": "finance",
@@ -348,7 +384,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출” (투데이신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 46건을 하나의 사고로 묶었습니다. 최신 보도: “삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출” (투데이신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -568,6 +604,14 @@ window.SIT_AUTO = {
      "aid": "a1da5a26822e"
     },
     {
+     "title": "한화생명, 고객·설계사 288명 개인정보 유출",
+     "publisher": "뉴스토마토",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45c29BUlV4VGxydXJrZUg5SVVDUEVYRlNIWWpTaTZzZWg5S3c0T28xTGtac0pBN3NkZ0J1ZkhhbjhTQk5Ya3FJSXdQTlgwU213Q0JrY0pJYTcwNkNuRVBOVw?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 18:22",
+     "aid": "e41a63c15f8a"
+    },
+    {
      "title": "한화생명 해킹에 설계사 정보도 털렸다…288명 유출, 홈페이지 하루 '셧다운'",
      "publisher": "콕스뉴스",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LZ3ptYW5XV3RXOWFBNEhfY0ZvaW1sZzdnNWZNM3FzU2RTVlVsbzRpbm5hM1llUVFKN0xuY2k4azhhdFBxT3RuLTRoVzEwWWlrQUxDSDdaQVcydHBZYWRjTEhmcDEyVUtKcXc?oc=5",
@@ -582,6 +626,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-01",
      "published_at": "2026-12-01 18:14",
      "aid": "8be5cbb0e6fb"
+    },
+    {
+     "title": "한화생명 다이렉트 홈페이지 해킹…고객·설계사 288명 개인정보 유출",
+     "publisher": "딜라이트닷넷",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QS25pSVh2cnRVVDhpNGdHVnRZYnZUM3hUSUxUYjZlY3JGYURESElOZ0x1M1NqUlBTWGxxQXQ4TzdVWmpaUGtfZGZndUNfSGdHQndEMGZLYXBvOExLQkNDZXJqWHEzbFVRTW9vbzlB0gFyQVVfeXFMT3R6UGphbWk1aGF0aTViS1dLalhJUmRJMjBOTVZhajFSb0x1bDhuWlpuY2wxS2dsTWV2ZmhDVXZ5NlBXaElhQllfSjdyYmlDNFU1UDBiekd3Q3FhV0sxYkhPbU9oSmVadEhiel9pazBYdmtn?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 18:09",
+     "aid": "b63eae3ca35b"
     },
     {
      "title": "한화생명, 외부 공격으로 해킹 사고… “재발 방지 최선”",
@@ -662,22 +714,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-01",
      "published_at": "2026-12-01 17:39",
      "aid": "31a9e6e007d7"
-    },
-    {
-     "title": "‘보험사’ 노리는 해킹 이어져…한화생명 개인정보 유출",
-     "publisher": "에너지경제신문",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XbzRKMFhqZUN1a01sQklxWXkxdFpiUGlsSk5wWWVibFhsOUZBcGFzR0VIYkVjT3N3emY0cEhFNGdUSGJxbWNwcG44dDZtYVAtSHlvSWRKOFFaYjQ?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 17:37",
-     "aid": "0c0d84d4385e"
-    },
-    {
-     "title": "한화생명 개인정보 288명 유출... 고객·보험설계사 정보 빠져나가",
-     "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0welY3VEdxMTA4R1JwM09GQWNUNEpwQ1gzdUtPRlEyenRxb1M5bWtOVTNIX2REVlFRQ000WnBpZWlUa2c5Vk5Md1JQR2pra2FCdW1xRDNEUVRqS3pXYi1aMTFMdEt4aXBQOGFR?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 17:35",
-     "aid": "a49978c0e3a1"
     }
    ],
    "org_sector": "finance",
@@ -696,7 +732,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 67건을 하나의 사고로 묶었습니다. 최신 보도: “한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출” (녹색경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 65건을 하나의 사고로 묶었습니다. 최신 보도: “한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출” (녹색경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -730,6 +766,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 11:38",
      "aid": "6890395cc9cc"
+    },
+    {
+     "title": "해킹으로 개인정보 유출된 NH증권…\"2차 피해 방지에 총력\"",
+     "publisher": "더리브스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xQmN3MmhLSXpnelR4VHY5VkNDeHRESV9URVBUS0tBQnkyVE5QRUJSQ1Y4b2RualFCS1JUTTJFVW12cUtMZ1g3RWpUX2ZHTnE5c05qc0k4ZG1HNzZzbU4wUGp6QmZ0Q0EtNC04?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 11:38",
+     "aid": "f5f671a37953"
     },
     {
      "title": "NH투자증권 고객·직원 정보 유출…피해 규모 5천102명",
@@ -1018,23 +1062,15 @@ window.SIT_AUTO = {
      "published_date": "2026-12-01",
      "published_at": "2026-12-01 14:33",
      "aid": "bef5972a7a3d"
-    },
-    {
-     "title": "금융권 왜 이러나..NH투자증권 해킹 개인정보 유출",
-     "publisher": "브레이크뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tcV9uV3pud0dTTlF1Nm44LWNzWktVTXdaTm1lMDVzQm1UMGhocTZRbHFnOXNXeDVmbkdfNERScl96eDIwZHoyUA?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 14:32",
-     "aid": "42bae4486972"
     }
    ],
    "org_sector": "finance",
    "incident_type": "hacking",
    "pii": "confirmed",
-   "occurred_date": "2026-12-01",
+   "occurred_date": "2026-11-29",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-01",
+   "disclosed_date": "2026-11-29",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": 5102,
@@ -1044,7 +1080,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어”",
-   "description": "구글 뉴스에서 자동 수집한 보도 88건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어”” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 86건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어”” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -1592,6 +1628,14 @@ window.SIT_AUTO = {
      "aid": "6c7f7a1bf2fc"
     },
     {
+     "title": "한국거래소 공시시스템도 뚫려…개인정보 138건 유출",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94d2ZvWkFyQVpPdFBnNTNJN1NCMFZIcUNuSS1pSzNIMG41aV9zd28xYkxRWjMzR2RTQ0JSWk9sd2w0a1hVOHBwQjBtV0d2eWFPRWVnZnB4MldULU0?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 09:52",
+     "aid": "42561f855015"
+    },
+    {
      "title": "한국거래소 상장공시시스템서 138명 개인정보 유출",
      "publisher": "MBC 뉴스",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02ZzAyakJhcHVQR2RDZG1FQ1cyT2FOWmtnV3R4QXlOQm15andnOXhEeGhRa2gxeDNabHJCc1hYdWdEdTJsdlM2aHpHMXVILWV5dy1DbmJwby1GWS1qcnBlbFgybDNfbDk3NFRKQ3VRVnRMUzJR0gF0QVVfeXFMTXlaaXlZZExob1o2Sm55VGluNndJXzZZUHlWR1lNdWlSbDZrTThaWVZQNWdXNG9GeFdySERJb0dNSk1vVVEyWTJidTVmcUM0c1BTVkR4NWlzZWxScFZsazdsWS0yR3RLUEhDVHdfdnBmZ2VrN3Q?oc=5",
@@ -1648,7 +1692,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "한국거래소 상장공시시스템 해킹…개인정보 138명 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 26건을 하나의 사고로 묶었습니다. 최신 보도: “한국거래소 상장공시시스템 해킹…개인정보 138명 유출” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 27건을 하나의 사고로 묶었습니다. 최신 보도: “한국거래소 상장공시시스템 해킹…개인정보 138명 유출” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -1740,6 +1784,14 @@ window.SIT_AUTO = {
      "aid": "892f0521fcb4"
     },
     {
+     "title": "CJ올리브영 해킹당했다…가입자 개인정보 일부 유출",
+     "publisher": "지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91SVg3eTU0UkttR0VEZkhZUUFUcmpCM1cwb3YzSTFfRXlCdk9ScE4waUpUbEhDb19uM1MwRVp1bERIU3BKeTlOeTVhYlZ3Mkl6WWdCcGt3?oc=5",
+     "published_date": "2026-11-26",
+     "published_at": "2026-11-26 22:41",
+     "aid": "c46b6146267e"
+    },
+    {
      "title": "CJ올리브영 업무시스템 해킹… 임직원·고객 정보 유출",
      "publisher": "한국일보",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mX2FLYXBZbExyNU4tbVNUR1hoV0owSXFKOG0wZjdIMFdrdFR4MG1nQXFXZ1VnU1RKYlo1U0I0UUQ4VmJRQmhLamV6NkRNek9feVZ6ZDFIWDRqcEt6aDhxY1Q5RmdKLWNPdHc2b2ZR0gFzQVVfeXFMT1ZLcU45aEhQTWRZRnNQRGxRZUJ5c0dwYU9aNlRNSHNINnNXR3RHeVU4MWd4WjFMWmtJYmtoYjRPRVRYQW9qdHkwRU5ESGNfUllpNDExTm9FbktGQWt0SWI5VXBlaEJVcjVVZFdMWGxlWVhvOA?oc=5",
@@ -1820,7 +1872,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 18건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함” (쿠키뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 19건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함” (쿠키뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -1896,6 +1948,14 @@ window.SIT_AUTO = {
      "aid": "4aaae86b098b"
     },
     {
+     "title": "한국거래소 이어 금융투자협회도 해킹…회원사 16명 개인정보 유출",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93ZnB4OFNYOFNseU5NRFR3SnQzbk1vaUt5bFRrdGtWMEVtWTFUNVBNY2syY1FYaWpiLVZGYTRVYkg3REtXNFNDMk9rMkVDdml2dFRSR0ZSUVNMZ3M?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 16:41",
+     "aid": "4f7487dafab3"
+    },
+    {
      "title": "한국거래소 이어 금투협도 해킹…16명 개인정보 유출",
      "publisher": "뉴스포스트",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10NFJOV0RKdERXd1JQVTlZSnp2a24ySmVpOXZIQ3UyY2VSRHFYV2V0ejVDbWJOM1hOa3otNnhEcGtTMjc3cmtaeHNXaTV6WXJGSThETC1Ka2xBbGxYSVlZY0FjbDVhU1ZGOFE?oc=5",
@@ -1944,7 +2004,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 12건을 하나의 사고로 묶었습니다. 최신 보도: “거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 13건을 하나의 사고로 묶었습니다. 최신 보도: “거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -4702,13 +4762,65 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-02-c8727ba9",
+   "org_name": "카카오브이엑스",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02 22:20",
+   "sources": [
+    {
+     "title": "카카오브이엑스, 개인정보 유출···소셜로그인 ID·카드 승인번호 포함",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRVFFTb0RscXBDU2h4anZQZV9LNUMyMkN6My1RYmQwREkzX1NPUDNTVjA4Sl8tdllyRU5iOVBwUVRhMGdFZ3laSkVOVGt0b0pqRW9HU1pPbXFwUjJ5N1ZpTHdTX3dEY0h3NnFn?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 22:20",
+     "aid": "fa85c3283c4f"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "카카오브이엑스, 개인정보 유출···소셜로그인 ID·카드 승인번호 포함",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “카카오브이엑스, 개인정보 유출···소셜로그인 ID·카드 승인번호 포함” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-02"
+  },
+  {
    "id": "auto-2026-12-02-cc05288a",
    "org_name": "티오더",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02 18:37",
+   "last_seen": "2026-12-02 21:54",
    "sources": [
+    {
+     "title": "티오더, 개인정보 유출···점주 계정·계약정보와 이용객 번호 샜다",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZbXByVGVxa2dReFJYUTJ5TnlILUZESUpRNXNFcThETHlRVmJHMVJDOXhQcnFiOXRxb2FMamlYLU43VllyR3Vfd0pYbTZCUFRLc01ZajYyb1FRQThwODRTN0diLUV6Q25Zck53?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 21:54",
+     "aid": "5990eadc219c"
+    },
+    {
+     "title": "티오더 고객정보 해킹 피해…매장명·테이블번호·이용일시까지…전화번호·이용시간까지 새어 나가",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBINHVmOWpaam4tdmNoQTRZR0hxTWcyalFOUm5HS2tqVmI0ZVlyOV92WWlhYVlRZ0UyZTBHaEIxYW52dTU0NXdOdUtTWQ?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 20:05",
+     "aid": "3daefeca4e16"
+    },
     {
      "title": "[단독] 티오더, 개인정보 유출사고…어디서 언제 밥 먹었는지까지 털렸다",
      "publisher": "아시아투데이",
@@ -4733,8 +4845,8 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "[단독] 티오더, 개인정보 유출사고…어디서 언제 밥 먹었는지까지 털렸다",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] 티오더, 개인정보 유출사고…어디서 언제 밥 먹었는지까지 털렸다” (아시아투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "티오더, 개인정보 유출···점주 계정·계약정보와 이용객 번호 샜다",
+   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “티오더, 개인정보 유출···점주 계정·계약정보와 이용객 번호 샜다” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -12053,6 +12165,14 @@ window.SIT_AUTO = {
     "published_date": "2026-11-26",
     "published_at": "2026-11-26 14:21",
     "aid": "f1feb3e316cc"
+   },
+   {
+    "title": "“8만6000명 넘게 털렸다” 한국투자저축은행 ‘역대 최대’ 개인정보 유출",
+    "publisher": "메디컬투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44bUtIUGptejhzTklvbXVVTHptX2h4RW50LWFkNUNzYTFFRmptQjRiQ2t1SEhDRmxvNURaLWN2YVpROG1vbkR3Vl9hNTRoU05fSnRsSEdHaEk2Xy10X0o3WEdEQjhJZVJ1Ynd6SQ?oc=5",
+    "published_date": "2026-11-26",
+    "published_at": "2026-11-26 13:47",
+    "aid": "7881d06088e8"
    },
    {
     "title": "한국투자저축은행도 해킹 뚫렸다…고객 개인정보 8만6611명 유출, 업권 최대",
