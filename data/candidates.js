@@ -1,7 +1,92 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-03T06:59:06+09:00",
+ "generated_at": "2026-12-03T08:56:56+09:00",
  "items": [
+  {
+   "id": "f87336b4e381",
+   "title": "금감원, '보안' 망분리 규제 풀어준다…금융사서 외부 해킹 신속 탐지 - KB Think",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vbzFTX2ZDcUFMd0NScmc0ZlpTREIySEctYU05VlB0ckNnOVI4NHhGVVFaS0RHbGlVY1A5NXR5WGItZnNjVlVMMm45d01QVVJ6UkJmbHRnQk03XzVaNlJBRDB2djZJX253Nk9SOTNtTkprdw?oc=5",
+   "source": "KB Think",
+   "published": "2026-12-03 08:46",
+   "keywords": [
+    "해킹",
+    "금융"
+   ],
+   "query": "사이버 공격 서비스 장애 해킹"
+  },
+  {
+   "id": "1892515b0920",
+   "title": "NC다이노스, 사이버 침해로 개인정보 유출…“2차 피해 주의” - 서울경제TV",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85Y3JvY2VGc05WWk9NWEpnbTNlTEFoa2FXSVF2TGRJVFZHZ0Z6UHhnbW9LN0luamNhRm1jdjFPNWloRWNkTlNfNjRWYXlCNWdtd0N1STJ6aHlNRU53RDFZMkRxYnk?oc=5",
+   "source": "서울경제TV",
+   "published": "2026-12-03 08:33",
+   "keywords": [
+    "유출",
+    "침해",
+    "개인정보"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "54957cfa3217",
+   "title": "[현장에서]해킹 전수점검 반복적 자료요구…금융사 \"정작 보안은…\" - 비즈워치",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92TlBoVVItZkx3LURKanYyOG9sMWFWLW0xNkRLOHpxaEtfUERFTWNBZTdNVFhSa2lPNkR6RVJ0emo2OV9haWRTTEE5Q2ZHbzQ0cVVsZnI4Y0d6MmxDUXdSOG50SzV1dk5jWThF?oc=5",
+   "source": "비즈워치",
+   "published": "2026-12-03 08:30",
+   "keywords": [
+    "해킹",
+    "금융"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "85128af47673",
+   "title": "주진우 \"인제대·부산대 등 대학 18곳서 6.8만개 계정 정보 유출\" - 뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KWjREa0RJcEg1UUFsN2t6WlVmUGZ3UnVyQmlpT21ZZ0dWMmNyeTA0cnB5ODl1UFRrczJsVkxUYXdKUU5aNC1admRqN01DamVIWnF0a1FBMHpCdw?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-03 08:08",
+   "keywords": [
+    "유출"
+   ],
+   "query": "대학 개인정보 유출"
+  },
+  {
+   "id": "4f6d13dee695",
+   "title": "티오더 해킹에 점주·고객 정보 유출…매장 비밀번호·고객 이용기록까지 - 뉴시안",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aaDRIMXZGRXNOdkFtNk5xcHVqVkRWMUJteFJ6M3RDcG80UzBpeVlSdUR0aEF5WjQ1SG1TRFdMOUtpZTlpQS1PcnRjd2dZMnVjcXAwWEpoUmFjVU9tVklTdVlHWmVzXzdNOS1FUg?oc=5",
+   "source": "뉴시안",
+   "published": "2026-12-03 08:02",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "09f14ad3567a",
+   "title": "프로야구 NC 다이노스 홈페이지 해킹…접속 키 유출로 회원 개인정보 대거 노출 - 데일리시큐",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53REVzdU1hQkNDQUVuUWFPWHZZY3FZNjBNcnFRS0lkNl9GY1hjUDZJM01TTEtuX3VSTElXcU1VYldXNm14X3dMM0o2RmllY1M0elJYbUxjSTJqYWlNOGdWVFlWTFo1MHBjVmEycA?oc=5",
+   "source": "데일리시큐",
+   "published": "2026-12-03 07:21",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
+   "id": "e0b835204c7e",
+   "title": "금융권 AI해킹 쑥대밭 속 홀로 '안전지대'…카드업계, 보안투자 효과 봤나 - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NTjk1YlZkY2gtSDROTC1sNU5vWjNhOGxBSnR4R3FwN2l0V0tNb0tud3VSM1VnUTk3ZGRxaHEzX1F0c1Vua2IwdzBlMmQyOTVzYmthUld3djdGUlBqa2w4MtIBeEFVX3lxTE9nUEJpaERKdFR2eEw1LXg0QUlkNkxlSU5JdnBaR0ZESGhueE5DbXIyZTFaTnAzVG5pZi13V3VINTV4Zk00RnFzWGdDNGU2cWRkelZackltMUpOZjM0N3ZWUWtTaGEzbEtpSUVsU2x0cTYwSUlxalBvNA?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-03 07:00",
+   "keywords": [
+    "해킹",
+    "금융"
+   ],
+   "query": "카드사 개인정보 유출"
+  },
   {
    "id": "a7cb2aa12c8f",
    "title": "[오늘의 경제뉴스] '보안강자' 삼성SDS 자회사 마저…AI 해킹에 구멍 뚫린 보안 방어선 - 뉴스버스",
@@ -2294,94 +2379,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "손해보험 해킹 유출"
-  },
-  {
-   "id": "c655f807aabb",
-   "title": "한화생명 해킹 피해⋯고객·설계사 288명 개인정보 유출 - 아이뉴스24",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UWWZNX0dVX3YxYXE4RjYyQXl5cFU3QWc0MGFhc2NFOEZtTDlLZWdWU2U0NmYyWkdUMVg5cUNWanM4bTBUWTdMRElxTQ?oc=5",
-   "source": "아이뉴스24",
-   "published": "2026-12-01 17:47",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "147aaa7f8870",
-   "title": "정부, ‘73만 명 개인정보 유출’ 인터넷우체국 민간 클라우드로 전면 재구축 - 서울경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ONEgzNHp2NHp4LV9vbE01cU1YbXBZTFJxNG1JaE9lbjJTVUtOTVdpellISUF2NXFvaE1BREpDa21Yc0lZZGVfdWZEYkdPZF9aTVHSAVNBVV95cUxNVVQ4UDV4UlREaEk3Z3BCM0hfNnA0b1lFUl9JWlNsRktsUXd3V0Zxc19KamNQczQxVkJxNFNpWlVqWS1SSXhGT3M4Y2hCUk40cnBsRQ?oc=5",
-   "source": "서울경제",
-   "published": "2026-12-01 17:45",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "공공기관 해킹 개인정보"
-  },
-  {
-   "id": "0cf2066aba36",
-   "title": "한화생명 해킹‥고객·설계사 288명 개인정보 유출 - MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52Y000V3Ytd2xNcjd0UEtHN0NXZXYzWFNSVW1iMWNNaWdwSVJmalgxTURWQXZxRFR4RUVaUEFuMHlfQjlkYVFDNi1Ja2FaTEpqbXZZZGs2cm1rSEhFSjNtN2paUVpIWnRMVkhoeERiZUpJS1Q30gF0QVVfeXFMUHpINUV0Z0poOEhDYkEyOHg0RlY4Xzd4d0RSdzhaRVhUUDdMeTBkclkzWUI0VlJpLU1yZHQ4WHdieEtEeFJxUi01UmpETE1UYUhEb3IzNVMyREdiS0tSdW1adUZId005Nk5VZWhFY3RHdENiODg?oc=5",
-   "source": "MBC 뉴스",
-   "published": "2026-12-01 17:44",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "60e46f11df02",
-   "title": "인터넷우체국, 외부 해킹 공격에 개인정보 유출 사실 확인 - DWBNEWS",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90QW9rRnNWYmNra2xKak5qbDVMQUN2WE4zVnlGRlBUSDUwemtBMi1Yel9BZklRVy1GeGI0ZUdqRUkzejRMY2dmTUtvWTVmbWI5NG9OQzdxZDY2WlBNTTFXMXJ2ck1OdHNH?oc=5",
-   "source": "DWBNEWS",
-   "published": "2026-12-01 17:43",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "34bfe8b64a97",
-   "title": "한화생명, 고객·설계사 288명 개인정보 유출…홈페이지 중단 - 뉴스웍스",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOOFZPUlNRaUNGTlZtRmFoMmdQNW5mVGw4UzhqQm9Wc3FXNEFvZWtjWjBDOUVvN2pfdlZXUFpORzNLWTRyaWw3LWVoeHZoenB3NEY0MzRPZmtpbVJrNXp1XzRpeFpCRjJVZjc4Um95RdIBc0FVX3lxTE9NbWhvWXJoLWozWjZDclJPeWJkc3AwM3FDeWJpZmRLdG5jVzVCNzQ1UXRUdTUxbnZQLVNsU3VEcFRUcDBETE9WMmdQQi12V2tVeWJzamVaNm84MUJiY1FGWW4wSHkyZF9JMkE1TVBWdlgwdEk?oc=5",
-   "source": "뉴스웍스",
-   "published": "2026-12-01 17:41",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "보험사 해킹 유출"
-  },
-  {
-   "id": "90f118cf64b2",
-   "title": "한화생명 해킹으로 고객·설계사 288명 개인정보 유출…“주소·생년월일 등” - KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BWjdFeDNtSGdJMHV2dFNsS0dCNEdpcDg0dHJQbWJ5U2xuWFhKTEZXWFJ6M0FNUkVYcUo2alF1YUZBYnNoVkZ6NUNFNGdBT2s2b21IcXhYTXdONWc?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-12-01 17:40",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "48402ae51a9c",
-   "title": "‘개인정보 73만여건 유출’…정부, 인터넷우체국 전면 재구축 추진 - 강원도민일보",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fMDB6aERqX3lTVkpoa3dFM1lwUnBFR3NWOHFVLXA1VkZtU2VIUEFGdzBleHVscGx4TEZyc0o1RFIzOExrQW5pNVlfT0hMS2VIQmJudnMwaF9qaTJQNl9henZvdzNheFk?oc=5",
-   "source": "강원도민일보",
-   "published": "2026-12-01 17:39",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "병원 개인정보 유출"
   }
  ]
 };

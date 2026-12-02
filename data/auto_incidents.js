@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-03T06:59:06+09:00",
+ "generated_at": "2026-12-03T08:56:56+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -384,7 +384,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 48건을 하나의 사고로 묶었습니다. 최신 보도: “삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출” (투데이신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 46건을 하나의 사고로 묶었습니다. 최신 보도: “삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출” (투데이신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -732,7 +732,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 외부 공격에 5102명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 87건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 외부 공격에 5102명 정보 유출” (세이프머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 88건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 외부 공격에 5102명 정보 유출” (세이프머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -1080,7 +1080,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 67건을 하나의 사고로 묶었습니다. 최신 보도: “한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출” (녹색경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 66건을 하나의 사고로 묶었습니다. 최신 보도: “한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출” (녹색경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -4814,24 +4814,84 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
-   "id": "auto-2026-12-02-c8727ba9",
-   "org_name": "카카오브이엑스",
+   "id": "auto-2026-12-03-0f21d330",
+   "org_name": "NC다이노스",
    "org_subsector": null,
    "auto": true,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02 22:20",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03 08:33",
    "sources": [
     {
-     "title": "카카오브이엑스, 개인정보 유출···소셜로그인 ID·카드 승인번호 포함",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRVFFTb0RscXBDU2h4anZQZV9LNUMyMkN6My1RYmQwREkzX1NPUDNTVjA4Sl8tdllyRU5iOVBwUVRhMGdFZ3laSkVOVGt0b0pqRW9HU1pPbXFwUjJ5N1ZpTHdTX3dEY0h3NnFn?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 22:20",
-     "aid": "fa85c3283c4f"
+     "title": "NC다이노스, 사이버 침해로 개인정보 유출…“2차 피해 주의”",
+     "publisher": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85Y3JvY2VGc05WWk9NWEpnbTNlTEFoa2FXSVF2TGRJVFZHZ0Z6UHhnbW9LN0luamNhRm1jdjFPNWloRWNkTlNfNjRWYXlCNWdtd0N1STJ6aHlNRU53RDFZMkRxYnk?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 08:33",
+     "aid": "1892515b0920"
     }
    ],
    "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-03",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-03",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "NC다이노스, 사이버 침해로 개인정보 유출…“2차 피해 주의”",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “NC다이노스, 사이버 침해로 개인정보 유출…“2차 피해 주의”” (서울경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "auto-2026-12-02-d121ed90",
+   "org_name": "주진우",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-03 08:08",
+   "sources": [
+    {
+     "title": "주진우 \"인제대·부산대 등 대학 18곳서 6.8만개 계정 정보 유출\"",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KWjREa0RJcEg1UUFsN2t6WlVmUGZ3UnVyQmlpT21ZZ0dWMmNyeTA0cnB5ODl1UFRrczJsVkxUYXdKUU5aNC1admRqN01DamVIWnF0a1FBMHpCdw?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 08:08",
+     "aid": "85128af47673"
+    },
+    {
+     "title": "주진우 \"대학 18곳서 6만8000여 계정 유출\"… 대학가 해킹 비상",
+     "publisher": "뉴데일리",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzY3hpWksxZE5fRWF3Q3BZRnF6cW9FZkliLVhSUzV1TnVnRkRualB6dk1fVnBZd3A3VUhjdWJKWS1SZm56LTVmRThtT2NyM04tSVF3TzVOcUJEa3o5RlhsalVOZUJiSHFwQXpyQkpzVTdsUWFUb19NSEQ4MEZQN2_SAX9BVV95cUxQM2N4aVpLMWROX0Vhd0NwWUZxenFvRWZJYi1YUlM1dU51Z0ZEbmpQenZNX1ZwWXdwN1VIY3ViSlktUmZuei01ZkU4bU9jcjNOLUlRd081TnFCRGt6OUZYbGpVTmVCYkhxcEF6ckJKc1U3bFFhVG9fTUhEODBGUDdv?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 17:03",
+     "aid": "42194520c00d"
+    },
+    {
+     "title": "주진우 “인제대·부산대 등 18곳서 6만8000여개 계정 정보 유출”",
+     "publisher": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xV05ySXg4RDhRX0Q5azlTdkpQTWVKN2ZTQUlzTldjZ3ZuRHBDcWxLYmpnczFPdHRvbzZyWHFqTThBcnR6RDE5Qk9sbkNCV1Z5bDNwLWQwWGk3Z9IBX0FVX3lxTE9NSVVDQ21fdVc4V0R4V2o0YWFOQUhDTnBFMC1CNlNKWml4dEZIUDR4SmV2TDhYYzJWaUVSckNlcUhoMlFxeGpXSng2QXphZ3dhQzZxcm5EaHBEbXM4V1Br?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 15:47",
+     "aid": "0abe1d4a8617"
+    },
+    {
+     "title": "주진우 “대학 18곳서 해킹 피해…6만8644개 개인정보 유출”",
+     "publisher": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrNkw5QnRSSktpRVZ3NVQxRGxLMHdWOVJ0enhxTng1TW5sbTU5T0pJR2xjXzZ2bFRuUnE1SzhZQzZnX2g0UnNsZU4zMnZEd25JSW9BTVNR?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 15:28",
+     "aid": "a0b354d0202c"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
    "pii": "confirmed",
    "occurred_date": "2026-12-02",
    "date_basis": "reported",
@@ -4845,9 +4905,9 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "카카오브이엑스, 개인정보 유출···소셜로그인 ID·카드 승인번호 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “카카오브이엑스, 개인정보 유출···소셜로그인 ID·카드 승인번호 포함” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-02"
+   "summary": "주진우 \"인제대·부산대 등 대학 18곳서 6.8만개 계정 정보 유출\"",
+   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “주진우 \"인제대·부산대 등 대학 18곳서 6.8만개 계정 정보 유출\"” (뉴스1). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
   },
   {
    "id": "auto-2026-12-02-cc05288a",
@@ -4855,8 +4915,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02 21:54",
+   "last_seen": "2026-12-03 08:02",
    "sources": [
+    {
+     "title": "티오더 해킹에 점주·고객 정보 유출…매장 비밀번호·고객 이용기록까지",
+     "publisher": "뉴시안",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aaDRIMXZGRXNOdkFtNk5xcHVqVkRWMUJteFJ6M3RDcG80UzBpeVlSdUR0aEF5WjQ1SG1TRFdMOUtpZTlpQS1PcnRjd2dZMnVjcXAwWEpoUmFjVU9tVklTdVlHWmVzXzdNOS1FUg?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 08:02",
+     "aid": "4f6d13dee695"
+    },
     {
      "title": "티오더, 개인정보 유출···점주 계정·계약정보와 이용객 번호 샜다",
      "publisher": "내외경제TV",
@@ -4905,8 +4973,44 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "티오더, 개인정보 유출···점주 계정·계약정보와 이용객 번호 샜다",
-   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “티오더, 개인정보 유출···점주 계정·계약정보와 이용객 번호 샜다” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "티오더 해킹에 점주·고객 정보 유출…매장 비밀번호·고객 이용기록까지",
+   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “티오더 해킹에 점주·고객 정보 유출…매장 비밀번호·고객 이용기록까지” (뉴시안). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "auto-2026-12-02-c8727ba9",
+   "org_name": "카카오브이엑스",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02 22:20",
+   "sources": [
+    {
+     "title": "카카오브이엑스, 개인정보 유출···소셜로그인 ID·카드 승인번호 포함",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRVFFTb0RscXBDU2h4anZQZV9LNUMyMkN6My1RYmQwREkzX1NPUDNTVjA4Sl8tdllyRU5iOVBwUVRhMGdFZ3laSkVOVGt0b0pqRW9HU1pPbXFwUjJ5N1ZpTHdTX3dEY0h3NnFn?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 22:20",
+     "aid": "fa85c3283c4f"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "카카오브이엑스, 개인정보 유출···소셜로그인 ID·카드 승인번호 포함",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “카카오브이엑스, 개인정보 유출···소셜로그인 ID·카드 승인번호 포함” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -4979,58 +5083,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "메타엠 해킹에 금융·항공·교육·유통업계 피해 확산…콜센터 위탁 보안관리 도마 위",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “메타엠 해킹에 금융·항공·교육·유통업계 피해 확산…콜센터 위탁 보안관리 도마 위” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-02"
-  },
-  {
-   "id": "auto-2026-12-02-d121ed90",
-   "org_name": "주진우",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02 17:03",
-   "sources": [
-    {
-     "title": "주진우 \"대학 18곳서 6만8000여 계정 유출\"… 대학가 해킹 비상",
-     "publisher": "뉴데일리",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzY3hpWksxZE5fRWF3Q3BZRnF6cW9FZkliLVhSUzV1TnVnRkRualB6dk1fVnBZd3A3VUhjdWJKWS1SZm56LTVmRThtT2NyM04tSVF3TzVOcUJEa3o5RlhsalVOZUJiSHFwQXpyQkpzVTdsUWFUb19NSEQ4MEZQN2_SAX9BVV95cUxQM2N4aVpLMWROX0Vhd0NwWUZxenFvRWZJYi1YUlM1dU51Z0ZEbmpQenZNX1ZwWXdwN1VIY3ViSlktUmZuei01ZkU4bU9jcjNOLUlRd081TnFCRGt6OUZYbGpVTmVCYkhxcEF6ckJKc1U3bFFhVG9fTUhEODBGUDdv?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 17:03",
-     "aid": "42194520c00d"
-    },
-    {
-     "title": "주진우 “인제대·부산대 등 18곳서 6만8000여개 계정 정보 유출”",
-     "publisher": "경향신문",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xV05ySXg4RDhRX0Q5azlTdkpQTWVKN2ZTQUlzTldjZ3ZuRHBDcWxLYmpnczFPdHRvbzZyWHFqTThBcnR6RDE5Qk9sbkNCV1Z5bDNwLWQwWGk3Z9IBX0FVX3lxTE9NSVVDQ21fdVc4V0R4V2o0YWFOQUhDTnBFMC1CNlNKWml4dEZIUDR4SmV2TDhYYzJWaUVSckNlcUhoMlFxeGpXSng2QXphZ3dhQzZxcm5EaHBEbXM4V1Br?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:47",
-     "aid": "0abe1d4a8617"
-    },
-    {
-     "title": "주진우 “대학 18곳서 해킹 피해…6만8644개 개인정보 유출”",
-     "publisher": "헤럴드경제",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrNkw5QnRSSktpRVZ3NVQxRGxLMHdWOVJ0enhxTng1TW5sbTU5T0pJR2xjXzZ2bFRuUnE1SzhZQzZnX2g0UnNsZU4zMnZEd25JSW9BTVNR?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:28",
-     "aid": "a0b354d0202c"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-02",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-02",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "주진우 \"대학 18곳서 6만8000여 계정 유출\"… 대학가 해킹 비상",
-   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “주진우 \"대학 18곳서 6만8000여 계정 유출\"… 대학가 해킹 비상” (뉴데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
