@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-02T12:23:45+09:00",
+ "generated_at": "2026-12-02T15:08:49+09:00",
  "incidents": [
   {
    "id": "auto-2026-12-01-62a809a1",
@@ -8,8 +8,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-02 10:58",
+   "last_seen": "2026-12-02 14:48",
    "sources": [
+    {
+     "title": "한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출",
+     "publisher": "녹색경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQalp0YjdGZnpwOWUyMHozT2hkaFZLVTBxLXY5b1BzZXJVSUY0b04yMzNRc3dYbzVPZEp2V1VseWFFLWlpcm9faUlMUm1Sc3JtdWdaRVZpUHRXN3BqTUZ5XzQ2VWNjMzhk?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 14:48",
+     "aid": "5fac42bf799a"
+    },
     {
      "title": "한화생명 다이렉트 시스템 해킹…288명 개인정보 유출",
      "publisher": "뉴시안",
@@ -19,12 +27,28 @@ window.SIT_AUTO = {
      "aid": "277dc9efc5b6"
     },
     {
+     "title": "한화생명, 외부 해킹에 개인정보 유출…고객·설계사 288명 피해",
+     "publisher": "비욘드포스트",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiMVh0VXRrUGg2V1NROF9hdmZwZTRBWTlOZm9EWlp0QXB1cXYxM1FjWkUtRU9jeXdJTG1fYUdSemdHdjlfU1hLU0MwQUlPT2E5d0pVZXF6Z18tWHNFMkxoVkVBb0JrTmFNQU5JSUtjZzN5QVhjVXRTOGF3ajg?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 10:35",
+     "aid": "4e90fb2e65e0"
+    },
+    {
      "title": "한화생명, 고객 169-설계사 119명 정보유출 \"시스템 점검\"",
      "publisher": "데일리브리프",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxQzdvczkxVmItR0lqZGp2MTBZaGpuLVJWUlhDZ3lNZ1FuNjM4Vmd4RUh3S0g1UHNXSXZERzNpRlA3UVA2bGtGaXVCcjRrZ2JSQXhtY0p4eHY4X2VLbW4xMmdmSUN3MDVRdGJaZUlB?oc=5",
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 10:04",
      "aid": "eed295daeee7"
+    },
+    {
+     "title": "한화생명 등 금융기관 해킹 이어져···고객 정보 유출",
+     "publisher": "증권경제신문",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NT3JMTUdaSkJRdUdRMjRDemd2a3h5aExRcVVubU9yOWNiRUNzdVNWblV2ejFGS2k0VmFKalREckFhcnV6ak1RUlRNSzNiWkExeFl4eklRMllQdFBtVlhpb3hlaXVLdkJwaHhxemprUXJtaVXSAXZBVV95cUxOY0VVUUY0T2RnbWtJcWxGOUktLW04ak9LcE8xZ1BSTlJnMkp6Tl9mSkJzS1UxUUhqalNMR1pPcFdKRG9CR0N3Mm5rZmdhZ0NHMjNMUUVXNWJ4RFh6VjJfa3BSNjFPMXM1X1F2aWNrbUdkZnVLX3pR?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 10:03",
+     "aid": "e8fe08eb3161"
     },
     {
      "title": "한화생명도 288명 개인정보 유출…보험사 두 번째 해킹 사고",
@@ -41,6 +65,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 08:27",
      "aid": "4fa57671bdf7"
+    },
+    {
+     "title": "한화생명, 해킹에 288명 개인정보 유출…보험·증권업계 덮친 보안 위기",
+     "publisher": "금융경제신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95b21FMWNJNTlWVnluOHlKR1NicThpUFRjRXpYdTIweFoxRENlNG5kQUNnSnFPNTl0Njg2RGJKcnJXZ3F3MnRLX0NLcURmcVA0ejdWdVd5NzhQODJtczUzQkk1bUpEY1FUdmJmSdIBb0FVX3lxTE9VTDlrSVRjSXFZdDU0ZHc2WTZ5Q19YdHJrMWFfM2JiWEhkZlFVV3JvdkRld19vdHhxSEtkVXNiMnNsZFJQVGpkVHV5MF9lZFpRQm5jWGM2V3hDMjhDZkhiZjJGN0NiN2VhazUteFBKOA?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 07:45",
+     "aid": "c76164ec5866"
     },
     {
      "title": "한화생명서도 해킹 사고…고객·설계사 288명 정보 유출",
@@ -297,38 +329,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-01",
      "published_at": "2026-12-01 17:06",
      "aid": "b8ec6ee11fb5"
-    },
-    {
-     "title": "한화생명도 뚫렸다, 고객·설계사 288명 정보 유출",
-     "publisher": "진일보 | 전남일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aQ2V1bDVseUpXOUtxcWpSUGFEM3dSZUNiZjJfTm9lQTlYZEd2UHNHOWRYbV9sUVpOYmo1U0xGNExMMzExZWdVUzdjWXNBWUFWNFBUS3ZhMGcwWGVNS3hYbm8yOWRBVVduQW1nMmxmQQ?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 17:04",
-     "aid": "c6980cc1a80d"
-    },
-    {
-     "title": "한화생명, 고객·설계사 288명 개인정보 유출…그룹사에 해킹 IP 공유",
-     "publisher": "헤럴드경제",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05bTEzYWFWNFRKOXRRSzVGMDZGaFNjOEFGM1ZRWE9lYklCdmxpdlVUSmVVbjJ6ZVZmMmtXQjhVbEo4Tkw2ZnYtQ00wZlA3Vmxfc0dQUXZR?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 16:56",
-     "aid": "58a5457c82ab"
-    },
-    {
-     "title": "한화생명도 해킹당했다…고객·설계사 288명 개인정보 유출",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sSzI5Tlk3Y0JBQjVGQllWaXJuaXpETURNQUlmRmpaTmU5TU1qM1RnV0RaTTBETGIzeHEtb25LbnVpOUEzNTM4Y25mT090M2pUWmhCaHFrdmRVenPSAWBBVV95cUxQcU16MUQ5MzNXcE1zeDJMMHppTG9ZM0lfb3JNcFdYbGRGVHkzQ1JrV1B3dkdISUFocHdmcmhkTWVJMTIxdmk1Zzc5Z09TOFVHZ1ZmX19OMDhWdFNhNWxrcE4?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 16:50",
-     "aid": "3a3dc44093ab"
-    },
-    {
-     "title": "한화생명도 해킹 피해…288명 개인정보 유출",
-     "publisher": "스마트투데이",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzenlHUXhFcTk5X2pDaVZ3WVQtU0tZYnFsdmVCRHpmUl9qbm93NmFXNGh6WDhUaUU5Z2theDRjMnc0MTcwTkY3MXNlNmRrRGJIVHh5SlNFQU1GRlhyRklF?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 16:48",
-     "aid": "629733760114"
     }
    ],
    "org_sector": "finance",
@@ -343,11 +343,83 @@ window.SIT_AUTO = {
    "leak_count": 288,
    "leak_unit": "명",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (뉴시안 2026-12-02). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (녹색경제신문 2026-12-02). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "한화생명 다이렉트 시스템 해킹…288명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 49건을 하나의 사고로 묶었습니다. 최신 보도: “한화생명 다이렉트 시스템 해킹…288명 개인정보 유출” (뉴시안). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 53건을 하나의 사고로 묶었습니다. 최신 보도: “한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출” (녹색경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-02"
+  },
+  {
+   "id": "auto-2026-12-02-d1cec56a",
+   "org_name": "민병철유폰",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02 14:09",
+   "sources": [
+    {
+     "title": "민병철유폰 해킹…수강 회원 개인정보·결제 내역·강사 평가정보까지 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EeVNHa2pWM2N1OEJxd0F1Y0RXSWxXOGtZenZoMDZva3pULVRBZ1ZLVWFvZXpjdmVxM0g3VUI0cWlYSVk5UmdiOW9TWk9tWHFldGZRMlowdV9KbFFyUWwwVmpibFFnN1JqTng2cg?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 14:09",
+     "aid": "75bee9466744"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "민병철유폰 해킹…수강 회원 개인정보·결제 내역·강사 평가정보까지 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “민병철유폰 해킹…수강 회원 개인정보·결제 내역·강사 평가정보까지 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-02"
+  },
+  {
+   "id": "auto-2026-12-02-c7b8d423",
+   "org_name": "누적",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02 13:17",
+   "sources": [
+    {
+     "title": "누적 회원 700만 소개팅 앱 ‘아만다’ 해킹…익명 게시글·위치정보까지 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9keFpJQ2F3MV9FQVFkMXJXTjBXQVRoeXp0bHFEbjRoNHNYY0R1YTVCelVHcERtUmxGeHJJRTVxejh4NjlHQzJGWkVTZzl0dEVVUm83NndfTHFFZXlBOVZid3ZPT01IcGFvRVRQTA?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 13:17",
+     "aid": "c00f98059178"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "누적 회원 700만 소개팅 앱 ‘아만다’ 해킹…익명 게시글·위치정보까지 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “누적 회원 700만 소개팅 앱 ‘아만다’ 해킹…익명 게시글·위치정보까지 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -356,8 +428,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-02 10:26",
+   "last_seen": "2026-12-02 13:04",
    "sources": [
+    {
+     "title": "NH투자증권, 두 차례 해킹에 5102명 정보 유출…고객 60명 포함",
+     "publisher": "금융경제신문",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYOXR4N19qa3p5X1MtUTlEY3FITU9UdW5xcDZjaVRrQ243bTlYVzJGV0Z4VElXNjdWbzVRVDJLTlIwcGtEWlV1WjlRcm1DT1Zhak1OQVdCalVjMEM4RDRnVFFLdXIweThrdG5Lc2w4SdIBb0FVX3lxTFBYOXR4N19qa3p5X1MtUTlEY3FITU9UdW5xcDZjaVRrQ243bTlYVzJGV0Z4VElXNjdWbzVRVDJLTlIwcGtEWlV1WjlRcm1DT1Zhak1OQVdCalVjMEM4RDRnVFFLdXIweThrdG5Lc2w4SQ?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 13:04",
+     "aid": "73ffc8d51c65"
+    },
     {
      "title": "NH투자증권 고객·직원 정보 유출…피해 규모 5천102명",
      "publisher": "파이낸스투데이",
@@ -437,6 +517,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-01",
      "published_at": "2026-12-01 17:07",
      "aid": "9dda28074164"
+    },
+    {
+     "title": "NH투자증권, 외부 해킹에 내부정보 노출…5102명 피해 : 네이버 블로그",
+     "publisher": "Naver Blog",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGlFcHJPU2hZdWo4MklhNnhrWnNORVR2R2ItazZHTFk3WGFubkxROUlhd0pORzhsSzQ3M2Z1YjFGaXhvTm1LWkdSbkJTYk0tQnpySm0wbXU0WXBHZFFkR09ydEY4dXZKUW03UTk1V0c5eUVaUjBwbmNTa1kzSHZxYzRhSGZvVEc3RGw5TXpJbw?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 17:06",
+     "aid": "0c8bb38eb1e8"
     },
     {
      "title": "NH투자증권도 뚫렸다…임직원·협력사 5042명, 고객 60명 정보 유출",
@@ -661,41 +749,25 @@ window.SIT_AUTO = {
      "published_date": "2026-12-01",
      "published_at": "2026-12-01 14:31",
      "aid": "f10d13462acd"
-    },
-    {
-     "title": "NH투자증권 해킹..고객 60명 등 5102명 정보 유출",
-     "publisher": "포쓰저널",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xVHFEbHRTeFpiS1lLQllTeVJMblZxZmZKVWVtcm5kaFJIMkJXRkdBYjJ4NkhrSW5nZVZUZ1RDbzM2cmlQdFRKYzhWbnM3eTNXcDNyV3pfajBCLXl4a2lvOG5MNEE?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 14:30",
-     "aid": "a6f8845c37c8"
-    },
-    {
-     "title": "NH투자증권도 해킹…고객·임직원 5102명 정보 유출",
-     "publisher": "뉴스토마토",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yc0VObjJVOUJSd0RDQ09WUnRTUWE2ei1sTU5EVmtMVmZ4QkZrb2NhU2VXb09fakl0bU5TWDhFMVYyazRPdmVUaV9RSmFLaHFVYk5BcWlmYWg2SGFTSnhXdw?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 14:27",
-     "aid": "244a4bedb781"
     }
    ],
    "org_sector": "finance",
    "incident_type": "hacking",
    "pii": "confirmed",
-   "occurred_date": "2026-12-01",
+   "occurred_date": "2026-11-29",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-01",
+   "disclosed_date": "2026-11-29",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": 5102,
    "leak_unit": "명",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (파이낸스투데이 2026-12-02). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (금융경제신문 2026-12-02). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "NH투자증권 고객·직원 정보 유출…피해 규모 5천102명",
-   "description": "구글 뉴스에서 자동 수집한 보도 86건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 고객·직원 정보 유출…피해 규모 5천102명” (파이낸스투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "NH투자증권, 두 차례 해킹에 5102명 정보 유출…고객 60명 포함",
+   "description": "구글 뉴스에서 자동 수집한 보도 86건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권, 두 차례 해킹에 5102명 정보 유출…고객 60명 포함” (금융경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -1171,6 +1243,178 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-01"
   },
   {
+   "id": "auto-2026-11-30-c993ad13",
+   "org_name": "KT스카이라이프",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-01 13:56",
+   "sources": [
+    {
+     "title": "\"돈 아끼려다 고객정보 유출\" KT스카이라이프 지정용 책임론",
+     "publisher": "포쓰저널",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPaG52cmc0bzRtaWduMllMU1hrNmphaVhrZm04S2EzdlBMX3MtcGk3QUx6WUloZkt2NlZUUjc5bWRYZy1IeWRxcWRRSXJteVhVYzVpeXF5clVIcDRUejRDaXdJdEo?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 13:56",
+     "aid": "2459eebde77b"
+    },
+    {
+     "title": "KT스카이라이프, 개인정보 7만건 유출···보안 점검 착수",
+     "publisher": "증권경제신문",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRSDAwamlRTFdYTGJuQWlmcFRtQUpkV3p4WUhkVlNNVDdVTnZDd3E1RXdSc0gyRnliSElPQWVmdm5GamNBdFNxaXhKVlc4SjB3dEpLNW50LXhkTHZEZTA0OHFLcl93OEtHU0VZUk1CWVROYXPSAXZBVV95cUxOTnJfRDlzSjl1MFktd2NBYU1XaUdDckRkZ2UyMWtLOGMwVF9iZEZPRENSSmRQZEx1MmJSbE1PdjZPTXdaSWJzR243dUtvUkhCNzh3ZDBtWXk2MDhxYnJqV0puUUJUZ1kydlgyT0FCMG1aaDYxTWNB?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 10:28",
+     "aid": "9d8f27fdadbf"
+    },
+    {
+     "title": "KT스카이라이프, 고객 정보 약 7만 건 유출",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoT21yM2t5RVNPMmExdWl5Ui1aM05xU0x4eWpDRjR0QnZpWEtiXzl1MnR6SnBKOC1MUV9sWi03YU5MU2s2Tm9Rd0RLaEZWZGJJX2tTN2E4X05LSzQ?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 18:38",
+     "aid": "6a8bfcf5ff6e"
+    },
+    {
+     "title": "KT스카이라이프 고객 휴대전화번호 등 개인정보 7만여 건 유출",
+     "publisher": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iODFWdXg3TmVnZG5KZUJhckVxX214MmtwNjRTeDFuelN6Vi1TWi04SHlDSUN6TENFbnFOX0RoSnN1N1VRWGQzMklEOW9zdG5Ba19iMmMyTHl6SUJGNnBsN3Q0cEllLXVkNjA5eEZZTzR3ekhJ0gF0QVVfeXFMTlVMb2FEcU4wVFhGWFl5QVVibktFVnZXbjBIU3ZSZ3p0TjZiYTBOdG1jVy00dlhfSmhXeUJDOTBmcVdYekpqQXdRT0x1MnZxVW1sTU1mQkctOGwzbkV3SkVJX2RabGU2am5UWUllTzFDNTJ0ZGc?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 18:37",
+     "aid": "62e71e31644c"
+    },
+    {
+     "title": "KT스카이라이프도 해킹 피해···고객 휴대전화번호 7만여건 유출",
+     "publisher": "서울파이낸스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BQnNlTTVYd1RYZUVpVS1kaXV5WEEzSVVjeG1ZSHI1N1FzRGdDUXVGSEs0eFFxcUF4Z25zV1k0STNwcXJ4TmpsQ3ZpOFB5NFNXZnZXaTZwcHZlYjRFWWgtYnVyWFl2bDVBa0E?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 17:48",
+     "aid": "bdbcaa48e8ea"
+    },
+    {
+     "title": "KT스카이라이프, 고객 개인정보 7만여건 유출",
+     "publisher": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PNUhzVW1hTm9mcVZlemtyVkl2N3R0R3JzRzcwTW5NTW91SXp4VzVUQlRNLUx0Ukx4dV9hczJucWhLNkNuOC1mYkpoM2R4cFA3dFQxdTA1dW1CN2JM?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 17:48",
+     "aid": "fa3c11a77e61"
+    },
+    {
+     "title": "KT스카이라이프에서 개인정보 유출 사고 발생",
+     "publisher": "부산일보",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JeXNORi1fbUdMSXRmR2wtMlU3bHN2anB1ejZRdWgtV3VsaW9SWjZVVjVGN0tNeWptOXlsaDJWV1VoalJPM1lPVVRIbDF5MEZlb05JRDA5YWpPN3JTcXFEN2swY1BNUWFPUHVwcWVjTks0RVhr?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 17:40",
+     "aid": "c043d28945aa"
+    },
+    {
+     "title": "KT스카이라이프 업무시스템 해킹…고객정보 7만여건 유출",
+     "publisher": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6WEJ4N1N2TEprZlNDR0Y1Vm1tZE5kcjBOQUJUSVFIMjdvSllQQW45V01yOVNnQUM1R0lsTVNFa0d4SUE1Tk1yRHRrOU5CS1ZNLWlGdU90NWtpZGphQWdPWGhrZnM?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 17:29",
+     "aid": "278a8e24f98f"
+    },
+    {
+     "title": "KT 이어 스카이라이프도 개인정보 유출…그룹 보안 체계 시험대",
+     "publisher": "팝콘뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TQ2Q3anFrVVhZUExPSWRPOWJLNUUwTzVYMlpZa2RkWHBIbGhXMlF2TGVPZDB2WVgtVFN6RGh0TGZpT1d2SnZmdEY3bUZ6cEV2UHp6X2tZWmlvSlFuQXVWeTBzT2RMNWNudnRhQVJ30gFyQVVfeXFMTlFnWlhTd3liZVl1VWhST0phRnZZSEdDVVlKb0g0ZWgwX2xpTjhzQzBlY1JMa184bGNURVBHT0JyU2dMdEJ4dFhYT3NmT1lOeEZESmVrM3VGNjNmOHF0czNxZlVXMzVoVVBTLVNQTjJ5RU1B?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 17:16",
+     "aid": "952b0e7bd565"
+    },
+    {
+     "title": "KT스카이라이프 고객정보 7만건 유출…휴대전화 번호·일부 주소 포함",
+     "publisher": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYVVYcGI0Um9JajNYQWRPTVFmN0pFeG5zSDZhakIwLXdmTXY2OE5oeUNVNEpNMG5ydjh4NHVxXzFQUnc5T1NnRHVkRWlyZ05EV0JRVjM4d0xtWDFBRnhEc3c3aHVfcENNNzd6d08xY2xRcVVEQUN3NTRPR2JIUTE2aWxn0gGWAUFVX3lxTE5fZWFqU251UEdmZUpkaGFTNlB6ZUpqOGJnUW11QUJORWFpYTFWSTdNT0hHREFhMXNmQWR1aU5IVHp3UnlzWFYwOVRCZm5VbHRCT3ExckY1ak81WVhtZHFlWnljdUY1WTFOVFFocG9iak1lOUl2X0twTE9JYm1XdEp5aEo3MXkzd05nN1R6d0ExQ1UzWmJJQQ?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 16:32",
+     "aid": "29381cc8da48"
+    },
+    {
+     "title": "KT스카이라이프 해킹…고객 휴대전화번호·관리번호 7만여 건 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WTmZNaGRYQ200RzBXS1FhOFh6OU16WVZNR1lGd1BzRFlFdVgxZTJqc21Yb3pMM3dpNW8xeVdJZzEyYzNRN0pPUzhlbWY1aTN0V0xnN1RaV0VtZ0lBamF0T3EzNGF5UHhaTTVZNA?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 15:09",
+     "aid": "a751a381c9b5"
+    },
+    {
+     "title": "KT스카이라이프, 고객정보 약 7만건 유출…일부 성명·주소 등 노출",
+     "publisher": "쿠키뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44OVhPa3Z1VUlGTTJCYy1SLUtKUXdQTWVuTTJ5OUhsNXRGQTkxZDdIWm1LcGlZRnlzaElBbmNMLWgzTkxmM19UM1VVTGNzNS1NclA1UmQ5ZGtJMnRLWlRMYzZqYw?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 14:54",
+     "aid": "b1e33e742fa8"
+    },
+    {
+     "title": "KT스카이라이프, 고객 개인정보 유출... 유출 규모 파악 중",
+     "publisher": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiODd0MHZnMkV4UXdxX3NzcE44aWtJdGJLSk4tRkZscFVNTENidjBvWktmRTQ4eGZ5cjg1c3dQTDI3alVfWXl2VEY3Ujc4RzY5X1pDR2FFa1l1Z1B3OFlHZ0hjeko2eVFqT05R?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 12:08",
+     "aid": "60d2670b9260"
+    },
+    {
+     "title": "KT스카이라이프서 개인정보 유출…“출처 불분명 링크 누르지 말 것”",
+     "publisher": "뉴시안",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tQ0V1WDFEZVVjUmFUSWVKWEZQTURKV1BJS3NRYWMxTjB4bTcyZ1VBS2xmbVVUTVJBbU1nOXJHcUx5UlVaMm9iRlhzaU9sNS1aWkxOc29FT2IzdTdOT1owWTZvazNTZGtORnF3TQ?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 11:09",
+     "aid": "683542eb4065"
+    },
+    {
+     "title": "KT스카이라이프도 해킹…고객 개인정보 7만여건 유출 피해",
+     "publisher": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsT21IdWp5VVYxXzlEcWFUYXNDX2tQVjEtY29xVGQtQVZ1b2VuMjNhQlZnY1ZJd0F4M1Z3UmZGWnlpSDhmZExnZzZueGtlUQ?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 10:47",
+     "aid": "1425f83ffaf6"
+    },
+    {
+     "title": "KT스카이라이프, 고객 7만여명 개인정보 유출",
+     "publisher": "비즈워치",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LajI3TVJMTFBBT0NsU2d5c0ZzWkYycDlTR2taSnQ5ZkhTSmxPejhDN3NlWHRmUHRtZnFkU1Via2syalhNMWhhc092Z3VKM1N0Um5NanFaczRqbkRzQVdmdkE2UTRCRmZ1UkE?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 10:40",
+     "aid": "44122587152b"
+    },
+    {
+     "title": "KT스카이라이프, 고객정보 유출에 접속 차단·개별 안내",
+     "publisher": "지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1VS1tNl9ramdRdFBmX2U5WWlTcHZrYk9pcXdqX3dIeV9yai1lQUUyUjVfM0tFR1lLbXI3R251ZnFqa3hsSFl6UjJ6MlRTa3czUkN4b0lB?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 10:37",
+     "aid": "48cc8356e42e"
+    },
+    {
+     "title": "KT스카이라이프도 해킹 뚫렸다…고객 휴대전화번호 7만여건 유출",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZRHBNMFpseFNuSVRWbEM3UXpsZFFOamdVQnpiR1hSY2RuQS1SaElXdTVFS0JVaEhQbEYtaDFvaUpFZVBUaEM4cWZOSndIeVc0ZGI2MS13TFBPcDZBZ1FmY9IBeEFVX3lxTE1pRnhCdFJTeTJIZmE5UElkV0V1YVBkOEhlazZkN3Zrc3lyRFM4Zlc5cWhPZnBoZXIzUTM5X2JnSzZJYzgxUWpBWjZ4ZkRQRC12TFY1Wk9DQ2dNLUJGZ0F0ejJSODRXS2Rmb3R5VjhZdEhpclptOWJBdQ?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 10:26",
+     "aid": "fa54c6bb20f0"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-11-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-11-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 70000,
+   "leak_unit": "건",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (증권경제신문 2026-12-01). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "\"돈 아끼려다 고객정보 유출\" KT스카이라이프 지정용 책임론",
+   "description": "구글 뉴스에서 자동 수집한 보도 18건을 하나의 사고로 묶었습니다. 최신 보도: “\"돈 아끼려다 고객정보 유출\" KT스카이라이프 지정용 책임론” (포쓰저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-01"
+  },
+  {
    "id": "auto-2026-11-30-6cec1b52",
    "org_name": "신한은행 베트남법인",
    "org_subsector": null,
@@ -1523,154 +1767,6 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-01"
   },
   {
-   "id": "auto-2026-11-30-c993ad13",
-   "org_name": "KT스카이라이프",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-01 10:28",
-   "sources": [
-    {
-     "title": "KT스카이라이프, 개인정보 7만건 유출···보안 점검 착수",
-     "publisher": "증권경제신문",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRSDAwamlRTFdYTGJuQWlmcFRtQUpkV3p4WUhkVlNNVDdVTnZDd3E1RXdSc0gyRnliSElPQWVmdm5GamNBdFNxaXhKVlc4SjB3dEpLNW50LXhkTHZEZTA0OHFLcl93OEtHU0VZUk1CWVROYXPSAXZBVV95cUxOTnJfRDlzSjl1MFktd2NBYU1XaUdDckRkZ2UyMWtLOGMwVF9iZEZPRENSSmRQZEx1MmJSbE1PdjZPTXdaSWJzR243dUtvUkhCNzh3ZDBtWXk2MDhxYnJqV0puUUJUZ1kydlgyT0FCMG1aaDYxTWNB?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 10:28",
-     "aid": "9d8f27fdadbf"
-    },
-    {
-     "title": "KT스카이라이프, 고객 정보 약 7만 건 유출",
-     "publisher": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoT21yM2t5RVNPMmExdWl5Ui1aM05xU0x4eWpDRjR0QnZpWEtiXzl1MnR6SnBKOC1MUV9sWi03YU5MU2s2Tm9Rd0RLaEZWZGJJX2tTN2E4X05LSzQ?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 18:38",
-     "aid": "6a8bfcf5ff6e"
-    },
-    {
-     "title": "KT스카이라이프도 해킹 피해···고객 휴대전화번호 7만여건 유출",
-     "publisher": "서울파이낸스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BQnNlTTVYd1RYZUVpVS1kaXV5WEEzSVVjeG1ZSHI1N1FzRGdDUXVGSEs0eFFxcUF4Z25zV1k0STNwcXJ4TmpsQ3ZpOFB5NFNXZnZXaTZwcHZlYjRFWWgtYnVyWFl2bDVBa0E?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 17:48",
-     "aid": "bdbcaa48e8ea"
-    },
-    {
-     "title": "KT스카이라이프, 고객 개인정보 7만여건 유출",
-     "publisher": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PNUhzVW1hTm9mcVZlemtyVkl2N3R0R3JzRzcwTW5NTW91SXp4VzVUQlRNLUx0Ukx4dV9hczJucWhLNkNuOC1mYkpoM2R4cFA3dFQxdTA1dW1CN2JM?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 17:48",
-     "aid": "fa3c11a77e61"
-    },
-    {
-     "title": "KT스카이라이프에서 개인정보 유출 사고 발생",
-     "publisher": "부산일보",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JeXNORi1fbUdMSXRmR2wtMlU3bHN2anB1ejZRdWgtV3VsaW9SWjZVVjVGN0tNeWptOXlsaDJWV1VoalJPM1lPVVRIbDF5MEZlb05JRDA5YWpPN3JTcXFEN2swY1BNUWFPUHVwcWVjTks0RVhr?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 17:40",
-     "aid": "c043d28945aa"
-    },
-    {
-     "title": "KT스카이라이프 업무시스템 해킹…고객정보 7만여건 유출",
-     "publisher": "매일일보",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6WEJ4N1N2TEprZlNDR0Y1Vm1tZE5kcjBOQUJUSVFIMjdvSllQQW45V01yOVNnQUM1R0lsTVNFa0d4SUE1Tk1yRHRrOU5CS1ZNLWlGdU90NWtpZGphQWdPWGhrZnM?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 17:29",
-     "aid": "278a8e24f98f"
-    },
-    {
-     "title": "KT 이어 스카이라이프도 개인정보 유출…그룹 보안 체계 시험대",
-     "publisher": "팝콘뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TQ2Q3anFrVVhZUExPSWRPOWJLNUUwTzVYMlpZa2RkWHBIbGhXMlF2TGVPZDB2WVgtVFN6RGh0TGZpT1d2SnZmdEY3bUZ6cEV2UHp6X2tZWmlvSlFuQXVWeTBzT2RMNWNudnRhQVJ30gFyQVVfeXFMTlFnWlhTd3liZVl1VWhST0phRnZZSEdDVVlKb0g0ZWgwX2xpTjhzQzBlY1JMa184bGNURVBHT0JyU2dMdEJ4dFhYT3NmT1lOeEZESmVrM3VGNjNmOHF0czNxZlVXMzVoVVBTLVNQTjJ5RU1B?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 17:16",
-     "aid": "952b0e7bd565"
-    },
-    {
-     "title": "KT스카이라이프 고객정보 7만건 유출…휴대전화 번호·일부 주소 포함",
-     "publisher": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYVVYcGI0Um9JajNYQWRPTVFmN0pFeG5zSDZhakIwLXdmTXY2OE5oeUNVNEpNMG5ydjh4NHVxXzFQUnc5T1NnRHVkRWlyZ05EV0JRVjM4d0xtWDFBRnhEc3c3aHVfcENNNzd6d08xY2xRcVVEQUN3NTRPR2JIUTE2aWxn0gGWAUFVX3lxTE5fZWFqU251UEdmZUpkaGFTNlB6ZUpqOGJnUW11QUJORWFpYTFWSTdNT0hHREFhMXNmQWR1aU5IVHp3UnlzWFYwOVRCZm5VbHRCT3ExckY1ak81WVhtZHFlWnljdUY1WTFOVFFocG9iak1lOUl2X0twTE9JYm1XdEp5aEo3MXkzd05nN1R6d0ExQ1UzWmJJQQ?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 16:32",
-     "aid": "29381cc8da48"
-    },
-    {
-     "title": "KT스카이라이프 해킹…고객 휴대전화번호·관리번호 7만여 건 유출",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WTmZNaGRYQ200RzBXS1FhOFh6OU16WVZNR1lGd1BzRFlFdVgxZTJqc21Yb3pMM3dpNW8xeVdJZzEyYzNRN0pPUzhlbWY1aTN0V0xnN1RaV0VtZ0lBamF0T3EzNGF5UHhaTTVZNA?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 15:09",
-     "aid": "a751a381c9b5"
-    },
-    {
-     "title": "KT스카이라이프, 고객 개인정보 유출... 유출 규모 파악 중",
-     "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiODd0MHZnMkV4UXdxX3NzcE44aWtJdGJLSk4tRkZscFVNTENidjBvWktmRTQ4eGZ5cjg1c3dQTDI3alVfWXl2VEY3Ujc4RzY5X1pDR2FFa1l1Z1B3OFlHZ0hjeko2eVFqT05R?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 12:08",
-     "aid": "60d2670b9260"
-    },
-    {
-     "title": "KT스카이라이프서 개인정보 유출…“출처 불분명 링크 누르지 말 것”",
-     "publisher": "뉴시안",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tQ0V1WDFEZVVjUmFUSWVKWEZQTURKV1BJS3NRYWMxTjB4bTcyZ1VBS2xmbVVUTVJBbU1nOXJHcUx5UlVaMm9iRlhzaU9sNS1aWkxOc29FT2IzdTdOT1owWTZvazNTZGtORnF3TQ?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 11:09",
-     "aid": "683542eb4065"
-    },
-    {
-     "title": "KT스카이라이프도 해킹…고객 개인정보 7만여건 유출 피해",
-     "publisher": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsT21IdWp5VVYxXzlEcWFUYXNDX2tQVjEtY29xVGQtQVZ1b2VuMjNhQlZnY1ZJd0F4M1Z3UmZGWnlpSDhmZExnZzZueGtlUQ?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 10:47",
-     "aid": "1425f83ffaf6"
-    },
-    {
-     "title": "KT스카이라이프, 고객 7만여명 개인정보 유출",
-     "publisher": "비즈워치",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LajI3TVJMTFBBT0NsU2d5c0ZzWkYycDlTR2taSnQ5ZkhTSmxPejhDN3NlWHRmUHRtZnFkU1Via2syalhNMWhhc092Z3VKM1N0Um5NanFaczRqbkRzQVdmdkE2UTRCRmZ1UkE?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 10:40",
-     "aid": "44122587152b"
-    },
-    {
-     "title": "KT스카이라이프, 고객정보 유출에 접속 차단·개별 안내",
-     "publisher": "지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1VS1tNl9ramdRdFBmX2U5WWlTcHZrYk9pcXdqX3dIeV9yai1lQUUyUjVfM0tFR1lLbXI3R251ZnFqa3hsSFl6UjJ6MlRTa3czUkN4b0lB?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 10:37",
-     "aid": "48cc8356e42e"
-    },
-    {
-     "title": "KT스카이라이프도 해킹 뚫렸다…고객 휴대전화번호 7만여건 유출",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZRHBNMFpseFNuSVRWbEM3UXpsZFFOamdVQnpiR1hSY2RuQS1SaElXdTVFS0JVaEhQbEYtaDFvaUpFZVBUaEM4cWZOSndIeVc0ZGI2MS13TFBPcDZBZ1FmY9IBeEFVX3lxTE1pRnhCdFJTeTJIZmE5UElkV0V1YVBkOEhlazZkN3Zrc3lyRFM4Zlc5cWhPZnBoZXIzUTM5X2JnSzZJYzgxUWpBWjZ4ZkRQRC12TFY1Wk9DQ2dNLUJGZ0F0ejJSODRXS2Rmb3R5VjhZdEhpclptOWJBdQ?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 10:26",
-     "aid": "fa54c6bb20f0"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-11-30",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-11-30",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 70000,
-   "leak_unit": "건",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (증권경제신문 2026-12-01). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "KT스카이라이프, 개인정보 7만건 유출···보안 점검 착수",
-   "description": "구글 뉴스에서 자동 수집한 보도 15건을 하나의 사고로 묶었습니다. 최신 보도: “KT스카이라이프, 개인정보 7만건 유출···보안 점검 착수” (증권경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-01"
-  },
-  {
    "id": "auto-2026-12-01-11b1b2de",
    "org_name": "퍼블로그",
    "org_subsector": null,
@@ -1999,6 +2095,14 @@ window.SIT_AUTO = {
      "aid": "e4c2103d445f"
     },
     {
+     "title": "한국거래소, 138명 개인정보 유출…상장공시시스템 뚫렸다",
+     "publisher": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEFrOGRtOW94TDNQNUJTcHJDVG1yYTJrM3ZYUXlnV0lldWtkODZWcG1ZVkZjRURLZ0o0WXcxcDFoOHZGRXZRWkFvclJHb01qNU9TTkRIbEVXdHRodEZlMEVZcVB4b3N2UktWVW5CWW9vLXNPM09LbVFjSHNoYUo4dzR2NWRUVnlo0gGcAUFVX3lxTE4yTVFqZGo1UC1PZEFzSUl5LXpqUVd0U2ZsaHBjTjVPVlZqOER1N1ZnWnRHVS1wWFFUMjJ5VV96QVJSUklNemVxSmJiUjZzUUpSQl9xWkRfUl82ZnhydFFfOFdVUTlFUnUyM0xTRXNxeWRWUFZzQ2VLMjJqWG9wREdHZ0lGVnhONEhCalhLbGNNZ3c5a0pHamNGdjVfdw?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 09:35",
+     "aid": "0689f14d64a1"
+    },
+    {
      "title": "[속보]한국거래소 공시시스템도 해킹…138명 개인 정보 유출",
      "publisher": "뉴시스",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6UG1OS2cwLVQxVWpRbUxZRjBGemVpcEkyTXZUQUp6YTY0bUtPaFRMbXlQUExNM2F5RmNkMk40Q2pQelZLS2kxVDlvZ082ZzhKMmNBUHlkZHVuUFE2MERJU9IBeEFVX3lxTFA5SXJGVS1YV1lHd1dLS1JGck5fVGNvaThKVW5nVmVuMFNjckhpRFdQNVo0RU1rQmQtdmJTNjgwdzhTMHMxSXhjMzJRMGhnVXktMWRySGlmclVwLVA3VEtHTXlhNnBMODh5cUw0Q0NvQVB5SFlFYWt5VA?oc=5",
@@ -2023,7 +2127,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "한국거래소 상장공시시스템 해킹…개인정보 138명 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 23건을 하나의 사고로 묶었습니다. 최신 보도: “한국거래소 상장공시시스템 해킹…개인정보 138명 유출” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 24건을 하나의 사고로 묶었습니다. 최신 보도: “한국거래소 상장공시시스템 해킹…개인정보 138명 유출” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -2231,6 +2335,22 @@ window.SIT_AUTO = {
      "aid": "217d03919e1d"
     },
     {
+     "title": "금융투자협회도 해킹 공격 받아…16명 개인정보 유출",
+     "publisher": "대한경제",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tTXBYWUh6R0FzZEc0NHdSbUdUVUFyOW1Wc1NsNW1ObG9ic3QyNmlQZUZVNS1IT1BQOHpWZWo2QUVWcHRjZUVHLUUtZG85Z0w5V2RIMHB3b1UtWlJGT3NWOUJ0amZWY2RmS3hQeWtCcU5WZ0k?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 17:22",
+     "aid": "2cd5eec0dff0"
+    },
+    {
+     "title": "금융투자협회도 해킹 피해…16명 개인정보 유출",
+     "publisher": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTTN4WDZsdVd0NmhVMXFIaUFYWHdwaGRJWE9SNGFHMzZzWFlUNjBRQWNCTzhDcG1vNTZUT0ZncldKMFp3LUZQb0t5czJXTkRzYVA2VFNkd2lsdw?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 16:51",
+     "aid": "4aaae86b098b"
+    },
+    {
      "title": "한국거래소 이어 금투협도 해킹…16명 개인정보 유출",
      "publisher": "뉴스포스트",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10NFJOV0RKdERXd1JQVTlZSnp2a24ySmVpOXZIQ3UyY2VSRHFYV2V0ejVDbWJOM1hOa3otNnhEcGtTMjc3cmtaeHNXaTV6WXJGSThETC1Ka2xBbGxYSVlZY0FjbDVhU1ZGOFE?oc=5",
@@ -2279,7 +2399,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 9건을 하나의 사고로 묶었습니다. 최신 보도: “거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 11건을 하나의 사고로 묶었습니다. 최신 보도: “거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -2360,6 +2480,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "[단독] 카카오VX 브이엑스몰 해킹…고객 주문·배송 관련 개인정보 유출",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] 카카오VX 브이엑스몰 해킹…고객 주문·배송 관련 개인정보 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-11-30"
+  },
+  {
+   "id": "auto-2026-11-30-389134f2",
+   "org_name": "코인원",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30 16:56",
+   "sources": [
+    {
+     "title": "코인원도 개인정보 유출 가능성…고객센터 수탁업체 해킹",
+     "publisher": "SBS Biz",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44eXdqX2dyeUpnYjZVNE5lUzdzUU84ODFNMVR3VkZJZ2ItV2VHbUNxY1M0YzJsR1VJcVJFeFNDUXNOUVZTY3ZwWnZ0dkdmT3RjTFlN0gFYQVVfeXFMTzJJTGo0UW5CMGFYWTlSUDEtYjVrdnJBNGxOTm1BZmV2eXI4U01LY1UtWDdDbEYzRVQyUldIYk82VHYzaDdsTzBJZjZHTnFrYUJoMVduVXNJTg?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 16:56",
+     "aid": "49ca21a18ef7"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-11-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-11-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "코인원도 개인정보 유출 가능성…고객센터 수탁업체 해킹",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “코인원도 개인정보 유출 가능성…고객센터 수탁업체 해킹” (SBS Biz). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -3173,6 +3329,14 @@ window.SIT_AUTO = {
      "published_date": "2026-11-25",
      "published_at": "2026-11-25 19:50",
      "aid": "60a935a23e45"
+    },
+    {
+     "title": "빗썸 개인정보 유출 추가 확인…침해 기간 1시간서 15일로 늘어",
+     "publisher": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YT2k5QV9XX1lKc2lSWlAtUGZxNktEcG9tUDVhQjdIM0UzYkN6YU1uSnlBbVN6eWgxaThkc01zNkx3QTVpUHh3YTZ5aG9sbndmTHNaZGEwdk00VkNmY1k0ZUZ3YU8?oc=5",
+     "published_date": "2026-11-25",
+     "published_at": "2026-11-25 19:25",
+     "aid": "6719b51dbc5f"
     }
    ],
    "org_sector": "enterprise",
@@ -3191,7 +3355,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "빗썸, 해킹 개인정보 유출 피해 추가 확인",
-   "description": "구글 뉴스에서 자동 수집한 보도 13건을 하나의 사고로 묶었습니다. 최신 보도: “빗썸, 해킹 개인정보 유출 피해 추가 확인” (부산일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 14건을 하나의 사고로 묶었습니다. 최신 보도: “빗썸, 해킹 개인정보 유출 피해 추가 확인” (부산일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-26"
   },
   {
@@ -3480,6 +3644,14 @@ window.SIT_AUTO = {
     "published_date": "2026-11-26",
     "published_at": "2026-11-26 17:19",
     "aid": "969ce136a43f"
+   },
+   {
+    "title": "하나저축은행서 고객 552명 정보 유출…저축은행 해킹 피해 5곳으로 늘어 By 알파경제 alphabiz",
+    "publisher": "Investing.com 한국어",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlSF9GeHhYam8xLUVrMDBTNTExVjBGWFlfRnY5dFQ5ZURnYTJmbFlFb0ItWkVobE5lU2F5VVpxdDlpdHBXN2RkYUVoNFQ0N092aU5ZaGtHaG5ncnBNd3NLbzhOeTJuVHg4a21PZC1wUEE?oc=5",
+    "published_date": "2026-11-25",
+    "published_at": "2026-11-25 15:41",
+    "aid": "ef3091510364"
    },
    {
     "title": "하나저축은행, 고객확인 재이행 시스템서 정보 유출…모바일 웹 보안체계 점검 과제",
