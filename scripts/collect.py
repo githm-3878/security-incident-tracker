@@ -18,7 +18,9 @@
 
 2) data/candidates.js → 관리자 화면(admin.html)의 '검토 대기 후보' (기존과 동일)
 
-실행: python scripts/collect.py
+실행: python scripts/collect.py            (평소: 최근 7일 기사)
+      python scripts/collect.py --days 92  (과거 기사 한꺼번에 채우기: 최근 92일)
+      python scripts/collect.py --rebuild  (분류 규칙을 바꾼 뒤: 쌓아 둔 기사 전체를 처음부터 다시 분류)
 """
 from __future__ import annotations
 
@@ -64,6 +66,8 @@ QUERIES = [
     "은행 해킹",
     "저축은행 해킹",
     "보험사 해킹 유출",
+    "생명 해킹 개인정보 유출",
+    "손해보험 해킹 유출",
     "증권사 해킹 유출",
     "카드사 개인정보 유출",
     "공공기관 해킹 개인정보",
@@ -78,7 +82,7 @@ EXCLUDE = ["美", "中 ", "日 ", "일본", "해외 ", "글로벌", "칼럼", "�
            "웨비나", "세미나", "훈련", "캠페인", "법안", "개정안", "토론회", "포럼", "컨퍼런스", "채용", "[기자수첩]", "[시론]",
            "[포토]", "주가", "특징주", "관련주", "수혜", "모의해킹", "브리핑", "맞손", "협약", "MOU", "출시", "선보",
            "1년 지났", "1년 만에", "1년만에", "성적표", "과징금", "제재", "징계", "구금고", "보고서", "올해 국내",
-           "PoC", "무상", "공동 대응", "배상하라", "경고", "시민단체", "홍콩", "미국", "FBI", "CIA", "대만", "영국", "유럽", "북한"]
+           "PoC", "무상", "블로그", "유출 1년", "사태보다", "업무정지", "6년여간", "10년간", "공동 대응", "배상하라", "경고", "시민단체", "홍콩", "미국", "FBI", "CIA", "대만", "영국", "유럽", "북한"]
 
 # ---------------- 기관명 추출 ----------------
 ORG_SUFFIX = [
@@ -90,7 +94,7 @@ ORG_SUFFIX = [
 ]
 # 알려진 기관명 (접미사로 못 찾는 이름). 등록된 사고의 기관명은 실행 시 자동으로 추가됩니다.
 KNOWN_ORGS = ["한전", "쿠팡", "다나와", "컬리", "할리스", "가비아", "더존비즈온", "에프앤가이드", "KT", "SKT", "SK텔레콤",
-              "LG유플러스", "카카오", "네이버", "토스", "인터파크", "예스24", "GS리테일", "롯데카드", "알바몬", "팸텍"]
+              "LG유플러스", "강남언니", "무인양품", "플라이빗", "메가커피", "카카오", "네이버", "토스", "인터파크", "예스24", "GS리테일", "롯데카드", "알바몬", "팸텍"]
 # 같은 기관의 다른 이름 → 대표 이름 (소문자·기호 제거 후 비교)
 ALIASES = {"한전": "한국전력공사", "우체국": "인터넷우체국", "우정사업본부": "인터넷우체국", "skt": "sk텔레콤",
            "우정본부": "인터넷우체국", "스카이라이프": "kt스카이라이프", "nh증권": "nh투자증권", "거래소": "한국거래소", "금투협": "금융투자협회", "올리브영": "cj올리브영",
@@ -113,11 +117,11 @@ STOP = {
     "서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종", "경기", "강원", "충북", "충남", "전북", "전남", "경북",
     "경남", "제주", "수도권", "지방", "전국",
     "지난해", "작년", "신종", "온라인몰", "취업사이트", "대응센터", "해외송금업체", "대학병원", "CVE", "FIFA",
-    "다크웹", "텔레그램", "보름넘게",
+    "다크웹", "텔레그램", "보름넘게", "신용카드", "이름", "전화번호", "전방위", "공무원", "공무원이", "의료기관", "시술", "코인마켓",
     # 해외 기업·기관 (국내 사고만 다룸)
     "소니", "오라클", "머스크", "도이체뱅크", "아마데우스", "앤트로픽", "오픈AI", "구글", "애플", "마이크로소프트", "MS",
     "메타", "아마존", "테슬라", "엔비디아", "시스코", "닛산", "도요타", "니토리", "오사키전기공업", "산토스항", "디즈니",
-    "넷플릭스", "우버", "에어비앤비", "삼성전자서비스센터",
+    "넷플릭스", "우버", "하버드대학교", "하버드대", "하버드", "캡콤", "닌텐도", "에어비앤비", "삼성전자서비스센터",
 }
 FOREIGN_MARK = re.compile(r"[日中美英獨佛露]|^[A-Za-z]{5,}$")   # 해외 표기·영문 전용 긴 이름(국내 기관은 대개 한글)
 INCIDENT_WORDS = ["유출", "해킹", "고객", "개인정보", "회원", "랜섬웨어", "침해", "서버", "시스템", "홈페이지", "사이버",
@@ -162,14 +166,16 @@ def is_orgish(tok: str, known: list[str]) -> bool:
 def extract_org(title: str, known: list[str]) -> str | None:
     toks = tokens(clean_title(title))
     # "A 이어 B도 …" → 이번 기사의 주인공은 B
-    if "이어" in toks and toks.index("이어") < len(toks) - 1:
+    if "이어" in toks and toks.index("이어") <= 4 and toks.index("이어") < len(toks) - 1:   # 제목 앞부분의 '이어'만
         toks = toks[toks.index("이어") + 1:]
     words = [x for x in toks if x != ","]
     # 1) 기관명 접미사·알려진 이름이 있는 첫 단어
     for i, tok in enumerate(toks):
         if tok == ",":
             continue
-        for cand in reversed(strip_particle(tok)):   # 조사를 뗀 형태 우선 ("한전서" → "한전")
+        forms = strip_particle(tok)
+        exact = [f for f in forms if f in known]       # 알려진 이름과 정확히 같은 형태 최우선 ("한전서도" → "한전")
+        for cand in exact[:1] + list(reversed(forms)):   # 그다음 조사를 뗀 형태 우선
             if is_orgish(cand, known):
                 # "신한은행 베트남법인" 처럼 뒤 단어가 '법인/지점/자회사'면 붙여 준다
                 nxt = toks[i + 1] if i + 1 < len(toks) else ""
@@ -196,6 +202,7 @@ def extract_org(title: str, known: list[str]) -> str | None:
 def org_key(name: str) -> str:
     n = re.sub(r"\(.*?\)", "", name or "")
     n = n.replace("銀", "은행").replace("證", "증권").replace("保", "보험")   # 한투저축銀 → 한투저축은행
+    n = re.sub(r"손보$", "손해보험", n)                                         # 예별손보 → 예별손해보험
     n = re.sub(r"주식회사|㈜|\(주\)", "", n).lower()
     n = re.sub(r"[^0-9a-z가-힣]", "", n)
     n = re.sub(r"^sh", "", n)
@@ -298,9 +305,9 @@ def parse_count(title: str) -> tuple[int, bool, str] | None:
 
 
 # ---------------- 입출력 ----------------
-def gnews_url(q: str) -> str:
+def gnews_url(q: str, days_back: int = 7) -> str:
     return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-        {"q": f"{q} when:7d", "hl": "ko", "gl": "KR", "ceid": "KR:ko"})
+        {"q": f"{q} when:{days_back}d", "hl": "ko", "gl": "KR", "ceid": "KR:ko"})
 
 
 def fetch(url: str, headers: dict | None = None) -> bytes:
@@ -460,6 +467,8 @@ def is_reportable(x: dict) -> bool:
 
 
 def main() -> int:
+    # --days N : 최근 N일 기사를 모은다 (기본 7일, 처음 세팅·누락 복구 때 크게)
+    days_back = int(sys.argv[sys.argv.index("--days") + 1]) if "--days" in sys.argv else 7
     now = datetime.now(KST)
     registered = load_registered()
     known = KNOWN_ORGS + [re.sub(r"\s*\(.*?\)", "", r["org_name"]).strip() for r in registered if r.get("org_name")]
@@ -472,7 +481,7 @@ def main() -> int:
     for q in QUERIES:
         for attempt in range(3):           # 구글이 잠시 막으면(429) 쉬었다가 다시 시도
             try:
-                for a in parse_feed(fetch(gnews_url(q)), q):
+                for a in parse_feed(fetch(gnews_url(q, days_back)), q):
                     articles.setdefault(a["id"], a)
                 ok += 1
                 break
@@ -501,6 +510,13 @@ def main() -> int:
     # 표시 중(incidents) + 규모 미보도로 보류 중(pending)을 함께 이어서 관리
     autos: list[dict] = prev.get("incidents", []) + prev.get("pending", [])
     updates: dict[str, list] = prev.get("updates", {})
+    if "--rebuild" in sys.argv:
+        # 쌓아 둔 기사를 모두 '새 기사'로 되돌려 처음부터 다시 묶는다 (기관명·규모 규칙이 바뀌었을 때)
+        for s in [s for x in autos for s in x["sources"]] + [s for v in updates.values() for s in v]:
+            articles.setdefault(s["aid"], {"id": s["aid"], "title": s["title"], "url": s["url"],
+                                           "source": s.get("publisher", ""), "published": s["published_at"]})
+        autos, updates = [], {}
+        print(f"rebuild: re-classifying {len(articles)} articles")
     seen = {s["aid"] for x in autos for s in x["sources"]} | {s["aid"] for v in updates.values() for s in v}
 
     # 3-1. 관리자가 정식 등록한 사고와 겹치는 자동 사고 → 정식 사고의 '최신 보도'로 이관
