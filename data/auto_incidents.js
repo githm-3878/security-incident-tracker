@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-03T02:55:25+09:00",
+ "generated_at": "2026-12-03T04:56:48+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -384,7 +384,355 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 45건을 하나의 사고로 묶었습니다. 최신 보도: “삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출” (투데이신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 47건을 하나의 사고로 묶었습니다. 최신 보도: “삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출” (투데이신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-02"
+  },
+  {
+   "id": "auto-2026-12-01-637b7df7",
+   "org_name": "NH투자증권",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-02 15:12",
+   "sources": [
+    {
+     "title": "NH투자증권 외부 공격에 5102명 정보 유출",
+     "publisher": "세이프머니",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tRWk1RWhPYWpMLXQ4WG5ZWjJpQmFMSGh2cVpGZE1UR1FUSl8xYmkxck0zMEh3cDdwS0xySDNqMzRJSV9Ca09CTUNpU0w1VVB1ZU50SEJpdl9JMlBvZlA3OUNPYzV0NmM4WWRaSGFR?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 15:12",
+     "aid": "4c378bdc4abc"
+    },
+    {
+     "title": "NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어”",
+     "publisher": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4VWQwOHlOeEhrb2Fqb2RjZm5wMkV0N1l0cjNyLVpGOE9fZ2VDQ3o2dDlnV1JtUnhTZmtMNXF2alRzVlNnUHR3VFNtaUE5b2FLWW81cUIxcmo0cnBYS2RJSUZCaEN0dzdSTGJj?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 14:12",
+     "aid": "dd5cd6c601fa"
+    },
+    {
+     "title": "NH투자증권, 두 차례 해킹에 5102명 정보 유출…고객 60명 포함",
+     "publisher": "금융경제신문",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYOXR4N19qa3p5X1MtUTlEY3FITU9UdW5xcDZjaVRrQ243bTlYVzJGV0Z4VElXNjdWbzVRVDJLTlIwcGtEWlV1WjlRcm1DT1Zhak1OQVdCalVjMEM4RDRnVFFLdXIweThrdG5Lc2w4SdIBb0FVX3lxTFBYOXR4N19qa3p5X1MtUTlEY3FITU9UdW5xcDZjaVRrQ243bTlYVzJGV0Z4VElXNjdWbzVRVDJLTlIwcGtEWlV1WjlRcm1DT1Zhak1OQVdCalVjMEM4RDRnVFFLdXIweThrdG5Lc2w4SQ?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 13:04",
+     "aid": "73ffc8d51c65"
+    },
+    {
+     "title": "해킹으로 개인정보 유출된 NH증권…“사태 심각성 크지 않은 것으로 인지”",
+     "publisher": "더리브스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xQmN3MmhLSXpnelR4VHY5VkNDeHRESV9URVBUS0tBQnkyVE5QRUJSQ1Y4b2RualFCS1JUTTJFVW12cUtMZ1g3RWpUX2ZHTnE5c05qc0k4ZG1HNzZzbU4wUGp6QmZ0Q0EtNC04?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 11:38",
+     "aid": "6890395cc9cc"
+    },
+    {
+     "title": "해킹으로 개인정보 유출된 NH증권…\"2차 피해 방지에 총력\"",
+     "publisher": "더리브스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xQmN3MmhLSXpnelR4VHY5VkNDeHRESV9URVBUS0tBQnkyVE5QRUJSQ1Y4b2RualFCS1JUTTJFVW12cUtMZ1g3RWpUX2ZHTnE5c05qc0k4ZG1HNzZzbU4wUGp6QmZ0Q0EtNC04?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 11:38",
+     "aid": "f5f671a37953"
+    },
+    {
+     "title": "NH투자증권 고객·직원 정보 유출…피해 규모 5천102명",
+     "publisher": "파이낸스투데이",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SSXpXQ2Utc05PbE1qVnNlQzNPSHA4TEhOcXJPMzBxR1hleHN1SDlaNmJrUU9vWFoyV3N6U2xYSm9oTm1RdWlYNk9ORmlsdU5KWXhFQTBYak9zSFVJeS1LcnI3U3Yzd0lFTldNSA?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 10:26",
+     "aid": "3820a8b36a8b"
+    },
+    {
+     "title": "NH투자증권·한화생명… 금융권, 잇단 고객정보 유출",
+     "publisher": "세계일보",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OUER5NHRXZEV0RDBFNlZmV1lVMXd6ODIyZ21RS3dRS3lqUDMyYVVtRmc1cEdwcEcxSnRQQzFHeENOZW1MR1Y3UUV2TjZtRFYzbVNUSNIBVEFVX3lxTE5OUER5NHRXZEV0RDBFNlZmV1lVMXd6ODIyZ21RS3dRS3lqUDMyYVVtRmc1cEdwcEcxSnRQQzFHeENOZW1MR1Y3UUV2TjZtRFYzbVNUSA?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 21:07",
+     "aid": "4963cc3aacf0"
+    },
+    {
+     "title": "이번엔 NH투자증권·한화생명 해킹…5390명 정보 유출",
+     "publisher": "국제신문",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkZkLXhIUWw3UFBQQVFobHJyR1FLVmZNY3hfYm51Yi1kZUhrdmMwN3d4c3JWeDMxY3ZkVXN2QmV2MW1iSTFEd0c4bGpnQmNlVEhZWEpaN2VOWmVoQVUxQ3hBdTRJU1E4QnJSdEc0azZBbUFITE1vVGxrNkJmaDhpRzY1dFFoaFc5TllvOWVn?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 19:19",
+     "aid": "0441ad35fed0"
+    },
+    {
+     "title": "NH투자증권 5,102명·한화생명 288명 개인정보 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVOVlfbFVlbTdsTnRTVUdpN3dtQUJzcUFGaDdTM3hwbGIxWXFOa1JxTG5GWWIyc3ZkcUlvRTNFcUh1NUZJMnMyU256NktBV0F6YWxtUVJQOFNlbFgxRGUtQS1PLU9TR2U3MDluZA?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 19:05",
+     "aid": "67d7183edd8b"
+    },
+    {
+     "title": "NH투자증권도 해킹 피해…고객·임직원 5042명 정보 유츨",
+     "publisher": "MTN 머니투데이방송",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaRjNEMnVJMXpJVEY1S2YyZjRrckEzOGtETlFzSjlkdVROYklKemRTcm4xV0RoR09reDdCZG1BOXB0eDBwU0JSOHVjZTBjdzRtdjVXSGdmdVYwUVBO?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 17:58",
+     "aid": "be5701c39e99"
+    },
+    {
+     "title": "NH투자증권, 해킹 피해로 고객 60명·임직원 5042명 정보유출",
+     "publisher": "이코노미스트",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FcXVBYjJlX1NCNk12aHlIQnJRdGtWN2hDSzVxeUtvNWVrTndRMndHUjV4QjF0MTdxU3pYVFVMNFVLaUdBNzA5enRYd2F1bThVdGc5NXpwRXBHcUd1bkRTelhn?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 17:20",
+     "aid": "b317fc221026"
+    },
+    {
+     "title": "NH투자증권 외부 해킹에 고객·임직원 5102명 정보 유출, \"재발방지 만전\"",
+     "publisher": "비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tNVk4dGNXX1NEaTNXMXpVbEQzQXhxak1Yb1lydmVrWnpYNHNoS2lnUGl0UDc3MzRwNFdmblJoOTUyLUpwQ25BRHJzNUR6UzBKampMdXlmelJiT2JUeTFOZHhPWF9Ndl9fYlBIM25jWmNMckU?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 17:18",
+     "aid": "f6f40d9af4dc"
+    },
+    {
+     "title": "NH투자증권 외부 해킹에 고객·임직원 5102명 정보 유출, \"재발방지에 만전\"",
+     "publisher": "비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tNVk4dGNXX1NEaTNXMXpVbEQzQXhxak1Yb1lydmVrWnpYNHNoS2lnUGl0UDc3MzRwNFdmblJoOTUyLUpwQ25BRHJzNUR6UzBKampMdXlmelJiT2JUeTFOZHhPWF9Ndl9fYlBIM25jWmNMckU?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 17:18",
+     "aid": "a9ed4e605214"
+    },
+    {
+     "title": "NH투자증권도 해킹 피해…고객·임직원 등 5000여명 정보 유출",
+     "publisher": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWmdXXzhsaVJWeDFNcmhyVnhRMHpwZ25fbUQ5bFJRSHdlVVpyTnRlc3RVN0tDdGFub0JiY2xZMGZ1bmZkX3JwVmtDa3kxYXFtb0t4bzZtbUtHczk5ME5SVTBsTGljWEJSemZseEhsYW9DQW9DRFBhemVRVUY2a3c5Uw?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 17:07",
+     "aid": "9dda28074164"
+    },
+    {
+     "title": "NH투자증권, 외부 해킹에 내부정보 노출…5102명 피해 : 네이버 블로그",
+     "publisher": "Naver Blog",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGlFcHJPU2hZdWo4MklhNnhrWnNORVR2R2ItazZHTFk3WGFubkxROUlhd0pORzhsSzQ3M2Z1YjFGaXhvTm1LWkdSbkJTYk0tQnpySm0wbXU0WXBHZFFkR09ydEY4dXZKUW03UTk1V0c5eUVaUjBwbmNTa1kzSHZxYzRhSGZvVEc3RGw5TXpJbw?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 17:06",
+     "aid": "0c8bb38eb1e8"
+    },
+    {
+     "title": "NH투자증권도 뚫렸다…임직원·협력사 5042명, 고객 60명 정보 유출",
+     "publisher": "콕스뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01ZThvbHotejFBeHV3X2twTTIxZVBxeWhLcFFoeTc4RXpWc1hmRmlaLTNYbUFBM2ZfeUZ1N1FUYUdOZG1uY0UtbFhpR2Jmd1BuNnVCT3ZXdEUwNUlyVDBkTEFJREFJSUpPZlE?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 17:02",
+     "aid": "aefe243a9c5e"
+    },
+    {
+     "title": "NH투자증권도 해킹…임직원·고객 5102명 정보 유출",
+     "publisher": "주간한국",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5ajIyV3o3dnpyUmR5am9zZlFIWnZuZkdvUXNZYnVDRDdFT05aNXB0WlZUMWIxZjVreDVJSjlEWlNvVDlNby0wSkJTSllzTlZXMTVBdGh3YUxmWkNscTNwUWdYWU9QZzRsQVpkZDlzUWHSAXRBVV95cUxOY1JUQmdMakstaFc2NUk0OG8ydmlqR0FTRndocklkVUpTV0JOOWRERWl6SlBKUWZlMFJkNWR5NmNaS3ozOUJ6V2pjMk56d0VITElVTlhQMDNxMHloMEJIRE41V3BGMU0xRzkxWTZkbW9CSWFXXw?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 16:56",
+     "aid": "b7357b2b65ce"
+    },
+    {
+     "title": "NH투자증권도 해킹당했다, 임직원 5042명 고객 60명 정보 유출 : 대신 미래에셋 삼성 이어 증권사 피해 확산",
+     "publisher": "허프포스트코리아",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82YmVWci1SMS1KWHVPZ1hIemlhdUt1WXlFZzNWMzg4RV9xR01OQWoxaXhzN25La3Fyc21xaEZHZzhZelFoN1dJZmF6RURqME1VWG4wbVFQQQ?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 16:52",
+     "aid": "82f157ab6941"
+    },
+    {
+     "title": "NH투자증권, 고객 60명·임직원 및 협력사 직원 5042명 정보 유출...해킹 피해 확산",
+     "publisher": "녹색경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1STlpfOWR0Q1lrdWxYcFg1YlhQWmliNlZOamFuTEIxLUxGUFdzWlVSOEhkWUVhUWFPbzZzRS1pR2tlRnlmWHY3QVZmOWllLXNMbjJJdUhWZzROUnE1dlktM1l5WU43azdq?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 16:40",
+     "aid": "8ecc599e87e6"
+    },
+    {
+     "title": "NH투자증권·한화생명도 뚫렸다…멈추지 않는 해킹 공포",
+     "publisher": "대한데일리",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfa096MmtiZGRkOTEtcXZ1Z1lERnlvN1o2LVgzYll3eEJDWTVnVHU1VjRrVW9zN3lzX2lSSjNuSVhPZDRrQzlPS2YwaUN2MW9vRGdiT1c2bVljVmpRei1RRnIzdGNqYTBNNlZN?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 16:33",
+     "aid": "a8ad36cb999a"
+    },
+    {
+     "title": "NH투자증권 해킹으로 5,102명 개인정보 유출, 증권가 연속 피해 현황은? 🔓",
+     "publisher": "뉴닉",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZSnlOaFNmNmtRazJXWXFRTzZZMGJXVndqTGhFUGYtZWxMT3gtRmdFUFhoWXhOTE1Oc1NhRl94STljbHZMNy1nRVdmdml3c2NlWjA0?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 16:30",
+     "aid": "d5a3a9bcd7ff"
+    },
+    {
+     "title": "NH투자증권 해킹에 5102명 정보 유출…고객 60여명 피해",
+     "publisher": "JTBC",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sLVcwYk9yVzN1SlBLVEFMdnpWWm5YNUx4ZUpoQWF1TmU1X3dlVUZ2eGtNVG1CQTN4UlgtMExkMFFBWXEyYmg3d1Y1X050WTNZS05WSw?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 16:15",
+     "aid": "d85ae9eb9fdf"
+    },
+    {
+     "title": "NH투자증권 해킹에 고객·임직원 5천여 명 정보 유출",
+     "publisher": "YTN 사이언스",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nSHNMbXJXQTh4Q0lUT2RiZFZZTXdjb21UU0xVMVdCdGxvVWFWVi1SSENGOEJQWnRnNFdZTVZhbHg3c2RQM2ZDNy1yOGNWUnpDMGcxRVc5WUtNMzZYQWJUVXk5WFZ6UHNmQnhvVUIyYnJQVkxVSFVFQ1lsTFY1dU0?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 16:00",
+     "aid": "8f3433ad6398"
+    },
+    {
+     "title": "NH투자증권, 해킹 피해…고객·임직원 등 5102명 정보 유출",
+     "publisher": "ER 이코노믹리뷰",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ndjNpV2YwNjRVMnVudDlnNy1maE5ESVNnaG9MODZHVnBMRGlNWVNZLWtZbUx5SFBXOV9URmttTXZjVHFwTDR4NEdOUnI5RFJOXzVCOUNESDBWMjN4MmhsRkQyQWxPTGtkRUN6dQ?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 15:56",
+     "aid": "51852e61f37d"
+    },
+    {
+     "title": "NH투자증권 해킹 발생…5102명 정보 유출",
+     "publisher": "한국금융신문",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kVXZfS0h1bWphWFFVOHdwQWZWRkZLbG5iMlpPX05GbGIxbHN1SkJ2TncyY0xqNkxVZ2M4ZmFpRHhCZlkydy1GdTVtelVRVG5ReVpzZ0diYWlOTG9FSUhvYjlOZS05QTQwd1ZsNy1SZTI5Y0tZdGRnMGV2b1o?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 15:52",
+     "aid": "ad3f31d0f5a0"
+    },
+    {
+     "title": "증권사 해킹 비상...NH투자증권도 5,102명 정보 유출",
+     "publisher": "티제이비",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wNG9TUzRuY0NqSV9vOVJWWXRtbkJfb2FvZVdhU2VWNWVTZ1VvWkVtMjhSOEx4N0ZtV290SWFxU2V1dWhSNGlXOGYyOE9kUlBwOHZ1OV9lV19ZZk9yaEMtZ3hybEl2VUMxRnc?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 15:49",
+     "aid": "56f5830452db"
+    },
+    {
+     "title": "NH투자증권도 해킹에 뚫려…고객·임직원 등 5102명 정보 유출",
+     "publisher": "알파경제",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Wel9KMEpndWZSVUtXWUJfVllLQV9FMUlOcDUyWHRRZUZYdzZjVTJiMDJ2enh6S09ETGpzdndaZmRrNUpab2V4Y0RGUHVjaGtFSUdSRTZuRVNyTVVxR3ZuZnFGeTg4dno2ckhYdWZn?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 15:37",
+     "aid": "3264bf3c8ec1"
+    },
+    {
+     "title": "NH투자증권, 외부 비정상 접근에 5102명 정보 유출",
+     "publisher": "메디컬투데이",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80Y0hUaFo5UFFEZkRaXzFuVGxWT3JleFc2d3ZFd3RqMGxYTHZBYUZYZEZocDlSbXRmZXJCT2Q1dDNQVzVyU0pTZzFicG5DWEt5ZEprSVlabmZRNi16NnNGNnNsck9zd3lyYzVIVg?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 15:36",
+     "aid": "8ef42e2abb0a"
+    },
+    {
+     "title": "NH투자증권도 해킹 당해, 고객 등 5102명 정보 유출",
+     "publisher": "아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11SDhSN1AxcFZTX01ldXNVTTNpSnBtZGl0RDRZYVppSmxGQ18wYWNYaTNMM2JYUDh3OXNGeGhmZC15aFRjeno4QzhRWGNBUGg3c3dPekFTVko1OFpFVlZ1aQ?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 15:32",
+     "aid": "f2252e48fe1d"
+    },
+    {
+     "title": "NH투자증권 해킹 공격에 고객·임직원 5천102명 정보 유출",
+     "publisher": "BBS불교방송",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55QzZYaGRkSm11b2NzR2tta21jMVRJVEZObTFRS3lUMmFZX0l1eTF0TWFYYkdXeEJWOHp5RTV1NlU5bkwxUUdIODlLZTlRbnZlRDZ5Zk9IRV9QdVRZM2VkWU5sTk12REpta2VB?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 15:27",
+     "aid": "405461335eb6"
+    },
+    {
+     "title": "NH투자증권 해킹 피해…임직원·고객 5102명 정보 유출",
+     "publisher": "화이트페이퍼",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fdWJpd3llZHBkZzFQWmIybWZHdnRoVV8xMzVOcWNDcFJOWU1MUFBZNy1yYmtBOUhPdXJzcUg5X0RGeDh2OHJQZ3VhLWFVWVlNcklxdTduN2tZZVc4THRLaFZQMnEyZkFXZkNIS056UGvSAXNBVV95cUxQWHFrUUQxdXhPSDdxampRSVJFZ3FaeHdRVE54QTVOWVVDMkZXcVRlLWw3QWJGVWpJYzlKaTlFSHBJMnRtelhOSjliWUxTNmIwcnp0Z0x1TlNqbl80OW1fb0luOFVPZU12X2hpVl95cmdJVFV3?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 15:23",
+     "aid": "1b4f581f6c4c"
+    },
+    {
+     "title": "NH투자증권, 고객ㆍ임직원 5102명 개인정보 유출",
+     "publisher": "파이낸셜투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KZFZfWlBUeGVxSURjbU9MSUpKREtNcEtvM2todU1YZzJJVUFIaHhoTEVzcGdqMVFpVHRIYWhycjdCa05VdHhNdjFTTk5BU3dId1FjYmlyWV9uNGFlY1JqX1c3Y05vREFwT0HSAW5BVV95cUxPVC1pSHZVTFpTTFB0eU1DYXQtLTJhbk5sem94bnYwZE5GcWpkeVZJNEVuX3F3RFBVY09SVzhiUms2YzhiaGtERWF1NkJJa0RVTW9jREZaNm5vVHJYWS1uM290ajZfOUM4aWVFTVk3Zw?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 15:14",
+     "aid": "92e2e8621667"
+    },
+    {
+     "title": "NH투자증권도 정보 유출…증권사 보상 비교",
+     "publisher": "톱스타뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DQWZZYkVXdDdGWXdueDZHc2xCdlhDN2hfN01keWpVOWtXdlpqSlRDUlNDWENucmtpMTBvcXV3X3dVcGZ1dzlmb09oNUFzX05SZkdHbG1ZQjZLNUFpazVwN0dxN0JsMVBJN3lzU3JHT0xYZw?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 14:53",
+     "aid": "99b59e7ae24e"
+    },
+    {
+     "title": "NH투자증권, 해킹...임직원 5042명 고객 60명 정보유출",
+     "publisher": "데일리브리프",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kTy10NWp4NTZMeFdOaktESHA1OERPSHdEOURRTXhrc0pkcUY4bDVKd0JKODl4U21HTFhWd0Z2REUwc2pkakh2TS1ZMHp6eFFRZ2pqTjJZM1cwcmgwMC1OTjY5U1IyMDJOdkRxbUJR?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 14:52",
+     "aid": "32ee3af9f60f"
+    },
+    {
+     "title": "NH증권, 해킹으로 5102명 개인정보 유출…고객 정보도 60건 포함",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52Y2hmUGNRdHRKdXNDV3owdUJNb3pEZW04bXo2RkoybGtQRjdMSko2a25ISkxtNlJjVHp0T2xOajNQeWJ5WkJSbURXbmFrc0o4cU9NcU9pVm9JUzl1REdDcmFRNjRsMmJ4S0Zr?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 14:52",
+     "aid": "21668eaf261a"
+    },
+    {
+     "title": "NH투자증권 해킹…고객 60명·임직원 등 5042명 정보 유출",
+     "publisher": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tMFVFcHdOWi1QcElTak5BZGFLa0hTVWdmRFljTlN6cmF6RVlLZk9yNVZpYlBucmJ6dlIwMy1wcm9GaTNCcU1PS3c5WGpWcUpHLXFNVjlHMlNMUQ?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 14:52",
+     "aid": "ae160c265d80"
+    },
+    {
+     "title": "NH투자증권도 털렸다…고객·임직원 등 5102명 정보 유출",
+     "publisher": "금융소비자뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBySHhiRzBsUTlpdG1RUnRzS2VuRHVxdTB0M0MyZkdLR2I4UGlEaTVKOWhWSjlWcEV0blFmSTFYYUo3QWZvQ0E2d0NhaE1IbGM4NzQ1aUVPYzlmb2hVWVRNVVA1QzVGY3R1Mnc?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 14:50",
+     "aid": "27d6b418ae72"
+    },
+    {
+     "title": "NH투자증권도 사이버 공격 받아…5042명 고객 정보 유출",
+     "publisher": "더나은미래",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlaDNMb1VvMEZGVUlzZFRjeVFPaTFaa1MyQnJqcWU1TlM4NWhDcDlUQ0xKVHVMQXEyUVAxOXdJYS1GNkNUWjBaOEh3dXZZVUlSY1E?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 14:49",
+     "aid": "60ac53ea975f"
+    },
+    {
+     "title": "NH투자증권, 외부 비정상 접근으로 임직원·고객 정보 유출… \"2차 피해 없어\"",
+     "publisher": "비즈트리뷴",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vaGlpdC1xMjFUNXFBZW9iZjlXUDZHV2xtTTVkNVVESHM0NXN0bWw3elowaFhodmQtTHo4bXFwbWRLSjc4aVBjdEwyeU1rVGV6VmlTQl9aWjgySzhyMEV1VUNGcXNOcG0ySUhhckhJWkw?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 14:37",
+     "aid": "6ea25d462148"
+    },
+    {
+     "title": "NH투자증권 해킹에 5102명 정보 유출…\"접근 차단·당국 신고\"",
+     "publisher": "뉴시안",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YVVBUN0RmWW8wSEVyTUhwQUt4TnVxOGZreXFneE1yM2ppZzNvMllpRXRUZUJjZV9zMVZacXlhdkQ5NEpKRG9URk9VSm95Vng4TUxJTlRnZHNQTktjUU1pY0YtdkJ3RG9BNWtRWA?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 14:36",
+     "aid": "57621d686eb3"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-01",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-01",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 5102,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (세이프머니 2026-12-02). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "NH투자증권 외부 공격에 5102명 정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 89건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 외부 공격에 5102명 정보 유출” (세이프머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -732,355 +1080,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 68건을 하나의 사고로 묶었습니다. 최신 보도: “한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출” (녹색경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-02"
-  },
-  {
-   "id": "auto-2026-12-01-637b7df7",
-   "org_name": "NH투자증권",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-02 14:12",
-   "sources": [
-    {
-     "title": "NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어”",
-     "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4VWQwOHlOeEhrb2Fqb2RjZm5wMkV0N1l0cjNyLVpGOE9fZ2VDQ3o2dDlnV1JtUnhTZmtMNXF2alRzVlNnUHR3VFNtaUE5b2FLWW81cUIxcmo0cnBYS2RJSUZCaEN0dzdSTGJj?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 14:12",
-     "aid": "dd5cd6c601fa"
-    },
-    {
-     "title": "NH투자증권, 두 차례 해킹에 5102명 정보 유출…고객 60명 포함",
-     "publisher": "금융경제신문",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYOXR4N19qa3p5X1MtUTlEY3FITU9UdW5xcDZjaVRrQ243bTlYVzJGV0Z4VElXNjdWbzVRVDJLTlIwcGtEWlV1WjlRcm1DT1Zhak1OQVdCalVjMEM4RDRnVFFLdXIweThrdG5Lc2w4SdIBb0FVX3lxTFBYOXR4N19qa3p5X1MtUTlEY3FITU9UdW5xcDZjaVRrQ243bTlYVzJGV0Z4VElXNjdWbzVRVDJLTlIwcGtEWlV1WjlRcm1DT1Zhak1OQVdCalVjMEM4RDRnVFFLdXIweThrdG5Lc2w4SQ?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 13:04",
-     "aid": "73ffc8d51c65"
-    },
-    {
-     "title": "해킹으로 개인정보 유출된 NH증권…“사태 심각성 크지 않은 것으로 인지”",
-     "publisher": "더리브스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xQmN3MmhLSXpnelR4VHY5VkNDeHRESV9URVBUS0tBQnkyVE5QRUJSQ1Y4b2RualFCS1JUTTJFVW12cUtMZ1g3RWpUX2ZHTnE5c05qc0k4ZG1HNzZzbU4wUGp6QmZ0Q0EtNC04?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 11:38",
-     "aid": "6890395cc9cc"
-    },
-    {
-     "title": "해킹으로 개인정보 유출된 NH증권…\"2차 피해 방지에 총력\"",
-     "publisher": "더리브스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xQmN3MmhLSXpnelR4VHY5VkNDeHRESV9URVBUS0tBQnkyVE5QRUJSQ1Y4b2RualFCS1JUTTJFVW12cUtMZ1g3RWpUX2ZHTnE5c05qc0k4ZG1HNzZzbU4wUGp6QmZ0Q0EtNC04?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 11:38",
-     "aid": "f5f671a37953"
-    },
-    {
-     "title": "NH투자증권 고객·직원 정보 유출…피해 규모 5천102명",
-     "publisher": "파이낸스투데이",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SSXpXQ2Utc05PbE1qVnNlQzNPSHA4TEhOcXJPMzBxR1hleHN1SDlaNmJrUU9vWFoyV3N6U2xYSm9oTm1RdWlYNk9ORmlsdU5KWXhFQTBYak9zSFVJeS1LcnI3U3Yzd0lFTldNSA?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 10:26",
-     "aid": "3820a8b36a8b"
-    },
-    {
-     "title": "NH투자증권·한화생명… 금융권, 잇단 고객정보 유출",
-     "publisher": "세계일보",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OUER5NHRXZEV0RDBFNlZmV1lVMXd6ODIyZ21RS3dRS3lqUDMyYVVtRmc1cEdwcEcxSnRQQzFHeENOZW1MR1Y3UUV2TjZtRFYzbVNUSNIBVEFVX3lxTE5OUER5NHRXZEV0RDBFNlZmV1lVMXd6ODIyZ21RS3dRS3lqUDMyYVVtRmc1cEdwcEcxSnRQQzFHeENOZW1MR1Y3UUV2TjZtRFYzbVNUSA?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 21:07",
-     "aid": "4963cc3aacf0"
-    },
-    {
-     "title": "이번엔 NH투자증권·한화생명 해킹…5390명 정보 유출",
-     "publisher": "국제신문",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkZkLXhIUWw3UFBQQVFobHJyR1FLVmZNY3hfYm51Yi1kZUhrdmMwN3d4c3JWeDMxY3ZkVXN2QmV2MW1iSTFEd0c4bGpnQmNlVEhZWEpaN2VOWmVoQVUxQ3hBdTRJU1E4QnJSdEc0azZBbUFITE1vVGxrNkJmaDhpRzY1dFFoaFc5TllvOWVn?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 19:19",
-     "aid": "0441ad35fed0"
-    },
-    {
-     "title": "NH투자증권 5,102명·한화생명 288명 개인정보 유출",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVOVlfbFVlbTdsTnRTVUdpN3dtQUJzcUFGaDdTM3hwbGIxWXFOa1JxTG5GWWIyc3ZkcUlvRTNFcUh1NUZJMnMyU256NktBV0F6YWxtUVJQOFNlbFgxRGUtQS1PLU9TR2U3MDluZA?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 19:05",
-     "aid": "67d7183edd8b"
-    },
-    {
-     "title": "NH투자증권도 해킹 피해…고객·임직원 5042명 정보 유츨",
-     "publisher": "MTN 머니투데이방송",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaRjNEMnVJMXpJVEY1S2YyZjRrckEzOGtETlFzSjlkdVROYklKemRTcm4xV0RoR09reDdCZG1BOXB0eDBwU0JSOHVjZTBjdzRtdjVXSGdmdVYwUVBO?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 17:58",
-     "aid": "be5701c39e99"
-    },
-    {
-     "title": "NH투자증권, 해킹 피해로 고객 60명·임직원 5042명 정보유출",
-     "publisher": "이코노미스트",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FcXVBYjJlX1NCNk12aHlIQnJRdGtWN2hDSzVxeUtvNWVrTndRMndHUjV4QjF0MTdxU3pYVFVMNFVLaUdBNzA5enRYd2F1bThVdGc5NXpwRXBHcUd1bkRTelhn?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 17:20",
-     "aid": "b317fc221026"
-    },
-    {
-     "title": "NH투자증권 외부 해킹에 고객·임직원 5102명 정보 유출, \"재발방지 만전\"",
-     "publisher": "비즈니스포스트",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tNVk4dGNXX1NEaTNXMXpVbEQzQXhxak1Yb1lydmVrWnpYNHNoS2lnUGl0UDc3MzRwNFdmblJoOTUyLUpwQ25BRHJzNUR6UzBKampMdXlmelJiT2JUeTFOZHhPWF9Ndl9fYlBIM25jWmNMckU?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 17:18",
-     "aid": "f6f40d9af4dc"
-    },
-    {
-     "title": "NH투자증권 외부 해킹에 고객·임직원 5102명 정보 유출, \"재발방지에 만전\"",
-     "publisher": "비즈니스포스트",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tNVk4dGNXX1NEaTNXMXpVbEQzQXhxak1Yb1lydmVrWnpYNHNoS2lnUGl0UDc3MzRwNFdmblJoOTUyLUpwQ25BRHJzNUR6UzBKampMdXlmelJiT2JUeTFOZHhPWF9Ndl9fYlBIM25jWmNMckU?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 17:18",
-     "aid": "a9ed4e605214"
-    },
-    {
-     "title": "NH투자증권도 해킹 피해…고객·임직원 등 5000여명 정보 유출",
-     "publisher": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWmdXXzhsaVJWeDFNcmhyVnhRMHpwZ25fbUQ5bFJRSHdlVVpyTnRlc3RVN0tDdGFub0JiY2xZMGZ1bmZkX3JwVmtDa3kxYXFtb0t4bzZtbUtHczk5ME5SVTBsTGljWEJSemZseEhsYW9DQW9DRFBhemVRVUY2a3c5Uw?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 17:07",
-     "aid": "9dda28074164"
-    },
-    {
-     "title": "NH투자증권, 외부 해킹에 내부정보 노출…5102명 피해 : 네이버 블로그",
-     "publisher": "Naver Blog",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGlFcHJPU2hZdWo4MklhNnhrWnNORVR2R2ItazZHTFk3WGFubkxROUlhd0pORzhsSzQ3M2Z1YjFGaXhvTm1LWkdSbkJTYk0tQnpySm0wbXU0WXBHZFFkR09ydEY4dXZKUW03UTk1V0c5eUVaUjBwbmNTa1kzSHZxYzRhSGZvVEc3RGw5TXpJbw?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 17:06",
-     "aid": "0c8bb38eb1e8"
-    },
-    {
-     "title": "NH투자증권도 뚫렸다…임직원·협력사 5042명, 고객 60명 정보 유출",
-     "publisher": "콕스뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01ZThvbHotejFBeHV3X2twTTIxZVBxeWhLcFFoeTc4RXpWc1hmRmlaLTNYbUFBM2ZfeUZ1N1FUYUdOZG1uY0UtbFhpR2Jmd1BuNnVCT3ZXdEUwNUlyVDBkTEFJREFJSUpPZlE?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 17:02",
-     "aid": "aefe243a9c5e"
-    },
-    {
-     "title": "NH투자증권도 해킹…임직원·고객 5102명 정보 유출",
-     "publisher": "주간한국",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5ajIyV3o3dnpyUmR5am9zZlFIWnZuZkdvUXNZYnVDRDdFT05aNXB0WlZUMWIxZjVreDVJSjlEWlNvVDlNby0wSkJTSllzTlZXMTVBdGh3YUxmWkNscTNwUWdYWU9QZzRsQVpkZDlzUWHSAXRBVV95cUxOY1JUQmdMakstaFc2NUk0OG8ydmlqR0FTRndocklkVUpTV0JOOWRERWl6SlBKUWZlMFJkNWR5NmNaS3ozOUJ6V2pjMk56d0VITElVTlhQMDNxMHloMEJIRE41V3BGMU0xRzkxWTZkbW9CSWFXXw?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 16:56",
-     "aid": "b7357b2b65ce"
-    },
-    {
-     "title": "NH투자증권도 해킹당했다, 임직원 5042명 고객 60명 정보 유출 : 대신 미래에셋 삼성 이어 증권사 피해 확산",
-     "publisher": "허프포스트코리아",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82YmVWci1SMS1KWHVPZ1hIemlhdUt1WXlFZzNWMzg4RV9xR01OQWoxaXhzN25La3Fyc21xaEZHZzhZelFoN1dJZmF6RURqME1VWG4wbVFQQQ?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 16:52",
-     "aid": "82f157ab6941"
-    },
-    {
-     "title": "NH투자증권, 고객 60명·임직원 및 협력사 직원 5042명 정보 유출...해킹 피해 확산",
-     "publisher": "녹색경제신문",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1STlpfOWR0Q1lrdWxYcFg1YlhQWmliNlZOamFuTEIxLUxGUFdzWlVSOEhkWUVhUWFPbzZzRS1pR2tlRnlmWHY3QVZmOWllLXNMbjJJdUhWZzROUnE1dlktM1l5WU43azdq?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 16:40",
-     "aid": "8ecc599e87e6"
-    },
-    {
-     "title": "NH투자증권·한화생명도 뚫렸다…멈추지 않는 해킹 공포",
-     "publisher": "대한데일리",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfa096MmtiZGRkOTEtcXZ1Z1lERnlvN1o2LVgzYll3eEJDWTVnVHU1VjRrVW9zN3lzX2lSSjNuSVhPZDRrQzlPS2YwaUN2MW9vRGdiT1c2bVljVmpRei1RRnIzdGNqYTBNNlZN?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 16:33",
-     "aid": "a8ad36cb999a"
-    },
-    {
-     "title": "NH투자증권 해킹으로 5,102명 개인정보 유출, 증권가 연속 피해 현황은? 🔓",
-     "publisher": "뉴닉",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZSnlOaFNmNmtRazJXWXFRTzZZMGJXVndqTGhFUGYtZWxMT3gtRmdFUFhoWXhOTE1Oc1NhRl94STljbHZMNy1nRVdmdml3c2NlWjA0?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 16:30",
-     "aid": "d5a3a9bcd7ff"
-    },
-    {
-     "title": "NH투자증권 해킹에 5102명 정보 유출…고객 60여명 피해",
-     "publisher": "JTBC",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sLVcwYk9yVzN1SlBLVEFMdnpWWm5YNUx4ZUpoQWF1TmU1X3dlVUZ2eGtNVG1CQTN4UlgtMExkMFFBWXEyYmg3d1Y1X050WTNZS05WSw?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 16:15",
-     "aid": "d85ae9eb9fdf"
-    },
-    {
-     "title": "NH투자증권 해킹에 고객·임직원 5천여 명 정보 유출",
-     "publisher": "YTN 사이언스",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nSHNMbXJXQTh4Q0lUT2RiZFZZTXdjb21UU0xVMVdCdGxvVWFWVi1SSENGOEJQWnRnNFdZTVZhbHg3c2RQM2ZDNy1yOGNWUnpDMGcxRVc5WUtNMzZYQWJUVXk5WFZ6UHNmQnhvVUIyYnJQVkxVSFVFQ1lsTFY1dU0?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 16:00",
-     "aid": "8f3433ad6398"
-    },
-    {
-     "title": "NH투자증권, 해킹 피해…고객·임직원 등 5102명 정보 유출",
-     "publisher": "ER 이코노믹리뷰",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ndjNpV2YwNjRVMnVudDlnNy1maE5ESVNnaG9MODZHVnBMRGlNWVNZLWtZbUx5SFBXOV9URmttTXZjVHFwTDR4NEdOUnI5RFJOXzVCOUNESDBWMjN4MmhsRkQyQWxPTGtkRUN6dQ?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 15:56",
-     "aid": "51852e61f37d"
-    },
-    {
-     "title": "NH투자증권 해킹 발생…5102명 정보 유출",
-     "publisher": "한국금융신문",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kVXZfS0h1bWphWFFVOHdwQWZWRkZLbG5iMlpPX05GbGIxbHN1SkJ2TncyY0xqNkxVZ2M4ZmFpRHhCZlkydy1GdTVtelVRVG5ReVpzZ0diYWlOTG9FSUhvYjlOZS05QTQwd1ZsNy1SZTI5Y0tZdGRnMGV2b1o?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 15:52",
-     "aid": "ad3f31d0f5a0"
-    },
-    {
-     "title": "증권사 해킹 비상...NH투자증권도 5,102명 정보 유출",
-     "publisher": "티제이비",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wNG9TUzRuY0NqSV9vOVJWWXRtbkJfb2FvZVdhU2VWNWVTZ1VvWkVtMjhSOEx4N0ZtV290SWFxU2V1dWhSNGlXOGYyOE9kUlBwOHZ1OV9lV19ZZk9yaEMtZ3hybEl2VUMxRnc?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 15:49",
-     "aid": "56f5830452db"
-    },
-    {
-     "title": "NH투자증권도 해킹에 뚫려…고객·임직원 등 5102명 정보 유출",
-     "publisher": "알파경제",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Wel9KMEpndWZSVUtXWUJfVllLQV9FMUlOcDUyWHRRZUZYdzZjVTJiMDJ2enh6S09ETGpzdndaZmRrNUpab2V4Y0RGUHVjaGtFSUdSRTZuRVNyTVVxR3ZuZnFGeTg4dno2ckhYdWZn?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 15:37",
-     "aid": "3264bf3c8ec1"
-    },
-    {
-     "title": "NH투자증권, 외부 비정상 접근에 5102명 정보 유출",
-     "publisher": "메디컬투데이",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80Y0hUaFo5UFFEZkRaXzFuVGxWT3JleFc2d3ZFd3RqMGxYTHZBYUZYZEZocDlSbXRmZXJCT2Q1dDNQVzVyU0pTZzFicG5DWEt5ZEprSVlabmZRNi16NnNGNnNsck9zd3lyYzVIVg?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 15:36",
-     "aid": "8ef42e2abb0a"
-    },
-    {
-     "title": "NH투자증권도 해킹 당해, 고객 등 5102명 정보 유출",
-     "publisher": "아시아경제",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11SDhSN1AxcFZTX01ldXNVTTNpSnBtZGl0RDRZYVppSmxGQ18wYWNYaTNMM2JYUDh3OXNGeGhmZC15aFRjeno4QzhRWGNBUGg3c3dPekFTVko1OFpFVlZ1aQ?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 15:32",
-     "aid": "f2252e48fe1d"
-    },
-    {
-     "title": "NH투자증권 해킹 공격에 고객·임직원 5천102명 정보 유출",
-     "publisher": "BBS불교방송",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55QzZYaGRkSm11b2NzR2tta21jMVRJVEZObTFRS3lUMmFZX0l1eTF0TWFYYkdXeEJWOHp5RTV1NlU5bkwxUUdIODlLZTlRbnZlRDZ5Zk9IRV9QdVRZM2VkWU5sTk12REpta2VB?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 15:27",
-     "aid": "405461335eb6"
-    },
-    {
-     "title": "NH투자증권 해킹 피해…임직원·고객 5102명 정보 유출",
-     "publisher": "화이트페이퍼",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fdWJpd3llZHBkZzFQWmIybWZHdnRoVV8xMzVOcWNDcFJOWU1MUFBZNy1yYmtBOUhPdXJzcUg5X0RGeDh2OHJQZ3VhLWFVWVlNcklxdTduN2tZZVc4THRLaFZQMnEyZkFXZkNIS056UGvSAXNBVV95cUxQWHFrUUQxdXhPSDdxampRSVJFZ3FaeHdRVE54QTVOWVVDMkZXcVRlLWw3QWJGVWpJYzlKaTlFSHBJMnRtelhOSjliWUxTNmIwcnp0Z0x1TlNqbl80OW1fb0luOFVPZU12X2hpVl95cmdJVFV3?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 15:23",
-     "aid": "1b4f581f6c4c"
-    },
-    {
-     "title": "NH투자증권, 고객ㆍ임직원 5102명 개인정보 유출",
-     "publisher": "파이낸셜투데이",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KZFZfWlBUeGVxSURjbU9MSUpKREtNcEtvM2todU1YZzJJVUFIaHhoTEVzcGdqMVFpVHRIYWhycjdCa05VdHhNdjFTTk5BU3dId1FjYmlyWV9uNGFlY1JqX1c3Y05vREFwT0HSAW5BVV95cUxPVC1pSHZVTFpTTFB0eU1DYXQtLTJhbk5sem94bnYwZE5GcWpkeVZJNEVuX3F3RFBVY09SVzhiUms2YzhiaGtERWF1NkJJa0RVTW9jREZaNm5vVHJYWS1uM290ajZfOUM4aWVFTVk3Zw?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 15:14",
-     "aid": "92e2e8621667"
-    },
-    {
-     "title": "NH투자증권도 정보 유출…증권사 보상 비교",
-     "publisher": "톱스타뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DQWZZYkVXdDdGWXdueDZHc2xCdlhDN2hfN01keWpVOWtXdlpqSlRDUlNDWENucmtpMTBvcXV3X3dVcGZ1dzlmb09oNUFzX05SZkdHbG1ZQjZLNUFpazVwN0dxN0JsMVBJN3lzU3JHT0xYZw?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 14:53",
-     "aid": "99b59e7ae24e"
-    },
-    {
-     "title": "NH투자증권, 해킹...임직원 5042명 고객 60명 정보유출",
-     "publisher": "데일리브리프",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kTy10NWp4NTZMeFdOaktESHA1OERPSHdEOURRTXhrc0pkcUY4bDVKd0JKODl4U21HTFhWd0Z2REUwc2pkakh2TS1ZMHp6eFFRZ2pqTjJZM1cwcmgwMC1OTjY5U1IyMDJOdkRxbUJR?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 14:52",
-     "aid": "32ee3af9f60f"
-    },
-    {
-     "title": "NH증권, 해킹으로 5102명 개인정보 유출…고객 정보도 60건 포함",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52Y2hmUGNRdHRKdXNDV3owdUJNb3pEZW04bXo2RkoybGtQRjdMSko2a25ISkxtNlJjVHp0T2xOajNQeWJ5WkJSbURXbmFrc0o4cU9NcU9pVm9JUzl1REdDcmFRNjRsMmJ4S0Zr?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 14:52",
-     "aid": "21668eaf261a"
-    },
-    {
-     "title": "NH투자증권 해킹…고객 60명·임직원 등 5042명 정보 유출",
-     "publisher": "파이낸셜뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tMFVFcHdOWi1QcElTak5BZGFLa0hTVWdmRFljTlN6cmF6RVlLZk9yNVZpYlBucmJ6dlIwMy1wcm9GaTNCcU1PS3c5WGpWcUpHLXFNVjlHMlNMUQ?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 14:52",
-     "aid": "ae160c265d80"
-    },
-    {
-     "title": "NH투자증권도 털렸다…고객·임직원 등 5102명 정보 유출",
-     "publisher": "금융소비자뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBySHhiRzBsUTlpdG1RUnRzS2VuRHVxdTB0M0MyZkdLR2I4UGlEaTVKOWhWSjlWcEV0blFmSTFYYUo3QWZvQ0E2d0NhaE1IbGM4NzQ1aUVPYzlmb2hVWVRNVVA1QzVGY3R1Mnc?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 14:50",
-     "aid": "27d6b418ae72"
-    },
-    {
-     "title": "NH투자증권도 사이버 공격 받아…5042명 고객 정보 유출",
-     "publisher": "더나은미래",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlaDNMb1VvMEZGVUlzZFRjeVFPaTFaa1MyQnJqcWU1TlM4NWhDcDlUQ0xKVHVMQXEyUVAxOXdJYS1GNkNUWjBaOEh3dXZZVUlSY1E?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 14:49",
-     "aid": "60ac53ea975f"
-    },
-    {
-     "title": "NH투자증권, 외부 비정상 접근으로 임직원·고객 정보 유출… \"2차 피해 없어\"",
-     "publisher": "비즈트리뷴",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vaGlpdC1xMjFUNXFBZW9iZjlXUDZHV2xtTTVkNVVESHM0NXN0bWw3elowaFhodmQtTHo4bXFwbWRLSjc4aVBjdEwyeU1rVGV6VmlTQl9aWjgySzhyMEV1VUNGcXNOcG0ySUhhckhJWkw?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 14:37",
-     "aid": "6ea25d462148"
-    },
-    {
-     "title": "NH투자증권 해킹에 5102명 정보 유출…\"접근 차단·당국 신고\"",
-     "publisher": "뉴시안",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YVVBUN0RmWW8wSEVyTUhwQUt4TnVxOGZreXFneE1yM2ppZzNvMllpRXRUZUJjZV9zMVZacXlhdkQ5NEpKRG9URk9VSm95Vng4TUxJTlRnZHNQTktjUU1pY0YtdkJ3RG9BNWtRWA?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 14:36",
-     "aid": "57621d686eb3"
-    },
-    {
-     "title": "NH투자증권 해킹에 5,102명 정보 유출",
-     "publisher": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRMFBReVVmSFdVMzFwYjVzSkh4WTZpVlg1YXRvN2VMVnBSM1dlMk1kak9ZSmtpN0lHVHJqMHl0SjRZaEtHcFhWcVZpQVBTdFZVbHpnbk1VdHRDNDAyRUd0bVN0a3lCNVk?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 14:33",
-     "aid": "bef5972a7a3d"
-    }
-   ],
-   "org_sector": "finance",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-11-29",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-11-29",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 5102,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (보안뉴스 2026-12-02). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어”",
-   "description": "구글 뉴스에서 자동 수집한 보도 88건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어”” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 69건을 하나의 사고로 묶었습니다. 최신 보도: “한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출” (녹색경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {

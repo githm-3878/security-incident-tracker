@@ -1,6 +1,6 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-03T02:55:25+09:00",
+ "generated_at": "2026-12-03T04:56:48+09:00",
  "items": [
   {
    "id": "a4111789e91a",
@@ -870,6 +870,18 @@ window.SIT_CANDIDATES = {
    "query": "보험사 해킹 유출"
   },
   {
+   "id": "da846bc15731",
+   "title": "보험업계로 번진 '해킹사태'···삼성화재 협력사도 고객정보 유출 - 뉴스웨이",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80Nm9RbTRTYUZfektMYjZNNHhEQi1PeWJMYXNEbm01T3NsRnhjZnRLenBlTllyQzhfVXdERlB5YXdkaUNtVUtjWUo3ZmgzMEhZOFlDdk1USkswNFI0LS1jT0NZSV9PbUpXZWc?oc=5",
+   "source": "뉴스웨이",
+   "published": "2026-12-02 15:30",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
    "id": "1dd390f8429e",
    "title": "삼성화재 상담업무 위탁업체 해킹 피해, 고객 휴대전화 번호 18건 유출 - 비즈니스포스트",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84UnFyWWlCLVFoQUN0SFc1SjZJZmY0cnlHSmpRZFhWX0R1NUlGTlhFLS1tNFgtM0w0QVNtM0lGUWRKZWJsaHhjclJEVEVWVFJRMVViLUtzdVZObzV4Q0ZMUi1vS25zcER4cUM5aWFxNGF4Y1E?oc=5",
@@ -1001,6 +1013,17 @@ window.SIT_CANDIDATES = {
    "query": "랜섬웨어 공격 피해"
   },
   {
+   "id": "4c378bdc4abc",
+   "title": "NH투자증권 외부 공격에 5102명 정보 유출 - 세이프머니",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tRWk1RWhPYWpMLXQ4WG5ZWjJpQmFMSGh2cVpGZE1UR1FUSl8xYmkxck0zMEh3cDdwS0xySDNqMzRJSV9Ca09CTUNpU0w1VVB1ZU50SEJpdl9JMlBvZlA3OUNPYzV0NmM4WWRaSGFR?oc=5",
+   "source": "세이프머니",
+   "published": "2026-12-02 15:12",
+   "keywords": [
+    "유출"
+   ],
+   "query": "증권사 해킹 유출"
+  },
+  {
    "id": "9dc59ad332f2",
    "title": "개보위, 분쟁조정위원장에 최경진 교수 위촉⋯개인정보 유출 피해조정 - 아이뉴스24",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14TlF6UFlINDdacmNfNDZTbTBqWmpjbTl4X0FEcXZDR09HOWdseUtkTm5MeDRmV3oyMFAwMmVINmJoOGozUlExZUxqMA?oc=5",
@@ -1023,6 +1046,17 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
+  },
+  {
+   "id": "fea3beae9599",
+   "title": "증권사, 잇단 해킹에 몸살…재발 방지 총력 - 시사오늘",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yRE1GN3o0bjlMR3NrOGZXeTRkR2FwemNzNnJ5WWRhVnZ6bWgtYkd0TEF5Z0hVYlQzdzdIby1qeHEwMUl6WkhCZm5xUnh5NTFZMmFBbUoyZ2REQVRVTmFtb29CZWFKdTBoV3Jn?oc=5",
+   "source": "시사오늘",
+   "published": "2026-12-02 14:54",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "증권사 해킹 유출"
   },
   {
    "id": "5fac42bf799a",
@@ -2351,43 +2385,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "침해사고 신고"
-  },
-  {
-   "id": "318748a957a8",
-   "title": "인터넷우체국 전면 재구축…73만명 개인정보 유출 : 사회 - 재경일보",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03VzhuNkxPOUZVa2ZxeVRQV0M2d1E2Y3RXSGpPSE5zb3B3eVBIMm5BMEZsQ2dRWXBfaFVQZFdoT0Qyem1kRjNLQ3ZYNA?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-01 17:31",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "병원 개인정보 유출"
-  },
-  {
-   "id": "dd5cd6c601fa",
-   "title": "NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어” - 보안뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4VWQwOHlOeEhrb2Fqb2RjZm5wMkV0N1l0cjNyLVpGOE9fZ2VDQ3o2dDlnV1JtUnhTZmtMNXF2alRzVlNnUHR3VFNtaUE5b2FLWW81cUIxcmo0cnBYS2RJSUZCaEN0dzdSTGJj?oc=5",
-   "source": "보안뉴스",
-   "published": "2026-12-01 17:30",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "c42be6a022b8",
-   "title": "한화생명서 개인정보 288명 유출… 보험업계 두 번째 해킹 사고 - 대전일보",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mNnhTeXFrMkF2RGdSTDFWZEdkSDJ0dUV0ZlVEWjFvTlJ0UUtObDZFR0U1bXNsNDlBU1g2V3hFTWl5YlBLWkZkcEd2VVR3SEZmRk1jWEtGdXVSWFp3MHpmRUZqMWFha1RKeUFjVnBEREpkZXPSAXNBVV95cUxNZjZ4U3lxazJBdkRnUkwxVmRHZEgydHVFdGZVRFoxb05SdFFLTmw2RUdFNW1zbDQ5QVNYNld4RU1peWJQS1pGZHBHdlVUd0hGZkZNY1hLRnV1UlhadzB6ZkVGajFhYWtUSnlBY1ZwRERKZGVz?oc=5",
-   "source": "대전일보",
-   "published": "2026-12-01 17:28",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
   }
  ]
 };
