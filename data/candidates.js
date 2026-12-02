@@ -1,7 +1,18 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-03T04:56:48+09:00",
+ "generated_at": "2026-12-03T06:59:06+09:00",
  "items": [
+  {
+   "id": "a7cb2aa12c8f",
+   "title": "[오늘의 경제뉴스] '보안강자' 삼성SDS 자회사 마저…AI 해킹에 구멍 뚫린 보안 방어선 - 뉴스버스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sNVozb3FHUi12THJPU2ctek5xLUMyOXVPcEpUZFJtbk9Tcmw4SUUwXzYwUkk1Zk1ONlpJWjIyeVVaSUFQVndSRE1QV1BrMUdPd0hGTGJHN2Z4T2NKUTc1b3Rub1ZuMjBrWWc?oc=5",
+   "source": "뉴스버스",
+   "published": "2026-12-03 06:20",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "공공기관 해킹 개인정보"
+  },
   {
    "id": "a4111789e91a",
    "title": "세계적 IT 컨설팅 기업 액센츄어 해킹 의혹… 고객사 자료도 탈취 주장 - 시큐리티팩트",
@@ -78,6 +89,18 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "카드사 개인정보 유출"
+  },
+  {
+   "id": "c7f663f9c4f7",
+   "title": "티오더도 해킹…고객 방문 매장·이용시간 유출 - 포쓰저널",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzbElLdUljQ2N1em0yTjNxMzB4S1FMX1A2WHlnWHhCTWdPYkx1bUV4RmNjZkdZYzZIMXV0eXhVMTVVVkZWU2F1YlhKUGdkQXc4aU9RWlVjOFBzb3JXak1taVBzRWo?oc=5",
+   "source": "포쓰저널",
+   "published": "2026-12-02 20:13",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "해킹 피해 고객"
   },
   {
    "id": "3daefeca4e16",
@@ -436,6 +459,18 @@ window.SIT_CANDIDATES = {
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2Rlcya2FsSGVTZmIxVFFDZFNLdF9WOXlDcDZEWDUtc1NmdXlmOTYtTzJVX2NVclZZcV9xZjhoekcyV3g2NHhuMFNEWC1XZGZkYjJDY1JkUTBFWVBVSFZhMWJYM2Q?oc=5",
    "source": "매일일보",
    "published": "2026-12-02 16:27",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "09d9cbd787f0",
+   "title": "삼성화재 위탁업체 메타엠 해킹…고객 18명 휴대전화번호 유출 - 전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IQXNma3AycFV3ZDBrdTBqeXQ1d1V2Z1VfREhWbGRGTDZvNTIyRklJTEtLM3lSZ3lzUEJHSklnMUt0U3NhLVkwek5tRWNBdw?oc=5",
+   "source": "전자신문",
+   "published": "2026-12-02 16:26",
    "keywords": [
     "유출",
     "해킹"
@@ -1114,6 +1149,18 @@ window.SIT_CANDIDATES = {
    "published": "2026-12-02 14:17",
    "keywords": [],
    "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "dd5cd6c601fa",
+   "title": "NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어” - 보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4VWQwOHlOeEhrb2Fqb2RjZm5wMkV0N1l0cjNyLVpGOE9fZ2VDQ3o2dDlnV1JtUnhTZmtMNXF2alRzVlNnUHR3VFNtaUE5b2FLWW81cUIxcmo0cnBYS2RJSUZCaEN0dzdSTGJj?oc=5",
+   "source": "보안뉴스",
+   "published": "2026-12-02 14:12",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
   },
   {
    "id": "75bee9466744",
@@ -2335,56 +2382,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "병원 개인정보 유출"
-  },
-  {
-   "id": "31a9e6e007d7",
-   "title": "한화생명, 외부 해킹으로 고객·설계사 288명 개인정보 유출 - MTN 머니투데이방송",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNVnNTRHlQVE4wa3hJWEJZX0gyNUxST1hUaFk1WWJoSHg2dVRZQTQzbXpsSnBsOVc0ZGVReVEwNlNabUhqbzBuYWtHXzhvdWtWcHpyeXhBYV9fbFhtUGdj?oc=5",
-   "source": "MTN 머니투데이방송",
-   "published": "2026-12-01 17:39",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "생명 해킹 개인정보 유출"
-  },
-  {
-   "id": "0c0d84d4385e",
-   "title": "‘보험사’ 노리는 해킹 이어져…한화생명 개인정보 유출 - 에너지경제신문",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XbzRKMFhqZUN1a01sQklxWXkxdFpiUGlsSk5wWWVibFhsOUZBcGFzR0VIYkVjT3N3emY0cEhFNGdUSGJxbWNwcG44dDZtYVAtSHlvSWRKOFFaYjQ?oc=5",
-   "source": "에너지경제신문",
-   "published": "2026-12-01 17:37",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "보험사 해킹 유출"
-  },
-  {
-   "id": "a49978c0e3a1",
-   "title": "한화생명 개인정보 288명 유출... 고객·보험설계사 정보 빠져나가 - 보안뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0welY3VEdxMTA4R1JwM09GQWNUNEpwQ1gzdUtPRlEyenRxb1M5bWtOVTNIX2REVlFRQ000WnBpZWlUa2c5Vk5Md1JQR2pra2FCdW1xRDNEUVRqS3pXYi1aMTFMdEt4aXBQOGFR?oc=5",
-   "source": "보안뉴스",
-   "published": "2026-12-01 17:35",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "1482c273390f",
-   "title": "정부, 개인정보 73만 명 유출 인터넷우체국 전면 재구축 추진 - M이코노미뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wVmlRQmpaNzBrdlJFeDFhVE1vUFZ6VTNTeGU0ZFFnQzVObDYzeU5qZDNMZzg2dk9JaUNwSm1rYmNXNkpuN1F5SVJfMnRTQzZFWjR4dTU2cHJ6cGpRa3VlVFMyMDFMdUk?oc=5",
-   "source": "M이코노미뉴스",
-   "published": "2026-12-01 17:32",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "침해사고 신고"
   }
  ]
 };
