@@ -1,28 +1,36 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-03T08:56:56+09:00",
+ "generated_at": "2026-12-03T11:20:10+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
-   "id": "auto-2026-12-03-286e336f",
-   "org_name": "원익그룹",
+   "id": "auto-2026-12-03-9fb05d86",
+   "org_name": "비대면진료",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03 00:10",
+   "last_seen": "2026-12-03 10:53",
    "sources": [
     {
-     "title": "220억 수혈한 굿닥, 9만명 정보 털렸다…원익그룹 책임론",
-     "publisher": "위메이크뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fQktjN0E3VlVRNFNDSjVzY1JTZFRIdGNOOXdDOVRaYnJRdUZ5aWwzSm1nYzZBMm4zcXpMSzI5QlZNRHV5T2xBYjF6Mk5KcVRJZVh5SktRcVBSSHM?oc=5",
+     "title": "비대면진료 '굿닥'서 환자 9만 명 개인정보 유출",
+     "publisher": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oeWd0WUJEVGMwdEU1TlRzQWNEWjBQUjBhRTY5RXZua2RQYlhVTWdJT1IxdHJaYkxZV1dKUC1mRUdNZFNGNmZteUoybWRYRmxSNDkzZ21VaV9xYnhyOElJV1hpcUZCUHVhMXFZcl9KS213SWRKWjFn0gF3QVVfeXFMT0JhanlnTGtYX2RxcnNsRkJiVFJDS1BVaWtWNTl1MU43LTlLYWZlNEY1eWYxa3NkTlcteVhRbTI3bWswM3NEdE5iSzRfOGZqTWowTG1HZ3RMNlpjMXl4M1NHY2NiZHdvdU11Z2xJYzI5QnBRWnRMMHM?oc=5",
      "published_date": "2026-12-03",
-     "published_at": "2026-12-03 00:10",
-     "aid": "57309a11ca59"
+     "published_at": "2026-12-03 10:53",
+     "aid": "65baa18dc51d"
+    },
+    {
+     "title": "비대면진료 앱 환자 개인정보 유출…병원 접수 내역도 포함",
+     "publisher": "데일리팜",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vRE5BQldiYXp0TWVIOXFsX1d0aUhnN1pQUmU1bC16TmI5b1A5VXhXd2g0TkQ4anY2M1FPUVliREdNV0JfdENxdmNVZXNwOUZOQUktLWtn?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 10:04",
+     "aid": "898c249c2d80"
     }
    ],
    "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "possible",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
    "occurred_date": "2026-12-03",
    "date_basis": "reported",
    "detected_date": null,
@@ -32,11 +40,11 @@ window.SIT_AUTO = {
    "leak_count": 90000,
    "leak_unit": "명",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (위메이크뉴스 2026-12-03). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (MBC 뉴스 2026-12-03). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "220억 수혈한 굿닥, 9만명 정보 털렸다…원익그룹 책임론",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “220억 수혈한 굿닥, 9만명 정보 털렸다…원익그룹 책임론” (위메이크뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "비대면진료 '굿닥'서 환자 9만 명 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “비대면진료 '굿닥'서 환자 9만 명 개인정보 유출” (MBC 뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -45,8 +53,32 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02 18:34",
+   "last_seen": "2026-12-03 10:43",
    "sources": [
+    {
+     "title": "[금융家] 삼성화재 ㅣ 국내외 성장 기반 확대…입찰 담합 무죄 확정·정보 유출 대응",
+     "publisher": "CBC뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45U0VmVmxwZ0NSRVNOQWN1NnVjTjBlRldvcWhQZ0pBN3FSYVB3eEdSd2FRZ1MzaldqM1lGZnJHd1ptSFBwLUpiRzhOdF9GcDhreGw5TUlIQWkwSlpDa2JaODZDRDJ1OG5q?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 10:43",
+     "aid": "d3721120b7a9"
+    },
+    {
+     "title": "삼성화재, 위탁업체 해킹으로 고객정보 18건 유출",
+     "publisher": "데일리브리프",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lX0c2TVItM2sxRk4tWWZZdmQ4RVg5VTZiQ0xwR3R1ZG1SeEk5NXpUMmpyWUhkQ0FheVR3blk0aVlNQ3BvdG10NkFfdGd2X05xQU5EbDdaSVNxenRYcDNxdEF3b0oteHZrM25JSzlB?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 10:33",
+     "aid": "d9a290dfbf20"
+    },
+    {
+     "title": "삼성화재 위탁업체까지…보험업권, 잇따른 정보유출에 보안 역량 ‘빨간불’",
+     "publisher": "주간한국",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IRXZQTFBNMjZnLUkyLXZvVE94Q3U1NElneTB5UzUyR1VoUGdMVmVBMmo1ODZUSjJwM2hSR1hKQjZONDl6eHVtcmdFX1lDb3VwcEFxNkpDRERSRWV5VUlCVlh6NjJCR192UnZCckI5RGfSAXRBVV95cUxQVGx4NjFra1VERF9IenRHUXpLNWtCalhtNHVVeEo0LUo2ZFlqSW5hN2E5eEtBYl9fWmhGNWtmVTIyeXlXb2xkaHlNZllpVnpxU2RIOXpFVnh1eGpDSEp3YUdSUC0wQ1N4VXhTRXRnakM0OE1Xcg?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 09:45",
+     "aid": "0312a8efb462"
+    },
     {
      "title": "삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출",
      "publisher": "투데이신문",
@@ -342,30 +374,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 15:34",
      "aid": "4eec2186e441"
-    },
-    {
-     "title": "삼성화재, 고객정보 18건 유출… 위탁업체 해킹 피해",
-     "publisher": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1FBc3hkbVZGa1VkNEVFa2p1OVUzWkQ0aWU3al9RU3Z1TUlEczhZcV9kS1lOY0JZLWJsMHVTdUJTbjZsQnhmZjI5WXNkUi0tc3c5RUFXaVplRkRwN1VYblFDelZFMExXcGVhMFh0N05qajVQN2dYNTRMSm9Gb3V5VdIBlAFBVV95cUxPYzlDODMxM2Z6VENmVWoxdTV2X2ZOZ3pMaE1MLU01LW1xVnFCTUh6OHdoSmczcXhqMk8weXBlQUxwc3RuQU0zd1NDVjRBd2RhejhVNWVDNkhoM1VzeGxmYVpLeHRNWFZXLTViNnZUZUhJcEJ1akxyNHNUeVdLRzBvbTB6T3pOODVJS2tvTzlaSGN2VW1h?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:33",
-     "aid": "9dc3d634880b"
-    },
-    {
-     "title": "삼성화재, 위탁업체 해킹에···휴대전화번호 18건 유출",
-     "publisher": "서울파이낸스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3QWxiUUprZnNRV2hQeFVycnRXd1BGcW5JTkRzYnZqcVlVMW1YN0NsX0lhTXZIbnFBNFVESW9BbTRSck53VzlxYk5YbjRmV3RKMlFvS3l3TVpDNkNKck1KV3hsYXV6US1WeHc?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:33",
-     "aid": "8ab16ac5a917"
-    },
-    {
-     "title": "삼성화재, 위탁업체 해킹에 고객 18명 개인정보 유출",
-     "publisher": "뉴데일리 경제",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWMUZ6R041U2g4Z1doOTY4bUZfd3RKb3NiT2h0WEtiQ004dlhJR1FIY0I1UEZ5NlMzTjR3Q2k5QTR4WlhhRDhUN09uS1U4XzhnZjVhZ1Y2UHhMLUNiaGhGOTYwdHd2U1FtcHd3bUg3c2QtNERoWlRWbmQtSdIBgAFBVV95cUxNM2JTem1LMWQxOFJ3MWFPTV9Ha0lZdGN6c291VHRUcDdpYkVnYjRFYWdhN2xNRGdEOE9UbXNYXzQ3NVFGOUVCTTJyMkpfWXJEdmJITGxnLTY3bEJtNlVNVlBkUE4tSUEzMTdUVWo4VlNwbkU1dnF5dTRDeEx0Xzhfcg?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:32",
-     "aid": "a2792d8077e6"
     }
    ],
    "org_sector": "finance",
@@ -378,14 +386,110 @@ window.SIT_AUTO = {
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": 18,
-   "leak_unit": "명",
+   "leak_unit": "건",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (투데이신문 2026-12-02). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리브리프 2026-12-03). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 46건을 하나의 사고로 묶었습니다. 최신 보도: “삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출” (투데이신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-02"
+   "summary": "[금융家] 삼성화재 ㅣ 국내외 성장 기반 확대…입찰 담합 무죄 확정·정보 유출 대응",
+   "description": "구글 뉴스에서 자동 수집한 보도 50건을 하나의 사고로 묶었습니다. 최신 보도: “[금융家] 삼성화재 ㅣ 국내외 성장 기반 확대…입찰 담합 무죄 확정·정보 유출 대응” (CBC뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "auto-2026-11-30-509d8a21",
+   "org_name": "굿닥",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-03 10:39",
+   "sources": [
+    {
+     "title": "굿닥 개인정보 9만 3332명 유출…‘병원 접수 내역·법정대리인 정보’까지 뚫렸다",
+     "publisher": "세계일보",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40V1hBeXFMdktLQkNEbks5Q3BfdjIxQW5NcDNCMEQ4cFZmbzZId0RybjhMT2R4bUZhenNmY0YtV1FEZ05uZ2Z5d2lBd2VlRFNYZ0dYeXZYcXpjLWpaLW1FdXpEOUh2ejM3b2Y00gFUQVVfeXFMUFhXTlRIZmM0RGh6TmlUcEtwM1JPZ2lrSHFDZ1NJN2xlLS1BTDgxZXR5VGpTOHg3bldSakl4ZXZyNVFGUVp5TDBQbHNlUVlTeDA5M3l0?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 10:39",
+     "aid": "dfb5cee25151"
+    },
+    {
+     "title": "굿닥서 개인정보 9만3332명 유출…이름·주소·생년월일도 털렸다",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nS1RZemFDVGFyUkRtUkk2eTNjajVSX2tXNU1razZxR1RKc0ppVUJ3UEdyMU1ReDVUMFRSdHY0Z0xTLU9fVi1UNGRiOTNxbkZhLWhQZ1cyaWVrQ0Rrb3l2bg?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 10:27",
+     "aid": "32996da319e0"
+    },
+    {
+     "title": "굿닥 해킹…5만3,552명 개인정보 유출, 병원 접수 내역까지",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jWVhjdmVQdFg5dkM3cWkwbjFzOXRBUS0tbHpaaTBPWHpzTlVXYnE1Uk02N2o4dDFZeGtzYTRGQ3duTnFxQ2h0VEt5SklaaTlmRnVuc2QyS3JkVVkwcXFHRjRGeW8xN0tNTDdTcQ?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 07:53",
+     "aid": "25b977d3f3a6"
+    },
+    {
+     "title": "굿닥, 한 달 만에 또 사고···API 취약점에 5만 3552명 유출",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BNmtnYTE4RDllbTdJNUlWOGJPdjNpRjROc0ZHbUNqSVc5anJ4aFdMQ0RZOWczaEtrVmhlSlJReG8yZVBOc1pCQlIxaEJvYVBIWXIzS1RWRFY5UlFBS19WSWR2WmxZckRPNUpV?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 18:37",
+     "aid": "1e0d2b0440d7"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-11-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-11-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 93332,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (세계일보 2026-12-03). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "굿닥 개인정보 9만 3332명 유출…‘병원 접수 내역·법정대리인 정보’까지 뚫렸다",
+   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “굿닥 개인정보 9만 3332명 유출…‘병원 접수 내역·법정대리인 정보’까지 뚫렸다” (세계일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "auto-2026-12-03-286e336f",
+   "org_name": "원익그룹",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03 00:10",
+   "sources": [
+    {
+     "title": "220억 수혈한 굿닥, 9만명 정보 털렸다…원익그룹 책임론",
+     "publisher": "위메이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fQktjN0E3VlVRNFNDSjVzY1JTZFRIdGNOOXdDOVRaYnJRdUZ5aWwzSm1nYzZBMm4zcXpMSzI5QlZNRHV5T2xBYjF6Mk5KcVRJZVh5SktRcVBSSHM?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 00:10",
+     "aid": "57309a11ca59"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-03",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-03",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 90000,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (위메이크뉴스 2026-12-03). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "220억 수혈한 굿닥, 9만명 정보 털렸다…원익그룹 책임론",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “220억 수혈한 굿닥, 9만명 정보 털렸다…원익그룹 책임론” (위메이크뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
   },
   {
    "id": "auto-2026-12-01-637b7df7",
@@ -732,7 +836,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 외부 공격에 5102명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 88건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 외부 공격에 5102명 정보 유출” (세이프머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 86건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 외부 공격에 5102명 정보 유출” (세이프머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -1080,7 +1184,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 66건을 하나의 사고로 묶었습니다. 최신 보도: “한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출” (녹색경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 68건을 하나의 사고로 묶었습니다. 최신 보도: “한화생명, 다이렉트 홈페이지 해킹...288명 개인정보 유출” (녹색경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -1189,50 +1293,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "계명대 해킹으로 2만명 정보 유출·대구경북 대학 올해 4번째 피해",
    "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “계명대 해킹으로 2만명 정보 유출·대구경북 대학 올해 4번째 피해” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-02"
-  },
-  {
-   "id": "auto-2026-11-30-509d8a21",
-   "org_name": "굿닥",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02 07:53",
-   "sources": [
-    {
-     "title": "굿닥 해킹…5만3,552명 개인정보 유출, 병원 접수 내역까지",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jWVhjdmVQdFg5dkM3cWkwbjFzOXRBUS0tbHpaaTBPWHpzTlVXYnE1Uk02N2o4dDFZeGtzYTRGQ3duTnFxQ2h0VEt5SklaaTlmRnVuc2QyS3JkVVkwcXFHRjRGeW8xN0tNTDdTcQ?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 07:53",
-     "aid": "25b977d3f3a6"
-    },
-    {
-     "title": "굿닥, 한 달 만에 또 사고···API 취약점에 5만 3552명 유출",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BNmtnYTE4RDllbTdJNUlWOGJPdjNpRjROc0ZHbUNqSVc5anJ4aFdMQ0RZOWczaEtrVmhlSlJReG8yZVBOc1pCQlIxaEJvYVBIWXIzS1RWRFY5UlFBS19WSWR2WmxZckRPNUpV?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 18:37",
-     "aid": "1e0d2b0440d7"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-11-30",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-11-30",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 53552,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-02). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "굿닥 해킹…5만3,552명 개인정보 유출, 병원 접수 내역까지",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “굿닥 해킹…5만3,552명 개인정보 유출, 병원 접수 내역까지” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -1588,6 +1648,14 @@ window.SIT_AUTO = {
      "aid": "093aa76429fa"
     },
     {
+     "title": "한국거래소, 상장공시시스템 해킹에 개인정보 유출…시장 인프라 보안 시험대",
+     "publisher": "서울이코노미뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lR3FTMFpkR2ljUjBRRXBJZEk4TzhGaDhyN0JEb1BzMnE3OFhtY2E0WFRfQTRVMlZ0R2hDckZzTmo4ZU4tSXVpU2NCRUxYMzBYR2tPUm9KOHIydGViT2I0YXdfQml2ckJtNWN3MmVB?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 10:54",
+     "aid": "de1055ca6f7c"
+    },
+    {
      "title": "한국거래소, 상장공시시스템 해킹…138명 개인정보 유출",
      "publisher": "FETV",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hUF81RTBRSlptVFFNNUlackFtdjhzWnppeXZzdWxDQ0RodDVhZnotRE96ZnFWYWdOU3JqNmxDdlJSLVI2LVdjRVZrS1haRW50RzZjLXdkNEFEbU8tSV9OVkdsY1Y1b01s?oc=5",
@@ -1692,7 +1760,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "한국거래소 상장공시시스템 해킹…개인정보 138명 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 27건을 하나의 사고로 묶었습니다. 최신 보도: “한국거래소 상장공시시스템 해킹…개인정보 138명 유출” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 28건을 하나의 사고로 묶었습니다. 최신 보도: “한국거래소 상장공시시스템 해킹…개인정보 138명 유출” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -2264,65 +2332,21 @@ window.SIT_AUTO = {
    "last_verified": "2026-11-27"
   },
   {
-   "id": "auto-2026-11-26-a82cac2c",
-   "org_name": "경남대",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-11-26 11:16",
-   "sources": [
-    {
-     "title": "경남대 행정시스템 해킹…개인정보 1202건 유출",
-     "publisher": "이슈밸리",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53Ny1Tck5jblRQeWxYenBZNmhGSm16cU5UTzFTZ0JXM2YtWExjUkJGQXhIZHdsTVBmdUhxOGp4WnBuLUZ3cEl6WHFOMHBqeExNQlZ0b0VmYU1wTzN4MC01bnJEZWphRTBwTXdlb3VR?oc=5",
-     "published_date": "2026-11-26",
-     "published_at": "2026-11-26 11:16",
-     "aid": "37e5fdbd663e"
-    },
-    {
-     "title": "경남대 연구행정시스템 해킹…개인정보 1202건 유출",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiUXptc1kzQUJjVHdBcXpRUmE2aUdUaUR2RGRvS3FpMlVaS0ZMNVpoeDg3VDZCQTQtUF9ZeTJqcU54cjVlajNpUXhDdmJUcVlTWUlaWnNVendGV2IxZDNRZtIBeEFVX3lxTE1oeVE2OGVOZU9YT2NpQlQ3Q3FoV0NWdnNhMzJycmkzYkcxVFRIdmR6enJVRUMxUUF2c3pTQjE1c0ZxeWhDOThSc3o3RGNFbnNHb0MzSHEwWVl6b2s2VjgwMlRvRFlneFJQRjRwZjBsZm4tbjIwT196Wg?oc=5",
-     "published_date": "2026-11-26",
-     "published_at": "2026-11-26 10:22",
-     "aid": "0a9f1767ebcb"
-    },
-    {
-     "title": "경남대도 해킹 피해…교직원·학생 개인정보 1천202건 유출",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRR0tHdEpIdllwZmdCS0xJOEdYTl9KcmE2enNFY1ZkSDZESXR0NHJHZjBuQ3otZ212VUZsY2hXUV93VFg4VThKOTZDRzA1UktDOWdMXzNhLTJNN0nSAWBBVV95cUxOb29ncnl4YVBXOEx3YnVQQXgzRWtxUlRsUTQzWGIzV2pOem4xOXVMRmJkQTFVNXY5a3ptbnZiS2J2dHRhT1B0Yy1Nc1MxbE9RclBITHZpS2NOYWVoWDN4cHo?oc=5",
-     "published_date": "2026-11-26",
-     "published_at": "2026-11-26 08:47",
-     "aid": "2d29fdcc0780"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-11-26",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-11-26",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 1202,
-   "leak_unit": "건",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (이슈밸리 2026-11-26). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "경남대 행정시스템 해킹…개인정보 1202건 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “경남대 행정시스템 해킹…개인정보 1202건 유출” (이슈밸리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-11-26"
-  },
-  {
    "id": "auto-2026-10-28-cd11ce02",
    "org_name": "빗썸",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26 10:47",
+   "last_seen": "2026-11-26 11:39",
    "sources": [
+    {
+     "title": "빗썸, 해킹 15일간 몰랐다…유출 피해 다시 늘어",
+     "publisher": "한국아이닷컴",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tSGR4RmYycHZBQnc0WTVNRWVNeXV6TTc2S3cwWkkwLWNBVVlINk9yOGNMMDhYVFpfeVh4cXZjd2E1UzRIa1hXS0tMSlFNbDVEcE4td2swM1JNeVUwOHVnYkd5Z2RLaFA3X1JF0gFvQVVfeXFMTjJ1UmMtRFVLWHBFbnBsUlZZdzVKUTlDSHN5ZFJ5cHZ4QTBEQWlHTWcycWNvZmZyWjJ6WGt5b0EyejZfaVlNSjdpdEN6Qjh2T0ppeldyb3ZGS3NXNnhTUWhaZ0ZSWWVZLWQ4SkVKRTdB?oc=5",
+     "published_date": "2026-11-26",
+     "published_at": "2026-11-26 11:39",
+     "aid": "548dcd4e1da5"
+    },
     {
      "title": "빗썸, 해킹 개인정보 유출 피해 추가 확인",
      "publisher": "부산일보",
@@ -2547,8 +2571,60 @@ window.SIT_AUTO = {
    "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (애드뉴스인천 2026-11-26). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "빗썸, 해킹 개인정보 유출 피해 추가 확인",
-   "description": "구글 뉴스에서 자동 수집한 보도 26건을 하나의 사고로 묶었습니다. 최신 보도: “빗썸, 해킹 개인정보 유출 피해 추가 확인” (부산일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "빗썸, 해킹 15일간 몰랐다…유출 피해 다시 늘어",
+   "description": "구글 뉴스에서 자동 수집한 보도 27건을 하나의 사고로 묶었습니다. 최신 보도: “빗썸, 해킹 15일간 몰랐다…유출 피해 다시 늘어” (한국아이닷컴). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-11-26"
+  },
+  {
+   "id": "auto-2026-11-26-a82cac2c",
+   "org_name": "경남대",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-11-26 11:16",
+   "sources": [
+    {
+     "title": "경남대 행정시스템 해킹…개인정보 1202건 유출",
+     "publisher": "이슈밸리",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53Ny1Tck5jblRQeWxYenBZNmhGSm16cU5UTzFTZ0JXM2YtWExjUkJGQXhIZHdsTVBmdUhxOGp4WnBuLUZ3cEl6WHFOMHBqeExNQlZ0b0VmYU1wTzN4MC01bnJEZWphRTBwTXdlb3VR?oc=5",
+     "published_date": "2026-11-26",
+     "published_at": "2026-11-26 11:16",
+     "aid": "37e5fdbd663e"
+    },
+    {
+     "title": "경남대 연구행정시스템 해킹…개인정보 1202건 유출",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiUXptc1kzQUJjVHdBcXpRUmE2aUdUaUR2RGRvS3FpMlVaS0ZMNVpoeDg3VDZCQTQtUF9ZeTJqcU54cjVlajNpUXhDdmJUcVlTWUlaWnNVendGV2IxZDNRZtIBeEFVX3lxTE1oeVE2OGVOZU9YT2NpQlQ3Q3FoV0NWdnNhMzJycmkzYkcxVFRIdmR6enJVRUMxUUF2c3pTQjE1c0ZxeWhDOThSc3o3RGNFbnNHb0MzSHEwWVl6b2s2VjgwMlRvRFlneFJQRjRwZjBsZm4tbjIwT196Wg?oc=5",
+     "published_date": "2026-11-26",
+     "published_at": "2026-11-26 10:22",
+     "aid": "0a9f1767ebcb"
+    },
+    {
+     "title": "경남대도 해킹 피해…교직원·학생 개인정보 1천202건 유출",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRR0tHdEpIdllwZmdCS0xJOEdYTl9KcmE2enNFY1ZkSDZESXR0NHJHZjBuQ3otZ212VUZsY2hXUV93VFg4VThKOTZDRzA1UktDOWdMXzNhLTJNN0nSAWBBVV95cUxOb29ncnl4YVBXOEx3YnVQQXgzRWtxUlRsUTQzWGIzV2pOem4xOXVMRmJkQTFVNXY5a3ptbnZiS2J2dHRhT1B0Yy1Nc1MxbE9RclBITHZpS2NOYWVoWDN4cHo?oc=5",
+     "published_date": "2026-11-26",
+     "published_at": "2026-11-26 08:47",
+     "aid": "2d29fdcc0780"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-11-26",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-11-26",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 1202,
+   "leak_unit": "건",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (이슈밸리 2026-11-26). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "경남대 행정시스템 해킹…개인정보 1202건 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “경남대 행정시스템 해킹…개인정보 1202건 유출” (이슈밸리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-26"
   },
   {
@@ -4813,6 +4889,158 @@ window.SIT_AUTO = {
   }
  ],
  "pending": [
+  {
+   "id": "auto-2026-12-03-8ea668fe",
+   "org_name": "소비자단체협의회",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03 11:03",
+   "sources": [
+    {
+     "title": "소비자단체협의회 \"개인정보 유출 피해 복합·장기화 우려\"",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrYXdPOHRaVWd5Y1kzaXQ2OFFWT0NlY2xTOFQwX2FYR3JqMFJVNkUzUVk3MWtXQWFacWY0SkNYVlRXUlVTdDlsdXpwOHd0NnBBbElhb210cXJkUnfSAWBBVV95cUxQMWhfdTJidno0Y1pUcTA0MkxIbVdlcFVCRnJrbWM2OHYxaUVDZzA3alkzM0Vfd3lOdmV2RTYyMkYyTlRUX1daVlpVSVdEM0F5SkMzNGIxNWFDaEtMSlQtQzM?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 11:03",
+     "aid": "8e430115b688"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-03",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-03",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "소비자단체협의회 \"개인정보 유출 피해 복합·장기화 우려\"",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “소비자단체협의회 \"개인정보 유출 피해 복합·장기화 우려\"” (연합뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "auto-2026-12-03-d7fa83fc",
+   "org_name": "게임",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03 10:53",
+   "sources": [
+    {
+     "title": "게임 서버 플랫폼 ‘뒤끝’ 또 해킹…콘솔 계정 2.9% 정보 유출, 2차 인증 초기화",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93NUlrS3NacUZQNm1nWWxZMnVVLVFKQkVEZU1kcnZ4M3BkLTZXdkphRFpmbXgwWWktTzNzcWlrRm15ZVRyOHY2OGEtTzVSX2VhZVVPUllSMlk1N2NMYXRScDJ1WHBsSnRVLWRlNg?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 10:53",
+     "aid": "3429c19e1b7a"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-03",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-03",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "게임 서버 플랫폼 ‘뒤끝’ 또 해킹…콘솔 계정 2.9% 정보 유출, 2차 인증 초기화",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “게임 서버 플랫폼 ‘뒤끝’ 또 해킹…콘솔 계정 2.9% 정보 유출, 2차 인증 초기화” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "auto-2026-12-03-47844422",
+   "org_name": "레진코믹스",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03 10:45",
+   "sources": [
+    {
+     "title": "레진코믹스 해킹으로 개인정보 유출…회원 ID부터 환불계좌정보·상담 이력까지",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05cHgtSFdDRWw5Zk4tVjJBejdjdTNHNGU0RklqRUhUTlpWTG1BNEZfeWY3V2FQUUJpeXUtRWdUY0lhdmhSYk81N3R0VWdCOF9iYnNlUFROSG5sOVRoXzd1UUdKcHExemNGNlZYVA?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 10:45",
+     "aid": "d69b307b59d4"
+    },
+    {
+     "title": "레진코믹스,고객센터 상담 내역 유출 사고 인정",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mV1BGdXVHRDQ1M0FNcWo4cE1BTDdwb29DcV80ajVNd2lFdEFsN2dkMTZfVHNyOVB3TGxpV3VwcG8ySVlITTdGX0tUQ3RrN3laWXVaU2NKNDUyOUxHMmhtOUpUUkRUWC1wZlNR?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 10:36",
+     "aid": "b7cc90e11986"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-03",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-03",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "레진코믹스 해킹으로 개인정보 유출…회원 ID부터 환불계좌정보·상담 이력까지",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “레진코믹스 해킹으로 개인정보 유출…회원 ID부터 환불계좌정보·상담 이력까지” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "auto-2026-12-03-a6c2ca95",
+   "org_name": "레진엔터테인먼트",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03 10:03",
+   "sources": [
+    {
+     "title": "레진엔터테인먼트, 개인정보 유출 확인…개인정보위 자진 신고",
+     "publisher": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85dzBFZm03cDVXczQxa25YM0t5RlEyY2JkRkN4XzlEYTY2ZmVkaHRyYl9rUVlIakNGTk9zY0tUaHgxOWJIYTFRMWZ1OHN0VHNaRVN6UmxaYV9yNGVNZDc1OC1HdGlkaHhWSThiNGVQeXLSAXBBVV95cUxPOXcwRWZtN3A1V3M0MWtuWDNLeUZRMmNiZEZDeF85RGE2NmZlZGh0cmJfa1FZSGpDRk5Pc2NLVGh4MTliSGExUTFmdThzdFRzWkVTelJsWmFfcjRlTWQ3NTgtR3RpZGh4Vkk4YjRlUHly?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 10:03",
+     "aid": "00ac3ac928f6"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-03",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-03",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "레진엔터테인먼트, 개인정보 유출 확인…개인정보위 자진 신고",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “레진엔터테인먼트, 개인정보 유출 확인…개인정보위 자진 신고” (머니투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
   {
    "id": "auto-2026-12-03-0f21d330",
    "org_name": "NC다이노스",
@@ -11697,6 +11925,14 @@ window.SIT_AUTO = {
     "aid": "3644367e41de"
    },
    {
+    "title": "[메가이슈] 한전, 152만명 정보유출 ′집단소송전′ 직면…피해보상·재무 부담 도마 위",
+    "publisher": "메가경제",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04d01kTHZqLVRSV0lwcWhISk5TazlORC1EXzZtb1c0Y2FwbThKRk9XcjhCb0w2QXA1VXgwUXViZG5KOUIyaHJVbTNOcDVZY0dSU250aGNfcXMyOVdrc0ppWmdTVGRWY0VpMGZFYW8zYXZvNl820gFyQVVfeXFMT3o2M3NNQjJfMWEyY3dxYzRIbUt0TUtlczlWWGlBNTE5OTQ3SEJtYVJmUTR6WlNPdVU4dTNENzZ6VWx4TEdrbkUyaHZaQ3FER29kc0NUYnozVWw4ODVMb1VxOHJiLTJGUFJJTlJPVkZrTjFB?oc=5",
+    "published_date": "2026-11-27",
+    "published_at": "2026-11-27 09:29",
+    "aid": "1f861283399a"
+   },
+   {
     "title": "한전, 개인정보 유출... 계좌·카드·주민번호까지 털렸다",
     "publisher": "금강일보",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CVll2N242T1BZU2VnYU91WjcxLWhmaTVBQmdaNnU4X2g3cHlpZ2xRdkNkcTk5ZDFPdGxKZkpPVVFoUVdodXJOV3N4cDBkX1ZaRzJEUnNNekJ2VWl3NFNQSE1RSVN5Wkk3X1E?oc=5",
@@ -11863,14 +12099,6 @@ window.SIT_AUTO = {
     "published_date": "2026-11-25",
     "published_at": "2026-11-25 13:20",
     "aid": "a2703f843287"
-   },
-   {
-    "title": "한전 개인정보 유출 피해 고객 3만9000원 상당 보안서비스 무료 제공, 신청 방법 확인하세요 > 뉴스",
-    "publisher": "진해신문",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZSUpuQ29QdnE0dmRVNnJicFluS1M4eHdKWHJ5RURaQ2Y5U1FYRkc2MXNBSnctWGhmOURYb2xxenFaSXZvRXAyd3ZPaDhvZGwtNFJhdl9vTHpLVVhOYTFOcnRKV2FyVnk4N0x3M0hpTmN5d3NkTzMtTnEwWjA?oc=5",
-    "published_date": "2026-11-25",
-    "published_at": "2026-11-25 13:10",
-    "aid": "25d6fc043bd9"
    }
   ],
   "2026-11-samsung-securities": [
@@ -12246,6 +12474,14 @@ window.SIT_AUTO = {
    }
   ],
   "2026-11-korea-investment-savings": [
+   {
+    "title": "한국투자저축은행 유출 대부분 '대출 신청 고객'…당국 점검에도 해킹 이어져",
+    "publisher": "뉴스투데이",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QWlNJY203YVl1Tmdyeng5cU9BWncwR1NFTk5rRkRTYlByd0VtSDVwTFdPNnRFc29LWWNNRkdlZTBxbllpcGFFdVdKaFY3MDhuWUFYLTBjeWo2MjBmblE?oc=5",
+    "published_date": "2026-12-03",
+    "published_at": "2026-12-03 11:01",
+    "aid": "ae36db0048f8"
+   },
    {
     "title": "한투도 사이버 공격에 뚫렸다…한투저축은행 대규모 개인정보 유출",
     "publisher": "ESG경제",
