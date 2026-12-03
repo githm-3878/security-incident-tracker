@@ -1,7 +1,19 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-03T17:30:45+09:00",
+ "generated_at": "2026-12-03T20:24:13+09:00",
  "items": [
+  {
+   "id": "b881a37a8cfa",
+   "title": "비대면 진료 플랫폼 ‘굿닥’, 9만여 명 개인정보 유출… 병원 접수 내역도 포함 - 동아일보",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15enEzaDZGaTFfRDgtNnczcW9Xc1RpYXFHb2RSWEVTakFISkdhdmpNWWtaTGlabVJfT0N4cmRrRm94NHFuRGpmXzBSQXVoWW50VUpTNjZPOERnZFdKaDBSeldOYjZvNjNMSjJiMlI1REFmR3cxQUHSAWZBVV95cUxNV213UnBZYkptemw5c1BLRHg3dkhwN2NFTGRGV1dGOUJGd3d2ZXpOU2RVUnBRS1RlT3kzaW1NWW5xc25nTVhvUVM1VGprZ3VBNGtMam9UOC1ncUFrcFo3cE9fR1p6cHc?oc=5",
+   "source": "동아일보",
+   "published": "2026-12-03 17:37",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "병원 개인정보 유출"
+  },
   {
    "id": "c41c94efcdff",
    "title": "[AI, 보이지 않는 침입자] ④ \"두 달 전 신고했는데 조사 시작도 안해\"⋯AI 해킹 대응 '병목' 심각 - 아이뉴스24",
@@ -36,6 +48,18 @@ window.SIT_CANDIDATES = {
    "query": "고객정보 유출"
   },
   {
+   "id": "44ddff2c3959",
+   "title": "프로야구 NC 홈페이지서 이름·전화번호 등 ’개인정보 유출’ - 연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZTXRYQTdXS3RRYlpkVFBKQmFEQUZVLS1mS3ZRalE3TkJtSGt0czBhRVRnX3BLZE4yamcxZC1KeDY1dl9TdENLNHlQcmFoTXdROG53TVdlVWtfUktFMzNfM2xPMGM2Vms?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-12-03 16:44",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
    "id": "8f32fb4660f4",
    "title": "중기부, '모두의 창업' 개인정보 유출 업체 선정 취소…1년간 참여 제한 - 전자신문",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFQU43Tmh6a1U3T05xV2t6bEJtMEN2bkFrM0NsQldPZHZLSTNBeWRINnZuVHhleUg2dnpiZnp2NkdIMlhCVHBDd2p4eGcxQQ?oc=5",
@@ -46,6 +70,30 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "카드사 개인정보 유출"
+  },
+  {
+   "id": "59c0f667058d",
+   "title": "티오더, 해킹으로 점주·고객 정보 유출···피해 규모 미공개 - 증권경제신문",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DZWs5VVZJeDNoN3B3dlVlQV9SQ3FHaTZqOWk1Z2kxaFB1UjhRTmNKME16eS1CUlowaTBvSzRuRG5XSlNKTk1xMktvbU5scEYtS2hqY3c0UzNkNzcyU1ViTVVfWG00aFFIOERqMjBzUFhrRE3SAXZBVV95cUxPakloU2FpZEI2WkQ4OVZLYm9sQkoweWl1blV2dUtvdWlyNE5hRF9ZTTUwUDZlUExGeUZKMFZWQlAzN2tPZW13YVRDMEQ3V2Y3UnB4eldlYzhBYkYzdEFDbW5ad08zVVNUNGZOVnFTUm9ieHZTZkJn?oc=5",
+   "source": "증권경제신문",
+   "published": "2026-12-03 16:25",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "카드사 개인정보 유출"
+  },
+  {
+   "id": "cb4274880249",
+   "title": "멀티 클라우드 기업 옵스나우서 해킹 사고…고객 정보 유출 - 뉴스임팩트",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ca3Y5T3VOWGNoSkZCSS04MEZoWDBfU2NvWWVQZ25hUm5WYzhXU0NFUVd3V0w2Tl8wTjM5OXRabUVoOXlidk4ybVZPUUx5U1Rsel9yT1oybFFZTzZFWVgzdm9EcUZYUTNoZEhST2JRZkd3dw?oc=5",
+   "source": "뉴스임팩트",
+   "published": "2026-12-03 16:23",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "고객정보 유출"
   },
   {
    "id": "9ea5e186a9fc",
@@ -191,6 +239,17 @@ window.SIT_CANDIDATES = {
    "query": "개인정보보호위원회 유출 신고"
   },
   {
+   "id": "9cfaa7418342",
+   "title": "李대통령 \"AI 악용 해킹, 국가안보까지 위협…'사이버 보안 차르' 속도 내야\" - 뉴스웍스",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tRlJjbE1xemh5TnhKNlBRUExYY1BMLW9CbEdGWUtfdFJlRVZaWDBMNXFzbTFDcWRvUVZoWE9WSGFrYk8wWUpmR2ZSRDdpTWQxTm9EbFRkSVhMZmRzT1BqNE9Hdy1ET05hYTJZUTB6WdIBc0FVX3lxTE9SaVdPN0ZMVEI3UkhpcmZ2TlM5OF9MdFNWaWctR0hETVNIaEVCYnJhaUxwWktPOEYzSW4xVzljLXdBcmN5UUNxem9ZWE9TTnhkYWVqV1lreTF4RUlEX2kxYVBhNWFvVlNKRThDSVU1UXp6Y0E?oc=5",
+   "source": "뉴스웍스",
+   "published": "2026-12-03 15:07",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "공공기관 해킹 개인정보"
+  },
+  {
    "id": "f369864693b3",
    "title": "‘비대면 진료’ 제도화 코앞인데… 굿닥, 9만3000여명 개인정보 유출 - 조선일보",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ2tnem52S3BBNi1OSWZoU21qU29kX19IaTEzLThKd2tzY2pDN244X2RORmZWbHRBdUFWeVFSaWYyaXZEU3J3NnZxYUxqREhtUTNwZm5BcVJjbmJHaF9xS25ndkNYeVp6Q0xHMEpCZmt3eXB2TkJVS0RnZmF2VldmUmVPQTdTTUllZnRMdF9VTQ?oc=5",
@@ -226,6 +285,18 @@ window.SIT_CANDIDATES = {
    "query": "대학 개인정보 유출"
   },
   {
+   "id": "d0f901e4efc1",
+   "title": "주무열 서울시의원 “개인정보 유출 피해 시민 배상 대책 마련해야” - 뉴스케이프",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93aV92eElFZVJhLWdyYTdQdE5HY2FKWUZkN01ZUVA0WEN2WHM5V2FadkFQTGZoS1lxeG5iTWpTT2JhSjBEREFtQUgxREE1Qk0wWjVqV09WT1JJZ0JMT3I4M3llNnZhNWx2aDVGUdIBcEFVX3lxTE1nVlJzTlA5aVQtSkdEUTQ3V1p1SU1pX2pYVDRmblJtTmpqX19KaWdVcWpNSE5xSEZIWDF5VnRLVzRlWjA4UkxadFRyN2JLWU01OW90OXA2a1VNLXdzX3dBZ0p0WnZsdGFoVVIzMjJOVTM?oc=5",
+   "source": "뉴스케이프",
+   "published": "2026-12-03 14:34",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "지자체 개인정보 유출"
+  },
+  {
    "id": "35924123b5ca",
    "title": "NC 다이노스, 접속 키 유출로 개인정보 털려…아동 법정대리인 정보까지 - 아이티데일리",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16U3FqLVhwaWFVdWpLV0xxVUJ1dWpMNlpwWC1tV0RPNXYxQmJ1VlBnSm5qakRwZlh0TExvemcxQWRWbnpMN0V4WXU2eUNGbW5ueXFOdkNScTI5bnloQXpiLXFuWlcwZlFQ?oc=5",
@@ -236,6 +307,17 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
+  },
+  {
+   "id": "5d6046898576",
+   "title": "랜섬웨어 조직 “35GB 빼냈다”... 액센츄어 “단일 환경에 국한” 조사 나서 - 보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BTGF2RFQzbWZTVm5UVWUwUEJ1Q2ZNRldfTW90ZGdUaDVwQkdRbUMxdGFBaFBLV29BOWZMOXRHbl9HRTZGYUdSTWNFU0pvYnRtbmlyZlBwMjBUa2NwZGNrYmx3cWtQWTY0NFRV?oc=5",
+   "source": "보안뉴스",
+   "published": "2026-12-03 14:10",
+   "keywords": [
+    "랜섬웨어"
+   ],
+   "query": "랜섬웨어 감염"
   },
   {
    "id": "ee60e370e90a",
@@ -273,6 +355,18 @@ window.SIT_CANDIDATES = {
    "query": "랜섬웨어 감염"
   },
   {
+   "id": "a8eeb48ec2fb",
+   "title": "NC다이노스 홈피서 회원 개인정보 유출 - 동아일보",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zNVlRcGM5MnlLeXF2VFJYLUxLbngyVERJWlNQRFNpTmppMVA0YXJNdEg2bWxMamVibDJDN0s5REF2N3RBLTNtaFlTcnF1NU56RkxUdFo3cV9iMTM3NXNxRGdad0c2N1d6R3R6LTd6MmVhWW5LNkE?oc=5",
+   "source": "동아일보",
+   "published": "2026-12-03 13:54",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
    "id": "ffa3581383a1",
    "title": "[단독]원주 개인정보 유출 파장…행정사무조사 재추진 - LG헬로비전",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JQnQyNFkwV1E4aktDM0dXYzNDd25IdU50X0lzVHAwcHVEMnJtWFh0SHhRTEpRTFg1RF8wY2c0RWF5cjRiUURoNkdnN3RzczkyM051UXJwWFktcU9CM3cxUHBSTGlGb0ZlM1Vob2FVN3NwQVnSAXZBVV95cUxObmQzV1JMSXFSRzEzMDlweXFLY1llSzN3Uk12cFNJc3h4eWdXVzZYSzlWUEY2N1ZreEFodFk1SHdVX3ZDWTN6dDk0cEJEcGVidEI4alJpdE1OSk5XTlY5QmFIWmtYQ1JzcFVmSFRSbXFVVktvOVh3?oc=5",
@@ -281,6 +375,17 @@ window.SIT_CANDIDATES = {
    "keywords": [
     "유출",
     "개인정보"
+   ],
+   "query": "병원 개인정보 유출"
+  },
+  {
+   "id": "2a517676cae6",
+   "title": "환자 기록 유출, 2심에서 무죄로 뒤집혔다 - 로톡",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4V3pxTk5nZU5ZcVFWTDBQaTJFVFprWS13VHgzdmtjellWa0hrVkZLTllnN1h5S2tYSjZRdnhvNUpnbGd6Q2gzd2VTYWxaUENBMkI4X1lR?oc=5",
+   "source": "로톡",
+   "published": "2026-12-03 13:48",
+   "keywords": [
+    "유출"
    ],
    "query": "병원 개인정보 유출"
   },
@@ -295,6 +400,19 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "병원 개인정보 유출"
+  },
+  {
+   "id": "ca9a31114c3f",
+   "title": "엑스게이트·아이씨티케이 폭등랠리…해킹·개인정보 유출에 보안주 무슨 호재 있나 - 핀포인트뉴스",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93MHc5R0ZFV2trVlFJRWRVQlVNQjNJclBXRDY5cmNrZW5FUmtPQjFXOW5DVlBsSWFnbGNuN19XWGsxeVI0V3RlUzZRUWdDV1JSRE9Xc09vV0JIMUx6ZEQ5eFFub3pySEk2R2xta0syeFJYeXhMaVNJ0gF3QVVfeXFMT3cwdzlHRkVXa2tWUUlFZFVCVU1CM0lyUFdENjlyY2tlbkVSa09CMVc5bkNWUGxJYWdsY243X1dYazF5UjRXdGVTNlFRZ0NXUlJET1dzT29XQkgxTHpkRDl4UW5venJISTZHbG1rSzJ4Ulh5eExpU0k?oc=5",
+   "source": "핀포인트뉴스",
+   "published": "2026-12-03 13:35",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "공공기관 해킹 개인정보"
   },
   {
    "id": "115dc455a262",
@@ -331,6 +449,17 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "853b369768e1",
+   "title": "(단독)건강정보 유출 굿닥, 피해 이용자 수 9만3332명서 더 늘어날 듯 - 뉴스토마토",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5MElwWndqV2R0Q1ZRUUhtdWZCUHlBMVh5NWlJSzJPVllWZU8zLThiNWFVV0FKbFdtaXY4YlB1TWZ5b2VTUzFycHJwdmVGS0x2bmRKRG9TbDUzcTRzczNEVg?oc=5",
+   "source": "뉴스토마토",
+   "published": "2026-12-03 12:03",
+   "keywords": [
+    "유출"
+   ],
+   "query": "병원 개인정보 유출"
   },
   {
    "id": "f194944f9dfe",
@@ -818,6 +947,19 @@ window.SIT_CANDIDATES = {
     "금융"
    ],
    "query": "카드사 개인정보 유출"
+  },
+  {
+   "id": "635a1a6c9a71",
+   "title": "[단독] 기업 MRO 전문기업 서브원 해킹…임직원은 물론 고객사·협력사 개인정보까지 유출 - 데일리시큐",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tWWxQRnF0RjI2QzRpbk5heEtXV1V6RXVCMUNsLTRnQ19xT0tNeldfNFNhbTZVeElIX3ZIX0RQR3dXS3BtOWpmREx2YmYwRVJrN2lrNHZycUFXX2ltQ04xdHJvSHQtWlJqWXJiOQ?oc=5",
+   "source": "데일리시큐",
+   "published": "2026-12-03 06:54",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
   },
   {
    "id": "a7cb2aa12c8f",
@@ -2212,152 +2354,6 @@ window.SIT_CANDIDATES = {
     "유출"
    ],
    "query": "고객정보 유출"
-  },
-  {
-   "id": "261b7edee526",
-   "title": "팔로알토 “연말 시즌 온라인 결제 랜섬웨어·결제정보 탈취 주의” - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV0pfT3FwVHA4U0kyc1FnUWVOVW9hNlhpRTRHNE53eE9BNlczLWVBQ3ZqcjNaQ0NZY3dUMFM3OGVXLUd2XzBkR3RWaDQ2R1ZXM0VUS1RTRk0zNEZwVThmWWVVaFVWZlR5aW51RFR4WVZBR0dxU1hxcGZNRVgzYXpyTUR30gGWAUFVX3lxTE5VUUZyalVmOGpCbWp0X1JaRmVENDRvUVFrNHhtdEEzN0MtMVpyZEZzSDY5RWJfOXFWWjIwdmR5NmhqR2pUdWZwRnhxZlVOQ3ZBanE3Vk1PZ0g1eFhqOFI0VEVBeVU0Qlk0dExKWU9pZ0RUT01xQWRxUjE1blFaREJUV2xpel9EZzVuWHFQOHRXN3BRQnBQQQ?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-02 10:04",
-   "keywords": [
-    "랜섬웨어"
-   ],
-   "query": "랜섬웨어 공격 피해"
-  },
-  {
-   "id": "e8fe08eb3161",
-   "title": "한화생명 등 금융기관 해킹 이어져···고객 정보 유출 - 증권경제신문",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NT3JMTUdaSkJRdUdRMjRDemd2a3h5aExRcVVubU9yOWNiRUNzdVNWblV2ejFGS2k0VmFKalREckFhcnV6ak1RUlRNSzNiWkExeFl4eklRMllQdFBtVlhpb3hlaXVLdkJwaHhxemprUXJtaVXSAXZBVV95cUxOY0VVUUY0T2RnbWtJcWxGOUktLW04ak9LcE8xZ1BSTlJnMkp6Tl9mSkJzS1UxUUhqalNMR1pPcFdKRG9CR0N3Mm5rZmdhZ0NHMjNMUUVXNWJ4RFh6VjJfa3BSNjFPMXM1X1F2aWNrbUdkZnVLX3pR?oc=5",
-   "source": "증권경제신문",
-   "published": "2026-12-02 10:03",
-   "keywords": [
-    "유출",
-    "해킹",
-    "금융"
-   ],
-   "query": "저축은행 해킹"
-  },
-  {
-   "id": "46974cf90a89",
-   "title": "한화생명도 288명 개인정보 유출…보험사 두 번째 해킹 사고 - 알파경제",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00d0dITlc5Z0phSWNBdnV2S0xOVFIxWThzMS1YWVNoQ2w3MTZ6Vi1GdWlfWEpPMTd3ZEZ3b1I3MWFvNklFZ1hSbkdxc1p2azNYcllmcldqZEVPbnIzakFPLXJPYzBrTVZtQ2gzUHd3?oc=5",
-   "source": "알파경제",
-   "published": "2026-12-02 09:59",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "fbde620c29b2",
-   "title": "연말 쇼핑몰 노리는 7대 사이버 위협...AI 침해 공격 2주에서 10시간 미만으로 - 지티티코리아",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PNnNITGxpWkc4eS1WM20xdWtwWkt2enhVa09rUm9IVzhZN3Bkb3lFNWdWSHkxaVFwQ3pPNUxnOWtwdHdHbTQ2UWI5Mm1hVEVvcTJUM3pLSWJpeVVjMmJtaWVjVDMxTF9uVGc?oc=5",
-   "source": "지티티코리아",
-   "published": "2026-12-02 09:43",
-   "keywords": [
-    "침해"
-   ],
-   "query": "랜섬웨어 공격 피해"
-  },
-  {
-   "id": "f46518fa425f",
-   "title": "한화생명 개인정보 유출, 고객·설계사 288명 개인정보 털려...보험업계 미래에셋생명 이어 두 번째 - 이슈인팩트",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tMmM5azNGU2dNSXNTR3pPQ2FYTjBXUUVFSmxOUnRZd2ZBZ1JtX2hfRVJrSlI3aUZWZDFxdXNzS2xyMGw1WWh4TURFVHJGMlI0QjNoWV9pNjhKQVk5dW1fRk1QTTd0Yk9oNkZGYQ?oc=5",
-   "source": "이슈인팩트",
-   "published": "2026-12-02 09:32",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "생명 해킹 개인정보 유출"
-  },
-  {
-   "id": "383e25e7273b",
-   "title": "계명대 해킹으로 2만명 정보 유출·대구경북 대학 올해 4번째 피해 - 공감신문",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNkNDVHB3OFpZRlFHVkg4Nmd2RE85Z3RFcFJOZEJ6WEhOWU5VVGtxQ3FuYm5hOHNUN2VRZFd2dmpJVHVHVnlDN0FqQWh6YmlTcXhBMTVGdkdXbk83R0N3ZVozLTRjcUxS?oc=5",
-   "source": "공감신문",
-   "published": "2026-12-02 09:28",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "대학 개인정보 유출"
-  },
-  {
-   "id": "c7a06cbca15e",
-   "title": "[해킹]강남 성형외과 개인정보 유출, 민감한 수술사진까지 유출 - 로톡",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jUnNjNmdjM19iS2psdEVPM2k5bVJWeDhlZ2pnUVRqVU9xSFZBR2dKU2txVmhtYUJzbUhDeXZRZU1HOFNsMlBITkRYTU5oaGs?oc=5",
-   "source": "로톡",
-   "published": "2026-12-02 09:20",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "병원 개인정보 유출"
-  },
-  {
-   "id": "a6e76a736280",
-   "title": "보험업계 해킹 사고 잇따라...한화생명서 고객·설계사 288명 개인정보 유출 - 더퍼블릭",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtYU5lRTRoeGdsZWRHaklRekk2ME5oM1RUT1FBemswS2ZyQ3VyR3JmS0xpc1p0M185WWpaU081Ny1BejBYbkZRbU1mSy1wemY5QUF2d3UtTDZYT2l3TVJ4Q3pBSUF2NE9YZU0w0gFvQVVfeXFMTW85SC1LUnZqQjdibm80UmxxRE9TSFp5Q2ljZHN4WFBiUFRPZnVTenpHUWVQNlM4V0dNOWhKdnBsQkJ6THA2VXFQTmhHc1dEdDJjN1ZjVXl6Zjdjamk5U2thamlFemk2T21GYUxGT2pR?oc=5",
-   "source": "더퍼블릭",
-   "published": "2026-12-02 09:16",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "생명 해킹 개인정보 유출"
-  },
-  {
-   "id": "26f917860052",
-   "title": "에프앤가이드, 고객 휴대전화번호 유출…\"이용·문의 과정서 제공받아\" - 지디넷코리아",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tMmkyYUpaeTZnbW8tRDhTbEVYNnQ3aDF0NGw3RG5MSE5aaGllOGtPX3VUYXZDamZVVlVVOEQ3NXJQOG5mVnZ4QlJVZXdzVDRsT05SMkx3?oc=5",
-   "source": "지디넷코리아",
-   "published": "2026-12-02 09:12",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "f429230af2d7",
-   "title": "금감원, 금융권 연쇄 해킹 확산에 긴급점검반 가동…보안 검사 인력도 확충 - 뉴스로드",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LQW5UMi1mX01MMmtHVEhBVmJMQUtGR25ucEJ5S0g1ZnQ5VWdhM05oSk03ZzRIeUpKZld0Y1FPS1RsVWRiTEdaSXAydGprWlRBTllqellqd1kxYTVWLWhrNEl1Y0xxaS1ZczQw0gFvQVVfeXFMUDZOWFdzRjJxcDZuWUVfZUZkTkVTR0pqUDVIWWxhc3dMMGRpbWlQb21QTGxaNTZHTFZScl9aOFhCRXR6dnN0N2V4VWRVT2lKOWN2ZE4xSERxNk1aeUhSaG5Jb3VJdmx5Qnc5RnItV3dB?oc=5",
-   "source": "뉴스로드",
-   "published": "2026-12-02 09:00",
-   "keywords": [
-    "해킹",
-    "금융"
-   ],
-   "query": "저축은행 해킹"
-  },
-  {
-   "id": "c719a47d2c33",
-   "title": "KB국민은행·OK금융 인니, 해킹 방지 위해 IT 투자 강화 - 더구루",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wQUM4LUZaelNscjEzSVlPUF9fX0p4aDN2emIwWEMwRzRQYllXdGNudW93YmpRNTJrbkRCVTFOU1JpR2NnT1FLR055TC1lR0tsLU10QXJSWk1lQlo4Unc?oc=5",
-   "source": "더구루",
-   "published": "2026-12-02 08:57",
-   "keywords": [
-    "해킹",
-    "금융",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "90994e7ee0d3",
-   "title": "금감원, 금융권 연쇄 해킹에 긴급점검반 구성…보안인력 확충 - 서울경제TV",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42WFJoQTlvaURjdXdIZDJLdW5ZWUZpTzZfRE5MNF9JX3ljU1FXd2lEc3hUQXU5MlBwY3hqWV9iajlNWjMzMHEtUFE0cldpR3ZoT3B5ejZwMFM3NGZQZTRJNWdYVW4?oc=5",
-   "source": "서울경제TV",
-   "published": "2026-12-02 08:49",
-   "keywords": [
-    "해킹",
-    "금융"
-   ],
-   "query": "침해사고 신고"
   }
  ]
 };

@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-03T17:30:45+09:00",
+ "generated_at": "2026-12-03T20:24:13+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -348,7 +348,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 52건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 50건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -366,10 +366,18 @@ window.SIT_AUTO = {
      "published_date": "2026-12-03",
      "published_at": "2026-12-03 15:58",
      "aid": "6b2a6f6f5296"
+    },
+    {
+     "title": "李대통령 \"AI 악용 해킹, 국가안보까지 위협…'사이버 보안 차르' 속도 내야\"",
+     "publisher": "뉴스웍스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tRlJjbE1xemh5TnhKNlBRUExYY1BMLW9CbEdGWUtfdFJlRVZaWDBMNXFzbTFDcWRvUVZoWE9WSGFrYk8wWUpmR2ZSRDdpTWQxTm9EbFRkSVhMZmRzT1BqNE9Hdy1ET05hYTJZUTB6WdIBc0FVX3lxTE9SaVdPN0ZMVEI3UkhpcmZ2TlM5OF9MdFNWaWctR0hETVNIaEVCYnJhaUxwWktPOEYzSW4xVzljLXdBcmN5UUNxem9ZWE9TTnhkYWVqV1lreTF4RUlEX2kxYVBhNWFvVlNKRThDSVU1UXp6Y0E?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 15:07",
+     "aid": "9cfaa7418342"
     }
    ],
    "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
+   "incident_type": "hacking",
    "pii": "confirmed",
    "occurred_date": "2026-12-03",
    "date_basis": "reported",
@@ -384,7 +392,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "李대통령 \"사이버보안 차르 논의 속도 내라\"… 비대면진료 굿닥 9만명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “李대통령 \"사이버보안 차르 논의 속도 내라\"… 비대면진료 굿닥 9만명 정보 유출” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “李대통령 \"사이버보안 차르 논의 속도 내라\"… 비대면진료 굿닥 9만명 정보 유출” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -480,6 +488,14 @@ window.SIT_AUTO = {
      "aid": "25b977d3f3a6"
     },
     {
+     "title": "굿닥, API 취약점에 개인정보 9만 3322명 유출",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BNmtnYTE4RDllbTdJNUlWOGJPdjNpRjROc0ZHbUNqSVc5anJ4aFdMQ0RZOWczaEtrVmhlSlJReG8yZVBOc1pCQlIxaEJvYVBIWXIzS1RWRFY5UlFBS19WSWR2WmxZckRPNUpV?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 10:32",
+     "aid": "430c2d46ae17"
+    },
+    {
      "title": "굿닥, 한 달 만에 또 사고···API 취약점에 5만 3552명 유출",
      "publisher": "내외경제TV",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BNmtnYTE4RDllbTdJNUlWOGJPdjNpRjROc0ZHbUNqSVc5anJ4aFdMQ0RZOWczaEtrVmhlSlJReG8yZVBOc1pCQlIxaEJvYVBIWXIzS1RWRFY5UlFBS19WSWR2WmxZckRPNUpV?oc=5",
@@ -504,7 +520,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "굿닥, 이용자 9만여명 개인정보 유출…병원 접수 내역도 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “굿닥, 이용자 9만여명 개인정보 유출…병원 접수 내역도 포함” (서울경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “굿닥, 이용자 9만여명 개인정보 유출…병원 접수 내역도 포함” (서울경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -852,7 +868,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "신재욱·배광수 NH투자증권 대표, 해킹으로 고객·임직원 5,102명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 87건을 하나의 사고로 묶었습니다. 최신 보도: “신재욱·배광수 NH투자증권 대표, 해킹으로 고객·임직원 5,102명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 89건을 하나의 사고로 묶었습니다. 최신 보도: “신재욱·배광수 NH투자증권 대표, 해킹으로 고객·임직원 5,102명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -1200,7 +1216,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 69건을 하나의 사고로 묶었습니다. 최신 보도: “권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 67건을 하나의 사고로 묶었습니다. 최신 보도: “권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -1472,6 +1488,14 @@ window.SIT_AUTO = {
      "aid": "952b0e7bd565"
     },
     {
+     "title": "KT스카이라이프, 해킹으로 고객 개인정보 7만여 건 유출",
+     "publisher": "아이티데일리",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzVl8yc0hwLU5vMmptLU40WVFnVi1EUGlrbi1YLWIxZ1BvSm9GWXBZdGhLRWI3SXVDT2dFYjJ1V05RZnBLQ2Q2NmVTQTg4MEZlcUc5Ukg3NVBqX1BhckxFQ2JUVGJTNXlS?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 17:05",
+     "aid": "36bbecbada41"
+    },
+    {
      "title": "KT스카이라이프 고객정보 7만건 유출…휴대전화 번호·일부 주소 포함",
      "publisher": "Chosunbiz",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYVVYcGI0Um9JajNYQWRPTVFmN0pFeG5zSDZhakIwLXdmTXY2OE5oeUNVNEpNMG5ydjh4NHVxXzFQUnc5T1NnRHVkRWlyZ05EV0JRVjM4d0xtWDFBRnhEc3c3aHVfcENNNzd6d08xY2xRcVVEQUN3NTRPR2JIUTE2aWxn0gGWAUFVX3lxTE5fZWFqU251UEdmZUpkaGFTNlB6ZUpqOGJnUW11QUJORWFpYTFWSTdNT0hHREFhMXNmQWR1aU5IVHp3UnlzWFYwOVRCZm5VbHRCT3ExckY1ak81WVhtZHFlWnljdUY1WTFOVFFocG9iak1lOUl2X0twTE9JYm1XdEp5aEo3MXkzd05nN1R6d0ExQ1UzWmJJQQ?oc=5",
@@ -1568,7 +1592,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "\"돈 아끼려다 고객정보 유출\" KT스카이라이프 지정용 책임론",
-   "description": "구글 뉴스에서 자동 수집한 보도 19건을 하나의 사고로 묶었습니다. 최신 보도: “\"돈 아끼려다 고객정보 유출\" KT스카이라이프 지정용 책임론” (포쓰저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 20건을 하나의 사고로 묶었습니다. 최신 보도: “\"돈 아끼려다 고객정보 유출\" KT스카이라이프 지정용 책임론” (포쓰저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-01"
   },
   {
@@ -4994,6 +5018,82 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-03"
   },
   {
+   "id": "auto-2026-12-02-cc05288a",
+   "org_name": "티오더",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-03 16:25",
+   "sources": [
+    {
+     "title": "티오더, 해킹으로 점주·고객 정보 유출···피해 규모 미공개",
+     "publisher": "증권경제신문",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DZWs5VVZJeDNoN3B3dlVlQV9SQ3FHaTZqOWk1Z2kxaFB1UjhRTmNKME16eS1CUlowaTBvSzRuRG5XSlNKTk1xMktvbU5scEYtS2hqY3c0UzNkNzcyU1ViTVVfWG00aFFIOERqMjBzUFhrRE3SAXZBVV95cUxPakloU2FpZEI2WkQ4OVZLYm9sQkoweWl1blV2dUtvdWlyNE5hRF9ZTTUwUDZlUExGeUZKMFZWQlAzN2tPZW13YVRDMEQ3V2Y3UnB4eldlYzhBYkYzdEFDbW5ad08zVVNUNGZOVnFTUm9ieHZTZkJn?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 16:25",
+     "aid": "59c0f667058d"
+    },
+    {
+     "title": "티오더 해킹에 점주·고객 정보 유출…매장 비밀번호·고객 이용기록까지",
+     "publisher": "뉴시안",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aaDRIMXZGRXNOdkFtNk5xcHVqVkRWMUJteFJ6M3RDcG80UzBpeVlSdUR0aEF5WjQ1SG1TRFdMOUtpZTlpQS1PcnRjd2dZMnVjcXAwWEpoUmFjVU9tVklTdVlHWmVzXzdNOS1FUg?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 08:02",
+     "aid": "4f6d13dee695"
+    },
+    {
+     "title": "티오더, 개인정보 유출···점주 계정·계약정보와 이용객 번호 샜다",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZbXByVGVxa2dReFJYUTJ5TnlILUZESUpRNXNFcThETHlRVmJHMVJDOXhQcnFiOXRxb2FMamlYLU43VllyR3Vfd0pYbTZCUFRLc01ZajYyb1FRQThwODRTN0diLUV6Q25Zck53?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 21:54",
+     "aid": "5990eadc219c"
+    },
+    {
+     "title": "티오더도 해킹…고객 방문 매장·이용시간 유출",
+     "publisher": "포쓰저널",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzbElLdUljQ2N1em0yTjNxMzB4S1FMX1A2WHlnWHhCTWdPYkx1bUV4RmNjZkdZYzZIMXV0eXhVMTVVVkZWU2F1YlhKUGdkQXc4aU9RWlVjOFBzb3JXak1taVBzRWo?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 20:13",
+     "aid": "c7f663f9c4f7"
+    },
+    {
+     "title": "티오더 고객정보 해킹 피해…매장명·테이블번호·이용일시까지…전화번호·이용시간까지 새어 나가",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBINHVmOWpaam4tdmNoQTRZR0hxTWcyalFOUm5HS2tqVmI0ZVlyOV92WWlhYVlRZ0UyZTBHaEIxYW52dTU0NXdOdUtTWQ?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 20:05",
+     "aid": "3daefeca4e16"
+    },
+    {
+     "title": "[단독] 티오더, 개인정보 유출사고…어디서 언제 밥 먹었는지까지 털렸다",
+     "publisher": "아시아투데이",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOT3RYcWhsN3BjckRlQ0dCdnloazdjd29TalJoVWlxWDhqNG5TWFpQU1BEcnBGUTJaSkM2OTFzbDVHbmU3cHdnWVcxenVXRUp3SGgtc0dfWVF0OGhMbHNKNDdoNFI3VDBaRGVuZGtB?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 18:37",
+     "aid": "4e50597ed918"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "티오더, 해킹으로 점주·고객 정보 유출···피해 규모 미공개",
+   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “티오더, 해킹으로 점주·고객 정보 유출···피해 규모 미공개” (증권경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
    "id": "auto-2026-12-03-6f567da6",
    "org_name": "엔씨다이노스",
    "org_subsector": null,
@@ -5159,6 +5259,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "[단독]원주 개인정보 유출 파장…행정사무조사 재추진",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독]원주 개인정보 유출 파장…행정사무조사 재추진” (LG헬로비전). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "auto-2026-12-03-dbb76f35",
+   "org_name": "엑스게이트",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03 13:35",
+   "sources": [
+    {
+     "title": "엑스게이트·아이씨티케이 폭등랠리…해킹·개인정보 유출에 보안주 무슨 호재 있나",
+     "publisher": "핀포인트뉴스",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93MHc5R0ZFV2trVlFJRWRVQlVNQjNJclBXRDY5cmNrZW5FUmtPQjFXOW5DVlBsSWFnbGNuN19XWGsxeVI0V3RlUzZRUWdDV1JSRE9Xc09vV0JIMUx6ZEQ5eFFub3pySEk2R2xta0syeFJYeXhMaVNJ0gF3QVVfeXFMT3cwdzlHRkVXa2tWUUlFZFVCVU1CM0lyUFdENjlyY2tlbkVSa09CMVc5bkNWUGxJYWdsY243X1dYazF5UjRXdGVTNlFRZ0NXUlJET1dzT29XQkgxTHpkRDl4UW5venJISTZHbG1rSzJ4Ulh5eExpU0k?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 13:35",
+     "aid": "ca9a31114c3f"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-03",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-03",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "엑스게이트·아이씨티케이 폭등랠리…해킹·개인정보 유출에 보안주 무슨 호재 있나",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “엑스게이트·아이씨티케이 폭등랠리…해킹·개인정보 유출에 보안주 무슨 호재 있나” (핀포인트뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -5479,74 +5615,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "주진우 \"인제대·부산대 등 대학 18곳서 6.8만개 계정 정보 유출\"",
    "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “주진우 \"인제대·부산대 등 대학 18곳서 6.8만개 계정 정보 유출\"” (뉴스1). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-03"
-  },
-  {
-   "id": "auto-2026-12-02-cc05288a",
-   "org_name": "티오더",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03 08:02",
-   "sources": [
-    {
-     "title": "티오더 해킹에 점주·고객 정보 유출…매장 비밀번호·고객 이용기록까지",
-     "publisher": "뉴시안",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aaDRIMXZGRXNOdkFtNk5xcHVqVkRWMUJteFJ6M3RDcG80UzBpeVlSdUR0aEF5WjQ1SG1TRFdMOUtpZTlpQS1PcnRjd2dZMnVjcXAwWEpoUmFjVU9tVklTdVlHWmVzXzdNOS1FUg?oc=5",
-     "published_date": "2026-12-03",
-     "published_at": "2026-12-03 08:02",
-     "aid": "4f6d13dee695"
-    },
-    {
-     "title": "티오더, 개인정보 유출···점주 계정·계약정보와 이용객 번호 샜다",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZbXByVGVxa2dReFJYUTJ5TnlILUZESUpRNXNFcThETHlRVmJHMVJDOXhQcnFiOXRxb2FMamlYLU43VllyR3Vfd0pYbTZCUFRLc01ZajYyb1FRQThwODRTN0diLUV6Q25Zck53?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 21:54",
-     "aid": "5990eadc219c"
-    },
-    {
-     "title": "티오더도 해킹…고객 방문 매장·이용시간 유출",
-     "publisher": "포쓰저널",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzbElLdUljQ2N1em0yTjNxMzB4S1FMX1A2WHlnWHhCTWdPYkx1bUV4RmNjZkdZYzZIMXV0eXhVMTVVVkZWU2F1YlhKUGdkQXc4aU9RWlVjOFBzb3JXak1taVBzRWo?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 20:13",
-     "aid": "c7f663f9c4f7"
-    },
-    {
-     "title": "티오더 고객정보 해킹 피해…매장명·테이블번호·이용일시까지…전화번호·이용시간까지 새어 나가",
-     "publisher": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBINHVmOWpaam4tdmNoQTRZR0hxTWcyalFOUm5HS2tqVmI0ZVlyOV92WWlhYVlRZ0UyZTBHaEIxYW52dTU0NXdOdUtTWQ?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 20:05",
-     "aid": "3daefeca4e16"
-    },
-    {
-     "title": "[단독] 티오더, 개인정보 유출사고…어디서 언제 밥 먹었는지까지 털렸다",
-     "publisher": "아시아투데이",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOT3RYcWhsN3BjckRlQ0dCdnloazdjd29TalJoVWlxWDhqNG5TWFpQU1BEcnBGUTJaSkM2OTFzbDVHbmU3cHdnWVcxenVXRUp3SGgtc0dfWVF0OGhMbHNKNDdoNFI3VDBaRGVuZGtB?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 18:37",
-     "aid": "4e50597ed918"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-02",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-02",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "티오더 해킹에 점주·고객 정보 유출…매장 비밀번호·고객 이용기록까지",
-   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “티오더 해킹에 점주·고객 정보 유출…매장 비밀번호·고객 이용기록까지” (뉴시안). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -13391,6 +13459,14 @@ window.SIT_AUTO = {
     "aid": "ff6a7d4c31de"
    },
    {
+    "title": "Sh수협은행도 해킹 피해…고객 54명 대출·신용정보 등 유출",
+    "publisher": "ER 이코노믹리뷰",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EV25WQ3BIVmltUm9CYXpHcElNOGI1Vk1ucjExYnVNcENxdjBNNWRlbDlKdmZxTnNtbnZ5ZzZoenk2bXY2S05Edlg4Z1FxRF9SUXBFd2tET2JiUHdXQmx6MWstb1JtTnVaQnVGMQ?oc=5",
+    "published_date": "2026-11-27",
+    "published_at": "2026-11-27 11:17",
+    "aid": "f60d0777173d"
+   },
+   {
     "title": "수협은행도 해킹 피해…대출·신용정보까지 유출",
     "publisher": "시사저널",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0RFhMV0xMU0ZtbHNudzNIb1d0TktxSHYwWTc4NVRBNk5uZnZOTkFST2NuWmpCaG5WdUE4cEdURUJWWHpvQXFzRkRaa21QUzZlSHFyRlBaZUstMEs5cjRHRVRPWHBPeTFEMnRuNTd4UdIBc0FVX3lxTFB5dlVYaUs2RTlhT1NTVUg0MHE3OG1fQWxSWERIaG9WQTZMNEh1UzlNdFRJcWlHRXA2d3o5SG1KQkJzYzNDTDUweHU4emh6YjBxRG9Fa1lUX1RDLUFfWmtUX0lOdjRUVWZZT2FESHJ4WG5QYUE?oc=5",
@@ -13549,14 +13625,6 @@ window.SIT_AUTO = {
     "published_date": "2026-11-27",
     "published_at": "2026-11-27 09:24",
     "aid": "0c16fda2c114"
-   },
-   {
-    "title": "Sh수협은행, 해킹으로 고객 54명 개인정보 유출",
-    "publisher": "파이낸셜포스트",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxczJlOW14LTUwelZEanV1TlVBa3VkSVRBSzUtNGJ4MFVZTzI5YWRuTWJSNmwyMUNYRmxGQXdfUnFWTW1IQ09hWHNSQ2ZXYWlaMDhMb2dGYUh3VkRWWEpvWmlfQ05HcmRBZkZ0cm45Wk5fNDU0?oc=5",
-    "published_date": "2026-11-27",
-    "published_at": "2026-11-27 09:22",
-    "aid": "63d0cb036770"
    }
   ],
   "2026-11-jb-bank": [
