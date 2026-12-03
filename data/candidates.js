@@ -1,7 +1,30 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-04T04:00:28+09:00",
+ "generated_at": "2026-12-04T06:05:41+09:00",
  "items": [
+  {
+   "id": "74df1b123978",
+   "title": "[개인정보 유출 사건] ‘삼성전자 고객정보 유출’ 집단 소송 3라운드 본격적 시작 - sundayjournalusa",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPYllOdmFLeWVHdzB3X21ucWM5NEZ2OHhTUHBLQWV0eC13YWotV05MV3g5MDJ5eDQyYnlGTXVOekZpSTVCbi1HZjM0Z2xxSnh1VnFLM29MLVBhR3pKTktrbC0xcUx6QjdvNDBkY3dra3NqeXNnNHU3VjZVYXMteTFWSHNCLXVhaGxEdThJZ3locDdfREYxOFh2NGJuQ0hWTE1BeDBQWWlpSmNhNEpmU3ZFNWd5bW1lLTRQRGpDYUZjcGZEWkR4RUpIVmpReHRDc0QybndlV1RFMzJhNGt1aWhHNzlKLXlhcGpmaVlaaExNUnA4NzA3TEtzb296MXBpY2NzaDE4U3otSFhFM1IwM1V5ZmJHVzBCZUhBbENFbVo0THM3eUd3d0pHRzN4TXg2SlhVMDUzMkNTbEVicVNMZC1B?oc=5",
+   "source": "sundayjournalusa",
+   "published": "2026-12-04 05:15",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "7857967c3f49",
+   "title": "[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통` - 매일신문",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FbGU0Z0RZSXRmZ2xpNXpMcXpjalBpMHdvcHVWUGg4X29VVURqQzh3c0hydUZ2S0JiQ0ZaNDBmODVsSlNVRXdIUWhyQ3F1M3REZGo0UWpzUWIwNkFuMWQ2YnVn?oc=5",
+   "source": "매일신문",
+   "published": "2026-12-04 05:03",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "증권사 해킹 유출"
+  },
   {
    "id": "7af503f57c9b",
    "title": "나노기술연구협의회, 회원정보·관리자 메모 등 19종 유출 - 내외경제TV",
@@ -2333,28 +2356,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
-  },
-  {
-   "id": "f194ea6c5b50",
-   "title": "대학 18곳서 6만8천여개 계정 유출…인제대 최다 : 사회 - 재경일보",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GLXpSdnU1QzJJV3ZVTU5rSTBwX0I1Ql9fQzdfalBKVVBzZk1lbjJJSDJGVEw3R2RkRGdUSFJLTWp0M3M2SC1DNXUzbw?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-02 14:48",
-   "keywords": [
-    "유출"
-   ],
-   "query": "대학 개인정보 유출"
-  },
-  {
-   "id": "a700d671e926",
-   "title": "국힘 주진우 \"부산대 등 대학 18곳서 6만8천개 계정 정보 유출\" - 연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JOTZJd01WRFMtMjFXcktna1pBUEtiZ3hwRzA0eDdwdW9ZUHFEVDdqNkl0VFVELTVMaWRydU1oRHhPV0M5UEtVMTRUS3BXdU5Rd3p1MzZHeXB1VXPSAWBBVV95cUxPTm1TM1lzR1c5ZjdUYURzQzlQendQN0dCT1NOSHp1NkFFbGZ1R0hJdkg0ZUg5cTZuTmMtMEdCUjNPQjFfT213Z1NuMzR3TktES3JYQXlPYWxRakhITmMySWM?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-02 14:34",
-   "keywords": [
-    "유출"
-   ],
-   "query": "대학 개인정보 유출"
   }
  ]
 };
