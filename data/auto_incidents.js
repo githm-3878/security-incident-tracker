@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-03T20:24:13+09:00",
+ "generated_at": "2026-12-03T23:12:37+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -18,6 +18,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-03",
      "published_at": "2026-12-03 17:01",
      "aid": "3ec234145e8a"
+    },
+    {
+     "title": "[위기관리리스크:보안·시스템]삼성화재 위탁업체 해킹…고객 휴대전화번호 18건 유출",
+     "publisher": "NSP통신",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MUXdHS2JiYkwyVUdMQi0zMHVVeUdEVjN0b1NsazhCdGU5NVY3OVcxWFVSNDdGZkI3SGVTS2M1TGVRblppQkR4R3E2ZlNuS1Fvd29KemY5U19TMW9ETUZKZA?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 17:01",
+     "aid": "bf45a6f4dced"
     },
     {
      "title": "삼성화재, 위탁업체 해킹에 고객 18명 정보 유출",
@@ -322,14 +330,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 15:36",
      "aid": "39b461bf0f45"
-    },
-    {
-     "title": "삼성화재, 위탁업체 해킹에 고객 18명 개인정보 유출",
-     "publisher": "PRESS9",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tQ3dRRVJlejdaanNQTkN0T0Vnc0FmX21JQWVnVENTc3hhdTk4b0d0TGRJZENRd3F2RUhETHo5N2d2S3Njc2hJczRSdEJkeTJNc0J0Z3RZbm1wSjF0RnM4UXNIYTQ?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:36",
-     "aid": "a2792d8077e6"
     }
    ],
    "org_sector": "finance",
@@ -342,13 +342,13 @@ window.SIT_AUTO = {
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": 18,
-   "leak_unit": "명",
+   "leak_unit": "건",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (YTN 사이언스 2026-12-03). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (NSP통신 2026-12-03). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 50건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 52건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -868,7 +868,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "신재욱·배광수 NH투자증권 대표, 해킹으로 고객·임직원 5,102명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 89건을 하나의 사고로 묶었습니다. 최신 보도: “신재욱·배광수 NH투자증권 대표, 해킹으로 고객·임직원 5,102명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 90건을 하나의 사고로 묶었습니다. 최신 보도: “신재욱·배광수 NH투자증권 대표, 해킹으로 고객·임직원 5,102명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -1780,6 +1780,14 @@ window.SIT_AUTO = {
      "aid": "6c7f7a1bf2fc"
     },
     {
+     "title": "한국거래소 상장공시시스템 뚫렸다…개인정보 138명 유출",
+     "publisher": "티제이비",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TNUpJTWVWMlV1aGJ2YUZ3OWNvY0I1NnQ2VVFzVmx6VUFRS1NYOXVPU1dyZ0tSeWhkNVhiYzh0TEV0TDBNRjVZanlpUkVNWF80QTdxYXRHaTR3blBicm1rZ2pDZ3UzOVBYWFE?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 09:59",
+     "aid": "cb998673040e"
+    },
+    {
      "title": "한국거래소 공시시스템도 뚫려…개인정보 138건 유출",
      "publisher": "KBS 뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94d2ZvWkFyQVpPdFBnNTNJN1NCMFZIcUNuSS1pSzNIMG41aV9zd28xYkxRWjMzR2RTQ0JSWk9sd2w0a1hVOHBwQjBtV0d2eWFPRWVnZnB4MldULU0?oc=5",
@@ -1844,7 +1852,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "한국거래소 상장공시시스템 해킹…개인정보 138명 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 28건을 하나의 사고로 묶었습니다. 최신 보도: “한국거래소 상장공시시스템 해킹…개인정보 138명 유출” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 29건을 하나의 사고로 묶었습니다. 최신 보도: “한국거래소 상장공시시스템 해킹…개인정보 138명 유출” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -1886,6 +1894,14 @@ window.SIT_AUTO = {
      "published_date": "2026-11-27",
      "published_at": "2026-11-27 10:51",
      "aid": "70a9f3c08f58"
+    },
+    {
+     "title": "CJ올리브영, 해킹으로 790명 정보 유출…“고객 정보 보호 최우선 하겠다”",
+     "publisher": "쿠키뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GN0lKQ0Npb2UwVjJEYUoxUW1RWGNZckNPVXYtRXcxVXpkWmtvWmY3U0tCd2RNTzhka1l5MV9MYVFhMWVzV0ZObXJiY3ljWWdya3o3NDBTUkdiU2pieDRZdzEyNA?oc=5",
+     "published_date": "2026-11-27",
+     "published_at": "2026-11-27 10:38",
+     "aid": "b4a729da7dd6"
     },
     {
      "title": "CJ올리브영 개인정보 유출 사고…임직원·고객 등 790명 정보 노출",
@@ -2024,7 +2040,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 19건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함” (쿠키뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 20건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함” (쿠키뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -5018,6 +5034,42 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-03"
   },
   {
+   "id": "auto-2026-12-03-28838f57",
+   "org_name": "바른컴퍼니",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03 16:34",
+   "sources": [
+    {
+     "title": "모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOV3F4WnlPS04zd0J3VUI5NXZwRzNjaGZ2NFVvanc3OXNVLVRnSzg4emtHZlFzUFNaLXZuU0tSNHllaHpxSEVhOF83cnQ1Q2JqazVJbUxCVG9QTXNOTjlsRHprUk1veWVPQjl0Yg?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 16:34",
+     "aid": "56d0daa5808b"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-03",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-03",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
    "id": "auto-2026-12-02-cc05288a",
    "org_name": "티오더",
    "org_subsector": null,
@@ -5616,6 +5668,42 @@ window.SIT_AUTO = {
    "summary": "주진우 \"인제대·부산대 등 대학 18곳서 6.8만개 계정 정보 유출\"",
    "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “주진우 \"인제대·부산대 등 대학 18곳서 6.8만개 계정 정보 유출\"” (뉴스1). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
+  },
+  {
+   "id": "auto-2026-12-02-2c2c1834",
+   "org_name": "컨택센터",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02 22:32",
+   "sources": [
+    {
+     "title": "메타엠 AI 컨택센터 해킹, 코인원·번개장터 등 개인정보 유출… AICC 보안망 흔들",
+     "publisher": "테크데일리",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Ja2NhZHpWN0p5dTFmTEF2d1BweS0wTTk1amZ4TDA5SUFFNWpfRmJjbHRlbW5zaFBQUFdsdlp6WllzaXotWDRNRHZneXliMEdQT2l2SnZSX1VTdnlSZktCY3JrcGVhT1MwNzFnTHRR0gFyQVVfeXFMTk56ek1yZ1dpREduQ3k0YzdyRFJEWllYYkpqcUZUZ0c0Ti16X1U2WjI1OEZkU3FMODlNS2dQWUw1LTA4djYxcmlua2tfZnlYc2VITlZvVHE1a2RESlFTVkJNODNzOHRaYnFqODdiNDhWYkFn?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 22:32",
+     "aid": "b47f2d1c8592"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "메타엠 AI 컨택센터 해킹, 코인원·번개장터 등 개인정보 유출… AICC 보안망 흔들",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “메타엠 AI 컨택센터 해킹, 코인원·번개장터 등 개인정보 유출… AICC 보안망 흔들” (테크데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-02"
   },
   {
    "id": "auto-2026-12-02-c8727ba9",
@@ -13941,6 +14029,14 @@ window.SIT_AUTO = {
   ],
   "2026-11-koreapost-delivery-change": [
    {
+    "title": "이름·주소·연락처까지 털렸다…인터넷우체국 73만명 정보 유출",
+    "publisher": "데일리팝",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Tb0NXT2JUdjlUN25lSDl3NXF3ZmJKeEZtWkFsNWFBc2dpX0ticTNvLUxQZzZHTW1iOUN2cTRhQnBUekNsMUtDMFlnQXJINEZLNGpyaUpoZW9SYk83WjR3VUx6WWQ5d00y?oc=5",
+    "published_date": "2026-12-02",
+    "published_at": "2026-12-02 09:20",
+    "aid": "ee59afcac70f"
+   },
+   {
     "title": "인터넷우체국 73만명 정보 유출…정부 전면 재구축",
     "publisher": "شبكة تواصل الإخبارية",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kQksyOTg2WnFGZmZhLXBjNS01OHhacWxWaGVYSjZVa0MycHpiVnhRTjlZbGdEajFONE4yWmdfVTlsVTZIUUUwSXA1dTM4ZUVWQU9j?oc=5",
@@ -14251,14 +14347,6 @@ window.SIT_AUTO = {
     "published_date": "2026-11-30",
     "published_at": "2026-11-30 20:55",
     "aid": "2da0530ce905"
-   },
-   {
-    "title": "인터넷우체국 해킹으로 이용자 73만명 개인정보 '유출'",
-    "publisher": "세이프타임즈",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PWU1hWkFyX3dkZHlyazdfRkxxbGJKSkoyUDlCc0NPa1V1dU5yX09mTDdDOGNmOHU3NUZxNWhHR1pIUE1pcE5uSGptZFJVQkV3Z2h5UkNPR1lLUEFZOU56OEdJQ05jWTV0VE5xaE94ONIBc0FVX3lxTE5vQ2RXTmxIYWRxVmtYX3ZTcWJTMGd2WVV2REVtQkhLLUVVdXVMd3RaUTFGV3kyNEotYlZESGVic084bnpKR2pOeUlUcm9xd3JIaWVvOS1vRjRScmx1TXVTejVLdWlMNzlIVjFLbWI1a1hpa00?oc=5",
-    "published_date": "2026-11-30",
-    "published_at": "2026-11-30 20:50",
-    "aid": "f79f8b66a63c"
    }
   ]
  }
