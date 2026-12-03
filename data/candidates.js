@@ -1,6 +1,6 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-04T02:02:07+09:00",
+ "generated_at": "2026-12-04T04:00:28+09:00",
  "items": [
   {
    "id": "7af503f57c9b",
@@ -86,6 +86,15 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "공공기관 해킹 개인정보"
+  },
+  {
+   "id": "f7ef6f3469fa",
+   "title": "교계, 사이버 공격 노출 확산⋯ 보안 ‘비상등’ 켜졌다 - 더미션",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yYkpXVVFMaEkyel9xM3pRUllxQUVwXzRwT3VheGVZYjZLSmxKRXdEU2tDaVVyUUxNMHZ6d05SUkc0cks4UjRfNU11dEdOUFlPZ01lRzZhVEhZNlB5TXVZUlp1RmFrQ282a1ZST2paY9IBc0FVX3lxTE1qbnRpbUl1QU5oYjN0ZlNyeHUzRGJONWc5Y1NrVHhyUmJVQllYQkN3Rm9YT3VwVHFNdlFSTUNLZWRjZzdtZHZCX1BMNGpHUVVUNDU0XzNZaWwtYWtsblRWd3VJY1hsMEVDeVRqU1R6VFh4SEE?oc=5",
+   "source": "더미션",
+   "published": "2026-12-03 19:35",
+   "keywords": [],
+   "query": "랜섬웨어 감염"
   },
   {
    "id": "ac11d6625e18",
@@ -333,6 +342,18 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "c10e9ecc2c64",
+   "title": "주무열 시의원 \"개인정보 유출 배상예산 0원, 보험도 없다\" - 뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlYUtUVFlmeGw1d1JScGNuOE9SbWc0cFlyc3Yxa0F6bkdSc3FmVlVoN1BJNW9YRjVFOGJNUmdmekg1Rld0UVJzeVBMcWpGenk5QW9CRlpFMndXVURQ?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-03 15:33",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "병원 개인정보 유출"
   },
   {
    "id": "a1001d46a840",
@@ -985,6 +1006,17 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "d9ee39e98f3d",
+   "title": "삼성화재까지 번져…보험업권, 잇따른 정보유출에 보안 역량 ‘빨간불’ - 한국아이닷컴",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aMmlfckR1TFJ1Z0daanJDRUtNUzZYTmtoeUV5Z1UzeGRlQW9ERzFRVk56aDRvYy11R3NTd3NhQmRaaHFiZWpTWENSc29oSUZpbnZNZWtfRjAydHJxMTYybFY3UlROY3BBYy1V0gFvQVVfeXFMTUJ6LXY2eC13QUZWRjRWOTBlVHUwcXVfOHhvLVZ3eS1BaTVNbmhZZXpHd2xISmVfVFIxQzZiZTBRdVRvT3VxZDBwdTI3R2lGUGxsamI0ZW1uMjB3SjYtUWsxQkU1Y3RpVWRFVzJGLTd3?oc=5",
+   "source": "한국아이닷컴",
+   "published": "2026-12-03 09:53",
+   "keywords": [
+    "유출"
+   ],
+   "query": "손해보험 해킹 유출"
   },
   {
    "id": "0312a8efb462",
@@ -2323,40 +2355,6 @@ window.SIT_CANDIDATES = {
     "유출"
    ],
    "query": "대학 개인정보 유출"
-  },
-  {
-   "id": "e2b08a19d04f",
-   "title": "한화생명도 288명 개인정보 유출…보험사 두 번째 해킹 사고 By 알파경제 alphabiz - Investing.com 한국어",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzQTZfeFdFUndjeWhvd0dOUmVhYnU4SkJJVE53N2k0enlfTHhiSllWdG4xNGt3b3lVTHl1S2oyWmdTOTRiTnc2b3VyNHgyOF9lMlJnbmEwdEN4bWNmODZBRWRTSTQzTUY5MFlJVTdDQ3E?oc=5",
-   "source": "Investing.com 한국어",
-   "published": "2026-12-02 14:19",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "보험사 해킹 유출"
-  },
-  {
-   "id": "48d03fbbf375",
-   "title": "700만 회원 소개팅앱 '아만다'도 털렸다…전화번호·프로필·게시글 등 포함 - 전자신문",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EM1VuVW16Q1doUTdwaDJFY1BhdUItbExnX2YzMlRQMy1YUG1OS3FCaUpGdVIxZ1dJNWtHZ3kwM1Atb1BjcHRIQ05vQ2gxZw?oc=5",
-   "source": "전자신문",
-   "published": "2026-12-02 14:17",
-   "keywords": [],
-   "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "dd5cd6c601fa",
-   "title": "NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어” - 보안뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4VWQwOHlOeEhrb2Fqb2RjZm5wMkV0N1l0cjNyLVpGOE9fZ2VDQ3o2dDlnV1JtUnhTZmtMNXF2alRzVlNnUHR3VFNtaUE5b2FLWW81cUIxcmo0cnBYS2RJSUZCaEN0dzdSTGJj?oc=5",
-   "source": "보안뉴스",
-   "published": "2026-12-02 14:12",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
   }
  ]
 };

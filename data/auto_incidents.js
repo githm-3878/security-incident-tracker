@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-04T02:02:07+09:00",
+ "generated_at": "2026-12-04T04:00:28+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -50,6 +50,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-03",
      "published_at": "2026-12-03 10:33",
      "aid": "d9a290dfbf20"
+    },
+    {
+     "title": "삼성화재까지 번져…보험업권, 잇따른 정보유출에 보안 역량 ‘빨간불’",
+     "publisher": "한국아이닷컴",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aMmlfckR1TFJ1Z0daanJDRUtNUzZYTmtoeUV5Z1UzeGRlQW9ERzFRVk56aDRvYy11R3NTd3NhQmRaaHFiZWpTWENSc29oSUZpbnZNZWtfRjAydHJxMTYybFY3UlROY3BBYy1V0gFvQVVfeXFMTUJ6LXY2eC13QUZWRjRWOTBlVHUwcXVfOHhvLVZ3eS1BaTVNbmhZZXpHd2xISmVfVFIxQzZiZTBRdVRvT3VxZDBwdTI3R2lGUGxsamI0ZW1uMjB3SjYtUWsxQkU1Y3RpVWRFVzJGLTd3?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 09:53",
+     "aid": "d9ee39e98f3d"
     },
     {
      "title": "삼성화재 위탁업체까지…보험업권, 잇따른 정보유출에 보안 역량 ‘빨간불’",
@@ -322,14 +330,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 15:36",
      "aid": "83284541e46d"
-    },
-    {
-     "title": "삼성화재, 위탁업체 해킹사고로 고객 휴대전화번호 18건 유출",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrNFhWTlpJc05yczA3OW1jcXBNZUctbjRzQ3B6R3Q3MTJZOXE2RVNYdUk0aXphY08zdUlBWkwza2Y2VjladzdieUxtTDBmWFlVX1BTSXBrOXQyOEHSAWBBVV95cUxPTW1JNFlnUlBoSlRxSDctUElhRWU2N1JzSm9TMlR2WGRSWS1EcXAwSkdVdUtzRTFpa0pJOFJKMlBOVmN1XzR2WlQyOHcwaWZWVEpsajNBM0MySS1SY01tdHo?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:36",
-     "aid": "39b461bf0f45"
     }
    ],
    "org_sector": "finance",
@@ -348,7 +348,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 51건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 52건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -876,7 +876,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "신재욱·배광수 NH투자증권 대표, 해킹으로 고객·임직원 5,102명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 89건을 하나의 사고로 묶었습니다. 최신 보도: “신재욱·배광수 NH투자증권 대표, 해킹으로 고객·임직원 5,102명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 88건을 하나의 사고로 묶었습니다. 최신 보도: “신재욱·배광수 NH투자증권 대표, 해킹으로 고객·임직원 5,102명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -1224,7 +1224,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 66건을 하나의 사고로 묶었습니다. 최신 보도: “권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 68건을 하나의 사고로 묶었습니다. 최신 보도: “권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -5075,6 +5075,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "예가람저축은행 고객 개인정보 유출…2금융권서 해킹",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “예가람저축은행 고객 개인정보 유출…2금융권서 해킹” (TradingView). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "auto-2026-12-03-1af623d7",
+   "org_name": "교계",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03 19:35",
+   "sources": [
+    {
+     "title": "교계, 사이버 공격 노출 확산⋯ 보안 ‘비상등’ 켜졌다",
+     "publisher": "더미션",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yYkpXVVFMaEkyel9xM3pRUllxQUVwXzRwT3VheGVZYjZLSmxKRXdEU2tDaVVyUUxNMHZ6d05SUkc0cks4UjRfNU11dEdOUFlPZ01lRzZhVEhZNlB5TXVZUlp1RmFrQ282a1ZST2paY9IBc0FVX3lxTE1qbnRpbUl1QU5oYjN0ZlNyeHUzRGJONWc5Y1NrVHhyUmJVQllYQkN3Rm9YT3VwVHFNdlFSTUNLZWRjZzdtZHZCX1BMNGpHUVVUNDU0XzNZaWwtYWtsblRWd3VJY1hsMEVDeVRqU1R6VFh4SEE?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 19:35",
+     "aid": "f7ef6f3469fa"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-03",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-03",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "교계, 사이버 공격 노출 확산⋯ 보안 ‘비상등’ 켜졌다",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “교계, 사이버 공격 노출 확산⋯ 보안 ‘비상등’ 켜졌다” (더미션). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
