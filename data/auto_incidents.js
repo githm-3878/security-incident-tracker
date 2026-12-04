@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-04T07:47:32+09:00",
+ "generated_at": "2026-12-04T10:17:39+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -26,6 +26,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-03",
      "published_at": "2026-12-03 11:47",
      "aid": "0e6dfc463300"
+    },
+    {
+     "title": "NH투자증권·한화생명서 5390명 개인정보 연쇄 유출…금감원 긴급 조치",
+     "publisher": "뉴스워커",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JTm1teWtUQjZIRGxyT1BETVgzemFUbXdnaW51VnJmYTNjOFNHQmxhYmFlNjVBanllSmlRQ1BhVmJad21wZmVYakpTM0VNVU51WGlaZEJnQW5fUHNsclNpUm45RHp6QnlVelN2VU5EbFTSAXRBVV95cUxQeVRBeDJPUzF0TWNISVgzc2VjWl9OTHBHYmJxaDA0RlBEbGZmbmFUNzFubGlQb19oLVV0TlIxUjE2VWJpZHhCZEZTQVVZdUMybnpjYWl0akxpSTNiNjRqeEdmSFRqazROZGtPRFJuemw0ZkZWdA?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 16:20",
+     "aid": "1324f2e9f9b3"
     },
     {
      "title": "NH투자증권 외부 공격에 5102명 정보 유출",
@@ -322,14 +330,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-01",
      "published_at": "2026-12-01 14:50",
      "aid": "27d6b418ae72"
-    },
-    {
-     "title": "NH투자증권도 사이버 공격 받아…5042명 고객 정보 유출",
-     "publisher": "더나은미래",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlaDNMb1VvMEZGVUlzZFRjeVFPaTFaa1MyQnJqcWU1TlM4NWhDcDlUQ0xKVHVMQXEyUVAxOXdJYS1GNkNUWjBaOEh3dXZZVUlSY1E?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 14:49",
-     "aid": "60ac53ea975f"
     }
    ],
    "org_sector": "finance",
@@ -348,7 +348,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통`",
-   "description": "구글 뉴스에서 자동 수집한 보도 89건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통`” (매일신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 90건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통`” (매일신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -414,6 +414,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-03",
      "published_at": "2026-12-03 09:45",
      "aid": "0312a8efb462"
+    },
+    {
+     "title": "삼성화재 위탁사 메타엠 해킹…고객 18명 휴대전화번호 유출",
+     "publisher": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13SWM4dGlnTmdod3dLYWRwdy1XemtuVmV1OWt6bkFJZXdBOTdzX09fYV9qamtWRGVlSW9tbXVxZlZaVnZ1c195V0Q0b3JUMUwwWjR6MDVKc3cxNzJzX3ZjY3N5Ulk?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 03:44",
+     "aid": "4236ed53cc49"
     },
     {
      "title": "삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출",
@@ -670,14 +678,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 15:40",
      "aid": "20e8595c0301"
-    },
-    {
-     "title": "삼성화재, 상담업무 위탁업체 해킹으로 고객정보 일부 유출",
-     "publisher": "보험신보",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45SFVWOHZCR0dETnZhcWE2VnZRYW15MmlrbGk2aDU0Vzdxc3djTk1uM05XbUF5bDdlLXF4bUZ5ZlVDQWZab0VVSkZTeTM5amI3WDZsZXFWQWtHcXBQMW1JczZwMDhhZW1oY2dF?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:36",
-     "aid": "83284541e46d"
     }
    ],
    "org_sector": "finance",
@@ -696,7 +696,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 52건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 54건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -1224,7 +1224,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 69건을 하나의 사고로 묶었습니다. 최신 보도: “권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 70건을 하나의 사고로 묶었습니다. 최신 보도: “권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -2068,6 +2068,14 @@ window.SIT_AUTO = {
      "aid": "2a16794a5026"
     },
     {
+     "title": "금투협도 회원사 업무망서 정보 유출…거래소 이어 유관기관 보안 비상",
+     "publisher": "소비자가 만드는 신문",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZeFlVYnMzRFhRR2JNN0UxLS1YM1U3OXJqd2ZFUlNHenhxQVNYOGdCa2praTdkZDctN3VnZnl6Q2tESGFMX3NoTDAweFRBVnh4YWdxR3ZVNXMyLXpRX1N2SS1XRGhaa2FwblhFcHdxbVlBOWs?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 18:52",
+     "aid": "1c55f4feb272"
+    },
+    {
      "title": "금투협도 해킹 피해…16명 개인정보 유출",
      "publisher": "연합뉴스TV",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00NUczNmZNWlZmdWx4TVJ3aGFjRXpGMXpDNFY2Z3d6QUMzYmRHSnpaVzdDNTl0TkpzOUxoaWl1N1IybkZXQ1A4cHU3T0dqTnpHVVpTX1RHMjFRMjIyZlNJa2Q1M19qR1k?oc=5",
@@ -2132,12 +2140,28 @@ window.SIT_AUTO = {
      "aid": "a1e5262aa7a3"
     },
     {
+     "title": "한국거래소 이어 금투협도 해킹...유관기관으로 피해 확산",
+     "publisher": "디지털투데이",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FdXlWVDFlOTNaMktVNFBJQzZMU2ZyXzk2Wk5YY1JWQmt3YklYU2JySlNEWEo0c3pzQ1M1cDRzOVdaLW13N1pFZFp6ZnphOVk4cllxa3pwQlVRNzA1SXBZN19ZU0dmbHQ4ODlGY3JBYVR5Ulk?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 17:13",
+     "aid": "c4701c4c2ec3"
+    },
+    {
      "title": "금융투자협회도 해킹 피해…16명 개인정보 유출",
      "publisher": "파이낸셜뉴스",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTTN4WDZsdVd0NmhVMXFIaUFYWHdwaGRJWE9SNGFHMzZzWFlUNjBRQWNCTzhDcG1vNTZUT0ZncldKMFp3LUZQb0t5czJXTkRzYVA2VFNkd2lsdw?oc=5",
      "published_date": "2026-11-30",
      "published_at": "2026-11-30 16:51",
      "aid": "4aaae86b098b"
+    },
+    {
+     "title": "거래소 이어 금투협도 'AI '활용한 해킹에 당했다...16명 개인정보 유출",
+     "publisher": "생생비즈플러스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9INUFmUlVRWk5mV1luRVdmd2pJY1RXakYzLWE5SFJGZVkwc3dOTXpRd3J6S2RwN29Bd2tKeGVoaVQ1b2J5UVByc0ZHRVNQOVJHczBHSkRIRTQxa3EwLXhOSjRQRXdJXzZkeEZ0RA?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 16:50",
+     "aid": "d2995440e508"
     },
     {
      "title": "한국거래소 이어 금융투자협회도 해킹…회원사 16명 개인정보 유출",
@@ -2154,6 +2178,14 @@ window.SIT_AUTO = {
      "published_date": "2026-11-30",
      "published_at": "2026-11-30 16:24",
      "aid": "7d7d3ba4528d"
+    },
+    {
+     "title": "금투협 업무관리시스템 공격받아…이름·전화번호 등 유출",
+     "publisher": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMTS1uY2FCX3h1bkJvU3VYQ2RKU0k1ZWUtWm54MU1WODJHNUtCM2RaMjY1WHhzaFB5dlVHMFRLczdJbHdZSjVpdDVaaFdjVmszUjZB?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 16:09",
+     "aid": "eccf15b58c9a"
     },
     {
      "title": "거래소 이어 금투협도 해킹 피해…'AI활용' 16명 개인정보 유출",
@@ -2196,7 +2228,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 15건을 하나의 사고로 묶었습니다. 최신 보도: “거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 19건을 하나의 사고로 묶었습니다. 최신 보도: “거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -5006,6 +5038,86 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-04-111516b4",
+   "org_name": "아발론교육",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04 08:13",
+   "sources": [
+    {
+     "title": "아발론교육 해킹, 운영 종료 10~22년 된 캠퍼스 회원정보까지 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fbzhyOVp6aGRnRzNnQmVHaEp2alQtRTE3aFRqVG50WnFOVThJOUNZZjUyUThKRmNOMTlyaHl6NG9RSDJaY0NKempXMkFsclYweThZSXBVWUlFd0xxSVpkMlVaNWwxMzE0MTBWdw?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 08:13",
+     "aid": "0f7e12c6d3a8"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "아발론교육 해킹, 운영 종료 10~22년 된 캠퍼스 회원정보까지 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “아발론교육 해킹, 운영 종료 10~22년 된 캠퍼스 회원정보까지 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "auto-2026-12-04-f0ad57f7",
+   "org_name": "나노기술연구협의회",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04 07:58",
+   "sources": [
+    {
+     "title": "나노기술연구협의회, 해킹으로 관리자 계정 탈취·회원정보 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NYnZyN2Yya2Z0YzI0WDl0dkJwNnZJUUNNRGwwSWgxWUczYlJfdWNLeEZMZEJpVE5mNS1QbUd4YklDYmlGM0JQYUU1ZFpYdTFxN05kT1RGNWRnMzZkcjVLQkRVMmhlcGxPaGVpQg?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 07:58",
+     "aid": "7a09ce1b2b36"
+    },
+    {
+     "title": "나노기술연구협의회, 회원정보·관리자 메모 등 19종 유출",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mOS1EU1NlQjB5TXFPdm5kNHRQZWNWNnlPOElaMXBXR3dDb182MkJpOGV4UmV5aWxMdWZYcTF5RzBwaXNTVjlXMGhwMGQ1Ul92YzZYWm9jREx2ZWlvZHlzWXhpV2ZJNmlFS1M0?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 00:05",
+     "aid": "7af503f57c9b"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "나노기술연구협의회, 해킹으로 관리자 계정 탈취·회원정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “나노기술연구협의회, 해킹으로 관리자 계정 탈취·회원정보 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-04"
+  },
+  {
    "id": "auto-2026-12-04-bbb02cb4",
    "org_name": "삼성전자",
    "org_subsector": null,
@@ -5042,20 +5154,20 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-04"
   },
   {
-   "id": "auto-2026-12-04-f0ad57f7",
-   "org_name": "나노기술연구협의회",
+   "id": "auto-2026-12-04-194b52c4",
+   "org_name": "원주경찰",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04 00:05",
    "sources": [
     {
-     "title": "나노기술연구협의회, 회원정보·관리자 메모 등 19종 유출",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mOS1EU1NlQjB5TXFPdm5kNHRQZWNWNnlPOElaMXBXR3dDb182MkJpOGV4UmV5aWxMdWZYcTF5RzBwaXNTVjlXMGhwMGQ1Ul92YzZYWm9jREx2ZWlvZHlzWXhpV2ZJNmlFS1M0?oc=5",
+     "title": "원주경찰서 “신고 내용 개인정보 유출 사과…재발 방지 약속”",
+     "publisher": "강원일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CeC0xbmthR092dzVCY0ZGNGo1SVNLcF9sUUJtYXhVR1l2anlrdGgxRUNxcDVCcGpxMGh4SUR0ZXhkNFlfWmMtaHlZYUtMclotcWtua1pKQnhNX1U?oc=5",
      "published_date": "2026-12-04",
      "published_at": "2026-12-04 00:05",
-     "aid": "7af503f57c9b"
+     "aid": "7ba5d9d2689b"
     }
    ],
    "org_sector": "enterprise",
@@ -5073,8 +5185,8 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "나노기술연구협의회, 회원정보·관리자 메모 등 19종 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “나노기술연구협의회, 회원정보·관리자 메모 등 19종 유출” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "원주경찰서 “신고 내용 개인정보 유출 사과…재발 방지 약속”",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “원주경찰서 “신고 내용 개인정보 유출 사과…재발 방지 약속”” (강원일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -5391,8 +5503,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03 14:02",
+   "last_seen": "2026-12-03 14:57",
    "sources": [
+    {
+     "title": "NC다이노스, 사이버 침해로 개인정보 유출",
+     "publisher": "경남도민일보",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zYzZ5QnUzM3pWTnFBU1BRaE5teXhFV2tjZ2JvbElfbGZmY2FoMU02dEthNkxHOVdLakVBTFdXYnpxbFhsQ24wZWZjTlBja1ZGbzM5bEduU1c1bWxyVGJBbG0tbGVQWndOMHc?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 14:57",
+     "aid": "861ae8b8bb5e"
+    },
     {
      "title": "NC다이노스 개인정보 유출, 내 정보 유출 여부와 조회 방법 확인하세요 > 뉴스",
      "publisher": "진해신문",
@@ -5400,6 +5520,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-03",
      "published_at": "2026-12-03 14:02",
      "aid": "bdac1a233fb0"
+    },
+    {
+     "title": "[이슈] NC다이노스, 비밀번호·CI·DI 포함 개인정보 유출",
+     "publisher": "오늘경제",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJSVVIajNpRHgwZDhJdUI0VktndUpQckdBTVJwM1BoaEl3a1FzN2FVeU5MUjk1YWNDVDVVeWxmTHcxUWpjcmVrcF8wQ0ZkcWRpb25vZ19XWExWUEhsd0RZTkRNc3I4eVdrcGFDa3hHZ203RTg?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 13:57",
+     "aid": "8466e13baaa6"
     },
     {
      "title": "NC다이노스, 사이버 침해로 개인정보 유출…“2차 피해 주의”",
@@ -5425,8 +5553,8 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "NC다이노스 개인정보 유출, 내 정보 유출 여부와 조회 방법 확인하세요 > 뉴스",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “NC다이노스 개인정보 유출, 내 정보 유출 여부와 조회 방법 확인하세요 > 뉴스” (진해신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "NC다이노스, 사이버 침해로 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “NC다이노스, 사이버 침해로 개인정보 유출” (경남도민일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -6454,6 +6582,14 @@ window.SIT_AUTO = {
      "aid": "f512392ce464"
     },
     {
+     "title": "금융권 해킹 피해 확산...거래소·금투협 이어 에프앤가이드도 개인정보 유출",
+     "publisher": "M이코노미뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SYmtPTE1paU51SXNlaDlac3pqUTVJTm1MOGthUkR2M1Y1NDZqQzZfemZMcEI3UURyN0JhMm54VHlsTDdqT0I3U3NMOFdkVDM2M0w5UjVneVNtdmJjM015eUZjM0YxcWs?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 17:33",
+     "aid": "e560da51bdb9"
+    },
+    {
      "title": "거래소·금투협에 에프앤가이드도…증권 유관기관·기업 잇단 해킹(종합2보)",
      "publisher": "매일경제 마켓",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rX1BXNkVlR2RudkpKMktIM2JKbHdPZGNNcnRjQm5Wa0R1TG9UQnFuU19ockw0cnhjaGpDaDBNXzZmbmZRUVBwbDJwQkJJdWNWcVE?oc=5",
@@ -6486,7 +6622,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "에프앤가이드, 고객 휴대전화번호 유출…\"이용·문의 과정서 제공받아\"",
-   "description": "구글 뉴스에서 자동 수집한 보도 14건을 하나의 사고로 묶었습니다. 최신 보도: “에프앤가이드, 고객 휴대전화번호 유출…\"이용·문의 과정서 제공받아\"” (지디넷코리아). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 15건을 하나의 사고로 묶었습니다. 최신 보도: “에프앤가이드, 고객 휴대전화번호 유출…\"이용·문의 과정서 제공받아\"” (지디넷코리아). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -7262,6 +7398,14 @@ window.SIT_AUTO = {
      "aid": "8a6dbfc44820"
     },
     {
+     "title": "'소액 해외송금업체' 이나인페이 해킹으로 자금 유출 피해, 금감원 현장점검",
+     "publisher": "비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sN2JWMTNYOF9ENHU5MTRNZzRlX29UUE9FRXpZQXRJOWgzZXZ1d0JJSHVaRFVFVjlSY3V1UzlYVDRqMGhnbjc5Vk5nTzlQM2Z5YldPQm1zT2w0dXB1NTk1QTlrWTVEaE1JMzZ4N3RLbGd6N3M?oc=5",
+     "published_date": "2026-11-27",
+     "published_at": "2026-11-27 20:16",
+     "aid": "310b4e6c5dee"
+    },
+    {
      "title": "금감원, 이나인페이 해킹 사고 현장점검…피해 규모 파악 중",
      "publisher": "뉴시스",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SNmpZWGlJWXBoblQ2UTRJY05KV2VLVkZ6YXQ5RkVvSk1aMVBSMGx1SC1RRExvTl9acTJzc1diWWFFWnJLZFI0Q1pTbzlIVVhKck1Ja0l5el82QnBhV1VGdNIBeEFVX3lxTE9LcG1sRFZFcDhFTFp5eEFRZUYtVEgySWZBOHJlYnNWcEpya3pZeE9FVHgtdEEtMDJ1ejZFTUppdmR0aWJiTGhhblRFRTdfeWhnTWtsS0RMYVBwUnZtMzlvYzJFcHduTEhOZGRzaTZGR1hLeUpKekJZQQ?oc=5",
@@ -7286,7 +7430,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "25억 해킹 피해 이나인페이 “고객 돈 아닌 운영자금”",
-   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “25억 해킹 피해 이나인페이 “고객 돈 아닌 운영자금”” (IT조선). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “25억 해킹 피해 이나인페이 “고객 돈 아닌 운영자금”” (IT조선). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
