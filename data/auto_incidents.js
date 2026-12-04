@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-05T06:54:58+09:00",
+ "generated_at": "2026-12-05T07:56:26+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -5234,6 +5234,14 @@ window.SIT_AUTO = {
      "aid": "d3dfadd0de53"
     },
     {
+     "title": "산업은행 해킹 정황…“퇴직연금 정보 등 유출 가능성”",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPZ3VoVG1VWEZwSUp0eVdNZ1hGaXVCS1lFUTFwWWxYbjdOREJmUWI4VHZmM0JfNFctV01ESk16enIwOEVqN1JERUwzNlYwT0N0TDAzMUZHM0o4UmpZYXkyZnl3NkRYZw?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 21:37",
+     "aid": "49fa1c7d1409"
+    },
+    {
      "title": "산업은행, 퇴직연금 시스템 해킹 정황…개인정보 유출 가능성",
      "publisher": "팍스경제TV",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzaU54WHlXRFdOcC0yd01jUEhwZXFYcENxb3RDZ0lDTklLd010UkZNZUdPcF81a2Mtam9vQ3BPY0RrN043ZUpsTzl3bEJvZzlwR0V3V2x4V1pVR09wMEE3ZEZOc3poVmM?oc=5",
@@ -5450,6 +5458,14 @@ window.SIT_AUTO = {
      "aid": "592db02178c2"
     },
     {
+     "title": "산업은행, 퇴직연금 정보 유출 가능성…외부 접속 IP 긴급 차단",
+     "publisher": "스포츠한국",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aM252NGFjM1o5QVV6eTFtcGJlelFtejdZNWxpNl9qUXFjR2FUTW9aMXZfWjJKWkpwZ1l4dmtURGdHUjI0NjZlSlVaZExpTWg3UkJ4NmVYY0pyWERKZ21SWUZsWFQzczlXQzVVQm1rX03SAXRBVV95cUxOSXhCVFUweFdRbjNTa0RvMTRKSzNkMy1LNzVuNU54dGktS0x0SDY3R091RmlEdnBNN3ZENDlqWktfNlcxYS1abkxDVG9pckIwazJvSFlJczhHc1NlNVRvTUdBSUxHMnZ3bTRMOTd6Y01DTWFVSA?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 18:05",
+     "aid": "a4c7636ce812"
+    },
+    {
      "title": "산업은행 '해킹'에 퇴직연금 가입정보 유출…\"정확한 규모 파악 중\"",
      "publisher": "뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZR2hxWmtjU0dTQlYtRG5jWTVtazJiMi13cmNEd3lVOUFuSHJaNDFFWnNQdzZFaEoyLThReVZoVWczcUM0SGRvMm1GbF9mYkNENW5JTmoxYUtLOTV1SmRTSzZ3?oc=5",
@@ -5512,22 +5528,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-04",
      "published_at": "2026-12-04 17:47",
      "aid": "a692874ff1b9"
-    },
-    {
-     "title": "[속보] 산업은행, 퇴직연금 시스템 해킹 정황…금융당국 신고",
-     "publisher": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tX3dsUmxUQjJIWnJCU2IybllYeWtQZ0VjaVFqNzc1R1RPQTBjUWNTWm5sdmlLTTQwVDNhdU5MLVN3Wm04bGpTRGdWSTRyYzZWM2NISHNMbmhEUHl5?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 17:46",
-     "aid": "a6bb92cfb622"
-    },
-    {
-     "title": "국책은행인 산업은행도 털렸다…퇴직연금 가입자 정보 유출",
-     "publisher": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hcXNwOFRmSHN3WTlRc3JvVzNiUHd6VGdub0Zybnk1WDBNSXZDdGtIS08wVk1zNHBDaXVDNkF5X1lkanJBMVZGVDNxSHhDUGpDbWNObXNZeUpXQTM1SlZ2dzVwZTFfRkprbF9v0gFwQVVfeXFMT3VBNWZ4VG1JZmRyTEs2U1JjTHdaY2FEWTU1SUtUdFJyZ19kVEktNHFNWFlxSl84bTVBLU5vRmt5V2M0UFc3bVRuekRteF8tcGRzdTR3U2IyWWEzZU9mdWgzN2ZZZ3lleDVHUmJOSHNYNw?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 17:27",
-     "aid": "44fca6a36896"
     }
    ],
    "org_sector": "finance",
@@ -5546,7 +5546,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "산업은행 퇴직연금·뱅킹 해킹 정황…금융당국 현장점검",
-   "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 퇴직연금·뱅킹 해킹 정황…금융당국 현장점검” (Dosya Haber). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 42건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 퇴직연금·뱅킹 해킹 정황…금융당국 현장점검” (Dosya Haber). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -14195,6 +14195,14 @@ window.SIT_AUTO = {
   ],
   "2026-11-samsung-securities": [
    {
+    "title": "삼성증권, 개인정보 유출 고객에 최대 1000만원 보상보험 지원",
+    "publisher": "라이센스뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwMG5QcG1kR01paWpnenFZQnVHdUhkNEZYdXpldkMwd2o0Wl9NRjZWR2toQVlWUmN2SkpKeWZ2ZjdqbVNBbUQwS09IdFhDdjVzMF9aNzhibUJvcGwtOFItcndDeWFDUnplU1FV?oc=5",
+    "published_date": "2026-12-05",
+    "published_at": "2026-12-05 06:05",
+    "aid": "4122e619cac3"
+   },
+   {
     "title": "삼성증권, 개인정보 유출 고객에 3만원 지급 … 보이스피싱 보험도 전액 지원",
     "publisher": "워크투데이",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OaHhiSGhINGVEc0lsVzkxejdpM21sNmMwV05KQWtCcUZlNnR4V1Y0ZzFOMWlWZFVqVldCS0lQS1Z5UHR2WkhrYWVDU3lDUzB3LW9NUnE4RFdKaXdsdDZhNjgxdU8xM0p4T3RZTA?oc=5",
@@ -14505,14 +14513,6 @@ window.SIT_AUTO = {
     "published_date": "2026-11-28",
     "published_at": "2026-11-28 00:34",
     "aid": "119547112ca8"
-   },
-   {
-    "title": "삼성증권, 추가 개인정보유출 확인...총 1만2168명 피해",
-    "publisher": "YTN",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84c3pNa1lTSGlNNTExaTR1SU82WWppaWxhdS1jSlZtYW1oam5md2NpNG1raWdYTER5dTZ5ZGpna21NVHMtMzlNWE5PVGp6SHBnZlVaRkFBVlNVMzVMSXc?oc=5",
-    "published_date": "2026-11-27",
-    "published_at": "2026-11-27 22:34",
-    "aid": "6d48a1d28ca5"
    }
   ],
   "2026-11-hana-savings": [

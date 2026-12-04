@@ -1,7 +1,19 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-05T06:54:58+09:00",
+ "generated_at": "2026-12-05T07:56:26+09:00",
  "items": [
+  {
+   "id": "4122e619cac3",
+   "title": "삼성증권, 개인정보 유출 고객에 최대 1000만원 보상보험 지원 - 라이센스뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwMG5QcG1kR01paWpnenFZQnVHdUhkNEZYdXpldkMwd2o0Wl9NRjZWR2toQVlWUmN2SkpKeWZ2ZjdqbVNBbUQwS09IdFhDdjVzMF9aNzhibUJvcGwtOFItcndDeWFDUnplU1FV?oc=5",
+   "source": "라이센스뉴스",
+   "published": "2026-12-05 06:05",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
+  },
   {
    "id": "c5fe9f11aae6",
    "title": "'개인정보 유출' 1년도 안 지났는데 ..언더아머 또 털렸다 - SBS Biz",
@@ -237,6 +249,19 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
+  },
+  {
+   "id": "49fa1c7d1409",
+   "title": "산업은행 해킹 정황…“퇴직연금 정보 등 유출 가능성” - KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPZ3VoVG1VWEZwSUp0eVdNZ1hGaXVCS1lFUTFwWWxYbjdOREJmUWI4VHZmM0JfNFctV01ESk16enIwOEVqN1JERUwzNlYwT0N0TDAzMUZHM0o4UmpZYXkyZnl3NkRYZw?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2026-12-04 21:37",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
   },
   {
    "id": "c15a422737e8",
@@ -834,6 +859,18 @@ window.SIT_CANDIDATES = {
     "은행"
    ],
    "query": "고객정보 유출"
+  },
+  {
+   "id": "a4c7636ce812",
+   "title": "산업은행, 퇴직연금 정보 유출 가능성…외부 접속 IP 긴급 차단 - 스포츠한국",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aM252NGFjM1o5QVV6eTFtcGJlelFtejdZNWxpNl9qUXFjR2FUTW9aMXZfWjJKWkpwZ1l4dmtURGdHUjI0NjZlSlVaZExpTWg3UkJ4NmVYY0pyWERKZ21SWUZsWFQzczlXQzVVQm1rX03SAXRBVV95cUxOSXhCVFUweFdRbjNTa0RvMTRKSzNkMy1LNzVuNU54dGktS0x0SDY3R091RmlEdnBNN3ZENDlqWktfNlcxYS1abkxDVG9pckIwazJvSFlJczhHc1NlNVRvTUdBSUxHMnZ3bTRMOTd6Y01DTWFVSA?oc=5",
+   "source": "스포츠한국",
+   "published": "2026-12-04 18:05",
+   "keywords": [
+    "유출",
+    "은행"
+   ],
+   "query": "침해사고 신고"
   },
   {
    "id": "c902d1125bda",
@@ -1844,6 +1881,18 @@ window.SIT_CANDIDATES = {
    "query": "고객정보 유출"
   },
   {
+   "id": "793567ba912d",
+   "title": "NC 다이노스 개인정보 유출…홈페이지 접속 키 뚫렸다, 아동 정보까지 노출 - 진주인터넷뉴스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qTkJjaEtaQU4tN3VGdWdjR20weXhBSzczdzR6b2JrRTJ5LTc5TURLVk03ZjF3ZmpYb2Jfc0djMUxyc2VKU09HYWxkOGM2Vy1aSndmR2VHQWpDeG9oMldrN3JrTDVhVm10NUxyN0REWXllUQ?oc=5",
+   "source": "진주인터넷뉴스",
+   "published": "2026-12-04 10:00",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
    "id": "75637fbb6a2a",
    "title": "윤선희 서울시의원, ‘서울 AI 라운지’ 개인정보 유출 우려 지적··· “2시간 단위 즉시 초기화” 확답 이끌어 - 경남포스트",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3WGd1YXAwYVFYbnhySTVnd0dCcm1TZlRBOFVPd21PeHVIdHAybl9BUXNxNEk5V0xvc1hGZWVHZ0pKazNGQmtqNWRiYm9MUkx0?oc=5",
@@ -2328,53 +2377,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "카드사 개인정보 유출"
-  },
-  {
-   "id": "56d0daa5808b",
-   "title": "모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고 - 데일리시큐",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOV3F4WnlPS04zd0J3VUI5NXZwRzNjaGZ2NFVvanc3OXNVLVRnSzg4emtHZlFzUFNaLXZuU0tSNHllaHpxSEVhOF83cnQ1Q2JqazVJbUxCVG9QTXNOTjlsRHprUk1veWVPQjl0Yg?oc=5",
-   "source": "데일리시큐",
-   "published": "2026-12-03 16:34",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "6d9ddc01a283",
-   "title": "바른손카드 또 털렸다... 이번엔 신랑·신부·혼주 연락처부터 축의금 계좌번호까지 유출 - 보안뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GTkpaVlMwSGVpSVQ4dUR1ZGl2SUxIRXhodi1iVmpfdTNoNDFIdjZsU2c5TXdMU3gzcldJNnNnTV9YakxGYVRIb2lvU3BrZUI2bTlTYktMdURyV1EtSUJFc01pVTN2RjJmSDkw?oc=5",
-   "source": "보안뉴스",
-   "published": "2026-12-03 16:30",
-   "keywords": [
-    "유출"
-   ],
-   "query": "카드사 개인정보 유출"
-  },
-  {
-   "id": "59c0f667058d",
-   "title": "티오더, 해킹으로 점주·고객 정보 유출···피해 규모 미공개 - 증권경제신문",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DZWs5VVZJeDNoN3B3dlVlQV9SQ3FHaTZqOWk1Z2kxaFB1UjhRTmNKME16eS1CUlowaTBvSzRuRG5XSlNKTk1xMktvbU5scEYtS2hqY3c0UzNkNzcyU1ViTVVfWG00aFFIOERqMjBzUFhrRE3SAXZBVV95cUxPakloU2FpZEI2WkQ4OVZLYm9sQkoweWl1blV2dUtvdWlyNE5hRF9ZTTUwUDZlUExGeUZKMFZWQlAzN2tPZW13YVRDMEQ3V2Y3UnB4eldlYzhBYkYzdEFDbW5ad08zVVNUNGZOVnFTUm9ieHZTZkJn?oc=5",
-   "source": "증권경제신문",
-   "published": "2026-12-03 16:25",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "카드사 개인정보 유출"
-  },
-  {
-   "id": "cb4274880249",
-   "title": "멀티 클라우드 기업 옵스나우서 해킹 사고…고객 정보 유출 - 뉴스임팩트",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ca3Y5T3VOWGNoSkZCSS04MEZoWDBfU2NvWWVQZ25hUm5WYzhXU0NFUVd3V0w2Tl8wTjM5OXRabUVoOXlidk4ybVZPUUx5U1Rsel9yT1oybFFZTzZFWVgzdm9EcUZYUTNoZEhST2JRZkd3dw?oc=5",
-   "source": "뉴스임팩트",
-   "published": "2026-12-03 16:23",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "고객정보 유출"
   }
  ]
 };

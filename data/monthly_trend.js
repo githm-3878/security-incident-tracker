@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-05T06:56:18+09:00",
+ "generated_at": "2026-12-05T07:57:49+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6105,6 +6105,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "외주업체",
+     "date": "2026-11-17",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "외주업체 해킹에 고객정보 줄줄이…가상자산거래소 보안 허점",
+     "dup": false
+    },
+    {
      "org": "메가커피",
      "date": "2026-11-17",
      "type": "hacking",
@@ -6317,7 +6325,7 @@ window.SIT_TREND = {
      "date": "2026-11-24",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "하나저축은행도 해킹…고객 552명 정보 유출",
+     "title": "하나저축은행도 고객 552명 개인정보 유출…“피해 구제 지원 절차 마련”",
      "dup": false
     },
     {
@@ -6489,8 +6497,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 70,
-   "pii": 51
+   "count": 71,
+   "pii": 52
   },
   "2026-12": {
    "orgs": [
@@ -6532,14 +6540,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "possible",
      "title": "금융권 해킹 피해 눈덩이…거래소·금투협 이어 에프앤가이드도 유출",
-     "dup": true
-    },
-    {
-     "org": "더존비즈온",
-     "date": "2026-12-01",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "더존비즈온 백업서버 해킹 여파로 한화커넥트도 정보 유출 우려",
      "dup": true
     },
     {
@@ -6719,6 +6719,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "교계",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "교계, 사이버 공격 노출 확산⋯ 보안 ‘비상등’ 켜졌다",
+     "dup": false
+    },
+    {
      "org": "망고페이",
      "date": "2026-12-03",
      "type": "hacking",
@@ -6759,11 +6767,27 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "더존비즈온",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "[이슈 진단] 해킹은 더존비즈온이 당했는데…사고 대응과 언론 노출 부담 떠안은 고객사들",
+     "dup": true
+    },
+    {
      "org": "레진코믹스",
      "date": "2026-12-03",
      "type": "hacking",
      "pii": "confirmed",
      "title": "레진코믹스,고객센터 상담 내역 유출 사고 인정",
+     "dup": false
+    },
+    {
+     "org": "비대면진료",
+     "date": "2026-12-03",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "비대면진료 '굿닥'서 환자 9만 명 개인정보 유출",
      "dup": false
     },
     {
@@ -6773,6 +6797,14 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "게임 서버 플랫폼 ‘뒤끝’ 또 해킹…콘솔 계정 2.9% 정보 유출, 2차 인증 초기화",
      "dup": false
+    },
+    {
+     "org": "한국투자저축은행",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "한국투자저축은행 유출 대부분 '대출 신청 고객'…당국 점검에도 해킹 이어져",
+     "dup": true
     },
     {
      "org": "소비자단체협의회",
@@ -7015,14 +7047,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "로슈",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "none",
-     "title": "로슈, 사이버 공격 의혹에 비상 대응 절차 가동",
-     "dup": false
-    },
-    {
      "org": "화순전남대병원",
      "date": "2026-12-04",
      "type": "ransomware",
@@ -7053,10 +7077,18 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "큰사람커넥트, 알뜰폰 '이야기모바일' 회원정보 유출",
      "dup": false
+    },
+    {
+     "org": "AI로",
+     "date": "2026-12-05",
+     "type": "hacking",
+     "pii": "none",
+     "title": "AI로 해킹도 일상화…획일적 보안 규제, 오히려 약점 될 수도",
+     "dup": false
     }
    ],
-   "count": 60,
-   "pii": 36
+   "count": 62,
+   "pii": 37
   }
  }
 };
