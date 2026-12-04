@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-05T07:57:49+09:00",
+ "generated_at": "2026-12-05T08:57:33+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5953,11 +5953,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "메타엠",
+     "org": "SKT",
      "date": "2026-11-12",
      "type": "hacking",
-     "pii": "confirmed",
-     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
+     "pii": "none",
+     "title": "SKT, 침해사고 위기대응 조치 고객 과반 긍정 평가…보안 안심은 과제",
      "dup": false
     },
     {
@@ -5974,6 +5974,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "‘코인마켓 1호 신고’ 플라이빗도 개인정보 유출⋯고객 40명 피해",
+     "dup": false
+    },
+    {
+     "org": "메타엠",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
      "dup": false
     },
     {
@@ -5998,14 +6006,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "한화오션, 해킹 방어시스템 VLCC 인도 국내 첫 선박 인도 전 사이버 보안 인증",
-     "dup": false
-    },
-    {
-     "org": "SKT",
-     "date": "2026-11-13",
-     "type": "hacking",
-     "pii": "none",
-     "title": "SKT 침해사고 뒤 '성실성' 평가 90% 회복…고객을 직접 보호한 조치에 높은 평가",
      "dup": false
     },
     {
@@ -6065,14 +6065,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "강원대",
-     "date": "2026-11-16",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "강원대 연구통합관리시스템 해킹…사용자 27명 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "서울시립대",
      "date": "2026-11-16",
      "type": "hacking",
@@ -6086,6 +6078,22 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "삼성전자, 랜섬웨어 조직 ‘N0n’ 해킹 사이트에 등장…스마트TV 광고 데이터 탈취 주장...삼성 측 \"북미 제3자 벤더 보안 사고...조사 진행중\"",
+     "dup": false
+    },
+    {
+     "org": "강원대",
+     "date": "2026-11-16",
+     "type": "hacking",
+     "pii": "none",
+     "title": "[단독] 강원대·대구한의대 산학협력단 동시 해킹…오전 6시 22분, 똑같은 침해 시각에 주목",
+     "dup": false
+    },
+    {
+     "org": "배재대",
+     "date": "2026-11-16",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "배재대 해킹으로 학생·교직원 개인정보 유출…LMS·학사시스템 동시 피해",
      "dup": false
     },
     {
@@ -6209,14 +6217,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "배재대",
-     "date": "2026-11-19",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "배재대, LMS·학사시스템 해킹에 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "스웨즈락코리아",
      "date": "2026-11-19",
      "type": "hacking",
@@ -6325,7 +6325,15 @@ window.SIT_TREND = {
      "date": "2026-11-24",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "하나저축은행도 고객 552명 개인정보 유출…“피해 구제 지원 절차 마련”",
+     "title": "하나저축은행도 정보 유출… 고객 552명 개인정보 빠져나가",
+     "dup": false
+    },
+    {
+     "org": "디지털자산업자",
+     "date": "2026-11-24",
+     "type": "hacking",
+     "pii": "none",
+     "title": "디지털자산업자, 해킹 피해 과실 없어도 배상…금융사 수준 규제",
      "dup": false
     },
     {
@@ -6497,8 +6505,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 71,
-   "pii": 52
+   "count": 72,
+   "pii": 51
   },
   "2026-12": {
    "orgs": [
@@ -6556,14 +6564,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "서틱, 11월 지갑 침해 손실 2억760만달러(약 2770억원)",
-     "dup": false
-    },
-    {
-     "org": "보람상조리더스",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "보람상조리더스 해킹…사원 개인정보 및 은행 계좌번호 유출",
      "dup": false
     },
     {
@@ -6783,28 +6783,12 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "비대면진료",
-     "date": "2026-12-03",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "비대면진료 '굿닥'서 환자 9만 명 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "게임",
      "date": "2026-12-03",
      "type": "hacking",
      "pii": "confirmed",
      "title": "게임 서버 플랫폼 ‘뒤끝’ 또 해킹…콘솔 계정 2.9% 정보 유출, 2차 인증 초기화",
      "dup": false
-    },
-    {
-     "org": "한국투자저축은행",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "한국투자저축은행 유출 대부분 '대출 신청 고객'…당국 점검에도 해킹 이어져",
-     "dup": true
     },
     {
      "org": "소비자단체협의회",
@@ -6836,14 +6820,6 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "액센츄어, 한 개 환경서 침해사고 조사…랜섬웨어 조직 ‘35GB 탈취’ 주장",
-     "dup": false
-    },
-    {
-     "org": "원주",
-     "date": "2026-12-03",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "[단독]원주 개인정보 유출 파장…행정사무조사 재추진",
      "dup": false
     },
     {
@@ -7087,8 +7063,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 62,
-   "pii": 37
+   "count": 59,
+   "pii": 34
   }
  }
 };

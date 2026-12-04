@@ -1,60 +1,24 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-05T07:56:26+09:00",
+ "generated_at": "2026-12-05T08:56:13+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
-  {
-   "id": "auto-2026-12-04-37872e88",
-   "org_name": "프리텔레콤",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05 00:32",
-   "sources": [
-    {
-     "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00NVFDOW1LTkM4eVVNSEp0b2dBY2FuRE9ydlRDNlNZT1FMNEpkOFh4Nkxfc0JRUHdyTGhiWmxMWnZXQXlrYzZDdkd2cS1neVZKdWNKZFhCWkw0VGc1Y2xsVjBJR1E5aWFaUXNSRg?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 00:32",
-     "aid": "1310018a4722"
-    },
-    {
-     "title": "[단독] 프리텔레콤 뒤늦게 5만 7731명 유출 안내···납부정보도 포함",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMlQ1S01kNEdSVlVhcDVYMWs5eE9Bd2NHcUlqQ0xyNEF3U2w3cjBpNHJ2MWtBMl9LcGNHa0tzWmFYZHJENzJaUE9lZUgwczVoRVY3NGRWZ1RMWjhZUmY0RzBuV3JXT1hqRFRN?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 22:37",
-     "aid": "320916b6420d"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-04",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-04",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 57731,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-05). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-05"
-  },
   {
    "id": "auto-2026-11-30-509d8a21",
    "org_name": "굿닥",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-04 20:37",
+   "last_seen": "2026-12-05 08:31",
    "sources": [
+    {
+     "title": "강남언니 이어 굿닥까지…반복되는 환자정보 유출, 예약서비스 보호체계 도마",
+     "publisher": "MEDI:GATE NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kTG5SN2V4V0xEeDFqXzNZWmJKUTBUckxBX0hZbHg0QVVVbVYzWGZ5NS1uU3FwaG9NUmZOYzhTOWVhVHVLdWJWVU15VUpheUhWNmVoOXR2TQ?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 08:31",
+     "aid": "01c24ec79053"
+    },
     {
      "title": "굿닥 개인정보 9만명 유출…\"비대면 플랫폼, 민감정보 보호장치 구멍\"",
      "publisher": "약사공론",
@@ -143,9 +107,53 @@ window.SIT_AUTO = {
    "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (약사공론 2026-12-04). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "굿닥 개인정보 9만명 유출…\"비대면 플랫폼, 민감정보 보호장치 구멍\"",
-   "description": "구글 뉴스에서 자동 수집한 보도 9건을 하나의 사고로 묶었습니다. 최신 보도: “굿닥 개인정보 9만명 유출…\"비대면 플랫폼, 민감정보 보호장치 구멍\"” (약사공론). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-04"
+   "summary": "강남언니 이어 굿닥까지…반복되는 환자정보 유출, 예약서비스 보호체계 도마",
+   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “강남언니 이어 굿닥까지…반복되는 환자정보 유출, 예약서비스 보호체계 도마” (MEDI:GATE NEWS). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
+  },
+  {
+   "id": "auto-2026-12-04-37872e88",
+   "org_name": "프리텔레콤",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-05 00:32",
+   "sources": [
+    {
+     "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00NVFDOW1LTkM4eVVNSEp0b2dBY2FuRE9ydlRDNlNZT1FMNEpkOFh4Nkxfc0JRUHdyTGhiWmxMWnZXQXlrYzZDdkd2cS1neVZKdWNKZFhCWkw0VGc1Y2xsVjBJR1E5aWFaUXNSRg?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 00:32",
+     "aid": "1310018a4722"
+    },
+    {
+     "title": "[단독] 프리텔레콤 뒤늦게 5만 7731명 유출 안내···납부정보도 포함",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMlQ1S01kNEdSVlVhcDVYMWs5eE9Bd2NHcUlqQ0xyNEF3U2w3cjBpNHJ2MWtBMl9LcGNHa0tzWmFYZHJENzJaUE9lZUgwczVoRVY3NGRWZ1RMWjhZUmY0RzBuV3JXT1hqRFRN?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 22:37",
+     "aid": "320916b6420d"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 57731,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-05). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
   },
   {
    "id": "auto-2026-12-01-637b7df7",
@@ -492,7 +500,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 고객정보 '추가 유출' 확인",
-   "description": "구글 뉴스에서 자동 수집한 보도 113건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 고객정보 '추가 유출' 확인” (세이프타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 111건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 고객정보 '추가 유출' 확인” (세이프타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -1052,6 +1060,22 @@ window.SIT_AUTO = {
      "aid": "a4fa976e9efc"
     },
     {
+     "title": "삼성화재 위탁업체 해킹…고객 18명 휴대전화번호 유출",
+     "publisher": "쿠키뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTaFNRT29fMGJkOThNcnM0c1NFRFdwRHZ3WktkR3N0QXhZX0JyOFdOcHhMSEl1V0NVeTBWRHVCVDV4WWpQaE8yamViSy0yS0pSRTNLVEVOVWt0cUdCUkZDU1BDVQ?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 17:17",
+     "aid": "f92f2a43bb96"
+    },
+    {
+     "title": "삼성화재 위탁업체서 고객정보 18건 유출",
+     "publisher": "한국금융경제신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OS1lrMXBqN3BFUDVOYUdVdDBfY2FQN1NCOEJyT1ZUT2dnZHhnc1k1cUZDMDVKNmF3elNvanNQbVhGRk1idnZoMmx0dkJxeXlTdm56ZXFBTEpxNTdiSHNXUEtzRjhwTzRXV3BQaTVtT0PSAXBBVV95cUxNTktZazFwajdwRVA1TmFHVXQwX2NhUDdTQjhCck9WVE9nZ2R4Z3NZNXFGQzA1SjZhd3pTb2pzUG1YRkZNYnZ2aDJsdHZCcXl5U3ZuemVxQUxKcTU3YkhzV1BLc0Y4cE80V1dwUGk1bU9D?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 17:10",
+     "aid": "76be6a280a4c"
+    },
+    {
      "title": "삼성화재, 상담 위탁업체 메타엠 해킹으로 고객 휴대전화번호 18건 유출",
      "publisher": "알파경제",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YeEdhMXRpcHdEUy1ZQ2JNQVp4MmJXZk9KYzZpVW5MT3hTZVVQYmI3NWYxa3A5QU1kNnAtSE5xQnRlS2QzQjYzQUJMT3dfV3Byd3RRemY2czY3Nlc4Zk91UWdIdDFVZUZwcXlKcWxB?oc=5",
@@ -1226,22 +1250,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 15:50",
      "aid": "312e253508f8"
-    },
-    {
-     "title": "삼성화재, 고객 휴대전화번호 18건 유출…위탁업체 해킹 피해",
-     "publisher": "더팩트",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0S3phN3FubjRMQUVOODZCVldnYjQ1cEhGcVc4d25yX1ZXX0hNTzhRUUVOelZTSVZKVC1kQmktYVBVUmpoSi1BTXF2WmJwQklsdjVCZDdNYjQyUdIBVEFVX3lxTFB1QjdfbC1VaXFlTW5FRWNvclI3YU9saFRmTTUtREtXVFVqQ2IwTGlRc1ktWl9iVi1qc0NtVnZsdkZSYW1lb2Rrc3JISjJaUDJyTkljZg?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:49",
-     "aid": "632e66b64c6e"
-    },
-    {
-     "title": "삼성화재, 위탁업체 해킹에 고객 18명 전화번호 유출…보험업계 보안 우려 확산",
-     "publisher": "데일리한국",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Rc1pqZDR5cnNvN2hUcWkyLTAwNUlHNXNYelNWaFhVMG5NLU5KWEVrQ0hmWHRDc2VyV3hkR25QOFc4QVJhV1lhS2p3ZzJIbTVpaEJmMkFNVUdSUWZOS0JZWlhBUnhmRWtac3BQSDBGVdIBc0FVX3lxTE9iZjJ0d3cyNVVsQjZmRGtHZmtFbXdLM1J3V0s4WDE2MVdqblhkS1ZKZE1VdFJvZXNJUDdncnoyOElPWlpJbmNDeXF6M0JCUThrNmlfU2ptS1FSUk51RGc2dms1X0x1bUFNVmgzRndmSWRURk0?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:49",
-     "aid": "f48a2ac201fb"
     }
    ],
    "org_sector": "finance",
@@ -1260,7 +1268,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 52건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 54건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -5207,8 +5215,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05 03:56",
+   "last_seen": "2026-12-05 07:54",
    "sources": [
+    {
+     "title": "산업은행 퇴직연금·뱅킹 시스템 해킹 정황…개인정보 유출 가능성 조사",
+     "publisher": "월요신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SaWpCdDd1dWRmTDl2MjQ3cDYtbWFvZlVIazQ2SW5uMVloaFdOdjdKeEV2RDRtMjgxaHFuejB6b2RMb3EtZ3ctOTFMczQwNjUxemJqdTYyaExoXzNfazZqN0IxQzBYOXJZSHc?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 07:54",
+     "aid": "925e85d95c1d"
+    },
     {
      "title": "산업은행 퇴직연금·뱅킹 해킹 정황…금융당국 현장점검",
      "publisher": "Dosya Haber",
@@ -5520,14 +5536,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-04",
      "published_at": "2026-12-04 17:48",
      "aid": "761530b1b545"
-    },
-    {
-     "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1meExjNlZrNmZpZE42UXd0cjlmankyVjVmXzlzTEx5V2ZDT1ltRUJSYnZJaHptbEx5ZG9PSmJRZzVNVmtYSEZmMHFudkxJRDhlNW83QjFfWlJLaEXSAWBBVV95cUxPSlp1U0p1aUhJNWZ2Yi1pNkFLODZycE1uNHBfNlczVWhGUWNTLWNkQkMya2ZUV1lJeUdoWUFHa2JBVFJoMXJoTVpJdTNoUUFTZkJkZDdnSEFqRGk4VHFZV0U?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 17:47",
-     "aid": "a692874ff1b9"
     }
    ],
    "org_sector": "finance",
@@ -5545,8 +5553,8 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "산업은행 퇴직연금·뱅킹 해킹 정황…금융당국 현장점검",
-   "description": "구글 뉴스에서 자동 수집한 보도 42건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 퇴직연금·뱅킹 해킹 정황…금융당국 현장점검” (Dosya Haber). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "산업은행 퇴직연금·뱅킹 시스템 해킹 정황…개인정보 유출 가능성 조사",
+   "description": "구글 뉴스에서 자동 수집한 보도 43건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 퇴직연금·뱅킹 시스템 해킹 정황…개인정보 유출 가능성 조사” (월요신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {

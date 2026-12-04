@@ -1,7 +1,44 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-05T07:56:26+09:00",
+ "generated_at": "2026-12-05T08:56:13+09:00",
  "items": [
+  {
+   "id": "01c24ec79053",
+   "title": "강남언니 이어 굿닥까지…반복되는 환자정보 유출, 예약서비스 보호체계 도마 - MEDI:GATE NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kTG5SN2V4V0xEeDFqXzNZWmJKUTBUckxBX0hZbHg0QVVVbVYzWGZ5NS1uU3FwaG9NUmZOYzhTOWVhVHVLdWJWVU15VUpheUhWNmVoOXR2TQ?oc=5",
+   "source": "MEDI:GATE NEWS",
+   "published": "2026-12-05 08:31",
+   "keywords": [
+    "유출"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "cf52d4fdd271",
+   "title": "야구팬도 예비부부도 털렸다…일상이 된 개인정보 유출 - 서울경제TV",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52ZllrU0tUZHVPUTVGa3Y0UmJBemVZTDFVd2dHU2dicUkwMkNDNFVubzBfOUtLeGNQZ2xFOFFVbFdGZ3oyMnhuTW9HVkJRX1gxTmRRNmdTTVFjZWNCU3pWa0lGbWw?oc=5",
+   "source": "서울경제TV",
+   "published": "2026-12-05 08:00",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
+   "id": "925e85d95c1d",
+   "title": "산업은행 퇴직연금·뱅킹 시스템 해킹 정황…개인정보 유출 가능성 조사 - 월요신문",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SaWpCdDd1dWRmTDl2MjQ3cDYtbWFvZlVIazQ2SW5uMVloaFdOdjdKeEV2RDRtMjgxaHFuejB6b2RMb3EtZ3ctOTFMczQwNjUxemJqdTYyaExoXzNfazZqN0IxQzBYOXJZSHc?oc=5",
+   "source": "월요신문",
+   "published": "2026-12-05 07:54",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행",
+    "개인정보"
+   ],
+   "query": "은행 해킹"
+  },
   {
    "id": "4122e619cac3",
    "title": "삼성증권, 개인정보 유출 고객에 최대 1000만원 보상보험 지원 - 라이센스뉴스",
@@ -2342,41 +2379,6 @@ window.SIT_CANDIDATES = {
     "유출"
    ],
    "query": "개인정보 유출"
-  },
-  {
-   "id": "049a9ba953f1",
-   "title": "개보위 내년 예산 1099억원…유출 예방·피해자 구제 투자 확대 - 쿠키뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56a2pDSFhXWVprVzMweDJwakVUMU1hbVQ4TnRtV2V3emF5X1B4dnptZ0JnVUNNV1lFcmNyWXUwa3l3QkZQbS1lenU5VkU5Rko5OXRYRTlDNWcwUXNXV095RkpIaw?oc=5",
-   "source": "쿠키뉴스",
-   "published": "2026-12-03 16:46",
-   "keywords": [
-    "유출"
-   ],
-   "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "44ddff2c3959",
-   "title": "프로야구 NC 홈페이지서 이름·전화번호 등 ’개인정보 유출’ - 연합뉴스TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZTXRYQTdXS3RRYlpkVFBKQmFEQUZVLS1mS3ZRalE3TkJtSGt0czBhRVRnX3BLZE4yamcxZC1KeDY1dl9TdENLNHlQcmFoTXdROG53TVdlVWtfUktFMzNfM2xPMGM2Vms?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-03 16:44",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "8f32fb4660f4",
-   "title": "중기부, '모두의 창업' 개인정보 유출 업체 선정 취소…1년간 참여 제한 - 전자신문",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFQU43Tmh6a1U3T05xV2t6bEJtMEN2bkFrM0NsQldPZHZLSTNBeWRINnZuVHhleUg2dnpiZnp2NkdIMlhCVHBDd2p4eGcxQQ?oc=5",
-   "source": "전자신문",
-   "published": "2026-12-03 16:43",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "카드사 개인정보 유출"
   }
  ]
 };
