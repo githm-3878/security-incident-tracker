@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-04T14:14:28+09:00",
+ "generated_at": "2026-12-04T16:22:20+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -384,7 +384,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통`",
-   "description": "구글 뉴스에서 자동 수집한 보도 93건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통`” (매일신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 91건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통`” (매일신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -1260,7 +1260,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 64건을 하나의 사고로 묶었습니다. 최신 보도: “권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 66건을 하나의 사고로 묶었습니다. 최신 보도: “권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -2248,6 +2248,14 @@ window.SIT_AUTO = {
      "aid": "eccf15b58c9a"
     },
     {
+     "title": "금융투자협회 AI 해킹공격으로 16명 '정보유출'",
+     "publisher": "세이프타임즈",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEVmkwWUx2c3c3TkJlUng4cWRzMDdabFBOa3plWTlOdmw3b05Xb1VYbVRKdldWcWJQZFRIQmRBMEsxVU9IRGpjZzllR1JjS21JeXBSZEJ0WFVUajZlOFNTVi16TzFaNmpQcDJFaFg2d9IBc0FVX3lxTFBYTTdoRWk2VElpOU9fQ3k4X0pQcndEYnhwR0xZY0tLNHpkWWJnaG1ZQkRFZ1k1RS13ay03VG1qdDZVcTdJZ2EtVWRaMzVlZmloenhYaElPcmtoMXYzMWtxVThuakMxZGZET1U0Y2taWXJ0WEE?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 16:09",
+     "aid": "9acba1b75f29"
+    },
+    {
      "title": "거래소 이어 금투협도 해킹 피해…'AI활용' 16명 개인정보 유출",
      "publisher": "티제이비",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nbmFMV1BXQmxrZFA5RTdlYlJfRmhhc2lXbGt4a21QN01QclhBVVVSSUNXQjdRejg0ckQ3Y3liSW16MjV0YW96bVVOSGdvTU43ZFNuXzRiM1M0TFFuX1h0SjhCVjRldjV1Tnc?oc=5",
@@ -2288,7 +2296,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 19건을 하나의 사고로 묶었습니다. 최신 보도: “거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 20건을 하나의 사고로 묶었습니다. 최신 보도: “거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -5098,6 +5106,42 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-04-ebdd4cf3",
+   "org_name": "캐시워크",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04 14:30",
+   "sources": [
+    {
+     "title": "[단독] 캐시워크·트로스트 개인정보 유출…정신건강 민감정보까지 털려",
+     "publisher": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FRXNGVDFuanlxT3NRcng2bDlYSUl6UlFvdmZYLW1qajhVV2ZlNDBnNWZnTG1EQkZTRHFzOWNaSXdWX2paMG9VX1ljM1R4azh4bm1zZzhPSjZmZFg5SWw4aEw5ZjQ?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 14:30",
+     "aid": "a8062afae13a"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "[단독] 캐시워크·트로스트 개인정보 유출…정신건강 민감정보까지 털려",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] 캐시워크·트로스트 개인정보 유출…정신건강 민감정보까지 털려” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-04"
+  },
+  {
    "id": "auto-2026-12-04-21d94c42",
    "org_name": "원익H&X",
    "org_subsector": null,
@@ -5167,6 +5211,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "[서울시의회] 서울시 개인정보 유출되면 시민 피해 보상은?…배상보험도 예산도 없다",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[서울시의회] 서울시 개인정보 유출되면 시민 피해 보상은?…배상보험도 예산도 없다” (트래블바이크뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "auto-2026-12-04-c35c251b",
+   "org_name": "엔피코어",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04 10:28",
+   "sources": [
+    {
+     "title": "엔피코어, 랜섬웨어 막는 독자 보안기술로 日공략...'랜섬마루' 현지 중소기업 공급",
+     "publisher": "더페어",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pcXJpOEszWUxCTnBOOUJ0ZjY3NzgxY09hNUhiRzVOTnAxN1d0QlVjbXk4VjI5TlRGUF90OU1XWXktN1Q1X0tNbWZBdlJsbVZmSW9CMEY2TXUtQVNfZ3AwT3JERjFVSnhpUXZNMll5QTM?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 10:28",
+     "aid": "9b114368fc50"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "ransomware",
+   "pii": "none",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "엔피코어, 랜섬웨어 막는 독자 보안기술로 日공략...'랜섬마루' 현지 중소기업 공급",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “엔피코어, 랜섬웨어 막는 독자 보안기술로 日공략...'랜섬마루' 현지 중소기업 공급” (더페어). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -13214,6 +13294,46 @@ window.SIT_AUTO = {
    }
   ],
   "2026-11-samsung-securities": [
+   {
+    "title": "삼성증권, 정보유출 고객에 지원금·보상보험 제공",
+    "publisher": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wZjgxbUFKa3ZPck9wekxlMW1kX3ZPODJ4YXpnTnFXcEZtbVVmNG1UeUluYmowaHBkTm56OGIwMTc5Z3RSRk5WdFgtcFFtQkhvNDg1akcyWlBaeDZ5ZGdHdnQ4Y0JhVzUt0gFuQVVfeXFMTTJZc0tkd1gzV2paelhPLVNmOUVZekdQN0RxWmZoWGhlRy1Ed3paRWNnX3hHZUhaVXlLRGRsb0M5bkhXcUJRLVpVUHZ3ZW9BYU1XSDVvVnpQdUd3WGVYdlJBeGI3dDNwMDBjbkFVNmc?oc=5",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 15:54",
+    "aid": "3db4aa377df8"
+   },
+   {
+    "title": "삼성증권, 정보유출 고객에 3만원·보상보험…2차 피해 전액 보상",
+    "publisher": "뉴시안",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vRHhwSUtPMDh4OUc0eDZGdEsxd2dtWnhTaUdaclAtUWhONm9ETmhhb0NTM05KWWlMSTQ1eUpRNllodWNUY3l0RXBPcEtDNXIzeHdSQUxQTkhHWGh3X080aXdIQkpZQ08weG5qYw?oc=5",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 15:53",
+    "aid": "3fca24103500"
+   },
+   {
+    "title": "삼성증권, 정보유출 고객에 3만원 지원금·1개월 수수료 면제",
+    "publisher": "뉴시스",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ed3dRa1c1ajFuZmd5bFl1RWZ0NWNXVy1CcWVpZXpiTk9odHRyRWVOWjU5QmFhYUJKZEVEdWZUZ1M5blVCbFRvUVFXUGZrTU9QLUZ0alg5bWZSMjNKZGdPOHRn?oc=5",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 15:43",
+    "aid": "cd31954dfc91"
+   },
+   {
+    "title": "삼성증권, 개인정보 유출 1만3895명으로 늘어…고객당 3만원 지급",
+    "publisher": "경인방송 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FdU40MnBsMzN5Vzh6VzJ1QlduUy1uS0I4VUF0QzkzN3gwcWQ4eTlaejI4ZFRBbXNxWEtjQzhkN3ZLanlSdnZaZ213amc3eXh1a20xZDVBWmQzUXdZZFVpWEFvSUHSAWhBVV95cUxQaW5OTGk3U1VmRjdzMkhXV2J0ekQ2QXh2ZEJkaFczbWpFVzhwNHRvcW4yMUVYREp2bW5EMnRDa2t5X3lkM1FOckY3ME9Pd2ZTQTlqU2Z0ZmtnUmhOdDlrTDlRT0NNLTdtVg?oc=5",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 15:30",
+    "aid": "bd3944e08749"
+   },
+   {
+    "title": "삼성증권, 개인정보 유출 고객 보호안 발표…\"2차 피해 전액 보상\"",
+    "publisher": "뉴스드림",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GVkN1S2xoc2FfQW1rSE4wQVhVMURsSkxxMWRyVkNMX1VMYXJKWUdDSldRTTRzanZ5clA5TXRXTzh3MGRqOGVkWHdxMUNyVmVJUzlkTjRZem4xaUN0RVMyMEo4ZXFTaFJuc2tz?oc=5",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 15:25",
+    "aid": "a0fd52a86a91"
+   },
    {
     "title": "삼성증권, 고객정보 유출 3927명 추가 확인…총 1만2168명 피해",
     "publisher": "파이낸셜투데이",

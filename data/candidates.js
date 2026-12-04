@@ -1,7 +1,88 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-04T14:14:28+09:00",
+ "generated_at": "2026-12-04T16:22:20+09:00",
  "items": [
+  {
+   "id": "e5c891a299c2",
+   "title": "저축은행 잇단 정보 유출…소형사 대응 인력 깜깜 - 대한데일리",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlRHBETGVfblU0NUdWVGJqYTRyZDkxOUxqMnhrTlJsVUZHWUs1bTEzSmFIaFJWY1BoaWhKM0x6VTctN29QRlI1UkFKdmlmcy1aM0c3bk1wZlpNd3pYOUdxSVBGc3NLcEx4X0dB?oc=5",
+   "source": "대한데일리",
+   "published": "2026-12-04 16:11",
+   "keywords": [
+    "유출",
+    "은행"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "3db4aa377df8",
+   "title": "삼성증권, 정보유출 고객에 지원금·보상보험 제공 - 머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wZjgxbUFKa3ZPck9wekxlMW1kX3ZPODJ4YXpnTnFXcEZtbVVmNG1UeUluYmowaHBkTm56OGIwMTc5Z3RSRk5WdFgtcFFtQkhvNDg1akcyWlBaeDZ5ZGdHdnQ4Y0JhVzUt0gFuQVVfeXFMTTJZc0tkd1gzV2paelhPLVNmOUVZekdQN0RxWmZoWGhlRy1Ed3paRWNnX3hHZUhaVXlLRGRsb0M5bkhXcUJRLVpVUHZ3ZW9BYU1XSDVvVnpQdUd3WGVYdlJBeGI3dDNwMDBjbkFVNmc?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-04 15:54",
+   "keywords": [
+    "유출"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "3fca24103500",
+   "title": "삼성증권, 정보유출 고객에 3만원·보상보험…2차 피해 전액 보상 - 뉴시안",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vRHhwSUtPMDh4OUc0eDZGdEsxd2dtWnhTaUdaclAtUWhONm9ETmhhb0NTM05KWWlMSTQ1eUpRNllodWNUY3l0RXBPcEtDNXIzeHdSQUxQTkhHWGh3X080aXdIQkpZQ08weG5qYw?oc=5",
+   "source": "뉴시안",
+   "published": "2026-12-04 15:53",
+   "keywords": [
+    "유출"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "cd31954dfc91",
+   "title": "삼성증권, 정보유출 고객에 3만원 지원금·1개월 수수료 면제 - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ed3dRa1c1ajFuZmd5bFl1RWZ0NWNXVy1CcWVpZXpiTk9odHRyRWVOWjU5QmFhYUJKZEVEdWZUZ1M5blVCbFRvUVFXUGZrTU9QLUZ0alg5bWZSMjNKZGdPOHRn?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-04 15:43",
+   "keywords": [
+    "유출"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "bd3944e08749",
+   "title": "삼성증권, 개인정보 유출 1만3895명으로 늘어…고객당 3만원 지급 - 경인방송 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FdU40MnBsMzN5Vzh6VzJ1QlduUy1uS0I4VUF0QzkzN3gwcWQ4eTlaejI4ZFRBbXNxWEtjQzhkN3ZLanlSdnZaZ213amc3eXh1a20xZDVBWmQzUXdZZFVpWEFvSUHSAWhBVV95cUxQaW5OTGk3U1VmRjdzMkhXV2J0ekQ2QXh2ZEJkaFczbWpFVzhwNHRvcW4yMUVYREp2bW5EMnRDa2t5X3lkM1FOckY3ME9Pd2ZTQTlqU2Z0ZmtnUmhOdDlrTDlRT0NNLTdtVg?oc=5",
+   "source": "경인방송 뉴스",
+   "published": "2026-12-04 15:30",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "a0fd52a86a91",
+   "title": "삼성증권, 개인정보 유출 고객 보호안 발표…\"2차 피해 전액 보상\" - 뉴스드림",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GVkN1S2xoc2FfQW1rSE4wQVhVMURsSkxxMWRyVkNMX1VMYXJKWUdDSldRTTRzanZ5clA5TXRXTzh3MGRqOGVkWHdxMUNyVmVJUzlkTjRZem4xaUN0RVMyMEo4ZXFTaFJuc2tz?oc=5",
+   "source": "뉴스드림",
+   "published": "2026-12-04 15:25",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "a8062afae13a",
+   "title": "[단독] 캐시워크·트로스트 개인정보 유출…정신건강 민감정보까지 털려 - 매일일보",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FRXNGVDFuanlxT3NRcng2bDlYSUl6UlFvdmZYLW1qajhVV2ZlNDBnNWZnTG1EQkZTRHFzOWNaSXdWX2paMG9VX1ljM1R4azh4bm1zZzhPSjZmZFg5SWw4aEw5ZjQ?oc=5",
+   "source": "매일일보",
+   "published": "2026-12-04 14:30",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
   {
    "id": "dd1391f7aae7",
    "title": "원익H&X, 사명 바꾼 다음 날 '굿닥 개인정보 유출'…이민경 체제 관리·감독 시험대 - 데일리팝",
@@ -96,6 +177,17 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
+  },
+  {
+   "id": "9b114368fc50",
+   "title": "엔피코어, 랜섬웨어 막는 독자 보안기술로 日공략...'랜섬마루' 현지 중소기업 공급 - 더페어",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pcXJpOEszWUxCTnBOOUJ0ZjY3NzgxY09hNUhiRzVOTnAxN1d0QlVjbXk4VjI5TlRGUF90OU1XWXktN1Q1X0tNbWZBdlJsbVZmSW9CMEY2TXUtQVNfZ3AwT3JERjFVSnhpUXZNMll5QTM?oc=5",
+   "source": "더페어",
+   "published": "2026-12-04 10:28",
+   "keywords": [
+    "랜섬웨어"
+   ],
+   "query": "랜섬웨어 공격 피해"
   },
   {
    "id": "9678267c1e88",
@@ -1626,6 +1718,17 @@ window.SIT_CANDIDATES = {
    "query": "공공기관 해킹 개인정보"
   },
   {
+   "id": "f507616c9098",
+   "title": "“대학 100곳 해킹” 주장한 ‘김젠’, 연구관리 시스템까지 노렸다 - 동아일보",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0bG54TjhtUzdsNGVzcTVxRWZhakdjeWxxSFFCOUpqZHZnbTF3QmszS3c0d2lLSEFSbGM1VjNOQzA2TVQxbEdnUENyT2pyR2xfc0hCUnpzVDRkNTg5RGhPbGZ2TW9wTnJzdUZWNGtnTFlZZmdaQlHSAWZBVV95cUxOam1DN0dmT1M5eTBGT1dQREtWdmJtbHZNVUtHbGg5elRJUUc0NFRSTWlZa1cxcFVJZUZZUDVGb1hzR01oMHFRS05IdXRwNzBISThnVkJ2ZUVSWDBnVmFaN2QwNXJ2dUE?oc=5",
+   "source": "동아일보",
+   "published": "2026-12-03 04:30",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "대학 개인정보 유출"
+  },
+  {
    "id": "4236ed53cc49",
    "title": "삼성화재 위탁사 메타엠 해킹…고객 18명 휴대전화번호 유출 - Dosya Haber",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13SWM4dGlnTmdod3dLYWRwdy1XemtuVmV1OWt6bkFJZXdBOTdzX09fYV9qamtWRGVlSW9tbXVxZlZaVnZ1c195V0Q0b3JUMUwwWjR6MDVKc3cxNzJzX3ZjY3N5Ulk?oc=5",
@@ -2253,114 +2356,6 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "고객정보 유출"
-  },
-  {
-   "id": "d984e36f1569",
-   "title": "삼성화재, 위탁업체 해킹에 고객 휴대전화 번호 18건 유출 - 뉴스투데이",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzTDAyLS1GRUR6NDc3QVBocFVZWnJxZU1VdnI3RldsV21QMGYzOUJEUk5zemhHalpBb0kxR3JsUXh2RUJHMzRiLVVKNHE5aDJlclljZFVYa0IxZVNVNXc?oc=5",
-   "source": "뉴스투데이",
-   "published": "2026-12-02 16:15",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "ae2ee7b937c6",
-   "title": "삼성화재, 고객 정보 유출...위탁업체 해킹 사고 - 포쓰저널",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZdEs0d1BYQnVKdkN5Y1ctSUNvSGtOQXpodGx3MWp3Y2JFRFFhS09nUlgyZ2Z5Y3UwVlRVNGIySjZ5M09pRG5wSUNIVGxwaHR6TE5YWXh1X2VCODNWczZwZUJMMU4?oc=5",
-   "source": "포쓰저널",
-   "published": "2026-12-02 16:13",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "6800e130348d",
-   "title": "삼성화재, 위탁업체 해킹에 고객정보 유출…휴대전화번호 18건 - 뉴스락",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yTkJ4Qm8xQlkzS3NZa2pjZzNBa2VSSzhPZmtoNWFvekNmR29JTFMyM3I1WXdyM2J1alM0Y0V5VUFMcVJHcFpwZGRpUXBkeDVWWDRxZEYxR0dVUTJjZ0dVNlp0U19VSXYwN1BhbQ?oc=5",
-   "source": "뉴스락",
-   "published": "2026-12-02 16:07",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "b87ebdbedbbb",
-   "title": "삼성화재 고객 18명 휴대전화번호 유출…메타엠 포렌식서 뒤늦게 확인 - 소셜밸류",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42dVBKZnc5aVliZi1UZXF5bV84SExzUkNnTUVRVTlDZzVkeFhmdHJ0STdlb1VEWk9ZdGluU2hpTndOcGpkR2xCYlB0QWZJcmlLMUVjb19sNnFFZy13bWI2RW5OQdIBbEFVX3lxTE0tVWFUT00yMWRoQTVRWXhDX1JRSUd4VnlaU2JORmxKajNyVkhZSEJnYkNFQzRJZElsTW1kTk1TMWZOclR4OWtwMEJMb2JlWDZjRG5GYUEzSHJfOWU1VlFoRDVsVFdxYVF0Vk1YcQ?oc=5",
-   "source": "소셜밸류",
-   "published": "2026-12-02 16:04",
-   "keywords": [
-    "유출"
-   ],
-   "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "3a098866b387",
-   "title": "삼성화재, \"상담 위탁업체 해킹사고로 고객 18명 전화번호 유출\" - 소비자가 만드는 신문",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10SXhETWFWd0thcXpOWlJDZkxMYVJmNVVCMzE3RzN5UkV0QVNWS2Rvd296dF90YXZVSFZ5c3k3SEFsRTNmd2NzME9WSldab21PRElWZmlGV0VhcEdmU1o5VFhHa3MwaVFqbVVkYnRaWW9YRDA?oc=5",
-   "source": "소비자가 만드는 신문",
-   "published": "2026-12-02 16:01",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "손해보험 해킹 유출"
-  },
-  {
-   "id": "9ace7db8019d",
-   "title": "삼성화재, 위탁사 해킹에 고객정보 18건 유출 - 서울경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLdHhmZWpmSnNsN3NUTlBpN0IzUzRRd1VOaDl2MUtvcW5VakVTZTRiRnRGN19YckM1QlZuTDQ0MDF2Qmx0c3Yxbm8xb1pIX0xhR2c?oc=5",
-   "source": "서울경제",
-   "published": "2026-12-02 15:53",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "8356e3386bac",
-   "title": "삼성화재 고객 18명 개인정보 유출…위탁업체 해킹 여파 - 동아일보",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Xay1sUkJpSEN5QmFFMzFCeU1KTVoxbk8xWktna19RR0x0bWJYcGh2UzFBWEVFVlZZVDc1TXlpRlU0ME5vNFR1THFOaFpyVUhoOS1HUkZ2RFVNV2dQbEtNNDAwV2Ffd9IBZkFVX3lxTE1Xay1sUkJpSEN5QmFFMzFCeU1KTVoxbk8xWktna19RR0x0bWJYcGh2UzFBWEVFVlZZVDc1TXlpRlU0ME5vNFR1THFOaFpyVUhoOS1HUkZ2RFVNV2dQbEtNNDAwV2Ffdw?oc=5",
-   "source": "동아일보",
-   "published": "2026-12-02 15:51",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "7fdfc81da3e0",
-   "title": "삼성화재, 위탁업체 해킹으로 고객 번호 유출 - 스마트투데이",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JRFI3NWhaVlgwRThINTlTXzA3aGNoaDl1NFVJWVZYSW8yeDFJX1VZdWx0amVaeW9JUHpxT01CYlhlRXoxWXNiaVZfRmRtTDF5NWpIMVpFRVZnUTZ6NFo0?oc=5",
-   "source": "스마트투데이",
-   "published": "2026-12-02 15:51",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "생명 해킹 개인정보 유출"
-  },
-  {
-   "id": "312e253508f8",
-   "title": "삼성화재 상담 위탁업체 해킹 피해⋯고객 전화번호 18건 유출 - 아이뉴스24",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TRHJ3WkNZQTlFb2F5T2k3cmVubFYtV2dRQ3gwa3BoSUMtdHNkN1Y4Rkd0UmNZMDg5VjNqWGZTejEzUzJ0N1VzT0FsMA?oc=5",
-   "source": "아이뉴스24",
-   "published": "2026-12-02 15:50",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "해킹 피해 고객"
   }
  ]
 };
