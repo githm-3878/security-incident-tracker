@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-04T12:42:05+09:00",
+ "generated_at": "2026-12-04T14:14:28+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -384,7 +384,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통`",
-   "description": "구글 뉴스에서 자동 수집한 보도 92건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통`” (매일신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 93건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통`” (매일신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -538,6 +538,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 16:56",
      "aid": "0dc9746a6896"
+    },
+    {
+     "title": "삼성화재 “상담 위탁사 메타엠 해킹으로 고객 휴대전화번호 18건 유출 확인”",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZV213bEZLWlJERzVJVzh1dzY5LUViN2Z1bkZTZlJBRXpNTlVvZXZlVFp4UVRLZngyUFNNM2xhZGlCdzBwdEtlZWg3UTU4YXJ6RHBNcEtWVGN1akxLdGwtUGdKNnJQYWVLM0hZ?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 16:51",
+     "aid": "a8b0a897a4f3"
     },
     {
      "title": "“유출 없다”던 삼성화재 고객정보, 정밀 조사서 18건 확인",
@@ -706,14 +714,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 15:45",
      "aid": "4bb03ba91df6"
-    },
-    {
-     "title": "삼성화재 고객정보 유출…외주업체가 보안 사각지대",
-     "publisher": "뉴스웍스",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uUEw3cFZzdVFxVHpPbXhfM2pjQXVPRUxxRkJSc3RUOU1Hb0hMYkdldnl4bmVFWXJUcnp4bTdoMnJKVFNMQ2w1YWZHcHFOLWdMRG8zWTdBT19VYldUSk9Wc3gyM09XM1lNS2VLUHdnVdIBc0FVX3lxTE1hbGkwZm1XYkZzY1c4WUhtNjdZQW5KRk9rcTVMX0M0b2JBd21JV1BrMENXdXRBeGdXZDREYjRHbmtJRzFzX3NteTNiYmpBeVJ4Q3BRR1MxTXh3TUtHM0FFWFlXV09hS1NyQTdXU25HWHJRSTQ?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:42",
-     "aid": "52e5bd3a63df"
     }
    ],
    "org_sector": "finance",
@@ -732,7 +732,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 55건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 57건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -1260,7 +1260,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 67건을 하나의 사고로 묶었습니다. 최신 보도: “권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 64건을 하나의 사고로 묶었습니다. 최신 보도: “권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -1940,6 +1940,22 @@ window.SIT_AUTO = {
      "aid": "bca01b7cd216"
     },
     {
+     "title": "올리브영 회원번호 790명분 유출…해킹으로 임직원·고객 개인정보 유출 : 기업·산업",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZeXFvYWRuLWNVNzhfZWdscWw0Vk5EQ2NUSHItZ01CQnVGcHpfdzdqSWVxcS1oWml4WTZQa01tSWJ6TWUxNlBDbGVkUQ?oc=5",
+     "published_date": "2026-11-27",
+     "published_at": "2026-11-27 14:55",
+     "aid": "d373609eb4c9"
+    },
+    {
+     "title": "CJ올리브영도 개인정보 유출…유통업계 보안 관리 ‘비상’",
+     "publisher": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWQmtHYm5uU1NiNWM2R0hJRjZtU3k2MjVMQkRBaDh1NDBWYS02b2N3eDE0YkJucjc0RmFwQUV4ZjhUTERsQ25VcEFVTUpBaGRIcG91UlJwaTQ4WDQ5dEc0NG5LY18?oc=5",
+     "published_date": "2026-11-27",
+     "published_at": "2026-11-27 14:26",
+     "aid": "c372e0412567"
+    },
+    {
      "title": "올리브영 “해킹으로 고객 등 790명 정보 유출”",
      "publisher": "KBS 뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01YmNOU2FwdHpkTzdhMzVlOFVCMmRoZzZRbW54b1FXdEh2cTdWaVJjZXdOT2RaNHcyazR3eEIza2FPeTBIVmtRUHY0djVaOENDcXkxckVDZmh4dnc?oc=5",
@@ -2092,7 +2108,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 20건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함” (쿠키뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 22건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함” (쿠키뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -5082,6 +5098,42 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-04-21d94c42",
+   "org_name": "원익H&X",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04 14:12",
+   "sources": [
+    {
+     "title": "원익H&X, 사명 바꾼 다음 날 '굿닥 개인정보 유출'…이민경 체제 관리·감독 시험대",
+     "publisher": "데일리팝",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vcEd1ZE9HME92QXJSVUFlUVM2aUtZMTVqZTN1em1tT2FsRDhWMTdTLWhxb2xHeWdfLTNLcVRjdnRyRE4zX2FXREpDZVkxVmhwQ1VieGs3YkRpMUZDTFJsY2FXMDNueHNa?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 14:12",
+     "aid": "dd1391f7aae7"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "원익H&X, 사명 바꾼 다음 날 '굿닥 개인정보 유출'…이민경 체제 관리·감독 시험대",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “원익H&X, 사명 바꾼 다음 날 '굿닥 개인정보 유출'…이민경 체제 관리·감독 시험대” (데일리팝). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-04"
+  },
+  {
    "id": "auto-2026-12-04-23ebf7c5",
    "org_name": "배상보험",
    "org_subsector": null,
@@ -5731,8 +5783,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03 14:57",
+   "last_seen": "2026-12-03 15:41",
    "sources": [
+    {
+     "title": "NC다이노스 홈페이지 털렸다…주소·연계정보에 어린이 회원 부모 정보까지 유출",
+     "publisher": "콕스뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZWVgtWEIxWG01QnluMXRTZ185Q0gtNERkcm9PYk5Sc203N2Z2SElGQVhiUktFdzFrWXh1eWVRdThaZUltMEd2TjB1R1YxMDNXTHgyd0VIMEZoeU13V3pjdGZyaUZNVXg1Y3c?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 15:41",
+     "aid": "3716fc848223"
+    },
     {
      "title": "NC다이노스, 사이버 침해로 개인정보 유출",
      "publisher": "경남도민일보",
@@ -5781,8 +5841,8 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "NC다이노스, 사이버 침해로 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “NC다이노스, 사이버 침해로 개인정보 유출” (경남도민일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "NC다이노스 홈페이지 털렸다…주소·연계정보에 어린이 회원 부모 정보까지 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “NC다이노스 홈페이지 털렸다…주소·연계정보에 어린이 회원 부모 정보까지 유출” (콕스뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -6319,6 +6379,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "메타엠 해킹에 금융·항공·교육·유통업계 피해 확산…콜센터 위탁 보안관리 도마 위",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “메타엠 해킹에 금융·항공·교육·유통업계 피해 확산…콜센터 위탁 보안관리 도마 위” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-02"
+  },
+  {
+   "id": "auto-2026-12-02-a2db6c6b",
+   "org_name": "아만다",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02 16:47",
+   "sources": [
+    {
+     "title": "아만다, 회원 개인정보 유출…비공개 글·위치 활동 기록 포함",
+     "publisher": "비건뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KS3loU3ZLZWRzcGFnLS1tWWZ5bC1Xa1BZSzlVNHVoTzRsclpKb0QtYTRpMEtkQkN4aHRhV0hncWp2dW1DXzk0cjh4Yi0xR3ZEMW1SemNBd21wdE1xcnFkZW1CS1NZQQ?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 16:47",
+     "aid": "c0d7fcf7dc67"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "아만다, 회원 개인정보 유출…비공개 글·위치 활동 기록 포함",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “아만다, 회원 개인정보 유출…비공개 글·위치 활동 기록 포함” (비건뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -6923,6 +7019,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "국민의힘, 개인정보 유출에 정부 ‘뒷북 대응’ 비판",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “국민의힘, 개인정보 유출에 정부 ‘뒷북 대응’ 비판” (한국투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-01"
+  },
+  {
+   "id": "auto-2026-12-01-f0408820",
+   "org_name": "골프존카운티",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01 17:00",
+   "sources": [
+    {
+     "title": "[단독] 골프존카운티 해킹…고객 이름·연락처·골프장 예약정보 유출 가능성",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uMGZsdFFKUzRkQi1MMl9xc183U2M1cllnTVZVOGM4aUFkYUtNZ1hhQ3lUZ3R6alQta2ZycUdSa21DQzQ4TXFDRWR1ZE1oeVlrREJ3Z3YtUmJSdWduYkZGckUwWjNvMG1iQkFQLQ?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 17:00",
+     "aid": "b283f99e4f73"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-01",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-01",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "[단독] 골프존카운티 해킹…고객 이름·연락처·골프장 예약정보 유출 가능성",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] 골프존카운티 해킹…고객 이름·연락처·골프장 예약정보 유출 가능성” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-01"
   },
   {
@@ -13107,6 +13239,14 @@ window.SIT_AUTO = {
     "aid": "0195e3076117"
    },
    {
+    "title": "삼성증권, 고객정보 유출 1만2168명으로 확대…2차 검증서 47.7% 늘어 By 알파경제 alphabiz",
+    "publisher": "Investing.com 한국어",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JNXd0TXJVd2dxMG1iaElINmw3T1JhRERRZEo3REZWdXRyUXo0S1pES2hnUTBqeFMzZkhZTFp0MmluZmdFVWNpSGNkaHNaeXY0WEpnRHI1NldrVDVUbFBLbmFiUXk3SkF3Tm1rUVRwTXk?oc=5",
+    "published_date": "2026-11-28",
+    "published_at": "2026-11-28 09:39",
+    "aid": "a61a1218b6fe"
+   },
+   {
     "title": "삼성증권 해킹 개인정보 유출 1만2천168명…피해 고객 3천927명 늘어",
     "publisher": "국제뉴스",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrd2JzOFA5d29vY1MxTnpObkkxYV9TLU5lMFJzUDEyMTV3WHloVy12Zkt2ajNkU3pzRl9CdkY4NFBXSGRvTlBlZDVlVWhMZl8ybldSLVEtdDQwdFI3OXFicXcwSlNscWJIaXJmNkt3?oc=5",
@@ -13185,6 +13325,14 @@ window.SIT_AUTO = {
     "published_date": "2026-11-27",
     "published_at": "2026-11-27 16:59",
     "aid": "ae0bf26e3e6a"
+   },
+   {
+    "title": "삼성증권, 개인정보 유출 3927명 추가 확인…총 1만명 넘어",
+    "publisher": "딜사이트",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0YmxLNmIxek9YdUt1dHpaWDhULW9iSHRCMTBLcExDV2VOQUtWdHNoalBXSDRKSnBaSWZzS1ZvclhKWWZJM1N6M3ZjOENDanc?oc=5",
+    "published_date": "2026-11-27",
+    "published_at": "2026-11-27 16:55",
+    "aid": "a185cb450df3"
    },
    {
     "title": "삼성증권, 고객정보 유출 3927명 추가 확인…총 1만2168명",
