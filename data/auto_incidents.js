@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-04T21:06:03+09:00",
+ "generated_at": "2026-12-04T22:27:11+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -448,7 +448,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 고객정보 '추가 유출' 확인",
-   "description": "구글 뉴스에서 자동 수집한 보도 108건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 고객정보 '추가 유출' 확인” (세이프타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 107건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 고객정보 '추가 유출' 확인” (세이프타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -788,6 +788,14 @@ window.SIT_AUTO = {
      "aid": "3a098866b387"
     },
     {
+     "title": "삼성화재, 고객 정보 18건 유출...위탁 업체 해킹 피해",
+     "publisher": "뉴스로드",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0NGV3eTg3QlhUbFpTSzkzbkxLOU1uTUEzX25QNjY4UzFCMnZuSHRHNnNyb0ZDWkZLemhuSGw0cjNUYm1BekZBNTFOMWxCcHVSUGY0QVNESTJUcnRkVl9EdUNIOWdwenB6a0000gFvQVVfeXFMTWpSYUtqRlZKdmlkUk9pT280T2xrai1mZ1ZzQlNWejE5bjZMWlpZUFU1R2NiTUZvalJKd3Jlb1hOMkEzdTFDTkJtbGlONnNzT0hoemZkZjdVMW14cnVqeVF4dnk3d3dWa0R5ek5fejBZ?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 15:55",
+     "aid": "9dc3d634880b"
+    },
+    {
      "title": "삼성화재, 위탁사 해킹에 고객정보 18건 유출",
      "publisher": "서울경제",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLdHhmZWpmSnNsN3NUTlBpN0IzUzRRd1VOaDl2MUtvcW5VakVTZTRiRnRGN19YckM1QlZuTDQ0MDF2Qmx0c3Yxbm8xb1pIX0xhR2c?oc=5",
@@ -842,14 +850,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 15:49",
      "aid": "f48a2ac201fb"
-    },
-    {
-     "title": "삼성화재 위탁업체서 고객정보 18건 유출",
-     "publisher": "한국금융경제신문",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6OC1zR2NuckY1LWRaS082UHIyZ09NZnVpUnZzT2M0bXBMZktLbWFweHRQYlF1RXJZSlhYaEFqeTdXNER2ZGlFVS1LakU0WWphNzJmNkQxUy13cHVnejFjaE0zWkRZLTE4QzFXLdIBcEFVX3lxTE1OS1lrMXBqN3BFUDVOYUdVdDBfY2FQN1NCOEJyT1ZUT2dnZHhnc1k1cUZDMDVKNmF3elNvanNQbVhGRk1idnZoMmx0dkJxeXlTdm56ZXFBTEpxNTdiSHNXUEtzRjhwTzRXV3BQaTVtT0M?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:46",
-     "aid": "76be6a280a4c"
     }
    ],
    "org_sector": "finance",
@@ -1304,7 +1304,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 71건을 하나의 사고로 묶었습니다. 최신 보도: “권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 73건을 하나의 사고로 묶었습니다. 최신 보도: “권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
