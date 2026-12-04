@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-05T04:12:59+09:00",
+ "generated_at": "2026-12-05T05:54:06+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -912,7 +912,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 51건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 54건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -14163,6 +14163,14 @@ window.SIT_AUTO = {
   ],
   "2026-11-samsung-securities": [
    {
+    "title": "삼성증권, 개인정보 유출 고객에 3만원 지급 … 보이스피싱 보험도 전액 지원",
+    "publisher": "워크투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OaHhiSGhINGVEc0lsVzkxejdpM21sNmMwV05KQWtCcUZlNnR4V1Y0ZzFOMWlWZFVqVldCS0lQS1Z5UHR2WkhrYWVDU3lDUzB3LW9NUnE4RFdKaXdsdDZhNjgxdU8xM0p4T3RZTA?oc=5",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 22:12",
+    "aid": "9e3028d04348"
+   },
+   {
     "title": "삼성증권, 정보유출 피해고객에 3만원 보상",
     "publisher": "데일리브리프",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5La3BndXlaWGlsaVhRWnJtRllGd2hEN05xRmdzdXZGSi10a3dnQ0xaNEp5UzN2dDVXWndMVkxtTEVVcFlYc3ZiNTA1ZXVXRWdhSDZVNGo3STJQeEw2M3hqaERFZndOSFFjQzd4S0tB?oc=5",
@@ -14473,14 +14481,6 @@ window.SIT_AUTO = {
     "published_date": "2026-11-27",
     "published_at": "2026-11-27 20:51",
     "aid": "c766b156592b"
-   },
-   {
-    "title": "삼성증권 개인정보 유출 더 있었다...피해자 1만2168명",
-    "publisher": "비즈워치",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92Z3dHWEQ5dDRvUzItTGdUMzhnSS1OYUZta0ZZUnBmVmZETlVIcncxS18wa1VNRXQ1cUF4el81OVNIRWRtYkVTazlkblJYSlpzQ1ZhSzVMQmNhaU45ZjVTcUw2ZTl0bWhycFE?oc=5",
-    "published_date": "2026-11-27",
-    "published_at": "2026-11-27 18:55",
-    "aid": "ff58346982aa"
    }
   ],
   "2026-11-hana-savings": [

@@ -1,6 +1,6 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-05T04:12:59+09:00",
+ "generated_at": "2026-12-05T05:54:06+09:00",
  "items": [
   {
    "id": "4e90d1a91399",
@@ -109,6 +109,19 @@ window.SIT_CANDIDATES = {
    "query": "은행 해킹"
   },
   {
+   "id": "69c2435165cd",
+   "title": "[단독] 자동이체 서비스 효성에프엠에스 해킹…개인정보·계좌번호·신용카드 번호 일부 유출 - 데일리시큐",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FWWp0Q29sc3ZDSVNZTnhtRXo4ZkFQUmxmYlA4Y3RnNkVnMzVqRWNPdFhNYW9DTDViYzlvVFFzQ0hoS2NRWHByRWEyX1dwZ0tJUmRxN01zSVRhQmF6M25OR0s3aUNZUWZ2Zk5QaA?oc=5",
+   "source": "데일리시큐",
+   "published": "2026-12-04 23:11",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
    "id": "b586d1720b17",
    "title": "화순전남대병원 랜섬웨어 추정 전산장애…국정원 조사 착수 - Dosya Haber",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CWjFlSFdhMVBpaGE5V3VTYTkyc25QTndYMEg1b2hjQkpkTm5rWTY5TkhCUG1NZFZQZFJSMUl5NHpud1FKTXRzbnhzSUdiT3NjR2FrbEJVREtBZHkxV2NxQUtrT3c?oc=5",
@@ -175,6 +188,18 @@ window.SIT_CANDIDATES = {
     "랜섬웨어"
    ],
    "query": "병원 개인정보 유출"
+  },
+  {
+   "id": "9e3028d04348",
+   "title": "삼성증권, 개인정보 유출 고객에 3만원 지급 … 보이스피싱 보험도 전액 지원 - 워크투데이",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OaHhiSGhINGVEc0lsVzkxejdpM21sNmMwV05KQWtCcUZlNnR4V1Y0ZzFOMWlWZFVqVldCS0lQS1Z5UHR2WkhrYWVDU3lDUzB3LW9NUnE4RFdKaXdsdDZhNjgxdU8xM0p4T3RZTA?oc=5",
+   "source": "워크투데이",
+   "published": "2026-12-04 22:12",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
   },
   {
    "id": "e39d82d586ad",
@@ -2351,28 +2376,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "병원 개인정보 유출"
-  },
-  {
-   "id": "21ba5158b4a1",
-   "title": "프로야구 NC 홈페이지 회원정보 유출… 14세 미만 법정대리인 정보도 - 이데일리",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMVpXNVFUMmdzaGxBci04M2lFUk81XzZfUTdwQ2hRUDVYY05fZm14dWFlREpSZFVNZDlfVmJIaWk2MWhsdnVnYm8wNzJqbkRhOHRLeTYybGNOUHRETDhUM2ZJSFBVejhmRkJ6S1RwS0lwb0I4Y3RLZU02NlowdVdneA?oc=5",
-   "source": "이데일리",
-   "published": "2026-12-03 15:44",
-   "keywords": [
-    "유출"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "3716fc848223",
-   "title": "NC다이노스 홈페이지 털렸다…주소·연계정보에 어린이 회원 부모 정보까지 유출 - 콕스뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZWVgtWEIxWG01QnluMXRTZ185Q0gtNERkcm9PYk5Sc203N2Z2SElGQVhiUktFdzFrWXh1eWVRdThaZUltMEd2TjB1R1YxMDNXTHgyd0VIMEZoeU13V3pjdGZyaUZNVXg1Y3c?oc=5",
-   "source": "콕스뉴스",
-   "published": "2026-12-03 15:41",
-   "keywords": [
-    "유출"
-   ],
-   "query": "회원정보 유출"
   }
  ]
 };
