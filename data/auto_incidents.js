@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-05T03:05:54+09:00",
+ "generated_at": "2026-12-05T04:12:59+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -340,6 +340,14 @@ window.SIT_AUTO = {
      "aid": "b6d4e32e8912"
     },
     {
+     "title": "NH투자증권, 고객 2859명 개인정보 유출…자체 점검서 확인",
+     "publisher": "FETV",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xQWNveWdobElCR0NVTzJuR3AyMFpZaFhYRm00SVFRd0lDVVBHQ3RVa1luT3A1VkdiUWFxTzQzblc4T3pJNmNid2lZeEFaV0xObWhmMWtYYTJXVGhKTHlLMHk0aF9mLXJO?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 16:59",
+     "aid": "236b39f9f146"
+    },
+    {
      "title": "NH증권서 고객 2,800여 명 정보 추가 유출…누적 7,901명",
      "publisher": "연합뉴스TV",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sS2VMODM2TXFreGotTElWQzhybnVHM0JQWUNIWFFlaXZvTlpRaGVjSUplc3QxYllqVVM2UGxNLUV2X0pzSGlGUFFQV2JoSGs0eUlQU0FiOWhXWnk3OXRyNGJqSGFrN0U?oc=5",
@@ -466,14 +474,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-01",
      "published_at": "2026-12-01 19:19",
      "aid": "0441ad35fed0"
-    },
-    {
-     "title": "NH투자증권 5,102명·한화생명 288명 개인정보 유출",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVOVlfbFVlbTdsTnRTVUdpN3dtQUJzcUFGaDdTM3hwbGIxWXFOa1JxTG5GWWIyc3ZkcUlvRTNFcUh1NUZJMnMyU256NktBV0F6YWxtUVJQOFNlbFgxRGUtQS1PLU9TR2U3MDluZA?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 19:05",
-     "aid": "67d7183edd8b"
     }
    ],
    "org_sector": "finance",
@@ -492,7 +492,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 고객정보 '추가 유출' 확인",
-   "description": "구글 뉴스에서 자동 수집한 보도 108건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 고객정보 '추가 유출' 확인” (세이프타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 110건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 고객정보 '추가 유출' 확인” (세이프타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -912,7 +912,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 52건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 51건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -5466,81 +5466,21 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-04"
   },
   {
-   "id": "auto-2026-12-04-98b034e3",
-   "org_name": "국책은행",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04 23:37",
-   "sources": [
-    {
-     "title": "국책은행 산은도 뚫렸다…퇴직연금 등 정보 유출",
-     "publisher": "서울경제",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOLXdtMkV4TnZGM0o3cUpMMXRaOXlqdVctNzhlc29hTWtTOTNHTVJ6WWIwdjBXWTlYUlM5Z0ZDQV9ZakVYLVljeUVVaGpJaWV2SXfSAVNBVV95cUxPVGNoS2dodEpNQVV6YW1Ja3lUbHIyTHVPMFBRRjZJYWhhSnlubUI5RHMzYzFkeUNtSGpTRERBRXhqcmJPTTZpR0xraDljZXpGTnEwbw?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 23:37",
-     "aid": "11d9c01df368"
-    },
-    {
-     "title": "은행권 해킹 도미노···국책은행 산은도 고객정보 유출 가능성",
-     "publisher": "뉴스웨이",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWWU04NDUyWG5WNWhIQW9lOXFtRmRtOS1KZ0w5Unl2SXlndGY0RUZHQ1lkemVrYnZOU1FMd1J5ckxOVFlhQmpHUU5oc29xUHZvQlZkMGF4b3BfOWZhbzdIWm9BLWlTdHhKN2c?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 18:57",
-     "aid": "e34a26bae161"
-    },
-    {
-     "title": "국책은행 산업은행도 해킹 정황…퇴직연금·뱅킹 정보 유출 가능성(상보)",
-     "publisher": "아시아경제",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SNDFvWXpLX3ptdXJZdkFDRlpjSmx3M2NSNURDZDdpNFFCX040ZERIV3FlWnl0SHJPbHFibl9Rak80Ui1fR25BN3Nnd2kzXzBjd2NRLXBwekN4elhsb2MyYQ?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 18:21",
-     "aid": "31e1461d4749"
-    },
-    {
-     "title": "국책은행 산은도 뚫렸다…퇴직연금 가입자 정보 유출 가능성",
-     "publisher": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhajhNeWhPLUp6M3RDS3FYOHhEdXZtOHo4MDk5UlRvNDdjVUkxajVhUWF0MGF4cW9IeWZpR183LWVLQWdmWXVkbU9wUzJrbkxpYzJWckhZYVRYX01ockpra3JLSXhsRjdEWllDaGVHbWZ3MTRh0gF0QVVfeXFMUGFqOE15aE8tSnozdENLcVg4eER1dm04ejgwOTlSVG80N2NVSTFqNWFRYXQwYXhxb0h5ZmlHXzctZUtBZ2ZZdWRtT3BTMmtuTGljMlZySFlhVFhfTWhySmtrcktJeGxGN0RaWUNoZUdtZncxNGE?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 18:13",
-     "aid": "0a4e459930ea"
-    },
-    {
-     "title": "[속보]국책은행 산업은행도 뚫렸다…퇴직연금·뱅킹 시스템 해킹 정황",
-     "publisher": "아시아경제",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEQXdtZ0p0SEN3UHIwSG9VUGluM0F1QW9RczVqMklOWnFtWUliUEhDbVB3WGRpOVljLTNHUVo2cGVVeUMtSm5SWFFiejJMQUJTUDVKT19nYkU5dTU1Tmg1ZQ?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 18:00",
-     "aid": "41e2b6711081"
-    }
-   ],
-   "org_sector": "finance",
-   "incident_type": "hacking",
-   "pii": "possible",
-   "occurred_date": "2026-12-04",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-04",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "국책은행 산은도 뚫렸다…퇴직연금 등 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “국책은행 산은도 뚫렸다…퇴직연금 등 정보 유출” (서울경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-04"
-  },
-  {
    "id": "auto-2026-12-04-57fdeb54",
    "org_name": "산업은행",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04 22:45",
+   "last_seen": "2026-12-04 23:40",
    "sources": [
+    {
+     "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 의심으로 정보 유출 조사",
+     "publisher": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUlhSSkdYYl9oWFJqQXFfdDRDT0xkMVFxamhPMmY5TmNSUlBJUjVwcFk1bmhuUG16ZkxWemxIdEFzN0JEbjZkd0ZhNHY3d1dGNkZFcWhoUGFhNjJHMnFWVkVhaEQ5Wkd5VVdrMW80TzVoTV9iQ1dDcGVJbnZlcnJPV1dHN2hpQ0p6SGdPaUwxc0lrNy1VeGREY252dHZRUFhwRUQ2TTdsUQ?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 23:40",
+     "aid": "18525b15b04c"
+    },
     {
      "title": "산업은행 \"퇴직연금 시스템 해킹 정황…유출 가능성 조사\"",
      "publisher": "보험매일",
@@ -5861,8 +5801,76 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "산업은행 \"퇴직연금 시스템 해킹 정황…유출 가능성 조사\"",
-   "description": "구글 뉴스에서 자동 수집한 보도 38건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 \"퇴직연금 시스템 해킹 정황…유출 가능성 조사\"” (보험매일). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "산업은행, 퇴직연금·뱅킹 시스템 해킹 의심으로 정보 유출 조사",
+   "description": "구글 뉴스에서 자동 수집한 보도 39건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행, 퇴직연금·뱅킹 시스템 해킹 의심으로 정보 유출 조사” (Traders Union). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "auto-2026-12-04-98b034e3",
+   "org_name": "국책은행",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04 23:37",
+   "sources": [
+    {
+     "title": "국책은행 산은도 뚫렸다…퇴직연금 등 정보 유출",
+     "publisher": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOLXdtMkV4TnZGM0o3cUpMMXRaOXlqdVctNzhlc29hTWtTOTNHTVJ6WWIwdjBXWTlYUlM5Z0ZDQV9ZakVYLVljeUVVaGpJaWV2SXfSAVNBVV95cUxPVGNoS2dodEpNQVV6YW1Ja3lUbHIyTHVPMFBRRjZJYWhhSnlubUI5RHMzYzFkeUNtSGpTRERBRXhqcmJPTTZpR0xraDljZXpGTnEwbw?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 23:37",
+     "aid": "11d9c01df368"
+    },
+    {
+     "title": "은행권 해킹 도미노···국책은행 산은도 고객정보 유출 가능성",
+     "publisher": "뉴스웨이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWWU04NDUyWG5WNWhIQW9lOXFtRmRtOS1KZ0w5Unl2SXlndGY0RUZHQ1lkemVrYnZOU1FMd1J5ckxOVFlhQmpHUU5oc29xUHZvQlZkMGF4b3BfOWZhbzdIWm9BLWlTdHhKN2c?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 18:57",
+     "aid": "e34a26bae161"
+    },
+    {
+     "title": "국책은행 산업은행도 해킹 정황…퇴직연금·뱅킹 정보 유출 가능성(상보)",
+     "publisher": "아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SNDFvWXpLX3ptdXJZdkFDRlpjSmx3M2NSNURDZDdpNFFCX040ZERIV3FlWnl0SHJPbHFibl9Rak80Ui1fR25BN3Nnd2kzXzBjd2NRLXBwekN4elhsb2MyYQ?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 18:21",
+     "aid": "31e1461d4749"
+    },
+    {
+     "title": "국책은행 산은도 뚫렸다…퇴직연금 가입자 정보 유출 가능성",
+     "publisher": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhajhNeWhPLUp6M3RDS3FYOHhEdXZtOHo4MDk5UlRvNDdjVUkxajVhUWF0MGF4cW9IeWZpR183LWVLQWdmWXVkbU9wUzJrbkxpYzJWckhZYVRYX01ockpra3JLSXhsRjdEWllDaGVHbWZ3MTRh0gF0QVVfeXFMUGFqOE15aE8tSnozdENLcVg4eER1dm04ejgwOTlSVG80N2NVSTFqNWFRYXQwYXhxb0h5ZmlHXzctZUtBZ2ZZdWRtT3BTMmtuTGljMlZySFlhVFhfTWhySmtrcktJeGxGN0RaWUNoZUdtZncxNGE?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 18:13",
+     "aid": "0a4e459930ea"
+    },
+    {
+     "title": "[속보]국책은행 산업은행도 뚫렸다…퇴직연금·뱅킹 시스템 해킹 정황",
+     "publisher": "아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEQXdtZ0p0SEN3UHIwSG9VUGluM0F1QW9RczVqMklOWnFtWUliUEhDbVB3WGRpOVljLTNHUVo2cGVVeUMtSm5SWFFiejJMQUJTUDVKT19nYkU5dTU1Tmg1ZQ?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 18:00",
+     "aid": "41e2b6711081"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "국책은행 산은도 뚫렸다…퇴직연금 등 정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “국책은행 산은도 뚫렸다…퇴직연금 등 정보 유출” (서울경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -5935,6 +5943,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "중견·대규모 기업 랜섬웨어 몸값 요구 200만달러로 '껑충'... 복구 비용도 2배",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “중견·대규모 기업 랜섬웨어 몸값 요구 200만달러로 '껑충'... 복구 비용도 2배” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "auto-2026-12-04-f085c980",
+   "org_name": "대출중개법인",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04 16:00",
+   "sources": [
+    {
+     "title": "금감원, 대출중개법인 보안 '고삐'…AI 해킹 확산 대응",
+     "publisher": "아시아타임즈",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OX1MzaTBRNmNDcmxxYTFuNC1oQ25sMjNNWkNXOHJod3ktQVdlOUVVNjZoeFpKM0lYWi1CTVNJUjVCM2tTaEdwOU5ydWhfdTJUdXFUekZoS2hfdkNsS0E?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 16:00",
+     "aid": "5c19ebb03b8a"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "금감원, 대출중개법인 보안 '고삐'…AI 해킹 확산 대응",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “금감원, 대출중개법인 보안 '고삐'…AI 해킹 확산 대응” (아시아타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {

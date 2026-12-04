@@ -1,6 +1,6 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-05T03:05:54+09:00",
+ "generated_at": "2026-12-05T04:12:59+09:00",
  "items": [
   {
    "id": "4e90d1a91399",
@@ -82,6 +82,19 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
+  },
+  {
+   "id": "18525b15b04c",
+   "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 의심으로 정보 유출 조사 - Traders Union",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUlhSSkdYYl9oWFJqQXFfdDRDT0xkMVFxamhPMmY5TmNSUlBJUjVwcFk1bmhuUG16ZkxWemxIdEFzN0JEbjZkd0ZhNHY3d1dGNkZFcWhoUGFhNjJHMnFWVkVhaEQ5Wkd5VVdrMW80TzVoTV9iQ1dDcGVJbnZlcnJPV1dHN2hpQ0p6SGdPaUwxc0lrNy1VeGREY252dHZRUFhwRUQ2TTdsUQ?oc=5",
+   "source": "Traders Union",
+   "published": "2026-12-04 23:40",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
   },
   {
    "id": "11d9c01df368",
@@ -444,6 +457,18 @@ window.SIT_CANDIDATES = {
     "은행"
    ],
    "query": "증권사 해킹 유출"
+  },
+  {
+   "id": "7e14fe6648bf",
+   "title": "레진엔터테인먼트 324만명 개인정보 유출... 고객 문의 내역도 털려 - 보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45NjRtSm1HVE1wZlZRZTBBeEZoRHBPbUt3MGh6X3FpUHdwTU4zT3dFdDFaUHpzQ0J4SVg2T3FNaFgtWFI2YW94N0NMajRSbVZZX0FLOHNUQnY1eFF6dWF0UnpFN25ueHVxeXNz?oc=5",
+   "source": "보안뉴스",
+   "published": "2026-12-04 18:39",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
   },
   {
    "id": "aeaccc3e4685",
@@ -1171,6 +1196,18 @@ window.SIT_CANDIDATES = {
    "query": "고객정보 유출"
   },
   {
+   "id": "236b39f9f146",
+   "title": "NH투자증권, 고객 2859명 개인정보 유출…자체 점검서 확인 - FETV",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xQWNveWdobElCR0NVTzJuR3AyMFpZaFhYRm00SVFRd0lDVVBHQ3RVa1luT3A1VkdiUWFxTzQzblc4T3pJNmNid2lZeEFaV0xObWhmMWtYYTJXVGhKTHlLMHk0aF9mLXJO?oc=5",
+   "source": "FETV",
+   "published": "2026-12-04 16:59",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
    "id": "dcd2d95629d2",
    "title": "NH증권서 고객 2,800여 명 정보 추가 유출…누적 7,901명 - 연합뉴스TV",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sS2VMODM2TXFreGotTElWQzhybnVHM0JQWUNIWFFlaXZvTlpRaGVjSUplc3QxYllqVVM2UGxNLUV2X0pzSGlGUFFQV2JoSGs0eUlQU0FiOWhXWnk3OXRyNGJqSGFrN0U?oc=5",
@@ -1454,6 +1491,17 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
+  },
+  {
+   "id": "5c19ebb03b8a",
+   "title": "금감원, 대출중개법인 보안 '고삐'…AI 해킹 확산 대응 - 아시아타임즈",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OX1MzaTBRNmNDcmxxYTFuNC1oQ25sMjNNWkNXOHJod3ktQVdlOUVVNjZoeFpKM0lYWi1CTVNJUjVCM2tTaEdwOU5ydWhfdTJUdXFUekZoS2hfdkNsS0E?oc=5",
+   "source": "아시아타임즈",
+   "published": "2026-12-04 16:00",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "저축은행 해킹"
   },
   {
    "id": "3db4aa377df8",
@@ -2325,54 +2373,6 @@ window.SIT_CANDIDATES = {
     "유출"
    ],
    "query": "회원정보 유출"
-  },
-  {
-   "id": "242009f4c01e",
-   "title": "개인정보위 내년 예산 1천99억원…유출 신고포상금에 94억원 - 연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WWkpubGFWRGRKU2lhdDB2Qzd0ZmxhYU5aNHRKcGg0dHVSRXViOFZuQml2NndoNUpJNnJVSHVjNG1qTEtZM2hCbW11UDB1dWU1QkIwa0JZX3NRQmfSAWBBVV95cUxQVmRpX3FnRVFHY1EyZWN5RVlvSGdnZk5aYkZhOXZFY240SWRDalMtR2czV0t4S3U5RXU0aFZsbFFnUHIxSkVROEcwa0pfUG5wMWkzLVRkSURmLUJwSDE3dXQ?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-03 15:40",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "7b65b11c8b76",
-   "title": "개인정보위, 내년 예산 1099억원 확정…유출 예방 역량 강화 - 서울경제TV",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VWDUxQWxITVQzZnFpV3VqM2hDUEFBOUo1aHgzSnNfOHVYV2x2Wk96Y1c5VzAxQ3JkYXNnMTd6ZEVJeXdQZHd6ZFN4cEM5LWQ3bU50UmdpeWZoNTFoaVZpWmdsTVg?oc=5",
-   "source": "서울경제TV",
-   "published": "2026-12-03 15:40",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "b792e01bb227",
-   "title": "\"내 정보도 털렸나?\" NC 다이노스 홈페이지 뚫렸다… 회원 개인정보 무더기 유출 - fn스타",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1peTFXNjBGbVp1MDREY1lhWERTRW0tU2xfeTJJVFlpSm1BTzhZUHdUWG9pcVJ2STdBZHNIaFQxZ0d3NHVBTm14MnlUN05VTU9FS0o0dU9uTDVOOU0zM0w00gFjQVVfeXFMTXdET19ybS16ZUF2Y1doa0xqZ0w3djhKeEpNSFBYbUtxc2d1NUVmUWNYQzliRzNNY0dya3NkcmwwM0JzVHF4MDlFaHM1a0U1TFhrb2UyUndVU1BROTB1WUo3d3Jn?oc=5",
-   "source": "fn스타",
-   "published": "2026-12-03 15:34",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "c10e9ecc2c64",
-   "title": "주무열 시의원 \"개인정보 유출 배상예산 0원, 보험도 없다\" - 뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlYUtUVFlmeGw1d1JScGNuOE9SbWc0cFlyc3Yxa0F6bkdSc3FmVlVoN1BJNW9YRjVFOGJNUmdmekg1Rld0UVJzeVBMcWpGenk5QW9CRlpFMndXVURQ?oc=5",
-   "source": "뉴스핌",
-   "published": "2026-12-03 15:33",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "병원 개인정보 유출"
   }
  ]
 };
