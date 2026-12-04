@@ -1,8 +1,44 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-04T10:17:39+09:00",
+ "generated_at": "2026-12-04T12:42:05+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
+  {
+   "id": "auto-2026-12-04-7df493ad",
+   "org_name": "법무부",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04 07:41",
+   "sources": [
+    {
+     "title": "법무부 개인정보 보호 허점…가석방심사 회의록서 수형자 507명 민감정보 노출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92ckFEeE9PM0U2NXNST244RzZWUV9paE9LSDBQSUhMc3E4OVZLRzA1T3dDaDBVcW5kZl9RTzg2X2FfanJPdkdVQVRCSDlOMGpHcklkOXlzdXRoYV9palUzNEsxMTdXNl9EZERuUA?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 07:41",
+     "aid": "7bd9da21d43e"
+    }
+   ],
+   "org_sector": "public",
+   "incident_type": "misconfig",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 507,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-04). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "법무부 개인정보 보호 허점…가석방심사 회의록서 수형자 507명 민감정보 노출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “법무부 개인정보 보호 허점…가석방심사 회의록서 수형자 507명 민감정보 노출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-04"
+  },
   {
    "id": "auto-2026-12-01-637b7df7",
    "org_name": "NH투자증권",
@@ -348,7 +384,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통`",
-   "description": "구글 뉴스에서 자동 수집한 보도 90건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통`” (매일신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 92건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통`” (매일신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -422,6 +458,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-03",
      "published_at": "2026-12-03 03:44",
      "aid": "4236ed53cc49"
+    },
+    {
+     "title": "삼성화재, 위탁업체 해킹에 고객정보 18건 유출… \"관리·감독 강화할 것\"",
+     "publisher": "비즈트리뷴",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KYXVxSG1FRHRQdG51bXhyWGp0bmdjem1iMmJQU2dmYzRxN09FdU15eHhJRWRmSDVsUllqQzBobWRWWTBzVk1WRzVOUTJHcHJUNTU2elQ3d3N5TFZTcXBTSWkyeFBXV29ZamxhUExVYUo?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 20:45",
+     "aid": "5327fa55ce90"
     },
     {
      "title": "삼성화재 위탁업체 해킹 피해…고객 18명 정보 유출",
@@ -670,14 +714,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 15:42",
      "aid": "52e5bd3a63df"
-    },
-    {
-     "title": "위탁업체 해킹 여파…삼성화재, 고객 휴대전화번호 18건 유출",
-     "publisher": "민주신문",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56X0tCQUoyWmJBLUpQaEdOQkxiMFluRTM1eXF6NEtlcVJWMUh6RkxTQVktdnp1OWJYN3JvcUFpbDNzMGZzMDRTTzlEVVRIdXAyZFVtQXBnckdWaUlTcEJnUjhQSmdEQ1XSAWtBVV95cUxQdjJLMmRtNExvdkNiZDFzTk1xV2tyMjFONWlKdW5SeEFZTU1qQ1VtRVZjdjA0OUFFTFA5UmZUa0lQSC1OUUMzX3hfZVdFcjZDN3FLRVBfOEtCdWhPUmdhTGlOa2JobE1tVEl3Zw?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:40",
-     "aid": "20e8595c0301"
     }
    ],
    "org_sector": "finance",
@@ -696,7 +732,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 54건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 55건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -926,6 +962,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 11:54",
      "aid": "b4ce7499f8af"
+    },
+    {
+     "title": "한화생명 해킹 공격…고객·설계사 288명 정보 유출",
+     "publisher": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wdnRZZ0xaOGxoQjlrMDZCS1RRZWJVZVhnOTY3TUN4ZkI4aGxOWGRGWUhiU0NNZ09Ja1lWQU1BOTdMcUJGZ0xWSGNsU21MZnBmZnkw?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 11:19",
+     "aid": "f331ad1f8131"
     },
     {
      "title": "한화생명 해킹 공격…고객·설계사 288명 정보 유출 : 기업·산업",
@@ -1198,14 +1242,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-01",
      "published_at": "2026-12-01 17:47",
      "aid": "c655f807aabb"
-    },
-    {
-     "title": "한화생명 해킹‥고객·설계사 288명 개인정보 유출",
-     "publisher": "MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52Y000V3Ytd2xNcjd0UEtHN0NXZXYzWFNSVW1iMWNNaWdwSVJmalgxTURWQXZxRFR4RUVaUEFuMHlfQjlkYVFDNi1Ja2FaTEpqbXZZZGs2cm1rSEhFSjNtN2paUVpIWnRMVkhoeERiZUpJS1Q30gF0QVVfeXFMUHpINUV0Z0poOEhDYkEyOHg0RlY4Xzd4d0RSdzhaRVhUUDdMeTBkclkzWUI0VlJpLU1yZHQ4WHdieEtEeFJxUi01UmpETE1UYUhEb3IzNVMyREdiS0tSdW1adUZId005Nk5VZWhFY3RHdENiODg?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 17:44",
-     "aid": "0cf2066aba36"
     }
    ],
    "org_sector": "finance",
@@ -1224,7 +1260,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 70건을 하나의 사고로 묶었습니다. 최신 보도: “권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 67건을 하나의 사고로 묶었습니다. 최신 보도: “권혁웅·이경근 한화생명 대표, 다이렉트 사이트 해킹으로 고객·설계사 288명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -1440,6 +1476,14 @@ window.SIT_AUTO = {
      "aid": "9d8f27fdadbf"
     },
     {
+     "title": "KT스카이라이프, 전화번호·주소 포함 개인정보 7만여건 유출",
+     "publisher": "한국아이닷컴",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UYjcwdjNZVnBsV1dHOFRPTHRZX1VMWFZPRTAtajNLZThFaWpaM0RFM0dMSVRUMjdTbTJfN1N6LUszWUNYeTNqSkpxd2JVb1dtckVqQTZMQWVjc0Q5dlZNbV9pelNpd1NYTEow0gFvQVVfeXFMT0NZaXV4emY0Y1RVaGRBYlMxakpJQWwzX1ZRN0lBUEVIekswTkRmUllHZmNUS3I0VV9wSVpBRmoxMXRBaS1XZHhuaWJMNkF2SG1rZ05lTXVQYkNIYWNQQ3MxX3VSeEdUaDVnTjlRVENR?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 09:25",
+     "aid": "669cdd6eaa3c"
+    },
+    {
      "title": "KT스카이라이프, 고객 정보 약 7만 건 유출",
      "publisher": "KBS 뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoT21yM2t5RVNPMmExdWl5Ui1aM05xU0x4eWpDRjR0QnZpWEtiXzl1MnR6SnBKOC1MUV9sWi03YU5MU2s2Tm9Rd0RLaEZWZGJJX2tTN2E4X05LSzQ?oc=5",
@@ -1600,7 +1644,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "\"돈 아끼려다 고객정보 유출\" KT스카이라이프 지정용 책임론",
-   "description": "구글 뉴스에서 자동 수집한 보도 20건을 하나의 사고로 묶었습니다. 최신 보도: “\"돈 아끼려다 고객정보 유출\" KT스카이라이프 지정용 책임론” (포쓰저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 21건을 하나의 사고로 묶었습니다. 최신 보도: “\"돈 아끼려다 고객정보 유출\" KT스카이라이프 지정용 책임론” (포쓰저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-01"
   },
   {
@@ -5038,6 +5082,42 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-04-23ebf7c5",
+   "org_name": "배상보험",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04 12:18",
+   "sources": [
+    {
+     "title": "[서울시의회] 서울시 개인정보 유출되면 시민 피해 보상은?…배상보험도 예산도 없다",
+     "publisher": "트래블바이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1bnZhVThpMS1yRWJRNFhfSFdvSkQwNWFlemp4VTd0NThTYzFDX2w2R1MwZkx6cXM1aGZKTXl3c0JOOTBFRU90ekpnZUdZclh6NVFvSmItZmVRTUkzZTJKS1lWYkVKVW0tOGRHcw?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 12:18",
+     "aid": "c23b8323b08f"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "[서울시의회] 서울시 개인정보 유출되면 시민 피해 보상은?…배상보험도 예산도 없다",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[서울시의회] 서울시 개인정보 유출되면 시민 피해 보상은?…배상보험도 예산도 없다” (트래블바이크뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-04"
+  },
+  {
    "id": "auto-2026-12-04-111516b4",
    "org_name": "아발론교육",
    "org_subsector": null,
@@ -5115,6 +5195,50 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "나노기술연구협의회, 해킹으로 관리자 계정 탈취·회원정보 유출",
    "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “나노기술연구협의회, 해킹으로 관리자 계정 탈취·회원정보 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "auto-2026-12-03-28838f57",
+   "org_name": "바른컴퍼니",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-04 07:51",
+   "sources": [
+    {
+     "title": "모바일 청첩장마저 털렸다…바른컴퍼니 개인정보 유출",
+     "publisher": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5saENCY2NjMzV6SlhKYVdONjhoa3E4MHgyU3V6bmluZGN4U0xVYUhrMXN2dVhoWHJqMl96MF9PWjYxOFIxSHVNaWg0STRlbTFQckQwWXN5WE1XalU0VmFzU2Q0UzM?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 07:51",
+     "aid": "381a7ae537d3"
+    },
+    {
+     "title": "모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOV3F4WnlPS04zd0J3VUI5NXZwRzNjaGZ2NFVvanc3OXNVLVRnSzg4emtHZlFzUFNaLXZuU0tSNHllaHpxSEVhOF83cnQ1Q2JqazVJbUxCVG9QTXNOTjlsRHprUk1veWVPQjl0Yg?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 16:34",
+     "aid": "56d0daa5808b"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-03",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-03",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "모바일 청첩장마저 털렸다…바른컴퍼니 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “모바일 청첩장마저 털렸다…바른컴퍼니 개인정보 유출” (서울경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -5298,6 +5422,154 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-03"
   },
   {
+   "id": "auto-2026-11-27-d75b18a6",
+   "org_name": "쿠팡",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-03 18:22",
+   "sources": [
+    {
+     "title": "쿠팡 개인정보 유출 공동소송…‘피해자 특정’ 쟁점",
+     "publisher": "뉴스임팩트",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MTDBpWkViTjIxcjJhYVRDX2dZUFZ4NEhiLVNGNzdWcmVIeEg0NVQ4WE9IbHlfU2NYS3FlY1VaUnV1RkFoTWF4aUN2WV85S2dCVUdJcWJnOVJYa2I3dDJNRFQ5TFZJRUE5dlFuUDc3eHRtZw?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 18:22",
+     "aid": "55d7f5401415"
+    },
+    {
+     "title": "쿠팡 개인정보 유출 1년…김범석 약속 지켰나?",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iSVg4aWlsYnB1ZVhkbXZOUGdUNi1GMXFEZHV2Q2F3NVlwZ0JZUjVKU0Qwa3RGSXhEU0hZY3Q4bjNualBjdFZQTTFGUzhMS1NJRDRCRW9vSFQ5aDg?oc=5",
+     "published_date": "2026-11-28",
+     "published_at": "2026-11-28 06:53",
+     "aid": "10e5c0aa306e"
+    },
+    {
+     "title": "쿠팡 대규모 개인정보 유출 1년…수사·피해 구제 어떻게? [뉴스in뉴스]",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tM1IwVl9pWWdGalIzX2RCZml0QUpIRF81Q1VlN0N3R1lCcC1kSjBrQlVpOUxYZXZ0WWlKRnRJeVliRXNyTnVaZzVMUlFDRTU0U00zWXhfMTZKSE0?oc=5",
+     "published_date": "2026-11-27",
+     "published_at": "2026-11-27 12:33",
+     "aid": "e75b062e1197"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-11-27",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-11-27",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "쿠팡 개인정보 유출 공동소송…‘피해자 특정’ 쟁점",
+   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “쿠팡 개인정보 유출 공동소송…‘피해자 특정’ 쟁점” (뉴스임팩트). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "auto-2026-12-03-6f567da6",
+   "org_name": "엔씨다이노스",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03 18:17",
+   "sources": [
+    {
+     "title": "엔씨다이노스 홈페이지 해킹…회원 개인정보 유출",
+     "publisher": "SR타임스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01aHpESkxKb0pUbkxubVBQTFRxUTNCSEd2bFdUU2lrX1l1a0luNDZGR255Yk9yMFJLZW1JaWFIM3JoaEFicThTNXVsY29oZkRnSldiS3hGNW85UVhXcFZ5MkZtZnpWeDZC0gFrQVVfeXFMTWxxeE52RTEwb21CZmZ2ckpCVFdMTWMxRW9EZ2t3V1RvbVVWUzVtSGY2Mm1ONW9JelAyT3dsbGk0N05ZTFJLRFFIRzVZdjRyQ3o1MTVJanBuTm9Nc2R3QkJUSzJWdWl3Zlg2UHc?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 18:17",
+     "aid": "b32d91bdfc62"
+    },
+    {
+     "title": "엔씨다이노스, 개인정보 유출 사고…이름·전화번호·주소 등",
+     "publisher": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWEJhM3FoelZLVzN4Q3hYaTI4bUltLXdtRkxMUWxFd1M0U0gzcm1TSEwxNXNiZ3ZjOGZzQzBUVFRmT3RSTndNZGJ0czVTbmRnMFFkbXZpQWpqUWVIZU45Zk9FZnBnRTB0ZTE4TjdGSmxlUXMycmY4U0VnU0tSSE9Ua2l3?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 15:51",
+     "aid": "239850b5dfbb"
+    },
+    {
+     "title": "엔씨다이노스 회원 정보 유출…접속 키 차단·신고",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00UUZKWEJ1U054VzIzUXJIN2VUMkZnX2phcGktRmRZTGlpMEI3Z21UdGRRNzlueWdGVE8xYkFCbnE5Ry1xNVFuYktNcw?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 14:49",
+     "aid": "a70f2d7e539f"
+    },
+    {
+     "title": "엔씨다이노스, 개인정보 유출 사고…이름·비밀번호·전화번호·CI·DI 등",
+     "publisher": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mXzBFRHpPdEtlVy0xRS1HaXlYWkxFdWdjTzZYUEhrU1g2YjRFTzNwejlSb3h4cC1hRTdoTnZFbXM1dTdZRWF5d3c3T3RMU3Iwa3JWTkp1SXN0T1NLbl9xVUNYOURmZ3V6VlBoUtIBbEFVX3lxTE5mXzBFRHpPdEtlVy0xRS1HaXlYWkxFdWdjTzZYUEhrU1g2YjRFTzNwejlSb3h4cC1hRTdoTnZFbXM1dTdZRWF5d3c3T3RMU3Iwa3JWTkp1SXN0T1NLbl9xVUNYOURmZ3V6VlBoUg?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 11:04",
+     "aid": "81c7f408842b"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-03",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-03",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "엔씨다이노스 홈페이지 해킹…회원 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “엔씨다이노스 홈페이지 해킹…회원 개인정보 유출” (SR타임스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "auto-2026-12-03-9423395d",
+   "org_name": "KT 계열사",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03 17:51",
+   "sources": [
+    {
+     "title": "KT 계열사 잇단 개인정보 유출…새노조, 박윤영에 경영 쇄신 촉구",
+     "publisher": "경인방송 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fbi13b3NtQ29QbkdZMDVsMlRvTk51NC15UnVPcW9McmZvbGhaaHlMeWwwNkZ4TTVFeDFTeURGYThQZTNWYTdDeGg0Wl9feEhzbHR6cXhLNklQTVo5bnRpWEJYRWvSAWhBVV95cUxOeUs0RW5sMjZLVlVqTm1pY05hX1BYaWxWUXhBSEdKVi1fT1RLb1NYU2FraGtGbk96YlpsOUhjLS0wQ3NCOWZSc0ZQTEFEcExYTmNlQ21iNmN3ekNFU1BScFR5X3ctVVRqTw?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 17:51",
+     "aid": "7852541e4eaa"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-03",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-03",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "KT 계열사 잇단 개인정보 유출…새노조, 박윤영에 경영 쇄신 촉구",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “KT 계열사 잇단 개인정보 유출…새노조, 박윤영에 경영 쇄신 촉구” (경인방송 뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
    "id": "auto-2026-12-03-c3d7c896",
    "org_name": "중기부",
    "org_subsector": null,
@@ -5334,24 +5606,32 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-03"
   },
   {
-   "id": "auto-2026-12-03-28838f57",
-   "org_name": "바른컴퍼니",
+   "id": "auto-2026-12-03-0e45763a",
+   "org_name": "바른손카드",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03 16:34",
+   "last_seen": "2026-12-03 16:30",
    "sources": [
     {
-     "title": "모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOV3F4WnlPS04zd0J3VUI5NXZwRzNjaGZ2NFVvanc3OXNVLVRnSzg4emtHZlFzUFNaLXZuU0tSNHllaHpxSEVhOF83cnQ1Q2JqazVJbUxCVG9QTXNOTjlsRHprUk1veWVPQjl0Yg?oc=5",
+     "title": "바른손카드 또 털렸다... 이번엔 신랑·신부·혼주 연락처부터 축의금 계좌번호까지 유출",
+     "publisher": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GTkpaVlMwSGVpSVQ4dUR1ZGl2SUxIRXhodi1iVmpfdTNoNDFIdjZsU2c5TXdMU3gzcldJNnNnTV9YakxGYVRIb2lvU3BrZUI2bTlTYktMdURyV1EtSUJFc01pVTN2RjJmSDkw?oc=5",
      "published_date": "2026-12-03",
-     "published_at": "2026-12-03 16:34",
-     "aid": "56d0daa5808b"
+     "published_at": "2026-12-03 16:30",
+     "aid": "6d9ddc01a283"
+    },
+    {
+     "title": "[단독] 신랑·신부 개인정보도 털렸다… 국내 1위 바른손카드 모바일 청첩장 ‘해킹’",
+     "publisher": "월간조선",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5teWx5aEpVSDlsWnMwZEJ4LVUxd0ItRXFLNUFydmxPMUw0OUVFa3pLOGpVY3BWLUU5MDVlS3FZMnpXZXhhZExmaVRsQVlpQnV3Ukh6Snl4dFpzQjR5SC03YUhUWW9FR3hDcml4Ng?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 11:39",
+     "aid": "9154ca33cd6f"
     }
    ],
-   "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
+   "org_sector": "finance",
+   "incident_type": "hacking",
    "pii": "confirmed",
    "occurred_date": "2026-12-03",
    "date_basis": "reported",
@@ -5365,8 +5645,8 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "바른손카드 또 털렸다... 이번엔 신랑·신부·혼주 연락처부터 축의금 계좌번호까지 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “바른손카드 또 털렸다... 이번엔 신랑·신부·혼주 연락처부터 축의금 계좌번호까지 유출” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -5443,58 +5723,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "티오더, 해킹으로 점주·고객 정보 유출···피해 규모 미공개",
    "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “티오더, 해킹으로 점주·고객 정보 유출···피해 규모 미공개” (증권경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-03"
-  },
-  {
-   "id": "auto-2026-12-03-6f567da6",
-   "org_name": "엔씨다이노스",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03 15:51",
-   "sources": [
-    {
-     "title": "엔씨다이노스, 개인정보 유출 사고…이름·전화번호·주소 등",
-     "publisher": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWEJhM3FoelZLVzN4Q3hYaTI4bUltLXdtRkxMUWxFd1M0U0gzcm1TSEwxNXNiZ3ZjOGZzQzBUVFRmT3RSTndNZGJ0czVTbmRnMFFkbXZpQWpqUWVIZU45Zk9FZnBnRTB0ZTE4TjdGSmxlUXMycmY4U0VnU0tSSE9Ua2l3?oc=5",
-     "published_date": "2026-12-03",
-     "published_at": "2026-12-03 15:51",
-     "aid": "239850b5dfbb"
-    },
-    {
-     "title": "엔씨다이노스 회원 정보 유출…접속 키 차단·신고",
-     "publisher": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00UUZKWEJ1U054VzIzUXJIN2VUMkZnX2phcGktRmRZTGlpMEI3Z21UdGRRNzlueWdGVE8xYkFCbnE5Ry1xNVFuYktNcw?oc=5",
-     "published_date": "2026-12-03",
-     "published_at": "2026-12-03 14:49",
-     "aid": "a70f2d7e539f"
-    },
-    {
-     "title": "엔씨다이노스, 개인정보 유출 사고…이름·비밀번호·전화번호·CI·DI 등",
-     "publisher": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mXzBFRHpPdEtlVy0xRS1HaXlYWkxFdWdjTzZYUEhrU1g2YjRFTzNwejlSb3h4cC1hRTdoTnZFbXM1dTdZRWF5d3c3T3RMU3Iwa3JWTkp1SXN0T1NLbl9xVUNYOURmZ3V6VlBoUtIBbEFVX3lxTE5mXzBFRHpPdEtlVy0xRS1HaXlYWkxFdWdjTzZYUEhrU1g2YjRFTzNwejlSb3h4cC1hRTdoTnZFbXM1dTdZRWF5d3c3T3RMU3Iwa3JWTkp1SXN0T1NLbl9xVUNYOURmZ3V6VlBoUg?oc=5",
-     "published_date": "2026-12-03",
-     "published_at": "2026-12-03 11:04",
-     "aid": "81c7f408842b"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-03",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-03",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "엔씨다이노스, 개인정보 유출 사고…이름·전화번호·주소 등",
-   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “엔씨다이노스, 개인정보 유출 사고…이름·전화번호·주소 등” (Chosunbiz). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -5699,42 +5927,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "박윤영 KT 대표, 해킹 조사 방해 혐의로 전 정보보안실장 등 2명 송치",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “박윤영 KT 대표, 해킹 조사 방해 혐의로 전 정보보안실장 등 2명 송치” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-03"
-  },
-  {
-   "id": "auto-2026-12-03-0e45763a",
-   "org_name": "바른손카드",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03 11:39",
-   "sources": [
-    {
-     "title": "[단독] 신랑·신부 개인정보도 털렸다… 국내 1위 바른손카드 모바일 청첩장 ‘해킹’",
-     "publisher": "월간조선",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5teWx5aEpVSDlsWnMwZEJ4LVUxd0ItRXFLNUFydmxPMUw0OUVFa3pLOGpVY3BWLUU5MDVlS3FZMnpXZXhhZExmaVRsQVlpQnV3Ukh6Snl4dFpzQjR5SC03YUhUWW9FR3hDcml4Ng?oc=5",
-     "published_date": "2026-12-03",
-     "published_at": "2026-12-03 11:39",
-     "aid": "9154ca33cd6f"
-    }
-   ],
-   "org_sector": "finance",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-03",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-03",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "[단독] 신랑·신부 개인정보도 털렸다… 국내 1위 바른손카드 모바일 청첩장 ‘해킹’",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] 신랑·신부 개인정보도 털렸다… 국내 1위 바른손카드 모바일 청첩장 ‘해킹’” (월간조선). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -7635,50 +7827,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "[더존비즈온 사태] 11월28일 현황... 서울시공익활동지원센터 유출 가능성",
    "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “[더존비즈온 사태] 11월28일 현황... 서울시공익활동지원센터 유출 가능성” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-11-28"
-  },
-  {
-   "id": "auto-2026-11-27-d75b18a6",
-   "org_name": "쿠팡",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28 06:53",
-   "sources": [
-    {
-     "title": "쿠팡 개인정보 유출 1년…김범석 약속 지켰나?",
-     "publisher": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iSVg4aWlsYnB1ZVhkbXZOUGdUNi1GMXFEZHV2Q2F3NVlwZ0JZUjVKU0Qwa3RGSXhEU0hZY3Q4bjNualBjdFZQTTFGUzhMS1NJRDRCRW9vSFQ5aDg?oc=5",
-     "published_date": "2026-11-28",
-     "published_at": "2026-11-28 06:53",
-     "aid": "10e5c0aa306e"
-    },
-    {
-     "title": "쿠팡 대규모 개인정보 유출 1년…수사·피해 구제 어떻게? [뉴스in뉴스]",
-     "publisher": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tM1IwVl9pWWdGalIzX2RCZml0QUpIRF81Q1VlN0N3R1lCcC1kSjBrQlVpOUxYZXZ0WWlKRnRJeVliRXNyTnVaZzVMUlFDRTU0U00zWXhfMTZKSE0?oc=5",
-     "published_date": "2026-11-27",
-     "published_at": "2026-11-27 12:33",
-     "aid": "e75b062e1197"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
-   "pii": "confirmed",
-   "occurred_date": "2026-11-27",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-11-27",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "쿠팡 개인정보 유출 1년…김범석 약속 지켰나?",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “쿠팡 개인정보 유출 1년…김범석 약속 지켰나?” (KBS 뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-28"
   },
   {
@@ -12613,6 +12761,14 @@ window.SIT_AUTO = {
   ],
   "2026-11-kepco-kepcoon-srm": [
    {
+    "title": "한전 “개인정보 65만건 유출 경로 ‘간편조회’ 악용 추정” 신고",
+    "publisher": "KBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fUG9tWEZUWEZDYzFXY3o2dEwxVDlvRDM5UmpsYnZfbzZOS1NjX0h4RHhJbU1KOXFyS2dxTGFrRHFDUG9PMWhpMlhnSmZIbFQzVnJzQmVRN2t4bHM?oc=5",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 10:42",
+    "aid": "882b99fd2876"
+   },
+   {
     "title": "개인정보위, 한전 개인정보 유출사고 조사 착수",
     "publisher": "서울Pn",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nM2Z1X2pLNjJVZDc1M205QVNIS0w0NGtESlZnMURidFlrQ0J5dGRoOVM1dUF6M0FmeHdMclB5a0tidWx4OTBaMURQTUhONjZ4OFE0aldxRXFtSmp0M1p3NVVn?oc=5",
@@ -12923,14 +13079,6 @@ window.SIT_AUTO = {
     "published_date": "2026-11-25",
     "published_at": "2026-11-25 13:53",
     "aid": "25719da004be"
-   },
-   {
-    "title": "한전, 개인정보 유출 고객에 금융사기 피해 최대 1천만원 보상",
-    "publisher": "미디어파인",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9id2FEbjJfVjlpN0xTcTcxd0d1V1lMcHhucDVkWEFldEhmMlpzQjl6aWZ0QzNwVTF4NENQdnJ3cnl3U09PWGlLdGkwb0JUYTRna1JPLVI1Nm40V1dFcExORHhzRWVyMV9XTnN1ODF3?oc=5",
-    "published_date": "2026-11-25",
-    "published_at": "2026-11-25 13:20",
-    "aid": "a2703f843287"
    }
   ],
   "2026-11-samsung-securities": [
