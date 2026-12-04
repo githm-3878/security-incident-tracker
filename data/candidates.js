@@ -1,7 +1,18 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-05T02:05:58+09:00",
+ "generated_at": "2026-12-05T03:05:54+09:00",
  "items": [
+  {
+   "id": "4e90d1a91399",
+   "title": "골프존카운티, 예약정보 유출 위험에 \"정밀 조사 중\" - 내외경제TV",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzUHljWk8xSmNsTV9HQ0RfR1FOeXMwRUh0ajVrZlN5SG1yVk5BeUt1U3k4RlBYN1I2dVRQYVVZc0RYVXJ3b29VUzBnSERWY3hEemZzc1lFbjV6SXdzVmZGYXk0RnRMQ0dsUmVZ?oc=5",
+   "source": "내외경제TV",
+   "published": "2026-12-05 02:01",
+   "keywords": [
+    "유출"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
   {
    "id": "1310018a4722",
    "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출 - 데일리시큐",
@@ -14,6 +25,39 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "고객정보 유출"
+  },
+  {
+   "id": "50f26bfc0608",
+   "title": "화순전남대병원 전산망 마비…해킹 공격 정황 포착 - شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QVkpMOTY4bF9ERmdYLXFIQlp2UXBwSWdPblJYS05oa0o2YTFadWxmbUotNlVXUkhqSGQyVGFTUFU5Y2ZRc1FPZEprbmpSSkhBRW1N?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "published": "2026-12-05 00:09",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "병원 개인정보 유출"
+  },
+  {
+   "id": "59a0a87be93b",
+   "title": "화순전남대병원, 랜섬웨어 추정 전산장애…진료는 정상 진행 - 연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DeVR6SmZ4MmdfZElDS0g1UWxwSHFYaWFXQ0Vnd3hTSndVWXg4cXhTZWo2aFUxSnd0cF9lNHQ0bkVqSFRKZmJZYTY1S3ZVODRmUE1UOHdjNlIyNVlTM3cwWkdtZkdTNjA?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-12-05 00:08",
+   "keywords": [
+    "랜섬웨어"
+   ],
+   "query": "병원 개인정보 유출"
+  },
+  {
+   "id": "7b6778702484",
+   "title": "화순전남대병원 랜섬웨어 공격 전산장애 진료 정상 : 대학병원 - 의약일보",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mdU5tTVdOUzFneUVvdEpYVHJUTW9QdGpwQWxkSXAxYXJ1LUdBNUJLXzd2TUtzQ1lBR0JtdC1JMWVHbEtZUnljcWtzbmlMMXB6d3R1Zg?oc=5",
+   "source": "의약일보",
+   "published": "2026-12-05 00:00",
+   "keywords": [
+    "랜섬웨어"
+   ],
+   "query": "랜섬웨어 감염"
   },
   {
    "id": "6a0f6e7580e7",
@@ -38,6 +82,18 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
+  },
+  {
+   "id": "11d9c01df368",
+   "title": "국책은행 산은도 뚫렸다…퇴직연금 등 정보 유출 - 서울경제",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOLXdtMkV4TnZGM0o3cUpMMXRaOXlqdVctNzhlc29hTWtTOTNHTVJ6WWIwdjBXWTlYUlM5Z0ZDQV9ZakVYLVljeUVVaGpJaWV2SXfSAVNBVV95cUxPVGNoS2dodEpNQVV6YW1Ja3lUbHIyTHVPMFBRRjZJYWhhSnlubUI5RHMzYzFkeUNtSGpTRERBRXhqcmJPTTZpR0xraDljZXpGTnEwbw?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-04 23:37",
+   "keywords": [
+    "유출",
+    "은행"
+   ],
+   "query": "은행 해킹"
   },
   {
    "id": "b586d1720b17",
@@ -2317,67 +2373,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "병원 개인정보 유출"
-  },
-  {
-   "id": "a1001d46a840",
-   "title": "굿닥 이용자 9만3332명 개인정보 유출…병원 접수 내역도 포함 - 간호사신문",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwR2FqTGU5UjdQQVZEZkk3aENqYVdfaUhZeFlfdUx6bUVhTVhuVVRrRXpDZzdfYzA2a2huZVJzVFN0Z2M2SndjczJZdE5Ob3hBcENPTnNkWUJXaWRBTEFsYy1MSDl6QTBHSjZ5dDV3?oc=5",
-   "source": "간호사신문",
-   "published": "2026-12-03 15:32",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "병원 개인정보 유출"
-  },
-  {
-   "id": "7e14fe6648bf",
-   "title": "레진엔터테인먼트 324만명 개인정보 유출... 고객 문의 내역도 털려 - 보안뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45NjRtSm1HVE1wZlZRZTBBeEZoRHBPbUt3MGh6X3FpUHdwTU4zT3dFdDFaUHpzQ0J4SVg2T3FNaFgtWFI2YW94N0NMajRSbVZZX0FLOHNUQnY1eFF6dWF0UnpFN25ueHVxeXNz?oc=5",
-   "source": "보안뉴스",
-   "published": "2026-12-03 15:30",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "ec5a7b5db151",
-   "title": "개인정보위 내년 예산 1099억…유출 사전 예방에 73억 - 서울경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvMmdYc3pzWkw3OGZxc3lkQWZUV0Vmc3J2WjJnM3VaeGVCek1tU0lMeFpTWXdBdFkxZUpuakpoRFhGOWszNUYyTk9rdUlJb0duVlHSAVNBVV95cUxPTWQ2WG02bVVqNDVfZUVqNjZSNG10VWVCNWxQNUtGMkpkS0xabnZDeEZDb05HUnFrSGpGWElvRk1OTWJYeFBBamFEa1g0MTBTcHVKOA?oc=5",
-   "source": "서울경제",
-   "published": "2026-12-03 15:21",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "3bce411f7a8d",
-   "title": "비대면 모바일 결제 ‘망고페이’ 3차례 해킹에 1400여건 개인정보 유출 - 보안뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nbEhZR0ZjemhnbVAwcGxsclJ6SzR1LWs0Tk05WmV3cUNGeTNjdXh4cmZUUnR2N1VNZVN4cWxZdUFjUjZkT3FKMGItaHNEc1NPYm04a1BFaWQ5NURkYVROTW13aV9HV0xSNXlV?oc=5",
-   "source": "보안뉴스",
-   "published": "2026-12-03 15:15",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "bd88792e05d3",
-   "title": "개인정보위, 내년 예산 1099억 확정…유출 은폐 잡는 '파파라치'에 94억 투입 - 뉴시스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51LXNZaEZpeXV2dUhFZEtZY1MwbFg3MXZvclV5cFlfWTJTT3k5dHBWbTRkTFMyUElycnB4bzNBYV9kQzNDS0FLVDlNd0RjN09YazJpcGxkS3k1VTQwRGF0R9IBeEFVX3lxTE5HLWtVZGV5WmF2OVdkeW1Sb3Y0ODVDQThsSkRHSlBEQWlaODE1M0JUTl95NE5kaDE4cGNCb3N5RXYxTy1nOFdSVGQ2ZGhBSzJCb0hGaWVJREFlYl9FWWxnRmdiMFN5NXRmdFVPOFhwSmxpQjVqeENrSw?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-03 15:11",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보보호위원회 유출 신고"
   }
  ]
 };
