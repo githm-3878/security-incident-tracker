@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T01:53:47+09:00",
+ "generated_at": "2026-12-06T02:51:15+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5956,7 +5956,7 @@ window.SIT_TREND = {
      "org": "KT",
      "date": "2026-11-11",
      "type": "ransomware",
-     "pii": "confirmed",
+     "pii": "none",
      "title": "“피싱·랜섬웨어 막는다”…KT, KAIST에 AI 메일보안 제공",
      "dup": false
     },
@@ -5982,14 +5982,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "‘코인마켓 1호 신고’ 플라이빗도 개인정보 유출⋯고객 40명 피해",
-     "dup": false
-    },
-    {
-     "org": "포렌식센터",
-     "date": "2026-11-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "개인정보 침해 잇따르자 \"분석 시간 단축한다\"...KISA, 포렌식센터 구축",
      "dup": false
     },
     {
@@ -6145,6 +6137,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "외주업체",
+     "date": "2026-11-17",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "외주업체 해킹에 고객정보 줄줄이…가상자산거래소 보안 허점",
+     "dup": false
+    },
+    {
      "org": "영남대학교",
      "date": "2026-11-17",
      "type": "hacking",
@@ -6193,6 +6193,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "민주당",
+     "date": "2026-11-18",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "민주당 정보통신특위 19일 출범…AI 해킹·개인정보 유출 대응 논의",
+     "dup": false
+    },
+    {
      "org": "체이스은행",
      "date": "2026-11-19",
      "type": "privacy_leak",
@@ -6229,7 +6237,7 @@ window.SIT_TREND = {
      "date": "2026-11-20",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "컬리 개인정보 유출 사고, 큐레이터 1만699명·일반 고객 2명 피해",
+     "title": "컬리서 1만여명 개인정보 유출…“최대 15만원 적립금 보상”",
      "dup": false
     },
     {
@@ -6301,7 +6309,7 @@ window.SIT_TREND = {
      "date": "2026-11-23",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "[속보] 삼성증권 '고객의 소리' 해킹 피해…8241명 개인정보 유출",
+     "title": "삼성증권서도 해킹 터졌다…고객정보 8천241건 유출(종합)",
      "dup": false
     },
     {
@@ -6477,7 +6485,7 @@ window.SIT_TREND = {
      "date": "2026-11-28",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "순창군립도서관 개인정보 유출 사고 대응 총력",
+     "title": "순창군립도서관 개인정보 7000여건 유출…순창군, 대응 총력",
      "dup": false
     },
     {
@@ -6537,7 +6545,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 76,
+   "count": 77,
    "pii": 52
   },
   "2026-12": {
@@ -6583,14 +6591,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "망고페이",
-     "date": "2026-12-01",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 망고페이 두 차례 해킹…결제·청구 고객 1,429명 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "쿠팡",
      "date": "2026-12-01",
      "type": "hacking",
@@ -6628,6 +6628,14 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "팔로알토 “연말 시즌 온라인 결제 랜섬웨어·결제정보 탈취 주의”",
+     "dup": false
+    },
+    {
+     "org": "스틸리언",
+     "date": "2026-12-02",
+     "type": "hacking",
+     "pii": "none",
+     "title": "스틸리언, 국방부 주최 해킹대회 대학생부 1위 장관상 수상",
      "dup": false
     },
     {
@@ -6677,14 +6685,6 @@ window.SIT_TREND = {
      "pii": "possible",
      "title": "[속보] 소개팅 앱 '아만다' 해킹…익명 게시판 작성자 정보까지 유출",
      "dup": false
-    },
-    {
-     "org": "대학교",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "대학교 18곳서 6만8000개 계정 개인정보 유출…주진우 “해킹 근원지 찾아야”",
-     "dup": true
     },
     {
      "org": "제르코닉스",
@@ -6740,6 +6740,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "possible",
      "title": "교계, 사이버 공격 노출 확산⋯ 보안 ‘비상등’ 켜졌다",
+     "dup": false
+    },
+    {
+     "org": "망고페이",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "망고페이, 잇단 해킹에 관리자 시스템 분리…가맹점 관리 시스템 전면 개편",
      "dup": false
     },
     {
@@ -6959,6 +6967,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "산업은행",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "국책은행인 산업은행도 털렸다…퇴직연금 가입자 정보 유출",
+     "dup": false
+    },
+    {
      "org": "새빛회계법인",
      "date": "2026-12-04",
      "type": "privacy_leak",
@@ -6967,27 +6983,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "산업은행",
+     "org": "네이트",
      "date": "2026-12-04",
      "type": "hacking",
-     "pii": "possible",
-     "title": "산업은행도 뚫렸나…퇴직연금 고객정보 유출 가능성에 긴급 보안 조치",
+     "pii": "confirmed",
+     "title": "[단독] 네이트, 고객 이메일 주소 유출 가능성...외부 상담 시스템서 침해 정황",
      "dup": false
     },
     {
      "org": "국책은행",
      "date": "2026-12-04",
      "type": "hacking",
-     "pii": "possible",
-     "title": "국책은행 산은도 뚫렸다…퇴직연금 가입자 정보 유출 가능성",
-     "dup": false
-    },
-    {
-     "org": "네이트",
-     "date": "2026-12-04",
-     "type": "hacking",
      "pii": "confirmed",
-     "title": "[단독] 네이트, 고객 이메일 주소 유출 가능성...외부 상담 시스템서 침해 정황",
+     "title": "은행권 해킹 도미노···국책은행 산은도 고객정보 유출 가능성",
      "dup": false
     },
     {
@@ -7095,6 +7103,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "보호자",
+     "date": "2026-12-05",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "보호자·자녀 정보까지 뚫렸다…웅진씽크빅, 해킹으로 212건 유출",
+     "dup": false
+    },
+    {
      "org": "옴니커넥트",
      "date": "2026-12-05",
      "type": "privacy_leak",
@@ -7111,8 +7127,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 61,
-   "pii": 34
+   "count": 63,
+   "pii": 35
   }
  }
 };

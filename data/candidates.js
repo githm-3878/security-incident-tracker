@@ -1,6 +1,6 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-06T01:52:26+09:00",
+ "generated_at": "2026-12-06T02:49:54+09:00",
  "items": [
   {
    "id": "a0f801b65438",
@@ -62,6 +62,18 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "고객정보 유출"
+  },
+  {
+   "id": "ed805ee81db1",
+   "title": "보호자·자녀 정보까지 뚫렸다…웅진씽크빅, 해킹으로 212건 유출 - 아시아투데이",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55VnA3QnF4N2E5MXBlcEhXY2N4TXFIYWdlTWZuS0RadS1kVjdDSXlyMUxscm5nWEpsa0o5X2ZZdlRaa01UYTNMaDR6dVpmcXlDWVVyOEZtcHRLS0ZCNTdJWW5GM3FySmU2cTN4YVdR?oc=5",
+   "source": "아시아투데이",
+   "published": "2026-12-05 21:21",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "해킹 정보 유출"
   },
   {
    "id": "90ae2e59d00f",
@@ -2391,17 +2403,6 @@ window.SIT_CANDIDATES = {
    "title": "삼성증권, 정보유출 고객 보호책 마련…최대 1000만원 보상보험 제공 - 파이낸셜뉴스",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1meW9sa2lsVlFZS3ZFTVh3dU5Ra3plLW1RU3dvaUlZUm9XZ1N6RlAySUVEOWdDckI3d2dwWW5NSjVmZkd2TkpGSW50OGZfVFliN3lGeXFVdFh2QQ?oc=5",
    "source": "파이낸셜뉴스",
-   "published": "2026-12-04 16:52",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "bdd118549496",
-   "title": "골프존카운티, 고객 정보 유출 가능성…이름·연락처·예약정보 등 - 머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83WC01N2l6eG81QUUwTDVHUXNKNVRBUnlwUWxTalQwYWlMVW41YkhGWEdwR2dDT3RTcWtjRHBkekpJZWpnRzNwUUs3Rm1IemR6NFAwZ1RJTVBfUUw3eEVJVlo0eFFjdGJMcHlWY0swNNIBb0FVX3lxTE83WC01N2l6eG81QUUwTDVHUXNKNVRBUnlwUWxTalQwYWlMVW41YkhGWEdwR2dDT3RTcWtjRHBkekpJZWpnRzNwUUs3Rm1IemR6NFAwZ1RJTVBfUUw3eEVJVlo0eFFjdGJMcHlWY0swNA?oc=5",
-   "source": "머니투데이",
    "published": "2026-12-04 16:52",
    "keywords": [
     "유출"
