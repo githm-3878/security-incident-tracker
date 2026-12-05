@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-05T10:25:25+09:00",
+ "generated_at": "2026-12-05T12:02:05+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5953,14 +5953,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "메타엠",
-     "date": "2026-11-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
-     "dup": false
-    },
-    {
      "org": "멀티캠퍼스",
      "date": "2026-11-12",
      "type": "privacy_leak",
@@ -5974,6 +5966,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "‘코인마켓 1호 신고’ 플라이빗도 개인정보 유출⋯고객 40명 피해",
+     "dup": false
+    },
+    {
+     "org": "메타엠",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
      "dup": false
     },
     {
@@ -6313,11 +6313,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "가상자산",
+     "date": "2026-11-24",
+     "type": "hacking",
+     "pii": "none",
+     "title": "가상자산 해킹 피해, 사업자 과실 없어도 배상…금융사 수준 규제 도입",
+     "dup": true
+    },
+    {
      "org": "하나저축은행",
      "date": "2026-11-24",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "하나저축은행도 고객 552명 개인정보 유출…“피해 구제 지원 절차 마련”",
+     "title": "하나저축은행도 정보 유출… 고객 552명 개인정보 빠져나가",
      "dup": false
     },
     {
@@ -6326,14 +6334,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "디지털자산업자, 해킹 피해 과실 없어도 배상…금융사 수준 규제",
-     "dup": false
-    },
-    {
-     "org": "가상자산업자",
-     "date": "2026-11-25",
-     "type": "hacking",
-     "pii": "none",
-     "title": "가상자산업자 '해킹피해' 과실 없어도 배상한다",
      "dup": false
     },
     {
@@ -6505,7 +6505,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 73,
+   "count": 72,
    "pii": 51
   },
   "2026-12": {
@@ -6523,7 +6523,7 @@ window.SIT_TREND = {
      "date": "2026-12-01",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "한화생명, 고객·설계사 개인정보 유출",
+     "title": "한화생명도 해킹에 뚫렸다…고객·설계사 288명 개인정보 유출",
      "dup": false
     },
     {
@@ -6564,14 +6564,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "서틱, 11월 지갑 침해 손실 2억760만달러(약 2770억원)",
-     "dup": false
-    },
-    {
-     "org": "보람상조리더스",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "보람상조리더스 해킹…사원 개인정보 및 은행 계좌번호 유출",
      "dup": false
     },
     {
@@ -6652,14 +6644,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "possible",
      "title": "[속보] 소개팅 앱 '아만다' 해킹…익명 게시판 작성자 정보까지 유출",
-     "dup": false
-    },
-    {
-     "org": "세이퍼존",
-     "date": "2026-12-02",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "세이퍼존, ‘사이버 아이언돔’ 10계층 보안 체계 공개…침투·정보유출 대응",
      "dup": false
     },
     {
@@ -6791,6 +6775,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "비대면진료",
+     "date": "2026-12-03",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "비대면진료 '굿닥'서 환자 9만 명 개인정보 유출",
+     "dup": false
+    },
+    {
      "org": "게임",
      "date": "2026-12-03",
      "type": "hacking",
@@ -6839,14 +6831,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "원주",
-     "date": "2026-12-03",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "[단독]원주 개인정보 유출 파장…행정사무조사 재추진",
-     "dup": false
-    },
-    {
      "org": "크립트온",
      "date": "2026-12-03",
      "type": "ransomware",
@@ -6867,7 +6851,7 @@ window.SIT_TREND = {
      "date": "2026-12-03",
      "type": "misconfig",
      "pii": "confirmed",
-     "title": "KT텔레캅, 내부 시스템 오류로 개인정보 유출…개인정보위 신고",
+     "title": "[단독] KT텔레캅, 내부 시스템 오류로 개인정보 유출…개인정보위 신고",
      "dup": false
     },
     {
@@ -6967,6 +6951,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "한전KDN",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "드론 제어권 탈취·정찰 영상 유출 막는다…한전KDN, '이파워 크립토'로 국방 안보 방패 확장",
+     "dup": false
+    },
+    {
      "org": "KT새노조",
      "date": "2026-12-04",
      "type": "privacy_leak",
@@ -7039,6 +7031,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "로슈",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "none",
+     "title": "로슈, 사이버 공격 의혹에 비상 대응 절차 가동",
+     "dup": false
+    },
+    {
      "org": "화순전남대병원",
      "date": "2026-12-04",
      "type": "ransomware",
@@ -7077,9 +7077,25 @@ window.SIT_TREND = {
      "pii": "none",
      "title": "AI로 해킹도 일상화…획일적 보안 규제, 오히려 약점 될 수도",
      "dup": false
+    },
+    {
+     "org": "해비치호텔앤드리조트",
+     "date": "2026-12-05",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "[단독]해비치호텔앤드리조트, 회원 개인정보 유출",
+     "dup": false
+    },
+    {
+     "org": "도어대시",
+     "date": "2026-12-05",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "도어대시, AI 쓴 해커에 고객 연락처 유출…결제 정보는 무사",
+     "dup": false
     }
    ],
-   "count": 60,
+   "count": 62,
    "pii": 36
   }
  }

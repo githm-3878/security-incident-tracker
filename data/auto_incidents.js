@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-05T10:24:04+09:00",
+ "generated_at": "2026-12-05T12:00:03+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -356,6 +356,14 @@ window.SIT_AUTO = {
      "aid": "8c5f6b816122"
     },
     {
+     "title": "NH투자증권, 고객 2859명 정보 추가 유출… 성명·계좌번호·계좌종류 등",
+     "publisher": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWkFYMERUWkk0cDRnd091b0NDTXdCMXNjRzhpemRETEU3TFhacEFuRTFKeFhBakYyamFrMF92TEVSTkNqTDZ1ZWMzYnYtcXh1cEVUYlkzQkp3cmg2WmxrSVdUbEF5Tjd3MWo2aENFaGo2bUFRVlpmWEVZb0NWQUxfMFZFcUpGVEN50gGcAUFVX3lxTE52Z2hMUWdkQXN0TEZTZ0FsaXFYWlFORHpBdHZaUGxSVnhmbU5TYUlFcEZ6eEZmNGlVUWtFcV9XRnVuZU9aSDkwbWlOOGUzaEw5RkZSaWNqamZfbTZ0R09nNWVCOXR6endFUW1KYzJjNDFTQ3IwLTFLbXlHRHYzeEtSRGNkT0JCUzZqdU91RnBjWlBTTXQzVzFwVzlQMg?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 17:01",
+     "aid": "40340bb8cce2"
+    },
+    {
      "title": "NH투자증권, 고객정보 유출 확인 후 신속 대응…보호 조치 강화",
      "publisher": "인사이트코리아",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BNEtMZHNMVzVKQ0h1MkFlOElFSC1SUUw4VnJnUzFSM01uS1lzNnJzU2phaElhZF85MmJ6ZXJRbkYzMFJ1QVZaODljYkM0WGNFTVRGdHpfcTMwTnhKc2NlQkdDX3FITVRGRFdBS1ZETVNfZjDSAXdBVV95cUxQRFY5eFc1eXd6SUxlVUNybHBWMFVicGw0ZUk4SGozNDdZZm80MlVRd01ZX1lPTnI2RzlsRFZiS1plcnNFNWZEbHdfU3d1TEJyV0laVTlnZW44SkhzdktsQ3M3bUhsX24tbFdxNVpEdndJZTVUZjZhRQ?oc=5",
@@ -474,14 +482,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 11:38",
      "aid": "f5f671a37953"
-    },
-    {
-     "title": "NH투자증권 고객·직원 정보 유출…피해 규모 5천102명",
-     "publisher": "파이낸스투데이",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SSXpXQ2Utc05PbE1qVnNlQzNPSHA4TEhOcXJPMzBxR1hleHN1SDlaNmJrUU9vWFoyV3N6U2xYSm9oTm1RdWlYNk9ORmlsdU5KWXhFQTBYak9zSFVJeS1LcnI3U3Yzd0lFTldNSA?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 10:26",
-     "aid": "3820a8b36a8b"
     }
    ],
    "org_sector": "finance",
@@ -500,7 +500,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 고객정보 '추가 유출' 확인",
-   "description": "구글 뉴스에서 자동 수집한 보도 113건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 고객정보 '추가 유출' 확인” (세이프타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 116건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 고객정보 '추가 유출' 확인” (세이프타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -884,7 +884,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료",
-   "description": "구글 뉴스에서 자동 수집한 보도 75건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 76건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -1304,7 +1304,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 53건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 52건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -5246,105 +5246,29 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
-   "id": "auto-2026-12-04-785c55c0",
-   "org_name": "화순전남대병원",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05 10:03",
-   "sources": [
-    {
-     "title": "'랜섬웨어' 화순전남대병원 전산장애…진료·수술도 정상",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xelV0WXNvbmYtQU1IN2tWV0ZZbmkzMkdnSjJkYUNGbEtjekJIUnQtMFB4ZGFzTFVKcVZhT0Y3WThSa01HSEJiTkwzem1RSjl2VWl2VkZ1NFV5VFdWQUlaMNIBeEFVX3lxTE9pdmJCSlpocnhWWG1hMWt4LTFEMmQzWWZaWGhFeFg4Y1g2RFY0djdLTHVObzlIaXNpTVRNQUZtWlJSZFR4aXJmOXg2eFBBSmlkV0pqMmdBUG1ScWNsY2xmZy12R0pwYkZ4ZG9XZHhGVzlOaEJ3QWxXVw?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 10:03",
-     "aid": "71841749fccb"
-    },
-    {
-     "title": "화순전남대병원 랜섬웨어 공격에 전산 장애…\"진료·수술 피해 없어\"",
-     "publisher": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85d2ZRSlM5MUVoVUZUZWxrNUdjMGlHQ1k4WGdHZHhNMGNMa3JVSGRFNjh6aVJ3QnFUT3VhT1FhYVZyRHBTX2pSSVRqM0dwU3NoX29zaXVpem9ldFlucEZv?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 09:04",
-     "aid": "16be07673ddf"
-    },
-    {
-     "title": "화순전남대병원 전산망 마비…해킹 공격 정황 포착",
-     "publisher": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QVkpMOTY4bF9ERmdYLXFIQlp2UXBwSWdPblJYS05oa0o2YTFadWxmbUotNlVXUkhqSGQyVGFTUFU5Y2ZRc1FPZEprbmpSSkhBRW1N?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 00:09",
-     "aid": "50f26bfc0608"
-    },
-    {
-     "title": "화순전남대병원, 랜섬웨어 추정 전산장애…진료는 정상 진행",
-     "publisher": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DeVR6SmZ4MmdfZElDS0g1UWxwSHFYaWFXQ0Vnd3hTSndVWXg4cXhTZWo2aFUxSnd0cF9lNHQ0bkVqSFRKZmJZYTY1S3ZVODRmUE1UOHdjNlIyNVlTM3cwWkdtZkdTNjA?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 00:08",
-     "aid": "59a0a87be93b"
-    },
-    {
-     "title": "화순전남대병원 랜섬웨어 공격 전산장애 진료 정상",
-     "publisher": "의약일보",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mdU5tTVdOUzFneUVvdEpYVHJUTW9QdGpwQWxkSXAxYXJ1LUdBNUJLXzd2TUtzQ1lBR0JtdC1JMWVHbEtZUnljcWtzbmlMMXB6d3R1Zg?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 00:00",
-     "aid": "7b6778702484"
-    },
-    {
-     "title": "화순전남대병원 랜섬웨어 추정 전산장애…국정원 조사 착수",
-     "publisher": "Dosya Haber",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CWjFlSFdhMVBpaGE5V3VTYTkyc25QTndYMEg1b2hjQkpkTm5rWTY5TkhCUG1NZFZQZFJSMUl5NHpud1FKTXRzbnhzSUdiT3NjR2FrbEJVREtBZHkxV2NxQUtrT3c?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 23:10",
-     "aid": "b586d1720b17"
-    },
-    {
-     "title": "화순전남대병원, 랜섬웨어 공격···진료는 정상",
-     "publisher": "경향신문",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0YzNJMk9RYWpwd2lIZEtHMm9SekRpbndhSk1IVVVBOXozRHg0VlNFbkxqV3hIbWNkd3c2LVpWam9tcF9zX1MyMG5uaEJTZEhMdHR5eHcxVUpDd9IBX0FVX3lxTE9xQUFVTVdvN1loRkRoUzZzMkpwb1htVjdtVTBTTWM4aVFnVzBiTUV6c1NSQkpOR2lXTnY4TkdxQ1dxbE1YRWNRdUctM3J4VC1LcGxLbENKenl4WlAwa0ZZ?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 22:50",
-     "aid": "9450c21f54c7"
-    },
-    {
-     "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UR2M0eVFfWFBjc3lfU0VhQjJubTRYbms1M1lzcmZhX1BLbklfODNoR1JhaU9fblNuZV8xcU1aU3MtVUQ4S24yeFh3NXQyZUpjRUxvbGFCckE5ZVozbTBabdIBYEFVX3lxTE5UR2M0eVFfWFBjc3lfU0VhQjJubTRYbms1M1lzcmZhX1BLbklfODNoR1JhaU9fblNuZV8xcU1aU3MtVUQ4S24yeFh3NXQyZUpjRUxvbGFCckE5ZVozbTBabQ?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 22:33",
-     "aid": "250cb8a32135"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "ransomware",
-   "pii": "none",
-   "occurred_date": "2026-12-04",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-04",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "'랜섬웨어' 화순전남대병원 전산장애…진료·수술도 정상",
-   "description": "구글 뉴스에서 자동 수집한 보도 8건을 하나의 사고로 묶었습니다. 최신 보도: “'랜섬웨어' 화순전남대병원 전산장애…진료·수술도 정상” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-05"
-  },
-  {
    "id": "auto-2026-12-04-57fdeb54",
    "org_name": "산업은행",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05 09:04",
+   "last_seen": "2026-12-05 11:37",
    "sources": [
+    {
+     "title": "산업은행도 해킹 정황…금융권 보안 강화·양자내성암호 전환 과제",
+     "publisher": "주간한국",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51a2ROaEdoYTFzZjNSaHlsZk1GbXhCdjVVU0dsNUwxVU1JeUlJZjlhWXpubTdFRVcyYzczNTNGTUc1YjU2SjVvdUlKenZMNUs5S1JZV1U5UnFIdHhqUElVNnd1RC15dFo4XzF3S21Ma2fSAXRBVV95cUxNUnJCeDRsMHVnUWxZajFteHlsMU1SWU5FeTdEZGdkSlk0X2VQNVpxcWhCcTZWM05Kc19IZWFlVnpDbGlGTEEyVGl5UHZsdWN5TG95U2tycnNpNHVxSTBWM1NRWEVISFd3N0Z1b1dBaTRxYU1Tcg?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 11:37",
+     "aid": "ae28729d3484"
+    },
+    {
+     "title": "산업은행도 고객정보 유출 가능성...일상화된 해킹",
+     "publisher": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JUm11WmNxeVRmVHdpSThkR1F4TTB3QTloZzNCVFZ1eTFsdF93dGhyR3AzbkQ2ZWZLZm1rZE5vWWhUSGdTX01Ldi02c3EwM1FLeEdBY3U1OTVkMUlIc0E?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 11:02",
+     "aid": "f30eb2616bb6"
+    },
     {
      "title": "“퇴직연금 가입정보 유출 가능성”…국책은행인 산업은행서도 해킹 정황",
      "publisher": "디지털데일리",
@@ -5648,22 +5572,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-04",
      "published_at": "2026-12-04 17:59",
      "aid": "74d4dfb1ee29"
-    },
-    {
-     "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 의심 정황⋯긴급 보안 조치",
-     "publisher": "이투데이",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1WkFaVnNtbEsyS254RUVuZS02SldJWFUzdWc2MTZHMzdsTmlFZjdzSzk4YjRYNGxhU3ByejdicGdCdHhqdkhod3Y4NmpYcE5DeUlPbQ?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 17:59",
-     "aid": "b92a32221185"
-    },
-    {
-     "title": "[속보] 산업은행, 퇴직연금·뱅킹 시스템 해킹 정황",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52UEdtalN3RDRkSGZoMS12ejVMYWt6RldiMHk5OFhPcDdDWU1RdHhCMlJtLUtYTXM1dWs0UXd2dE4zeU54Q2FXQnFOWUJZcFJManVKWEJGU3JpckVEbDZHTNIBeEFVX3lxTE9jVnEzNU92c3JzN2w0OFZ0OV9SN2NtT1NJanl4ajhYeTh4bHhVY1g5dmlTWEMtWlRRY2lqb1VLQzNrUEk3Sk5ZTEp5NnVsOVg0eWFwc3p6V2JZQ2JfUmtlanJRQTFYb25mcnZ2NDUzWHB5M3VUVjdMbg?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 17:53",
-     "aid": "e7d47af03404"
     }
    ],
    "org_sector": "finance",
@@ -5681,8 +5589,188 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "“퇴직연금 가입정보 유출 가능성”…국책은행인 산업은행서도 해킹 정황",
-   "description": "구글 뉴스에서 자동 수집한 보도 44건을 하나의 사고로 묶었습니다. 최신 보도: ““퇴직연금 가입정보 유출 가능성”…국책은행인 산업은행서도 해킹 정황” (디지털데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "산업은행도 해킹 정황…금융권 보안 강화·양자내성암호 전환 과제",
+   "description": "구글 뉴스에서 자동 수집한 보도 46건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행도 해킹 정황…금융권 보안 강화·양자내성암호 전환 과제” (주간한국). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
+  },
+  {
+   "id": "auto-2026-12-04-785c55c0",
+   "org_name": "화순전남대병원",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-05 11:13",
+   "sources": [
+    {
+     "title": "화순전남대병원 랜섬웨어 공격 정황…수술 등 차질 無",
+     "publisher": "남도일보",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfeUx5MTRBZVQ3eEpxSGx5S0xzNXFodUZGMGk5SE5EdzRXaklZUFFiTTV0MW1NSDdaTFN0Um1JMG9ONHJYZHpScHJSRU1FaGFlT0RrVzdPaFE3VThOalJLQllMa0VYTDdZTmhiMdIBcEFVX3lxTE9OOFo5SlJmUndERnllV2xqbVFKSDcyQmJWS0JiRHFnTE9VLXA1Mzk2dU5EWmtTdnZXZE4tTUd3a0ZVUGJQYTFmR2tCZUNxbzZBMHFUZE1fZ0h2ZVpoQjVOTTBMRGRnVGxoa0wwTkJPaVg?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 11:13",
+     "aid": "b1d42784f9f9"
+    },
+    {
+     "title": "'랜섬웨어' 화순전남대병원 전산장애…진료·수술도 정상",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xelV0WXNvbmYtQU1IN2tWV0ZZbmkzMkdnSjJkYUNGbEtjekJIUnQtMFB4ZGFzTFVKcVZhT0Y3WThSa01HSEJiTkwzem1RSjl2VWl2VkZ1NFV5VFdWQUlaMNIBeEFVX3lxTE9pdmJCSlpocnhWWG1hMWt4LTFEMmQzWWZaWGhFeFg4Y1g2RFY0djdLTHVObzlIaXNpTVRNQUZtWlJSZFR4aXJmOXg2eFBBSmlkV0pqMmdBUG1ScWNsY2xmZy12R0pwYkZ4ZG9XZHhGVzlOaEJ3QWxXVw?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 10:03",
+     "aid": "71841749fccb"
+    },
+    {
+     "title": "화순전남대병원 랜섬웨어 공격에 전산 장애…\"진료·수술 피해 없어\"",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85d2ZRSlM5MUVoVUZUZWxrNUdjMGlHQ1k4WGdHZHhNMGNMa3JVSGRFNjh6aVJ3QnFUT3VhT1FhYVZyRHBTX2pSSVRqM0dwU3NoX29zaXVpem9ldFlucEZv?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 09:04",
+     "aid": "16be07673ddf"
+    },
+    {
+     "title": "화순전남대병원 전산망 마비…해킹 공격 정황 포착",
+     "publisher": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QVkpMOTY4bF9ERmdYLXFIQlp2UXBwSWdPblJYS05oa0o2YTFadWxmbUotNlVXUkhqSGQyVGFTUFU5Y2ZRc1FPZEprbmpSSkhBRW1N?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 00:09",
+     "aid": "50f26bfc0608"
+    },
+    {
+     "title": "화순전남대병원, 랜섬웨어 추정 전산장애…진료는 정상 진행",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DeVR6SmZ4MmdfZElDS0g1UWxwSHFYaWFXQ0Vnd3hTSndVWXg4cXhTZWo2aFUxSnd0cF9lNHQ0bkVqSFRKZmJZYTY1S3ZVODRmUE1UOHdjNlIyNVlTM3cwWkdtZkdTNjA?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 00:08",
+     "aid": "59a0a87be93b"
+    },
+    {
+     "title": "화순전남대병원 랜섬웨어 공격 전산장애 진료 정상",
+     "publisher": "의약일보",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mdU5tTVdOUzFneUVvdEpYVHJUTW9QdGpwQWxkSXAxYXJ1LUdBNUJLXzd2TUtzQ1lBR0JtdC1JMWVHbEtZUnljcWtzbmlMMXB6d3R1Zg?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 00:00",
+     "aid": "7b6778702484"
+    },
+    {
+     "title": "화순전남대병원 랜섬웨어 추정 전산장애…국정원 조사 착수",
+     "publisher": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CWjFlSFdhMVBpaGE5V3VTYTkyc25QTndYMEg1b2hjQkpkTm5rWTY5TkhCUG1NZFZQZFJSMUl5NHpud1FKTXRzbnhzSUdiT3NjR2FrbEJVREtBZHkxV2NxQUtrT3c?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 23:10",
+     "aid": "b586d1720b17"
+    },
+    {
+     "title": "화순전남대병원, 랜섬웨어 공격···진료는 정상",
+     "publisher": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0YzNJMk9RYWpwd2lIZEtHMm9SekRpbndhSk1IVVVBOXozRHg0VlNFbkxqV3hIbWNkd3c2LVpWam9tcF9zX1MyMG5uaEJTZEhMdHR5eHcxVUpDd9IBX0FVX3lxTE9xQUFVTVdvN1loRkRoUzZzMkpwb1htVjdtVTBTTWM4aVFnVzBiTUV6c1NSQkpOR2lXTnY4TkdxQ1dxbE1YRWNRdUctM3J4VC1LcGxLbENKenl4WlAwa0ZZ?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 22:50",
+     "aid": "9450c21f54c7"
+    },
+    {
+     "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UR2M0eVFfWFBjc3lfU0VhQjJubTRYbms1M1lzcmZhX1BLbklfODNoR1JhaU9fblNuZV8xcU1aU3MtVUQ4S24yeFh3NXQyZUpjRUxvbGFCckE5ZVozbTBabdIBYEFVX3lxTE5UR2M0eVFfWFBjc3lfU0VhQjJubTRYbms1M1lzcmZhX1BLbklfODNoR1JhaU9fblNuZV8xcU1aU3MtVUQ4S24yeFh3NXQyZUpjRUxvbGFCckE5ZVozbTBabQ?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 22:33",
+     "aid": "250cb8a32135"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "ransomware",
+   "pii": "none",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "화순전남대병원 랜섬웨어 공격 정황…수술 등 차질 無",
+   "description": "구글 뉴스에서 자동 수집한 보도 9건을 하나의 사고로 묶었습니다. 최신 보도: “화순전남대병원 랜섬웨어 공격 정황…수술 등 차질 無” (남도일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
+  },
+  {
+   "id": "auto-2026-12-02-c7b8d423",
+   "org_name": "누적",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-05 10:48",
+   "sources": [
+    {
+     "title": "[이슈 진단] 더존비즈온·메타엠 이어 누적 고객사 400곳 이상 스펙트라 해킹...네이트 유출 정황, 추가 피해 기업 확산 우려",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Lb1VrTWdxZE9scVViWFdlclhGN1NKejNiV3BldEd2YUd5QzdSUVg5TkxyeDN1WXZJdW5jd1pGU090Rl9iUWYtMmxSNi1hb0hLcnJSY1FVbGZhaDJWV0NwcTVDcTRyUl9JYXM4bg?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 10:48",
+     "aid": "7d58b3b0807c"
+    },
+    {
+     "title": "누적 회원 700만 소개팅 앱 ‘아만다’ 해킹…익명 게시글·위치정보까지 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9keFpJQ2F3MV9FQVFkMXJXTjBXQVRoeXp0bHFEbjRoNHNYY0R1YTVCelVHcERtUmxGeHJJRTVxejh4NjlHQzJGWkVTZzl0dEVVUm83NndfTHFFZXlBOVZid3ZPT01IcGFvRVRQTA?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 13:17",
+     "aid": "c00f98059178"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "[이슈 진단] 더존비즈온·메타엠 이어 누적 고객사 400곳 이상 스펙트라 해킹...네이트 유출 정황, 추가 피해 기업 확산 우려",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “[이슈 진단] 더존비즈온·메타엠 이어 누적 고객사 400곳 이상 스펙트라 해킹...네이트 유출 정황, 추가 피해 기업 확산 우려” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
+  },
+  {
+   "id": "auto-2026-12-05-7234bf53",
+   "org_name": "해비치호텔앤드리조트",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05 10:32",
+   "sources": [
+    {
+     "title": "[단독]해비치호텔앤드리조트, 회원 개인정보 유출",
+     "publisher": "경인매일",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90ZkkwaWRhZXZ4ZTBYYXBPOEZBZzZhNFJkTllvT19TWkR1bVh4RlZ2X2lRem5rdWFGeTBxZzF0emFCcEhtSFdhdXVZTzJxMkFmS0hzeW1ielVNVXpCTG1aenNnTlFDckU1?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 10:32",
+     "aid": "7c0f360f70e1"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-05",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-05",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "[단독]해비치호텔앤드리조트, 회원 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독]해비치호텔앤드리조트, 회원 개인정보 유출” (경인매일). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -7835,42 +7923,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "신학대·방송사까지 번진 사이버 공격⋯ 한국교회 보안 ‘비상’",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “신학대·방송사까지 번진 사이버 공격⋯ 한국교회 보안 ‘비상’” (더미션). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-02"
-  },
-  {
-   "id": "auto-2026-12-02-c7b8d423",
-   "org_name": "누적",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02 13:17",
-   "sources": [
-    {
-     "title": "누적 회원 700만 소개팅 앱 ‘아만다’ 해킹…익명 게시글·위치정보까지 유출",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9keFpJQ2F3MV9FQVFkMXJXTjBXQVRoeXp0bHFEbjRoNHNYY0R1YTVCelVHcERtUmxGeHJJRTVxejh4NjlHQzJGWkVTZzl0dEVVUm83NndfTHFFZXlBOVZid3ZPT01IcGFvRVRQTA?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 13:17",
-     "aid": "c00f98059178"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "possible",
-   "occurred_date": "2026-12-02",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-02",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "누적 회원 700만 소개팅 앱 ‘아만다’ 해킹…익명 게시글·위치정보까지 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “누적 회원 700만 소개팅 앱 ‘아만다’ 해킹…익명 게시글·위치정보까지 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -14335,6 +14387,14 @@ window.SIT_AUTO = {
     "aid": "e676de5cff77"
    },
    {
+    "title": "삼성증권, 정보유출 고객에 3만원·보험 지원",
+    "publisher": "한국금융경제신문",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44eFRoQXU0ODdOVFhJNkN5cWx2d2Z5T1VLY3NQaEt2VTd4OC00LVZBdjZqdllWVVRwc2FqWlhacEdSUTU0UmRlemtWTUFPck9xZjRCbWZwelJXalBFbF8zZktLSTZfc0RmbnVJNUV2b0PSAXBBVV95cUxOOHhUaEF1NDg3TlRYSTZDeXFsdndmeU9VS2NzUGhLdlU3eDgtNC1WQXY2anZZVlVUcHNhalpYWnBHUlE1NFJkZXprVk1BT3JPcWY0Qm1mcHpSV2pQRWxfM2ZLS0k2X3NEZm51STVFdm9D?oc=5",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 17:08",
+    "aid": "5805f1546a45"
+   },
+   {
     "title": "삼성증권, 정보유출 고객에 인당 3만원 지급",
     "publisher": "한국경제",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yNG9PQndwUTdJS21Ca2FTc0J6aGVFLTR1WVEwMnRDam5nYTBnWWd5TEpRS3UxS1BubGdrQU5EUHVtSnNJVWhKdjdFZFJUU1VCVmJxOGkwQ1FYdw?oc=5",
@@ -14565,14 +14625,6 @@ window.SIT_AUTO = {
     "published_date": "2026-11-28",
     "published_at": "2026-11-28 09:39",
     "aid": "a61a1218b6fe"
-   },
-   {
-    "title": "삼성증권 해킹 개인정보 유출 1만2천168명…피해 고객 3천927명 늘어",
-    "publisher": "국제뉴스",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrd2JzOFA5d29vY1MxTnpObkkxYV9TLU5lMFJzUDEyMTV3WHloVy12Zkt2ajNkU3pzRl9CdkY4NFBXSGRvTlBlZDVlVWhMZl8ybldSLVEtdDQwdFI3OXFicXcwSlNscWJIaXJmNkt3?oc=5",
-    "published_date": "2026-11-28",
-    "published_at": "2026-11-28 00:34",
-    "aid": "119547112ca8"
    }
   ],
   "2026-11-hana-savings": [
