@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T07:49:10+09:00",
+ "generated_at": "2026-12-06T08:47:00+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6073,6 +6073,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "서울시립대",
+     "date": "2026-11-16",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "서울시립대 홈페이지 해킹으로 개인정보 유출...경찰에 수사 의뢰",
+     "dup": false
+    },
+    {
      "org": "NHN두레이",
      "date": "2026-11-16",
      "type": "hacking",
@@ -6102,14 +6110,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "독일군, 사이버 공격에 퀀텀시스템스 드론 운용 중단…무기체계 공급망 보안 비상",
-     "dup": false
-    },
-    {
-     "org": "서울시립대",
-     "date": "2026-11-16",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "서울시립대 홈페이지 해킹으로 개인정보 유출...경찰에 수사 의뢰",
      "dup": false
     },
     {
@@ -6153,6 +6153,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "동의대학교",
+     "date": "2026-11-17",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "동의대학교 연구비관리시스템 해킹…개인정보 530명 유출",
+     "dup": false
+    },
+    {
      "org": "진스홀딩스",
      "date": "2026-11-18",
      "type": "privacy_leak",
@@ -6181,7 +6189,7 @@ window.SIT_TREND = {
      "date": "2026-11-18",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "미래에셋생명 해킹 유출 1만명 넘어…스트리미 2천명으로 늘어",
+     "title": "“내 정보도 유출됐나”…미래에셋생명 해킹 피해 눈덩이, 정보유출 1만명 훌쩍",
      "dup": true
     },
     {
@@ -6529,8 +6537,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 75,
-   "pii": 51
+   "count": 76,
+   "pii": 52
   },
   "2026-12": {
    "orgs": [
@@ -6620,6 +6628,14 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "팔로알토 “연말 시즌 온라인 결제 랜섬웨어·결제정보 탈취 주의”",
+     "dup": false
+    },
+    {
+     "org": "스틸리언",
+     "date": "2026-12-02",
+     "type": "hacking",
+     "pii": "none",
+     "title": "스틸리언, 국방부 주최 해킹대회 대학생부 1위 장관상 수상",
      "dup": false
     },
     {
@@ -6735,14 +6751,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "교계",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "교계, 사이버 공격 노출 확산⋯ 보안 ‘비상등’ 켜졌다",
-     "dup": false
-    },
-    {
      "org": "NC다이노스",
      "date": "2026-12-03",
      "type": "hacking",
@@ -6791,27 +6799,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "비대면진료",
-     "date": "2026-12-03",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "비대면진료 '굿닥'서 환자 9만 명 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "소비자단체협의회",
      "date": "2026-12-03",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "소비자단체협의회 \"개인정보 유출 피해 복합·장기화 우려\"",
-     "dup": false
-    },
-    {
-     "org": "엔씨다이노스",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "엔씨다이노스, 개인정보 유출 사고…이름·비밀번호·전화번호·CI·DI 등",
      "dup": false
     },
     {
@@ -6836,6 +6828,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "李대통령 “AI 악용한 해킹피해 확산…범정부 차원 사이버 보안 차르 구성 속도내야”",
+     "dup": false
+    },
+    {
+     "org": "엔씨다이노스",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "엔씨다이노스 회원 정보 유출…접속 키 차단·신고",
      "dup": false
     },
     {
@@ -6955,7 +6955,7 @@ window.SIT_TREND = {
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "삼성증권, 개인정보 유출 고객 보호안 발표…\"2차 피해 전액 보상\"",
+     "title": "삼성증권, 개인정보 유출 1만3895명으로 늘어…고객당 3만원 지급",
      "dup": true
     },
     {
@@ -7002,7 +7002,7 @@ window.SIT_TREND = {
      "org": "국책은행",
      "date": "2026-12-04",
      "type": "hacking",
-     "pii": "possible",
+     "pii": "confirmed",
      "title": "은행권 해킹 도미노···국책은행 산은도 고객정보 유출 가능성",
      "dup": false
     },
@@ -7108,6 +7108,14 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "오로라, 회원 2600여 명 개인정보 유출…외부 접근이 원인",
+     "dup": false
+    },
+    {
+     "org": "보호자",
+     "date": "2026-12-05",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "보호자·자녀 정보까지 뚫렸다…웅진씽크빅, 해킹으로 212건 유출",
      "dup": false
     },
     {

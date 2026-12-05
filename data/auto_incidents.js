@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-06T07:47:48+09:00",
+ "generated_at": "2026-12-06T08:45:39+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -9,8 +9,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05 22:10",
+   "last_seen": "2026-12-06 08:22",
    "sources": [
+    {
+     "title": "웅진씽크빅 외부 공격에 개인정보 212건 유출…고객·교사·직원 포함",
+     "publisher": "국제뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50OGtCTl92VV9XMnluRy1oOE5VblhzdWhxVU1tUTJRWUFhLUsxQ0FBV0o4a0FfN0lPV00yeHI1S3FkdnE0dVFLb1VjUDVubFFKU1I4RTJ4cnM0QjF1blBuaE9VZ09GNTByRGJCV1JR?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 08:22",
+     "aid": "ace583eb57b4"
+    },
     {
      "title": "웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출",
      "publisher": "공감신문",
@@ -18,6 +26,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-05",
      "published_at": "2026-12-05 22:10",
      "aid": "0d0af2a2ebbe"
+    },
+    {
+     "title": "웅진씽크빅 해킹에 개인정보 212건 유출…자녀 진단 이력도",
+     "publisher": "포쓰저널",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EZGo1cHlQQmxqTk4xN0dwcUhCcjBGbGFPZEtqdnIyTXFqVkZjYmtLZE1RZE9TT2U2WWZwMzg3WjZVQThHdTZ6b1Y3Mk1IYks4aW9JSEFJNmFuXzRJUE5xbGxkT1M?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 21:52",
+     "aid": "4a10afc4d884"
     },
     {
      "title": "웅진씽크빅 해킹에 고객·교사·직원 정보 유출",
@@ -58,6 +74,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-05",
      "published_at": "2026-12-05 20:06",
      "aid": "8617a1b22abd"
+    },
+    {
+     "title": "웅진씽크빅, 학부모·자녀 정보 등 212건 유출",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90ZnI5amRTNFhubk1ZQWRTS3ZTRk0wU2h5bktPRDBlYzBTazhpbkN5SG1OOVpVUFBuckliOC1RdTh3NkxNVG5xZDdxd0xocTFXM3NId3RPQWdVV1E?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 19:53",
+     "aid": "1ba5125f4281"
     },
     {
      "title": "웅진씽크빅, 해킹 공격에 개인정보 212건 유출",
@@ -128,12 +152,12 @@ window.SIT_AUTO = {
    "leak_count": 212,
    "leak_unit": "건",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (공감신문 2026-12-05). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (국제뉴스 2026-12-06). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 13건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-05"
+   "summary": "웅진씽크빅 외부 공격에 개인정보 212건 유출…고객·교사·직원 포함",
+   "description": "구글 뉴스에서 자동 수집한 보도 16건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 외부 공격에 개인정보 212건 유출…고객·교사·직원 포함” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-06"
   },
   {
    "id": "auto-2026-12-05-6759077a",
@@ -1552,7 +1576,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 59건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 58건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -2084,6 +2108,14 @@ window.SIT_AUTO = {
      "aid": "f084d13d2e98"
     },
     {
+     "title": "금보원 이어 한국거래소도 해킹…국내 보안주 연이어 강세",
+     "publisher": "디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlQlczRUNJc21wVE93N0l6RXpEM1h0TGNkT0RneWYwNjFTc1lCX3c4WklSbExxdG8xT2xvclZlX2ZldUl1OS1FTGJmUVZsa2pRTmNVc3g2RS1KcEExREhXSDd3?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 16:15",
+     "aid": "850611bd2230"
+    },
+    {
      "title": "한국거래소도 해킹에 뚫려…상장사 공시담당자 138명 정보 유출",
      "publisher": "알파경제",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TWmlXUVctaGVTMU1MWXVvSndHMm5qR1FQcEViNDB6Vko5R1JyMUtraWJncEhObHp3enFyZVJKVi1vUENicFNPbjhma2xoOWcwYy0tbzcwMC13UmZpUTBTdUJNMVRJc1lQZkhGQ1BB?oc=5",
@@ -2260,6 +2292,14 @@ window.SIT_AUTO = {
      "aid": "53941359c279"
     },
     {
+     "title": "한국거래소 상장공시시스템 해킹…개인정보 138건 유출",
+     "publisher": "브릿지경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42dW1ENWEwcjlLVXpLOXNTT1RweER6d0hVT1BsdGNhdzRzUmNqbHJsbU1VaFh6bkxzNXkzdUZNaUtKdElPc2FwU2tCZ1o0UEREdGkwdE5qNUhVdw?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 09:47",
+     "aid": "2f6b4284f728"
+    },
+    {
      "title": "한국거래소 상장공시시스템 뚫렸다…138명 이름 등 개인정보 유출",
      "publisher": "JTBC",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UMFRVSzNsdU1QQlQwWC1fZXdKaGtxZGswMVR3TmpIMk4yd2QxM1cxT0oza1VTaXhpZk9pZ2o1RGVTNzlFQW5BcHhLVUxqWEI5UW9jQg?oc=5",
@@ -2300,7 +2340,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "한국거래소 상장공시시스템에 악성코드…공시담당자 138명 이름·전화번호 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 30건을 하나의 사고로 묶었습니다. 최신 보도: “한국거래소 상장공시시스템에 악성코드…공시담당자 138명 이름·전화번호 유출” (ISSUE ON (이슈온)). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 32건을 하나의 사고로 묶었습니다. 최신 보도: “한국거래소 상장공시시스템에 악성코드…공시담당자 138명 이름·전화번호 유출” (ISSUE ON (이슈온)). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-01"
   },
   {
