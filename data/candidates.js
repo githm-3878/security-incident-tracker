@@ -1,7 +1,42 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-05T08:56:13+09:00",
+ "generated_at": "2026-12-05T10:24:04+09:00",
  "items": [
+  {
+   "id": "71841749fccb",
+   "title": "'랜섬웨어' 화순전남대병원 전산장애…진료·수술도 정상 - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xelV0WXNvbmYtQU1IN2tWV0ZZbmkzMkdnSjJkYUNGbEtjekJIUnQtMFB4ZGFzTFVKcVZhT0Y3WThSa01HSEJiTkwzem1RSjl2VWl2VkZ1NFV5VFdWQUlaMNIBeEFVX3lxTE9pdmJCSlpocnhWWG1hMWt4LTFEMmQzWWZaWGhFeFg4Y1g2RFY0djdLTHVObzlIaXNpTVRNQUZtWlJSZFR4aXJmOXg2eFBBSmlkV0pqMmdBUG1ScWNsY2xmZy12R0pwYkZ4ZG9XZHhGVzlOaEJ3QWxXVw?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-05 10:03",
+   "keywords": [
+    "랜섬웨어"
+   ],
+   "query": "랜섬웨어 공격 피해"
+  },
+  {
+   "id": "16be07673ddf",
+   "title": "화순전남대병원 랜섬웨어 공격에 전산 장애…\"진료·수술 피해 없어\" - 뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85d2ZRSlM5MUVoVUZUZWxrNUdjMGlHQ1k4WGdHZHhNMGNMa3JVSGRFNjh6aVJ3QnFUT3VhT1FhYVZyRHBTX2pSSVRqM0dwU3NoX29zaXVpem9ldFlucEZv?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-05 09:04",
+   "keywords": [
+    "랜섬웨어"
+   ],
+   "query": "랜섬웨어 공격 피해"
+  },
+  {
+   "id": "5f2a67621aeb",
+   "title": "“퇴직연금 가입정보 유출 가능성”…국책은행인 산업은행서도 해킹 정황 - 디지털데일리",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3TXlKaFp5SnJabkNwQUZyYnhPUXhSbUx0dVRaRy1xUkdVS2J2bnZhYWp1cEpFb0I0N21udFcxTnpUMHIwYTlLcEdoQUp0QnlzX2M2ODhRLVA3R2ZqWGU3SjR5TE4?oc=5",
+   "source": "디지털데일리",
+   "published": "2026-12-05 09:04",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "침해사고 신고"
+  },
   {
    "id": "01c24ec79053",
    "title": "강남언니 이어 굿닥까지…반복되는 환자정보 유출, 예약서비스 보호체계 도마 - MEDI:GATE NEWS",
@@ -1332,6 +1367,17 @@ window.SIT_CANDIDATES = {
    "query": "고객정보 유출"
   },
   {
+   "id": "1d431db40a8d",
+   "title": "NH투자증권 고객 2,859명 성명·계좌번호 등 추가유출…유출정보로 출금·거래 불가 - 뉴스로드",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiQjF5MnNtc21ndWMtSFJlVWRHQlJfemxPdWNTbDFiaWxrOXFNczA0c2FobDEtZURnUDBpNnJ4YkVvcklCTGcyQ1RZM2xaTnV4a1VYUm9NbFJOSkFTWTNsNm1XR0lnaVA1c1Ew0gFvQVVfeXFMT0JuSzB2Wkt5M0x2VkkyZ3VmT09xa1lwanI2VE9DX040bV9qcUxqNG9xSUtXb3ZCLUVDZnRNenRYaDRmY1NwcGhvX1VQY1BoZHZlanA5RjRWMVFlbXdzQjBWeHNKZlFIZmZUUzJ3UmRn?oc=5",
+   "source": "뉴스로드",
+   "published": "2026-12-04 17:05",
+   "keywords": [
+    "유출"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
    "id": "8c5f6b816122",
    "title": "NH투자증권, 자체 보안 모니터링 통해 추가 해킹 피해 확인…\"고객보호 '총력'\" - 이투데이",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkam40UllTLVBfVVpRWDlrS25WZ2o2YjFzZWp5b0NWY2x0aXZ4YTFGOGhzVzMwbjdRcl9Gb0lNYkMtaVM5cFEtQ3R2OEpUT0U2T2dvVg?oc=5",
@@ -1341,6 +1387,17 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "해킹 피해 고객"
+  },
+  {
+   "id": "6d9ddc01a283",
+   "title": "바른손카드 또 털렸다... 이번엔 신랑·신부·혼주 연락처부터 축의금 계좌번호까지 유출 - 보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GTkpaVlMwSGVpSVQ4dUR1ZGl2SUxIRXhodi1iVmpfdTNoNDFIdjZsU2c5TXdMU3gzcldJNnNnTV9YakxGYVRIb2lvU3BrZUI2bTlTYktMdURyV1EtSUJFc01pVTN2RjJmSDkw?oc=5",
+   "source": "보안뉴스",
+   "published": "2026-12-04 17:02",
+   "keywords": [
+    "유출"
+   ],
+   "query": "카드사 개인정보 유출"
   },
   {
    "id": "112110ec2e9f",
@@ -1704,6 +1761,18 @@ window.SIT_CANDIDATES = {
     "유출"
    ],
    "query": "고객정보 유출"
+  },
+  {
+   "id": "5958dffa2a6e",
+   "title": "서울시립대 \"15명 개인정보 유출… 경찰 수사 의뢰\" - 브런치",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54NTloWFhSVFJlZ3dHY1JCTUhfYVlZcDNVUndLeGdPU2hGd2tkSTRXTU0tNE9tb3hlZVBRYjZvc3pWRjY3RlRyRTc5MXc?oc=5",
+   "source": "브런치",
+   "published": "2026-12-04 15:35",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "대학 개인정보 유출"
   },
   {
    "id": "b00342beccb5",
@@ -2310,75 +2379,6 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "침해사고 신고"
-  },
-  {
-   "id": "a59abb0a45d0",
-   "title": "따릉이 462만명 정보 유출…서울시 배상대책 도마 - 포쓰저널",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RR1RyeXVYZkpFNmNSbTJBNmxnUVBrODM1OFVYVDlHWW9TYWdEd09pQ0gwUHBySmJlNE1mLVduVG40UWhuNmlpeC1UVkUtam9NNktjcEE5Z1IyVWtTRFRwSEpwUG0?oc=5",
-   "source": "포쓰저널",
-   "published": "2026-12-03 17:09",
-   "keywords": [
-    "유출"
-   ],
-   "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "3168b5e57b15",
-   "title": "프로야구 NC 홈페이지서 회원 개인정보 유출…만 14세 미만은 법정대리인 정보까지 - 아주경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hYnFUT1p1NEFIYnJzRUdUdndlS3BMNEdwRUh0dEt4Y3k0dEJrcDY4QVdHakZfQTF4NnRaN3FVeVl5NGs5aDd6eFBjZlRyUWxmcUxDbXBzYzkyZ9IBWEFVX3lxTFBfQ1dlektxd09ZT3VYQzkyRThta2hLdTNoSGZNZXZTck1sZEJTeUVXaEM0TERaWnEzWkM4OWtxc3EzVHB1MDQyY3lTYWR5amxHOUlsTks0MVk?oc=5",
-   "source": "아주경제",
-   "published": "2026-12-03 17:08",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "3ec234145e8a",
-   "title": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패 - NSP통신",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MUXdHS2JiYkwyVUdMQi0zMHVVeUdEVjN0b1NsazhCdGU5NVY3OVcxWFVSNDdGZkI3SGVTS2M1TGVRblppQkR4R3E2ZlNuS1Fvd29KemY5U19TMW9ETUZKZA?oc=5",
-   "source": "NSP통신",
-   "published": "2026-12-03 17:01",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "bf45a6f4dced",
-   "title": "[위기관리리스크:보안·시스템]삼성화재 위탁업체 해킹…고객 휴대전화번호 18건 유출 - NSP통신",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MUXdHS2JiYkwyVUdMQi0zMHVVeUdEVjN0b1NsazhCdGU5NVY3OVcxWFVSNDdGZkI3SGVTS2M1TGVRblppQkR4R3E2ZlNuS1Fvd29KemY5U19TMW9ETUZKZA?oc=5",
-   "source": "NSP통신",
-   "published": "2026-12-03 17:01",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "e9f8ac6e15c2",
-   "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지 - 데일리시큐",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0QUVoRmNycVN6QjEyOXItLUJMcUtkOWRCeTI2anVMSlZfOHN6WTg5cnRNWk1wel9YOTBsQndZSWhZcktfM0owdjVPNGdDa2d6YmdubFVrWjBvU203VjFYSEFxUExtM3YzQXZ0Qw?oc=5",
-   "source": "데일리시큐",
-   "published": "2026-12-03 17:00",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "387af7bd5b56",
-   "title": "'모두의 창업' 정보유출 AI업체 선정 취소…1년간 사업 참여 제한 - 한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6cnlfakk4QVBhbEV2aG9RWGJ6R3J5SDVHOWdEZ1diQ0JqcVEtb0FnUkM0dmRZQVB4MGtaWjh0cjZOU2dBZ2lqbEdBcXlHbFpnYko0aVIzX3dUQQ?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-03 16:55",
-   "keywords": [
-    "유출"
-   ],
-   "query": "개인정보 유출"
   }
  ]
 };
