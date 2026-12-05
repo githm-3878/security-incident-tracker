@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-06T00:49:19+09:00",
+ "generated_at": "2026-12-06T01:52:26+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -76,6 +76,14 @@ window.SIT_AUTO = {
      "aid": "fd3a428ba908"
     },
     {
+     "title": "웅진씽크빅 해킹에 자녀 개인정보까지 유출…계열사 사고 두 달도 안 돼 또 뚫렸다",
+     "publisher": "지이코노미",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qUjBzcjhqeGpxZEgza05NNzJzWm5uMklqMDNYYW5iamVESXQxUnlrMTEzWGlxc21nZU82OVpCUkE3bFRUTmVfV093dC1pS040bkVZNHBNV3F2T2dDWUFBSTJIdDB1Wjg?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 19:33",
+     "aid": "82f2cffadde9"
+    },
+    {
      "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
      "publisher": "매일경제 마켓",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MSmx6clhfczhRZzRjZ2tjMXl4RGhQcl9Fd002N0JlS0lUdDJQTkVuY0pjcnAtNWwxaXplSVdPR1pkYkFlYTBvNU4wSEF1UDctZEE?oc=5",
@@ -116,7 +124,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 11건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 12건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -552,7 +560,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 해킹 피해 확산…7961명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 113건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 111건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {

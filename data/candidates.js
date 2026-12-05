@@ -1,7 +1,20 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-06T00:49:19+09:00",
+ "generated_at": "2026-12-06T01:52:26+09:00",
  "items": [
+  {
+   "id": "a0f801b65438",
+   "title": "\"우리 아이 이름도 털렸다\" 웅진씽크빅, 해킹으로 개인정보 유출 - 연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyeFVwdFQyTV9DNzAwQjZwSmQxTnlXVTg4MEFaMEtQZURjN0RGd0dmQ01IRnkxUnN6dzJfMjlRSGo3S3BRWEhpUFQzRmFvcm5pR0JVbW9CTHZISHl5aWhJRmhJQXNFWEk?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-12-06 00:53",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
   {
    "id": "4f0c0b86938c",
    "title": "이나인페이 25억 해킹 이어 258명 유출···증권신고서 수정 불가피 - 내외경제TV",
@@ -191,6 +204,19 @@ window.SIT_CANDIDATES = {
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qemI2X3FpRnBaVzBkblJoSnN4d1dyOWJaRThKNU5UMERub3I0ZVBLRllsZy1XX1l5YlVzcVkzVFQzOG5QMXZObm8tRDN2a3UxSmVWQ0ZJa2xhYWNndXBtd1U4ZEx6X2c?oc=5",
    "source": "강원도민일보",
    "published": "2026-12-05 19:35",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "82f2cffadde9",
+   "title": "웅진씽크빅 해킹에 자녀 개인정보까지 유출…계열사 사고 두 달도 안 돼 또 뚫렸다 - 지이코노미",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qUjBzcjhqeGpxZEgza05NNzJzWm5uMklqMDNYYW5iamVESXQxUnlrMTEzWGlxc21nZU82OVpCUkE3bFRUTmVfV093dC1pS040bkVZNHBNV3F2T2dDWUFBSTJIdDB1Wjg?oc=5",
+   "source": "지이코노미",
+   "published": "2026-12-05 19:33",
    "keywords": [
     "유출",
     "해킹",
@@ -2379,29 +2405,6 @@ window.SIT_CANDIDATES = {
    "published": "2026-12-04 16:52",
    "keywords": [
     "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "2063bebd892b",
-   "title": "삼성증권, 해킹 피해 고객당 3만원 보상…보이스피싱 보험도 지원 - 쿠키뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KTGwzYWV0X0Y5amZ3LURDS19mdmJ6aC1WbEZMUEVjQVNkTERnSjFVcFN1TEtlanRJSU9HMnprdnBRUDlOVVl6SnBhdXg2SlZSM2otUlVXRFBZdUN4bDB4TDNycw?oc=5",
-   "source": "쿠키뉴스",
-   "published": "2026-12-04 16:50",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "ef7157f5ebe1",
-   "title": "삼성증권, 개인정보 유출 고객에 3만원 지급...보이스피싱 보험 가입 지원도 - 디지털투데이",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiWmx2NGRmMmZHLXVIMndseFMtSk43RTNYQW5jV1lEZ1BIMlJxUVlFRlpXTlE1MUJfTmJyN21JMF9tc0lWY1F0blZ5S0Q4ODc5ZExJM3EyOW1BQWxyZGQtNnNCeVVaMUtxNGJUZE5EMmU0bmc?oc=5",
-   "source": "디지털투데이",
-   "published": "2026-12-04 16:47",
-   "keywords": [
-    "유출",
-    "개인정보"
    ],
    "query": "고객정보 유출"
   }
