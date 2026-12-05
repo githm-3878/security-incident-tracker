@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-05T13:04:00+09:00",
+ "generated_at": "2026-12-05T14:07:22+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -500,7 +500,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 고객정보 '추가 유출' 확인",
-   "description": "구글 뉴스에서 자동 수집한 보도 115건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 고객정보 '추가 유출' 확인” (세이프타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 116건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 고객정보 '추가 유출' 확인” (세이프타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -5254,6 +5254,42 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-05-41c9fca0",
+   "org_name": "람보르기니",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05 12:51",
+   "sources": [
+    {
+     "title": "[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost",
+     "publisher": "Investing.com 한국어",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ILU1ENTVBUDVYTTBwVU1SZjVRaHVSN3o4alNEeEhMejhEUWlCdTBHUktLcWpUSHR4RExrUnFjRmNQbFhTNnFybWRPYVZPMWQ3ZTVYdnhFbzJRUlhmaUxhSmVwakJVSkxBcEdaU2FpM2s?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 12:51",
+     "aid": "c247f9cc031e"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-05",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-05",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost” (Investing.com 한국어). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
+  },
+  {
    "id": "auto-2026-12-04-57fdeb54",
    "org_name": "산업은행",
    "org_subsector": null,
@@ -5350,6 +5386,14 @@ window.SIT_AUTO = {
      "aid": "35f118d3938f"
     },
     {
+     "title": "산업은행도 해킹 정황… \"비정상적 외부 접근, 정보유출 가능성 조사\"",
+     "publisher": "한국일보",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqX3lNdE5HX3BZbXVfUW9jUWpMNGVPY0dyRzNaZmJzRnBsR0VBSThnZTZ2dXhMX2Y2ZkNyYm5lU3RwYUNteFVneHVlTUpTemEtOG51a1FvUHg4OEVIWU55NTBPWW9HSTBrZE5nRHBIajZyQ2fSAXNBVV95cUxQal95TXROR19wWW11X1FvY1FqTDRlT2NHckczWmZic0ZwbEdFQUk4Z2U2dnV4TF9mNmZDcmJuZVN0cGFDbXhVZ3h1ZU1KU3phLThudWtRb1B4ODhFSFlOeTUwT1lvR0kwa2ROZ0RwSGo2ckNn?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 20:39",
+     "aid": "23857e50866e"
+    },
+    {
      "title": "산업은행 퇴직연금·뱅킹 시스템 외부접근…고객정보 유출 가능성",
      "publisher": "뉴시안",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4aEJiTDRDMTRPajVYRk9aTkFFTm9qaXpKTEJ4OUxVMWw5TVcxUkRoQmtmU0Y5UHNEYThiUGo0Q05VenRQZTRXVHBmOWtHR1lIelZQVmRwdkFfaGRYYXhRMzZvU0I2QW5RZDVQNA?oc=5",
@@ -5428,6 +5472,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-04",
      "published_at": "2026-12-04 18:40",
      "aid": "86c7b4ac4b02"
+    },
+    {
+     "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 정황 확인…개인정보 유출 조사",
+     "publisher": "한스경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEUGpVNzBwT283MEtLSTNmR3NXcThNRS1VMlpBZ2xUOE1rdFhuNDdIUlZjTGZpeHJEUTVucUx1dVlWbWtSNHFycmI0QzJfZ1V0cVB2QTc4MGhyU0tmTGVBMWt3Sk5GVUpkRXM00gFvQVVfeXFMTUdJakhSUG5EbUpHMXQ2cVdNaFhvNGVRT0U3Z2lIRTMtLUp3MzdWc1BFbUVQQUZWbFlKS19OVXgtUkJaa3I0VEJabEVKNWdHZ3RIMnVqbWFDMHRQMUlwUnlBXzAtTVZDdUh6UGVUX3c4?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 18:38",
+     "aid": "dd2fe0b76336"
     },
     {
      "title": "산업은행 퇴직연금·뱅킹 시스템서 해킹 정황…\"고객정보 유출 가능성 조사\"",
@@ -5564,22 +5616,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-04",
      "published_at": "2026-12-04 18:05",
      "aid": "592db02178c2"
-    },
-    {
-     "title": "산업은행, 퇴직연금 정보 유출 가능성…외부 접속 IP 긴급 차단",
-     "publisher": "스포츠한국",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aM252NGFjM1o5QVV6eTFtcGJlelFtejdZNWxpNl9qUXFjR2FUTW9aMXZfWjJKWkpwZ1l4dmtURGdHUjI0NjZlSlVaZExpTWg3UkJ4NmVYY0pyWERKZ21SWUZsWFQzczlXQzVVQm1rX03SAXRBVV95cUxOSXhCVFUweFdRbjNTa0RvMTRKSzNkMy1LNzVuNU54dGktS0x0SDY3R091RmlEdnBNN3ZENDlqWktfNlcxYS1abkxDVG9pckIwazJvSFlJczhHc1NlNVRvTUdBSUxHMnZ3bTRMOTd6Y01DTWFVSA?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 18:05",
-     "aid": "a4c7636ce812"
-    },
-    {
-     "title": "산업은행 '해킹'에 퇴직연금 가입정보 유출…\"정확한 규모 파악 중\"",
-     "publisher": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZR2hxWmtjU0dTQlYtRG5jWTVtazJiMi13cmNEd3lVOUFuSHJaNDFFWnNQdzZFaEoyLThReVZoVWczcUM0SGRvMm1GbF9mYkNENW5JTmoxYUtLOTV1SmRTSzZ3?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 18:01",
-     "aid": "fd7cc62e181b"
     }
    ],
    "org_sector": "finance",
@@ -5598,7 +5634,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "산업은행 해킹 정황에 금융당국 현장점검",
-   "description": "구글 뉴스에서 자동 수집한 보도 47건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 해킹 정황에 금융당국 현장점검” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 49건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 해킹 정황에 금융당국 현장점검” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {

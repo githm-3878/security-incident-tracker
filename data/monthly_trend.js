@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-05T13:05:23+09:00",
+ "generated_at": "2026-12-05T14:08:42+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5953,14 +5953,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "메타엠",
-     "date": "2026-11-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
-     "dup": false
-    },
-    {
      "org": "멀티캠퍼스",
      "date": "2026-11-12",
      "type": "privacy_leak",
@@ -5974,6 +5966,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "‘코인마켓 1호 신고’ 플라이빗도 개인정보 유출⋯고객 40명 피해",
+     "dup": false
+    },
+    {
+     "org": "메타엠",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
      "dup": false
     },
     {
@@ -6559,14 +6559,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "서틱",
-     "date": "2026-12-01",
-     "type": "hacking",
-     "pii": "none",
-     "title": "서틱, 11월 지갑 침해 손실 2억760만달러(약 2770억원)",
-     "dup": false
-    },
-    {
      "org": "한전",
      "date": "2026-12-02",
      "type": "hacking",
@@ -7089,13 +7081,13 @@ window.SIT_TREND = {
     {
      "org": "람보르기니",
      "date": "2026-12-05",
-     "type": "privacy_leak",
+     "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost",
      "dup": false
     }
    ],
-   "count": 62,
+   "count": 61,
    "pii": 36
   }
  }

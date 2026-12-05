@@ -1,7 +1,18 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-05T13:04:00+09:00",
+ "generated_at": "2026-12-05T14:07:22+09:00",
  "items": [
+  {
+   "id": "c247f9cc031e",
+   "title": "[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost - Investing.com 한국어",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ILU1ENTVBUDVYTTBwVU1SZjVRaHVSN3o4alNEeEhMejhEUWlCdTBHUktLcWpUSHR4RExrUnFjRmNQbFhTNnFybWRPYVZPMWQ3ZTVYdnhFbzJRUlhmaUxhSmVwakJVSkxBcEdaU2FpM2s?oc=5",
+   "source": "Investing.com 한국어",
+   "published": "2026-12-05 12:51",
+   "keywords": [
+    "유출"
+   ],
+   "query": "고객정보 유출"
+  },
   {
    "id": "b065412db1eb",
    "title": "프랑스 BRED 은행 해킹…고객 계좌정보 유출로 온라인뱅킹 일시 중단 - 데일리시큐",
@@ -473,6 +484,19 @@ window.SIT_CANDIDATES = {
    "query": "은행 해킹"
   },
   {
+   "id": "23857e50866e",
+   "title": "산업은행도 해킹 정황… \"비정상적 외부 접근, 정보유출 가능성 조사\" - 한국일보",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqX3lNdE5HX3BZbXVfUW9jUWpMNGVPY0dyRzNaZmJzRnBsR0VBSThnZTZ2dXhMX2Y2ZkNyYm5lU3RwYUNteFVneHVlTUpTemEtOG51a1FvUHg4OEVIWU55NTBPWW9HSTBrZE5nRHBIajZyQ2fSAXNBVV95cUxQal95TXROR19wWW11X1FvY1FqTDRlT2NHckczWmZic0ZwbEdFQUk4Z2U2dnV4TF9mNmZDcmJuZVN0cGFDbXhVZ3h1ZU1KU3phLThudWtRb1B4ODhFSFlOeTUwT1lvR0kwa2ROZ0RwSGo2ckNn?oc=5",
+   "source": "한국일보",
+   "published": "2026-12-04 20:39",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
    "id": "fa32d26aa10f",
    "title": "굿닥 개인정보 9만명 유출…\"비대면 플랫폼, 민감정보 보호장치 구멍\" - 약사공론",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tYnY4aC1aZ0cweDg0ZU82dnp0d3FHT3k4bHA1Z2tsVVlqLWxVeTlVZjlScDRmNENZTFRoNWMtbndIWkxPU0xEcU8tN0VfeWZvWUMxSnZkdEhnMGZPU1VBcWZlWHFwMmd3OHA4eA?oc=5",
@@ -748,6 +772,20 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
+  },
+  {
+   "id": "dd2fe0b76336",
+   "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 정황 확인…개인정보 유출 조사 - 한스경제",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEUGpVNzBwT283MEtLSTNmR3NXcThNRS1VMlpBZ2xUOE1rdFhuNDdIUlZjTGZpeHJEUTVucUx1dVlWbWtSNHFycmI0QzJfZ1V0cVB2QTc4MGhyU0tmTGVBMWt3Sk5GVUpkRXM00gFvQVVfeXFMTUdJakhSUG5EbUpHMXQ2cVdNaFhvNGVRT0U3Z2lIRTMtLUp3MzdWc1BFbUVQQUZWbFlKS19OVXgtUkJaa3I0VEJabEVKNWdHZ3RIMnVqbWFDMHRQMUlwUnlBXzAtTVZDdUh6UGVUX3c4?oc=5",
+   "source": "한스경제",
+   "published": "2026-12-04 18:38",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행",
+    "개인정보"
+   ],
+   "query": "은행 해킹"
   },
   {
    "id": "aeaccc3e4685",
@@ -2140,6 +2178,21 @@ window.SIT_CANDIDATES = {
    "query": "고객정보 유출"
   },
   {
+   "id": "d3474d52f231",
+   "title": "예가람저축은행 고객 개인정보 유출…2금융권서 해킹 - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aS3l0dHFjNVdaSlFOTmM1a3UtVElCS0VHY1FCRGpaUWsyMXdMNWluUElVQ2JOY01Hb1dPRkZ0ZGxVUlg1a1hER18yaEVOM09zd2NzbVBNSy1FbXhWRnpTdEJwWHZRMHpr?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-04 10:01",
+   "keywords": [
+    "유출",
+    "해킹",
+    "금융",
+    "은행",
+    "개인정보"
+   ],
+   "query": "은행 해킹"
+  },
+  {
    "id": "793567ba912d",
    "title": "NC 다이노스 개인정보 유출…홈페이지 접속 키 뚫렸다, 아동 정보까지 노출 - 진주인터넷뉴스",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qTkJjaEtaQU4tN3VGdWdjR20weXhBSzczdzR6b2JrRTJ5LTc5TURLVk03ZjF3ZmpYb2Jfc0djMUxyc2VKU09HYWxkOGM2Vy1aSndmR2VHQWpDeG9oMldrN3JrTDVhVm10NUxyN0REWXllUQ?oc=5",
@@ -2328,53 +2381,6 @@ window.SIT_CANDIDATES = {
     "유출"
    ],
    "query": "회원정보 유출"
-  },
-  {
-   "id": "7ba5d9d2689b",
-   "title": "원주경찰서 “신고 내용 개인정보 유출 사과…재발 방지 약속” - 강원일보",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CeC0xbmthR092dzVCY0ZGNGo1SVNLcF9sUUJtYXhVR1l2anlrdGgxRUNxcDVCcGpxMGh4SUR0ZXhkNFlfWmMtaHlZYUtMclotcWtua1pKQnhNX1U?oc=5",
-   "source": "강원일보",
-   "published": "2026-12-04 00:05",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "a1a07ae5e87e",
-   "title": "프로야구 NC 홈페이지 ’회원 개인정보’ 유출 - 연합뉴스TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1teW43ZjN3bVBPVnFkd2ZNeHM2LV9HcFkzMXdmcDA2U0xwQXdDc1VlN3dKYm9KUUF3TlhMNWZYdVJIanpJQTA1VjNZSmZhUEpQMmMyaXg1amxyWmswbjkxNXpxNE5UaDQ?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-03 23:25",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "8d50588246be",
-   "title": "가락시장 중앙청과 업무시스템 뚫렸다···회원정보 4천여건 유출 - 내외경제TV",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wSG1nYWpwc3NNV1ZYV2RpT0MzVzlwR0NFTWV3RVJaN29FUlZWU3JhZmNkWjVwb29sd29wZlFnQ01TZWoweTdCem9sbFJGSTdjUW1BR2dZZ3hqS2xCazdUcG1hZzRFSDU4di1R?oc=5",
-   "source": "내외경제TV",
-   "published": "2026-12-03 23:01",
-   "keywords": [
-    "유출"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "22ba59f440c2",
-   "title": "NC다이노스 이용자 개인정보 유출…“2차 피해 주의” - KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vNllDWGt3aWdkeUtqWVIzVzROaXc2c2hiOVZSZVQ5bkZzVWM4VGFsOURwOUI2ZU1Ia2Zwb2ZyX3BTWTRrTGVXdHFzNXc4akRfVkhNUEE4a0FJR3pvdU5wMElCQUxyZw?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-12-03 21:47",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
   }
  ]
 };
