@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-05T23:11:32+09:00",
+ "generated_at": "2026-12-06T00:49:19+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -50,6 +50,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-05",
      "published_at": "2026-12-05 20:10",
      "aid": "7cd31e7f5c2b"
+    },
+    {
+     "title": "웅진씽크빅 해킹으로 개인정보 212건 유출…고객 자녀 정보도 포함",
+     "publisher": "아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxaERiZkwwM0pWSWxTU3M1TXdwaGctbDEyZzQtRTZYaThiOWFkVW5HbG1sVDBUWVBpVHc3M0dscWFFMDE3cmd2aExrLXNqS2g3aS1feXZNVWl4Z3g1Tk9jZg?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 20:06",
+     "aid": "8617a1b22abd"
     },
     {
      "title": "웅진씽크빅, 해킹으로 자녀 이름 등 개인정보 212건 유출",
@@ -108,7 +116,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 11건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -531,10 +539,10 @@ window.SIT_AUTO = {
    "org_sector": "finance",
    "incident_type": "hacking",
    "pii": "confirmed",
-   "occurred_date": "2026-12-01",
+   "occurred_date": "2026-11-29",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-01",
+   "disclosed_date": "2026-11-29",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": 2859,
@@ -1036,7 +1044,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료",
-   "description": "구글 뉴스에서 자동 수집한 보도 74건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 73건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -1456,7 +1464,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 55건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 56건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -1864,6 +1872,14 @@ window.SIT_AUTO = {
      "aid": "60d2670b9260"
     },
     {
+     "title": "KT스카이라이프도 털렸다…가입자 전화번호 등 7만 건 유출",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IQU9nVTlZSTNhVk1IWGtSMmR4d0I2Z0NPS3VlMGRlLXlwUzJwTTdMcm9LcUM1TVk4QlY5YmpiTW5XTG80cGg3N3Fralp2VS1vT0lMYkFKVW9wdXBCcE0ydA?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 11:16",
+     "aid": "bcc799fad815"
+    },
+    {
      "title": "KT스카이라이프서 개인정보 유출…“출처 불분명 링크 누르지 말 것”",
      "publisher": "뉴시안",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tQ0V1WDFEZVVjUmFUSWVKWEZQTURKV1BJS3NRYWMxTjB4bTcyZ1VBS2xmbVVUTVJBbU1nOXJHcUx5UlVaMm9iRlhzaU9sNS1aWkxOc29FT2IzdTdOT1owWTZvazNTZGtORnF3TQ?oc=5",
@@ -1928,7 +1944,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "\"돈 아끼려다 고객정보 유출\" KT스카이라이프 지정용 책임론",
-   "description": "구글 뉴스에서 자동 수집한 보도 21건을 하나의 사고로 묶었습니다. 최신 보도: “\"돈 아끼려다 고객정보 유출\" KT스카이라이프 지정용 책임론” (포쓰저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 22건을 하나의 사고로 묶었습니다. 최신 보도: “\"돈 아끼려다 고객정보 유출\" KT스카이라이프 지정용 책임론” (포쓰저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-01"
   },
   {

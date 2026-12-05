@@ -1,7 +1,19 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-05T23:11:32+09:00",
+ "generated_at": "2026-12-06T00:49:19+09:00",
  "items": [
+  {
+   "id": "4f0c0b86938c",
+   "title": "이나인페이 25억 해킹 이어 258명 유출···증권신고서 수정 불가피 - 내외경제TV",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OVDhTckdQWFkyMkhETWpVMGZlVDhIU2FMVzhtRUtvQzFkSWhjR0U2M0lBS2JsRVVOSnNueHF6SXB1dTRCQ2hJamlIZVM3RlJJeTNJRkR3WFYweTlOaXZhRDF0c2tvd2R5aUpj?oc=5",
+   "source": "내외경제TV",
+   "published": "2026-12-06 00:00",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "고객정보 유출 금융감독원 보고"
+  },
   {
    "id": "0d0af2a2ebbe",
    "title": "웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출 - 공감신문",
@@ -111,6 +123,19 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "병원 개인정보 유출"
+  },
+  {
+   "id": "8617a1b22abd",
+   "title": "웅진씽크빅 해킹으로 개인정보 212건 유출…고객 자녀 정보도 포함 - 아시아경제",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxaERiZkwwM0pWSWxTU3M1TXdwaGctbDEyZzQtRTZYaThiOWFkVW5HbG1sVDBUWVBpVHc3M0dscWFFMDE3cmd2aExrLXNqS2g3aS1feXZNVWl4Z3g1Tk9jZg?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-05 20:06",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
   },
   {
    "id": "718b695f14f9",
@@ -2377,28 +2402,6 @@ window.SIT_CANDIDATES = {
    "keywords": [
     "유출",
     "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "8292f2c8ee6d",
-   "title": "삼성증권, 정보유출 고객 전원에게 인당 3만원 보상ㆍ보상보험 제공 - 파이낸셜투데이",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CODdyX2RtTHNfcUNKYTJBczB5aUtNT0N2THhaQmpVcnM2OFV6M1JlaDB6SWRwbTMtQ3JiUE5lSUtMdXJ0R2FSR2pYTERSQ2JNSFcydF9iZlNUN0tEaTdYeXdmTGZ0dTBjLWfSAW5BVV95cUxOOFJfamZrc3JZLXEtdlNWVzZPcmdNYkxXNXp1ejZMSnVsN1lSbWhPMVdJa0pvT2h0aUp3bE4wUXM4S0FjNGhfWVg4OVRCVUFJbm9ESHdnZzV4aVNOQ3FzLW4tZ3FxS3pwanZnYjlUZw?oc=5",
-   "source": "파이낸셜투데이",
-   "published": "2026-12-04 16:46",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "353dd4735547",
-   "title": "삼성증권, 정보유출 고객에 인당 3만원·보상보험 지원 - 매일경제TV",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jYjI1VmNMallTRnpWTUxHYTVJNVpXZVJIaENWMVhjTEJyQnFMcmpSbXZ0bnVtXzBoN3NfZnJ6Wi04TDBqYTNwV3VrVHl0aWxGemdQM3gzVkhvT19MX1lDZDZnM28xZ0Jq?oc=5",
-   "source": "매일경제TV",
-   "published": "2026-12-04 16:44",
-   "keywords": [
-    "유출"
    ],
    "query": "고객정보 유출"
   }

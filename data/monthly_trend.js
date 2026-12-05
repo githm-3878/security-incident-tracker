@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-05T23:12:53+09:00",
+ "generated_at": "2026-12-06T00:50:40+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5945,11 +5945,27 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "싱가포르",
+     "date": "2026-11-10",
+     "type": "hacking",
+     "pii": "none",
+     "title": "싱가포르에서 사이버 공격이 증가하고 있습니다.",
+     "dup": true
+    },
+    {
      "org": "KT",
      "date": "2026-11-11",
      "type": "ransomware",
      "pii": "confirmed",
      "title": "“피싱·랜섬웨어 막는다”…KT, KAIST에 AI 메일보안 제공",
+     "dup": false
+    },
+    {
+     "org": "메타엠",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
      "dup": false
     },
     {
@@ -5966,14 +5982,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "‘코인마켓 1호 신고’ 플라이빗도 개인정보 유출⋯고객 40명 피해",
-     "dup": false
-    },
-    {
-     "org": "메타엠",
-     "date": "2026-11-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
      "dup": false
     },
     {
@@ -6197,7 +6205,7 @@ window.SIT_TREND = {
      "date": "2026-11-19",
      "type": "privacy_leak",
      "pii": "confirmed",
-     "title": "전북교육청서 1만 명 개인정보 유출…경찰 수사 의뢰",
+     "title": "전주대·전북교육청 개인정보 대량 유출…“피해 우려”",
      "dup": false
     },
     {
@@ -6221,7 +6229,7 @@ window.SIT_TREND = {
      "date": "2026-11-20",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "컬리 개인정보 유출 사고, 큐레이터 1만699명·일반 고객 2명 피해",
+     "title": "컬리서 1만여명 개인정보 유출…“최대 15만원 적립금 보상”",
      "dup": false
     },
     {
@@ -6321,14 +6329,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "가상자산",
-     "date": "2026-11-24",
-     "type": "hacking",
-     "pii": "none",
-     "title": "가상자산 해킹 피해, 사업자 과실 없어도 배상…금융사 수준 규제 도입",
-     "dup": true
-    },
-    {
      "org": "하나저축은행",
      "date": "2026-11-24",
      "type": "hacking",
@@ -6342,6 +6342,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "디지털자산업자, 해킹 피해 과실 없어도 배상…금융사 수준 규제",
+     "dup": false
+    },
+    {
+     "org": "가상자산업자",
+     "date": "2026-11-25",
+     "type": "hacking",
+     "pii": "none",
+     "title": "가상자산업자 '해킹피해' 과실 없어도 배상한다",
      "dup": false
     },
     {
@@ -6397,7 +6405,7 @@ window.SIT_TREND = {
      "date": "2026-11-26",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함",
+     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
      "dup": true
     },
     {
@@ -6438,14 +6446,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "이나인페이 해킹 피해 25억…역대 최대 규모",
-     "dup": false
-    },
-    {
-     "org": "전북은행",
-     "date": "2026-11-27",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "전북은행 상대 해킹 공격…고객 등 460여 명 정보 유출",
      "dup": false
     },
     {
@@ -6522,7 +6522,7 @@ window.SIT_TREND = {
     }
    ],
    "count": 74,
-   "pii": 52
+   "pii": 51
   },
   "2026-12": {
    "orgs": [
@@ -6839,14 +6839,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "KT 계열사",
-     "date": "2026-12-03",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "KT 계열사 잇단 개인정보 유출…새노조, 박윤영에 경영 쇄신 촉구",
-     "dup": false
-    },
-    {
      "org": "NC",
      "date": "2026-12-03",
      "type": "hacking",
@@ -6863,19 +6855,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "원주경찰",
-     "date": "2026-12-04",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "원주경찰서 “신고 내용 개인정보 유출 사과…재발 방지 약속”",
-     "dup": false
-    },
-    {
      "org": "나노기술연구협의회",
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
      "title": "나노기술연구협의회, 회원정보·관리자 메모 등 19종 유출",
+     "dup": false
+    },
+    {
+     "org": "원주경찰",
+     "date": "2026-12-04",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "원주경찰서 “신고 내용 개인정보 유출 사과…재발 방지 약속”",
      "dup": false
     },
     {
@@ -6967,19 +6959,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "국책은행",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "국책은행 산은도 뚫렸다…퇴직연금 가입자 정보 유출 가능성",
-     "dup": false
-    },
-    {
      "org": "네이트",
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 네이트, 고객 이메일 주소 유출 가능성...외부 상담 시스템서 침해 정황",
+     "dup": false
+    },
+    {
+     "org": "국책은행",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "은행권 해킹 도미노···국책은행 산은도 고객정보 유출 가능성",
      "dup": false
     },
     {
@@ -7087,16 +7079,32 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "보호자",
+     "date": "2026-12-05",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "보호자·자녀 정보까지 뚫렸다…웅진씽크빅, 해킹으로 212건 유출",
+     "dup": false
+    },
+    {
      "org": "옴니커넥트",
      "date": "2026-12-05",
      "type": "privacy_leak",
      "pii": "possible",
      "title": "옴니커넥트, 마인드게이즈(MindGaze) 검사 기록 유출",
      "dup": false
+    },
+    {
+     "org": "미네소타",
+     "date": "2026-12-06",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "미네소타, 랜섬웨어 두 번 당한 위노나 카운티에 36만 달러 지원…몸값 12만 달러는 뺐다",
+     "dup": false
     }
    ],
-   "count": 61,
-   "pii": 35
+   "count": 62,
+   "pii": 34
   }
  }
 };
