@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T03:55:13+09:00",
+ "generated_at": "2026-12-06T04:58:56+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5857,6 +5857,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "아태지역",
+     "date": "2026-11-03",
+     "type": "hacking",
+     "pii": "none",
+     "title": "아태지역 침해사고 대응 전문가 부산 집결…사이버 위협 공조 모색",
+     "dup": false
+    },
+    {
      "org": "GS건설",
      "date": "2026-11-04",
      "type": "hacking",
@@ -6041,6 +6049,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "노란우산",
+     "date": "2026-11-14",
+     "type": "misconfig",
+     "pii": "confirmed",
+     "title": "노란우산도 개인정보 유출 가능성···192만 소상공인 불안감 커진다",
+     "dup": false
+    },
+    {
      "org": "한국조폐공사",
      "date": "2026-11-15",
      "type": "hacking",
@@ -6177,19 +6193,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "노란우산",
-     "date": "2026-11-18",
-     "type": "misconfig",
-     "pii": "confirmed",
-     "title": "노란우산 개인정보 유출 의심 36만명으로 확대…소상공인 5명 중 1명꼴",
-     "dup": false
-    },
-    {
      "org": "미래에셋생명",
      "date": "2026-11-18",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "“내 정보도 유출됐나”…미래에셋생명 해킹 피해 눈덩이, 정보유출 1만명 훌쩍",
+     "title": "미래에셋생명 해킹 유출 1만명 넘어…스트리미 2천명으로 늘어",
      "dup": true
     },
     {
@@ -6213,15 +6221,7 @@ window.SIT_TREND = {
      "date": "2026-11-19",
      "type": "privacy_leak",
      "pii": "confirmed",
-     "title": "전주대·전북교육청 개인정보 대량 유출…“피해 우려”",
-     "dup": false
-    },
-    {
-     "org": "배재대",
-     "date": "2026-11-19",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "배재대, LMS·학사시스템 해킹에 개인정보 유출",
+     "title": "전북교육청서 1만 명 개인정보 유출…경찰 수사 의뢰",
      "dup": false
     },
     {
@@ -6230,6 +6230,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 스웨즈락코리아 개인정보 침해사고…3만명 정보 영향",
+     "dup": false
+    },
+    {
+     "org": "배재대",
+     "date": "2026-11-19",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "배재대, LMS·학사시스템 해킹에 개인정보 유출",
      "dup": false
     },
     {
@@ -6369,20 +6377,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "한국투자저축은행",
-     "date": "2026-11-25",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "한국투자저축은행 해킹… 고객 8만6000여명 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "빗썸",
      "date": "2026-11-25",
      "type": "hacking",
      "pii": "possible",
      "title": "빗썸, 해킹 피해 추가 확인… 보름 넘게 해킹 사실 몰라",
      "dup": true
+    },
+    {
+     "org": "한국투자저축은행",
+     "date": "2026-11-25",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "한국투자저축은행 해킹… 고객 8만6000여명 개인정보 유출",
+     "dup": false
     },
     {
      "org": "경남대",
@@ -6417,14 +6425,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "전북은행",
-     "date": "2026-11-26",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "전북은행도 AI에이전트 해킹에 당했다…467건 정보유출",
-     "dup": false
-    },
-    {
      "org": "국가안보실",
      "date": "2026-11-27",
      "type": "hacking",
@@ -6449,6 +6449,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "인도네시아",
+     "date": "2026-11-27",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "인도네시아의 랜섬웨어 공격은 거의 두 배로 증가했으며 정부와 은행이 목표가되었습니다.",
+     "dup": false
+    },
+    {
      "org": "팸텍",
      "date": "2026-11-27",
      "type": "ransomware",
@@ -6462,6 +6470,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "이나인페이 해킹 피해 25억…역대 최대 규모",
+     "dup": false
+    },
+    {
+     "org": "전북은행",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "전북은행 상대 해킹 공격…고객 등 460여 명 정보 유출",
      "dup": false
     },
     {
@@ -6537,7 +6553,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 76,
+   "count": 78,
    "pii": 53
   },
   "2026-12": {
@@ -6620,6 +6636,14 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "팔로알토 “연말 시즌 온라인 결제 랜섬웨어·결제정보 탈취 주의”",
+     "dup": false
+    },
+    {
+     "org": "스틸리언",
+     "date": "2026-12-02",
+     "type": "hacking",
+     "pii": "none",
+     "title": "스틸리언, 국방부 주최 해킹대회 대학생부 1위 장관상 수상",
      "dup": false
     },
     {
@@ -6839,14 +6863,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "바른컴퍼니",
-     "date": "2026-12-03",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고",
-     "dup": false
-    },
-    {
      "org": "그레이트북스",
      "date": "2026-12-03",
      "type": "privacy_leak",
@@ -6909,14 +6925,6 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "[개인정보 유출 사건] ‘삼성전자 고객정보 유출’ 집단 소송 3라운드 본격적 시작",
      "dup": true
-    },
-    {
-     "org": "아발론교육",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "아발론교육 해킹, 운영 종료 10~22년 된 캠퍼스 회원정보까지 유출",
-     "dup": false
     },
     {
      "org": "웰컴페이먼츠",
@@ -6983,19 +6991,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "국책은행",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "국책은행 산은도 뚫렸다…퇴직연금 가입자 정보 유출 가능성",
-     "dup": false
-    },
-    {
      "org": "네이트",
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 네이트, 고객 이메일 주소 유출 가능성...외부 상담 시스템서 침해 정황",
+     "dup": false
+    },
+    {
+     "org": "국책은행",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "은행권 해킹 도미노···국책은행 산은도 고객정보 유출 가능성",
      "dup": false
     },
     {
@@ -7127,8 +7135,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 63,
-   "pii": 35
+   "count": 62,
+   "pii": 33
   }
  }
 };

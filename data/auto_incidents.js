@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-06T03:53:51+09:00",
+ "generated_at": "2026-12-06T04:57:35+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -58,6 +58,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-05",
      "published_at": "2026-12-05 20:06",
      "aid": "8617a1b22abd"
+    },
+    {
+     "title": "웅진씽크빅, 해킹 공격에 개인정보 212건 유출",
+     "publisher": "아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tbGk0OEc1MVY0Z1JudmNHS3MyZnd0VnY3X0ZJcFlKVjJDMzZDUDF6TDRKYXB4U0libVFhTTFnaGN2cFFqU3JMdFNNTVFHSGJia0dxdXExQllxQdIBWEFVX3lxTE53ZjByLVdKbHhiSXZzTFdoRzU0WGtUbTktNG93UmpCb1g5ZU1wbVBzcHUxcVFoVHZlZ0VFN21jcTEzV0J3Zk8tTEk2ZHh6TlFLVGktb29ISFg?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 19:51",
+     "aid": "25fdd97d7240"
     },
     {
      "title": "웅진씽크빅, 해킹으로 자녀 이름 등 개인정보 212건 유출",
@@ -124,7 +132,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 12건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 13건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -1088,7 +1096,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료",
-   "description": "구글 뉴스에서 자동 수집한 보도 63건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 62건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -1125,6 +1133,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "서울시립대 \"15명 개인정보 유출… 경찰 수사 의뢰\"",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “서울시립대 \"15명 개인정보 유출… 경찰 수사 의뢰\"” (브런치). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-04"
+  },
+  {
+   "id": "auto-2026-12-04-29156e71",
+   "org_name": "웰컴페이먼츠",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04 10:36",
+   "sources": [
+    {
+     "title": "웰컴페이먼츠 해킹, 카드번호 일부도 유출됐다…고객 35명 추가 통지",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tV0ZyWnA5X3hoS2lDMzdfdm9qWFowMEliMHZzNE85R3BkdGtwTTk0N3FydlU4SU1Eekh0am5WZmRzM3BURmlsRUZZQnpDSXY4ZDlaS0h5Vko4ekdQTlUxdy1yZWRjZklrVXBwRg?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 10:36",
+     "aid": "2c7ed6248a98"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 35,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-04). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "웰컴페이먼츠 해킹, 카드번호 일부도 유출됐다…고객 35명 추가 통지",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “웰컴페이먼츠 해킹, 카드번호 일부도 유출됐다…고객 35명 추가 통지” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {

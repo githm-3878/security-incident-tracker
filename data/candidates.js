@@ -1,7 +1,19 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-06T03:53:51+09:00",
+ "generated_at": "2026-12-06T04:57:35+09:00",
  "items": [
+  {
+   "id": "2d28d5151f94",
+   "title": "11번가도 개인정보 유출…판매자·고객 7485명 - 솔루션뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40OGRvNi1xWlhlUzhfa0tRampiYnduZGU5UFNsXzRxSHB4Vjl3QUowX1l6c3paSThyMkhhRGtMS3dwV1RzT0tqOHp3Mm41c1VPQkNzWi1uTlBINllfY3RnYkdydU90YXZhanI4?oc=5",
+   "source": "솔루션뉴스",
+   "published": "2026-12-06 03:49",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
   {
    "id": "b3505570533a",
    "title": "음원 플랫폼 오로라, 회원 2625명 개인정보 유출 - Dosya Haber",
@@ -100,6 +112,18 @@ window.SIT_CANDIDATES = {
    "query": "개인정보 유출"
   },
   {
+   "id": "421a868f9e49",
+   "title": "11번가, 판매자·고객 7485명 개인정보 유출…이름·연락처 등 피해 - 동아일보",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xT0NLcFhRcHlmVzJFVEV0MTNzZEpMY1VWWXlyX1J0RDRHTk1HTmdOd1ZTSlhGeHdNa0pLbVdIUlVaWHd2eGwxRTVVc09ZeVh1QmtjUjhpa2Z3bTlUX3ZfWldFd1p1TGlhSS1EUHk4OHBqbklFRlHSAWZBVV95cUxPdnBfb2ZEYTNBVUFncVVFVm9zUVA4WlRoVGY3eVh3YlR0R2xwcnpySTA0Z0ZCcy01cjZwUFVBWHMtZ1dDRHdYLWZFMFNxb3IwZldfQWJ4dFk3cXRxV3Z0TDhrUFBGOGc?oc=5",
+   "source": "동아일보",
+   "published": "2026-12-05 20:49",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
    "id": "80b90e502231",
    "title": "웅진씽크빅도 해킹 사고…직원·교사·고객 정보 212건 유출 - 에너지경제신문",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSYUM3a1A2a2xiWTNDamd5cEFWRmhUaGQ5U2FRUnhLQzhUaW9uTlREYnR0Y2VhZkI1bmZxd0RjbkZIWjF5RDFyd1ltMUpWeEZqbjNKT0ZxVnBrQzNXMDFwcmlzZw?oc=5",
@@ -123,6 +147,18 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "ac8d0e0dfdb9",
+   "title": "자녀 생년월일까지 털렸다…웅진씽크빅 개인정보 212건 유출 - 경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lOEhsZ2NTTXFSRHNCeTN4cDh4bEhVZS10eV96YUF4cDMzX2l4YzByNmtlekZHWW81eFBNYnhnQVVxRDE1bjR3b0prSnlSYkVEd2ZXQ0RHNW00QdIBX0FVX3lxTE5sb0I5cmk1UlpKNjhFcjBfTmZoeVlMRko0RkJaQnhYbkV3cHd3VkhJeFhBTXlYUVhZUTd2bTB1ZzBwc0c5ZFhkNEw1ZVRXd0dfaUp3R3I4Z1ByWEprMVo4?oc=5",
+   "source": "경향신문",
+   "published": "2026-12-05 20:25",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
   },
   {
    "id": "45b59c6346c3",
@@ -194,6 +230,19 @@ window.SIT_CANDIDATES = {
    "published": "2026-12-05 19:55",
    "keywords": [
     "해킹"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "25fdd97d7240",
+   "title": "웅진씽크빅, 해킹 공격에 개인정보 212건 유출 - 아주경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tbGk0OEc1MVY0Z1JudmNHS3MyZnd0VnY3X0ZJcFlKVjJDMzZDUDF6TDRKYXB4U0libVFhTTFnaGN2cFFqU3JMdFNNTVFHSGJia0dxdXExQllxQdIBWEFVX3lxTE53ZjByLVdKbHhiSXZzTFdoRzU0WGtUbTktNG93UmpCb1g5ZU1wbVBzcHUxcVFoVHZlZ0VFN21jcTEzV0J3Zk8tTEk2ZHh6TlFLVGktb29ISFg?oc=5",
+   "source": "아주경제",
+   "published": "2026-12-05 19:51",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
    ],
    "query": "개인정보 유출 해킹"
   },
@@ -544,6 +593,18 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
+  },
+  {
+   "id": "37673344bbea",
+   "title": "[속보] 11번가 외부 시스템 침입으로 7485명 개인정보 유출 - SBS Biz",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00ckJ5VDRkMU91Z3EyVjdwMGc1c2c1Y0dUS1MwUE1DeGtld2daU1h2N3ZHNG5KbE8tV044b2I3S18tVXpNQjdjeWs3dHNrNHpOZy1F0gFYQVVfeXFMTlJDcGpPVnpJUHJjdV9zM1pyaFExTTJrb1FSVUJLWjh3QTl4NVNZSjBMZjRDX0l4LU5Oc2E3TDEwUldpZmxPZUhWMmtIQU1tRlVuemhTdGVMWQ?oc=5",
+   "source": "SBS Biz",
+   "published": "2026-12-05 17:50",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "병원 개인정보 유출"
   },
   {
    "id": "1c5bfef24b1b",
@@ -2353,62 +2414,6 @@ window.SIT_CANDIDATES = {
     "유출"
    ],
    "query": "카드사 개인정보 유출"
-  },
-  {
-   "id": "40340bb8cce2",
-   "title": "NH투자증권, 고객 2859명 정보 추가 유출… 성명·계좌번호·계좌종류 등 - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWkFYMERUWkk0cDRnd091b0NDTXdCMXNjRzhpemRETEU3TFhacEFuRTFKeFhBakYyamFrMF92TEVSTkNqTDZ1ZWMzYnYtcXh1cEVUYlkzQkp3cmg2WmxrSVdUbEF5Tjd3MWo2aENFaGo2bUFRVlpmWEVZb0NWQUxfMFZFcUpGVEN50gGcAUFVX3lxTE52Z2hMUWdkQXN0TEZTZ0FsaXFYWlFORHpBdHZaUGxSVnhmbU5TYUlFcEZ6eEZmNGlVUWtFcV9XRnVuZU9aSDkwbWlOOGUzaEw5RkZSaWNqamZfbTZ0R09nNWVCOXR6endFUW1KYzJjNDFTQ3IwLTFLbXlHRHYzeEtSRGNkT0JCUzZqdU91RnBjWlBTTXQzVzFwVzlQMg?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-04 17:01",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "112110ec2e9f",
-   "title": "중견·대규모 기업 랜섬웨어 몸값 요구 200만달러로 '껑충'... 복구 비용도 2배 - 보안뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5scks0b25BdVFNVzhLMDk4WS02VDFyaG1tRUVfZHM5amZMS1FtcHh6ZXpGbVpEUWZQTUt5X1JfSE1NOEhMTFdfb0xWTGVtLWZOc0VXZENkUnpzY0hLcm95YWduVFA1V1NxenRF?oc=5",
-   "source": "보안뉴스",
-   "published": "2026-12-04 17:00",
-   "keywords": [
-    "랜섬웨어"
-   ],
-   "query": "랜섬웨어 감염"
-  },
-  {
-   "id": "b6d4e32e8912",
-   "title": "NH투자증권, 고객정보 유출 확인 후 신속 대응…보호 조치 강화 - 인사이트코리아",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BNEtMZHNMVzVKQ0h1MkFlOElFSC1SUUw4VnJnUzFSM01uS1lzNnJzU2phaElhZF85MmJ6ZXJRbkYzMFJ1QVZaODljYkM0WGNFTVRGdHpfcTMwTnhKc2NlQkdDX3FITVRGRFdBS1ZETVNfZjDSAXdBVV95cUxQRFY5eFc1eXd6SUxlVUNybHBWMFVicGw0ZUk4SGozNDdZZm80MlVRd01ZX1lPTnI2RzlsRFZiS1plcnNFNWZEbHdfU3d1TEJyV0laVTlnZW44SkhzdktsQ3M3bUhsX24tbFdxNVpEdndJZTVUZjZhRQ?oc=5",
-   "source": "인사이트코리아",
-   "published": "2026-12-04 16:59",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "236b39f9f146",
-   "title": "NH투자증권, 고객 2859명 개인정보 유출…자체 점검서 확인 - FETV",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xQWNveWdobElCR0NVTzJuR3AyMFpZaFhYRm00SVFRd0lDVVBHQ3RVa1luT3A1VkdiUWFxTzQzblc4T3pJNmNid2lZeEFaV0xObWhmMWtYYTJXVGhKTHlLMHk0aF9mLXJO?oc=5",
-   "source": "FETV",
-   "published": "2026-12-04 16:59",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "dcd2d95629d2",
-   "title": "NH증권서 고객 2,800여 명 정보 추가 유출…누적 7,901명 - 연합뉴스TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sS2VMODM2TXFreGotTElWQzhybnVHM0JQWUNIWFFlaXZvTlpRaGVjSUplc3QxYllqVVM2UGxNLUV2X0pzSGlGUFFQV2JoSGs0eUlQU0FiOWhXWnk3OXRyNGJqSGFrN0U?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-04 16:57",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
   }
  ]
 };
