@@ -1,7 +1,33 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-05T12:00:03+09:00",
+ "generated_at": "2026-12-05T13:04:00+09:00",
  "items": [
+  {
+   "id": "b065412db1eb",
+   "title": "프랑스 BRED 은행 해킹…고객 계좌정보 유출로 온라인뱅킹 일시 중단 - 데일리시큐",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVOXloempKd3U0ZFQ4b1B6RGg4Umg1WU9OX0lMUXVvXzFRR0ZkM1B1Z3E5ai04M0wtajFreXNzOUdqX01oalZjVVlXVk9YQ2pjdmFaTWJIa0JyS1BlbzlXekhRMldUY3NxREk2VA?oc=5",
+   "source": "데일리시큐",
+   "published": "2026-12-05 12:08",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "4f270e99cf14",
+   "title": "산업은행 해킹 정황에 금융당국 현장점검 - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PTUtjY2RtbkVTYjQ3WHh6d3piM0NFSml6LWdzSGhud2picUM2aDBWaXQ2bWQ2RXl2RzZYSUZTSWZkM1hiMW95TjZ4NUZGZFBWcW95WkpHTzM5SEpCdEpCQ3FqU2hmQQ?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-05 12:02",
+   "keywords": [
+    "해킹",
+    "금융",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
   {
    "id": "85c31642bd7e",
    "title": "독일 의료기관 랜섬웨어 공격…환자 최대 22만5,000명 정보 영향 가능성 - 데일리시큐",
@@ -239,6 +265,17 @@ window.SIT_CANDIDATES = {
     "랜섬웨어"
    ],
    "query": "랜섬웨어 감염"
+  },
+  {
+   "id": "6acd90713824",
+   "title": "화순전남대병원 전산망 마비…해킹 공격 정황 포착 : 기업·산업 - 재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ldjd4R3VnYmdoOGtlRzhrVUs1aHNuS2Q2UFQ3Y19mT3BFQXlkd08zRXhEOTVfdEpuRkt4VkZNcktPY1ZNT3lfOXRTOA?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-05 00:00",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "저축은행 해킹"
   },
   {
    "id": "6a0f6e7580e7",
@@ -737,6 +774,18 @@ window.SIT_CANDIDATES = {
     "은행"
    ],
    "query": "저축은행 해킹"
+  },
+  {
+   "id": "dd5cd6c601fa",
+   "title": "NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어” - 보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4VWQwOHlOeEhrb2Fqb2RjZm5wMkV0N1l0cjNyLVpGOE9fZ2VDQ3o2dDlnV1JtUnhTZmtMNXF2alRzVlNnUHR3VFNtaUE5b2FLWW81cUIxcmo0cnBYS2RJSUZCaEN0dzdSTGJj?oc=5",
+   "source": "보안뉴스",
+   "published": "2026-12-04 18:35",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
   },
   {
    "id": "e6f99051a04e",
@@ -2326,54 +2375,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
-  },
-  {
-   "id": "f17ffad262e7",
-   "title": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹…고객 개인정보 유출 가능성 - 데일리시큐",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sWWR0cTU0RXZINmw1UG1ZNGhEVjBhZExrMmxJRDFxUHVnUWQyWVdYX3pGb1VTWmhYdFJONk9aLXV5MjRZX2pVZHNZMHFKTU4yMk5Ra2hSb01nSHNuVHFHUHZoZ2o2cFM2bThKWg?oc=5",
-   "source": "데일리시큐",
-   "published": "2026-12-03 21:29",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "d3474d52f231",
-   "title": "예가람저축은행 고객 개인정보 유출…2금융권서 해킹 - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aS3l0dHFjNVdaSlFOTmM1a3UtVElCS0VHY1FCRGpaUWsyMXdMNWluUElVQ2JOY01Hb1dPRkZ0ZGxVUlg1a1hER18yaEVOM09zd2NzbVBNSy1FbXhWRnpTdEJwWHZRMHpr?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-03 21:25",
-   "keywords": [
-    "유출",
-    "해킹",
-    "금융",
-    "은행",
-    "개인정보"
-   ],
-   "query": "저축은행 해킹"
-  },
-  {
-   "id": "9c0e9fab6116",
-   "title": "【시론】해킹과 사기의 공화국을 끝내라... \"사기범의 끝은 교도소가 아니라 인생 종착지\" - 경기종합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGaERfWTNHMmhOX1lETVNzYi01UzRMay1BZDBYcXNDMC1HcUktamNzazJKLUxLSWV5em8xdmJMdmJmNzlyaEhXdmt0T2liRTRmZndMNWNocXRzSnJ0TUlGamh3UzgwR3dpRDFaR2txV3JJSUJM?oc=5",
-   "source": "경기종합뉴스",
-   "published": "2026-12-03 19:42",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "공공기관 해킹 개인정보"
-  },
-  {
-   "id": "f7ef6f3469fa",
-   "title": "교계, 사이버 공격 노출 확산⋯ 보안 ‘비상등’ 켜졌다 - 더미션",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yYkpXVVFMaEkyel9xM3pRUllxQUVwXzRwT3VheGVZYjZLSmxKRXdEU2tDaVVyUUxNMHZ6d05SUkc0cks4UjRfNU11dEdOUFlPZ01lRzZhVEhZNlB5TXVZUlp1RmFrQ282a1ZST2paY9IBc0FVX3lxTE1qbnRpbUl1QU5oYjN0ZlNyeHUzRGJONWc5Y1NrVHhyUmJVQllYQkN3Rm9YT3VwVHFNdlFSTUNLZWRjZzdtZHZCX1BMNGpHUVVUNDU0XzNZaWwtYWtsblRWd3VJY1hsMEVDeVRqU1R6VFh4SEE?oc=5",
-   "source": "더미션",
-   "published": "2026-12-03 19:35",
-   "keywords": [],
-   "query": "랜섬웨어 감염"
   }
  ]
 };
