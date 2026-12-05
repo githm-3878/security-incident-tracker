@@ -1,6 +1,6 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-06T06:49:49+09:00",
+ "generated_at": "2026-12-06T07:47:48+09:00",
  "items": [
   {
    "id": "668d39875070",
@@ -21,6 +21,18 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "침해사고 신고"
+  },
+  {
+   "id": "552bf5230a9a",
+   "title": "[산업 직썰] 한전 개인정보 152만명 유출에 ‘공기업 긴장’…국가 기반시설 보안망 ‘비상등’ - 직썰",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWRnZvZmhRNVJ5WEN1U2RuUzZvNk5KRVUya1BVdF96VENYcDdMN0lhMlliclpGRnZwdThJR21YSkd5VE54dFI0LVRDcXpkR0dyY3dUMkpZWlJzSHpydzVQUnkwTUtUV2Qx0gFsQVVfeXFMTWNLYXhUYkZGTDNHVXdSTVBNbmdoZTRhWTY0RC1MbEhQbE5KWk1uX01OcmJ5N3dWNkxramJ6aktCWUJtcG1HSHU3cy1QRTZSdk12eC00bWpvWjJpSFljcElIeHdEcURVSmZHdlNM?oc=5",
+   "source": "직썰",
+   "published": "2026-12-06 06:00",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
   },
   {
    "id": "2d28d5151f94",
@@ -2400,18 +2412,6 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "해킹 피해 고객"
-  },
-  {
-   "id": "5805f1546a45",
-   "title": "삼성증권, 정보유출 고객에 3만원·보험 지원 - 한국금융경제신문",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44eFRoQXU0ODdOVFhJNkN5cWx2d2Z5T1VLY3NQaEt2VTd4OC00LVZBdjZqdllWVVRwc2FqWlhacEdSUTU0UmRlemtWTUFPck9xZjRCbWZwelJXalBFbF8zZktLSTZfc0RmbnVJNUV2b0PSAXBBVV95cUxOOHhUaEF1NDg3TlRYSTZDeXFsdndmeU9VS2NzUGhLdlU3eDgtNC1WQXY2anZZVlVUcHNhalpYWnBHUlE1NFJkZXprVk1BT3JPcWY0Qm1mcHpSV2pQRWxfM2ZLS0k2X3NEZm51STVFdm9D?oc=5",
-   "source": "한국금융경제신문",
-   "published": "2026-12-04 17:08",
-   "keywords": [
-    "유출",
-    "금융"
-   ],
-   "query": "고객정보 유출"
   }
  ]
 };

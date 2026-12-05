@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-06T06:49:49+09:00",
+ "generated_at": "2026-12-06T07:47:48+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -14425,6 +14425,14 @@ window.SIT_AUTO = {
   ],
   "2026-11-kepco-kepcoon-srm": [
    {
+    "title": "[산업 직썰] 한전 개인정보 152만명 유출에 ‘공기업 긴장’…국가 기반시설 보안망 ‘비상등’",
+    "publisher": "직썰",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWRnZvZmhRNVJ5WEN1U2RuUzZvNk5KRVUya1BVdF96VENYcDdMN0lhMlliclpGRnZwdThJR21YSkd5VE54dFI0LVRDcXpkR0dyY3dUMkpZWlJzSHpydzVQUnkwTUtUV2Qx0gFsQVVfeXFMTWNLYXhUYkZGTDNHVXdSTVBNbmdoZTRhWTY0RC1MbEhQbE5KWk1uX01OcmJ5N3dWNkxramJ6aktCWUJtcG1HSHU3cy1QRTZSdk12eC00bWpvWjJpSFljcElIeHdEcURVSmZHdlNM?oc=5",
+    "published_date": "2026-12-06",
+    "published_at": "2026-12-06 06:00",
+    "aid": "552bf5230a9a"
+   },
+   {
     "title": "한전 “개인정보 65만건 유출 경로 ‘간편조회’ 악용 추정” 신고",
     "publisher": "KBS 뉴스",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fUG9tWEZUWEZDYzFXY3o2dEwxVDlvRDM5UmpsYnZfbzZOS1NjX0h4RHhJbU1KOXFyS2dxTGFrRHFDUG9PMWhpMlhnSmZIbFQzVnJzQmVRN2t4bHM?oc=5",
@@ -14735,14 +14743,6 @@ window.SIT_AUTO = {
     "published_date": "2026-11-25",
     "published_at": "2026-11-25 14:04",
     "aid": "013f4d022ec9"
-   },
-   {
-    "title": "한전, 정보유출 피해 고객에 최대 1천만원 보상 보험 제공",
-    "publisher": "연합뉴스TV",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02S1dOTzRCUFZkVmJXTHRnQW1OYXVKUzZpMXZ0Y1JJTGRXOUNzUUpFeEpPRHBtekVpRnlZTTZDSXdyQ2xwSlFUcXE3RDVXUUpZMzJTY2FxUHBZU05nZWQ0MXZPbTRCYkU?oc=5",
-    "published_date": "2026-11-25",
-    "published_at": "2026-11-25 13:53",
-    "aid": "25719da004be"
    }
   ],
   "2026-11-samsung-securities": [
@@ -15035,6 +15035,14 @@ window.SIT_AUTO = {
     "aid": "3fca24103500"
    },
    {
+    "title": "삼성증권, 개인정보 유출 사고 관련 고객 보호·지원 방안 발표",
+    "publisher": "메가경제",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00OTNEZTIxNGI1RUN3bjBRb1UzeUZZTGNBa3BuYkNHaWhFbmgwOWQ3d0ZVWjByTXV3cUt0M19DRDg2c3A2UlRvOXpNQUdQQmlxSGhZSVVVNVhEeHdJWDVEdWFPUm9KTHlmZ1lYZU40OWFBQlAx0gFyQVVfeXFMTkYzSWNFdUJnWEFUbGoyR3lGLTdUcjJ0dnZTTFFMa091TGFpbTVNN2RWb3pwejlGbEVvWmZ2SnE5VjViX3FRMWFXQ21PcWRBVEg4VFcxc1BpMlpweXEzSzBVcE9id3QyRHV5NTBQQV80LVZ3?oc=5",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 15:46",
+    "aid": "fe15096828d0"
+   },
+   {
     "title": "삼성증권, 정보유출 고객에 3만원 지원금·1개월 수수료 면제",
     "publisher": "뉴시스",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ed3dRa1c1ajFuZmd5bFl1RWZ0NWNXVy1CcWVpZXpiTk9odHRyRWVOWjU5QmFhYUJKZEVEdWZUZ1M5blVCbFRvUVFXUGZrTU9QLUZ0alg5bWZSMjNKZGdPOHRn?oc=5",
@@ -15057,14 +15065,6 @@ window.SIT_AUTO = {
     "published_date": "2026-12-04",
     "published_at": "2026-12-04 15:25",
     "aid": "a0fd52a86a91"
-   },
-   {
-    "title": "삼성증권, 고객정보 유출 3927명 추가 확인…총 1만2168명 피해",
-    "publisher": "파이낸셜투데이",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ubnU5TmdyeDNCYnhYdjdpaTJvM0FZc013aWYtbTJ1dE9McFZBTnUwZG1hdVc2UXkzbGtPOE1mb2F4VVJ0QTlSUmZ3SDlzMTdEZ0g0MmoyYWRhTFpJbGt6ekZpbEdzb0JteWfSAW5BVV95cUxNaTZSM0FSWTByM2w4WWJ5c0dtLVlMQUk4OU9JUE1FUFhaTnhyUmZJWUJjQlpHSFFmZHRMUVZRSm85dGRNclYtYmFWS0dIczlWNVVPSWd5TmdXS05JcUZ5ak9hakFaS0FzRW9lbW1VUQ?oc=5",
-    "published_date": "2026-11-28",
-    "published_at": "2026-11-28 15:05",
-    "aid": "56f39699eb48"
    }
   ],
   "2026-11-hana-savings": [

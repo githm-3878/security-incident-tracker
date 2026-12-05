@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T06:51:09+09:00",
+ "generated_at": "2026-12-06T07:49:10+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5993,14 +5993,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "포렌식센터",
-     "date": "2026-11-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "개인정보 침해 잇따르자 \"분석 시간 단축한다\"...KISA, 포렌식센터 구축",
-     "dup": false
-    },
-    {
      "org": "KB캐피탈",
      "date": "2026-11-13",
      "type": "hacking",
@@ -6049,14 +6041,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "노란우산",
-     "date": "2026-11-14",
-     "type": "misconfig",
-     "pii": "confirmed",
-     "title": "노란우산도 개인정보 유출 가능성···192만 소상공인 불안감 커진다",
-     "dup": false
-    },
-    {
      "org": "한국조폐공사",
      "date": "2026-11-15",
      "type": "hacking",
@@ -6089,6 +6073,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "NHN두레이",
+     "date": "2026-11-16",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "NHN두레이 해킹에 의료기기 임직원 개인정보 유출",
+     "dup": false
+    },
+    {
      "org": "삼성전자",
      "date": "2026-11-16",
      "type": "ransomware",
@@ -6102,14 +6094,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "[단독] 강원대·대구한의대 산학협력단 동시 해킹…오전 6시 22분, 똑같은 침해 시각에 주목",
-     "dup": false
-    },
-    {
-     "org": "NHN두레이",
-     "date": "2026-11-16",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "NHN두레이 개인정보 유출 확인... API 키도 유출",
      "dup": false
     },
     {
@@ -6149,15 +6133,7 @@ window.SIT_TREND = {
      "date": "2026-11-17",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "레고랜드서 고객 개인정보 유출 사태… 연간권 바코드까지 털려",
-     "dup": false
-    },
-    {
-     "org": "외주업체",
-     "date": "2026-11-17",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "외주업체 해킹에 고객정보 줄줄이…가상자산거래소 보안 허점",
+     "title": "레고랜드·씨라이프 부산 개인정보 유출 가능성... 입장객 예약 시스템 ‘액세소’ 해킹",
      "dup": false
     },
     {
@@ -6190,6 +6166,14 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "이영남 시의원 \"서울시설공단, 따릉이 개인정보 유출…책임 회피 논란 가중\"",
+     "dup": false
+    },
+    {
+     "org": "노란우산",
+     "date": "2026-11-18",
+     "type": "misconfig",
+     "pii": "confirmed",
+     "title": "노란우산 개인정보 유출 의심 36만명으로 확대…소상공인 5명 중 1명꼴",
      "dup": false
     },
     {
@@ -6425,14 +6409,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "국가안보실",
-     "date": "2026-11-27",
-     "type": "hacking",
-     "pii": "none",
-     "title": "국가안보실, 금융 관계기관 소집 ’해킹 2차 피해 방지’ 회의",
-     "dup": true
-    },
-    {
      "org": "과기공제회",
      "date": "2026-11-27",
      "type": "hacking",
@@ -6455,6 +6431,14 @@ window.SIT_TREND = {
      "pii": "none",
      "title": "랜섬웨어, 고영테크놀러지·팸텍 공격...반도체·전자업계도 '해킹 비상'",
      "dup": false
+    },
+    {
+     "org": "국가안보실",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "none",
+     "title": "국가안보실, 금융 관계기관 소집 ’해킹 2차 피해 방지’ 회의",
+     "dup": true
     },
     {
      "org": "이나인페이",
@@ -6545,8 +6529,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 77,
-   "pii": 53
+   "count": 75,
+   "pii": 51
   },
   "2026-12": {
    "orgs": [
@@ -6589,6 +6573,14 @@ window.SIT_TREND = {
      "pii": "possible",
      "title": "금융권 해킹 피해 눈덩이…거래소·금투협 이어 에프앤가이드도 유출",
      "dup": true
+    },
+    {
+     "org": "망고페이",
+     "date": "2026-12-01",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독] 망고페이 두 차례 해킹…결제·청구 고객 1,429명 개인정보 유출",
+     "dup": false
     },
     {
      "org": "쿠팡",
@@ -6751,14 +6743,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "망고페이",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "망고페이, 잇단 해킹에 관리자 시스템 분리…가맹점 관리 시스템 전면 개편",
-     "dup": false
-    },
-    {
      "org": "NC다이노스",
      "date": "2026-12-03",
      "type": "hacking",
@@ -6807,11 +6791,27 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "비대면진료",
+     "date": "2026-12-03",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "비대면진료 '굿닥'서 환자 9만 명 개인정보 유출",
+     "dup": false
+    },
+    {
      "org": "소비자단체협의회",
      "date": "2026-12-03",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "소비자단체협의회 \"개인정보 유출 피해 복합·장기화 우려\"",
+     "dup": false
+    },
+    {
+     "org": "엔씨다이노스",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "엔씨다이노스, 개인정보 유출 사고…이름·비밀번호·전화번호·CI·DI 등",
      "dup": false
     },
     {
@@ -6836,14 +6836,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "李대통령 “AI 악용한 해킹피해 확산…범정부 차원 사이버 보안 차르 구성 속도내야”",
-     "dup": false
-    },
-    {
-     "org": "엔씨다이노스",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "엔씨다이노스 회원 정보 유출…접속 키 차단·신고",
      "dup": false
     },
     {
@@ -6876,6 +6868,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
+     "dup": false
+    },
+    {
+     "org": "KT 계열사",
+     "date": "2026-12-03",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "KT 계열사 잇단 개인정보 유출…새노조, 박윤영에 경영 쇄신 촉구",
      "dup": false
     },
     {
@@ -6991,19 +6991,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "국책은행",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "국책은행 산은도 뚫렸다…퇴직연금 가입자 정보 유출 가능성",
-     "dup": false
-    },
-    {
      "org": "네이트",
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 네이트, 고객 이메일 주소 유출 가능성...외부 상담 시스템서 침해 정황",
+     "dup": false
+    },
+    {
+     "org": "국책은행",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "은행권 해킹 도미노···국책은행 산은도 고객정보 유출 가능성",
      "dup": false
     },
     {
@@ -7111,14 +7111,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "보호자",
-     "date": "2026-12-05",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "보호자·자녀 정보까지 뚫렸다…웅진씽크빅, 해킹으로 212건 유출",
-     "dup": false
-    },
-    {
      "org": "옴니커넥트",
      "date": "2026-12-05",
      "type": "privacy_leak",
@@ -7135,8 +7127,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 63,
-   "pii": 34
+   "count": 64,
+   "pii": 36
   }
  }
 };
