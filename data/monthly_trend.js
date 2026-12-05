@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-05T20:55:26+09:00",
+ "generated_at": "2026-12-05T22:03:40+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6033,14 +6033,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "한국조폐공사",
-     "date": "2026-11-15",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "한국조폐공사 모바일 상품권 ‘착’, 해킹으로 3083명 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "코인원",
      "date": "2026-11-15",
      "type": "hacking",
@@ -6205,7 +6197,7 @@ window.SIT_TREND = {
      "date": "2026-11-19",
      "type": "privacy_leak",
      "pii": "confirmed",
-     "title": "전북교육청서 1만 명 개인정보 유출…경찰 수사 의뢰",
+     "title": "전주대·전북교육청 개인정보 대량 유출…“피해 우려”",
      "dup": false
     },
     {
@@ -6433,14 +6425,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "인도네시아",
-     "date": "2026-11-27",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "인도네시아의 랜섬웨어 공격은 거의 두 배로 증가했으며 정부와 은행이 목표가되었습니다.",
-     "dup": false
-    },
-    {
      "org": "팸텍",
      "date": "2026-11-27",
      "type": "ransomware",
@@ -6454,14 +6438,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "이나인페이 해킹 피해 25억…역대 최대 규모",
-     "dup": false
-    },
-    {
-     "org": "전북은행",
-     "date": "2026-11-27",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "전북은행 상대 해킹 공격…고객 등 460여 명 정보 유출",
      "dup": false
     },
     {
@@ -6537,8 +6513,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 76,
-   "pii": 53
+   "count": 73,
+   "pii": 51
   },
   "2026-12": {
    "orgs": [
@@ -6983,19 +6959,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "산업은행",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "국책은행인 산업은행도 털렸다…퇴직연금 가입자 정보 유출",
+     "dup": false
+    },
+    {
      "org": "새빛회계법인",
      "date": "2026-12-04",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "[더존비즈온 사태] 12월4일 현황... 새빛회계법인 개인정보 3건 유출 확인",
-     "dup": false
-    },
-    {
-     "org": "산업은행",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "산업은행도 뚫렸나…퇴직연금 고객정보 유출 가능성에 긴급 보안 조치",
      "dup": false
     },
     {
@@ -7117,9 +7093,17 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "오로라, 회원 2600여 명 개인정보 유출…외부 접근이 원인",
      "dup": false
+    },
+    {
+     "org": "옴니커넥트",
+     "date": "2026-12-05",
+     "type": "privacy_leak",
+     "pii": "possible",
+     "title": "옴니커넥트, 마인드게이즈(MindGaze) 검사 기록 유출",
+     "dup": false
     }
    ],
-   "count": 62,
+   "count": 63,
    "pii": 36
   }
  }

@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-05T20:54:06+09:00",
+ "generated_at": "2026-12-05T22:02:14+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -9,8 +9,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05 20:34",
+   "last_seen": "2026-12-05 21:25",
    "sources": [
+    {
+     "title": "웅진씽크빅 해킹에 고객·교사·직원 정보 유출",
+     "publisher": "세이프타임즈",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyVjE2QkotanRfVDN3R0RtUF9LbWpZcU94YlFTWDFOeU0zWXYyZWRhQTIyRVU3N2lRMVBEanlYSy14OFlTMmh6NnZPNEFMZGdmQWs5cmVxSDBSX3gtU0JRazRPanRkekpZeGhadzFYONIBc0FVX3lxTFBwbXlrMEFOb0lHcmJKaWJudk5aS3dZNE9xSWtoYmprUEltN2V4cmhqaDJvbGxadndKS0tZWWtlY004ZmRlbkgwZlZYUW84bTJkeW1ETG9JVlhCNHVKeXVSNVJZaWVXZFkwU3VaWlFTT1VGWWc?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 21:25",
+     "aid": "1a18a594121b"
+    },
     {
      "title": "웅진씽크빅도 해킹 사고…직원·교사·고객 정보 212건 유출",
      "publisher": "에너지경제신문",
@@ -91,8 +99,8 @@ window.SIT_AUTO = {
    "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (에너지경제신문 2026-12-05). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "웅진씽크빅도 해킹 사고…직원·교사·고객 정보 212건 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 8건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅도 해킹 사고…직원·교사·고객 정보 212건 유출” (에너지경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "웅진씽크빅 해킹에 고객·교사·직원 정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 9건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹에 고객·교사·직원 정보 유출” (세이프타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -528,7 +536,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 해킹 피해 확산…7961명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 114건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 113건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -1020,7 +1028,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료",
-   "description": "구글 뉴스에서 자동 수집한 보도 73건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 74건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
