@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-05T16:13:10+09:00",
+ "generated_at": "2026-12-05T17:54:07+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -56,121 +56,21 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-05"
   },
   {
-   "id": "auto-2026-11-30-509d8a21",
-   "org_name": "굿닥",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-05 08:31",
-   "sources": [
-    {
-     "title": "강남언니 이어 굿닥까지…반복되는 환자정보 유출, 예약서비스 보호체계 도마",
-     "publisher": "MEDI:GATE NEWS",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kTG5SN2V4V0xEeDFqXzNZWmJKUTBUckxBX0hZbHg0QVVVbVYzWGZ5NS1uU3FwaG9NUmZOYzhTOWVhVHVLdWJWVU15VUpheUhWNmVoOXR2TQ?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 08:31",
-     "aid": "01c24ec79053"
-    },
-    {
-     "title": "굿닥 개인정보 9만명 유출…\"비대면 플랫폼, 민감정보 보호장치 구멍\"",
-     "publisher": "약사공론",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tYnY4aC1aZ0cweDg0ZU82dnp0d3FHT3k4bHA1Z2tsVVlqLWxVeTlVZjlScDRmNENZTFRoNWMtbndIWkxPU0xEcU8tN0VfeWZvWUMxSnZkdEhnMGZPU1VBcWZlWHFwMmd3OHA4eA?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 20:37",
-     "aid": "fa32d26aa10f"
-    },
-    {
-     "title": "굿닥, 이용자 9만여명 개인정보 유출…병원 접수 내역도 포함",
-     "publisher": "서울경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92SldKbFlBQmU1SWtvaV85VXBmNXQ5elpRQVd1WWxnOWZiUmI4UENFdjVYODVwMFRpaG4wWWJ5dUZiZXNyaGZINVRLNWV0Z05aZ0hXMUMtMDZVMUtTR3NveWV1OUU?oc=5",
-     "published_date": "2026-12-03",
-     "published_at": "2026-12-03 15:07",
-     "aid": "5eb537cfb1bf"
-    },
-    {
-     "title": "굿닥, 9만여명 개인정보 유출…병원 접수 내역까지 털려",
-     "publisher": "머니S",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50N2hPNzhSaS1fT2d3dHY5SlZKSUxyakhqc2p1ZFRudzB1Q1luOGFuT29ETTlOa0x4NXpxeXNJVHN5c05MQXpPNFJBczRuV0w3YUxDQ3hOT2tTS0g2WWc?oc=5",
-     "published_date": "2026-12-03",
-     "published_at": "2026-12-03 13:45",
-     "aid": "6a962631bc13"
-    },
-    {
-     "title": "굿닥서 개인정보 9만3332명 유출…이름·주소·생년월일도 털렸다 > 뉴스포커스",
-     "publisher": "SeattleN",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjRVNBSVo4cWpwNnpERVNjdXZrVlRYcVhyN2ttRi1GS2hOUTBIX2ZLZzV0dTlZRFd4LTBBRXVfbG5ucVRGOTdUZHMwb3Q?oc=5",
-     "published_date": "2026-12-03",
-     "published_at": "2026-12-03 11:11",
-     "aid": "6431164a881c"
-    },
-    {
-     "title": "굿닥 개인정보 9만 3332명 유출…‘병원 접수 내역·법정대리인 정보’까지 뚫렸다",
-     "publisher": "세계일보",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40V1hBeXFMdktLQkNEbks5Q3BfdjIxQW5NcDNCMEQ4cFZmbzZId0RybjhMT2R4bUZhenNmY0YtV1FEZ05uZ2Z5d2lBd2VlRFNYZ0dYeXZYcXpjLWpaLW1FdXpEOUh2ejM3b2Y00gFUQVVfeXFMUFhXTlRIZmM0RGh6TmlUcEtwM1JPZ2lrSHFDZ1NJN2xlLS1BTDgxZXR5VGpTOHg3bldSakl4ZXZyNVFGUVp5TDBQbHNlUVlTeDA5M3l0?oc=5",
-     "published_date": "2026-12-03",
-     "published_at": "2026-12-03 10:39",
-     "aid": "dfb5cee25151"
-    },
-    {
-     "title": "굿닥서 개인정보 9만3332명 유출…이름·주소·생년월일도 털렸다",
-     "publisher": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nS1RZemFDVGFyUkRtUkk2eTNjajVSX2tXNU1razZxR1RKc0ppVUJ3UEdyMU1ReDVUMFRSdHY0Z0xTLU9fVi1UNGRiOTNxbkZhLWhQZ1cyaWVrQ0Rrb3l2bg?oc=5",
-     "published_date": "2026-12-03",
-     "published_at": "2026-12-03 10:27",
-     "aid": "32996da319e0"
-    },
-    {
-     "title": "굿닥 해킹…5만3,552명 개인정보 유출, 병원 접수 내역까지",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jWVhjdmVQdFg5dkM3cWkwbjFzOXRBUS0tbHpaaTBPWHpzTlVXYnE1Uk02N2o4dDFZeGtzYTRGQ3duTnFxQ2h0VEt5SklaaTlmRnVuc2QyS3JkVVkwcXFHRjRGeW8xN0tNTDdTcQ?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 07:53",
-     "aid": "25b977d3f3a6"
-    },
-    {
-     "title": "굿닥, API 취약점에 개인정보 9만 3322명 유출",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BNmtnYTE4RDllbTdJNUlWOGJPdjNpRjROc0ZHbUNqSVc5anJ4aFdMQ0RZOWczaEtrVmhlSlJReG8yZVBOc1pCQlIxaEJvYVBIWXIzS1RWRFY5UlFBS19WSWR2WmxZckRPNUpV?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 10:32",
-     "aid": "430c2d46ae17"
-    },
-    {
-     "title": "굿닥, 한 달 만에 또 사고···API 취약점에 5만 3552명 유출",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BNmtnYTE4RDllbTdJNUlWOGJPdjNpRjROc0ZHbUNqSVc5anJ4aFdMQ0RZOWczaEtrVmhlSlJReG8yZVBOc1pCQlIxaEJvYVBIWXIzS1RWRFY5UlFBS19WSWR2WmxZckRPNUpV?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 18:37",
-     "aid": "1e0d2b0440d7"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-11-30",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-11-30",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 90000,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (약사공론 2026-12-04). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "강남언니 이어 굿닥까지…반복되는 환자정보 유출, 예약서비스 보호체계 도마",
-   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “강남언니 이어 굿닥까지…반복되는 환자정보 유출, 예약서비스 보호체계 도마” (MEDI:GATE NEWS). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-05"
-  },
-  {
    "id": "auto-2026-12-01-637b7df7",
    "org_name": "NH투자증권",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04 19:55",
+   "last_seen": "2026-12-05 14:52",
    "sources": [
+    {
+     "title": "NH투자증권 해킹 피해 확산…7961명 정보 유출",
+     "publisher": "팩트인뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2RnVGdVFmR1liN1hiRnNVbUl3b3VDd05XX0xoLXNkQmVCNGFYYW5FcnpDMGg3dHhKaTU3OFJiNi1PVjhIbm1USUhHRGZ5Z29tb0NfLVlmUmJ4S1dTeG5MT3Bmc0NfMm5NR3VzYm5kTm3SAXRBVV95cUxOVUZUNDNsczlIODVEZGh0SW5tWHYtb3YtS1VZemtGWHQwR1N0SGF4bHNVTVc4VF9SeWZGcTVQODRMVDBieEdaNC0xWXBxNUFhWnBSSkNpWnB2SU1QMEIyMHN0YlFCWFRyeUlzMFhfLUVkT3BiRg?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 14:52",
+     "aid": "db6a88527a90"
+    },
     {
      "title": "NH투자증권 고객정보 '추가 유출' 확인",
      "publisher": "세이프타임즈",
@@ -482,14 +382,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 11:38",
      "aid": "6890395cc9cc"
-    },
-    {
-     "title": "해킹으로 개인정보 유출된 NH증권…\"2차 피해 방지에 총력\"",
-     "publisher": "더리브스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xQmN3MmhLSXpnelR4VHY5VkNDeHRESV9URVBUS0tBQnkyVE5QRUJSQ1Y4b2RualFCS1JUTTJFVW12cUtMZ1g3RWpUX2ZHTnE5c05qc0k4ZG1HNzZzbU4wUGp6QmZ0Q0EtNC04?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 11:38",
-     "aid": "f5f671a37953"
     }
    ],
    "org_sector": "finance",
@@ -507,9 +399,117 @@ window.SIT_AUTO = {
    "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (뉴스저널리즘 2026-12-04). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "NH투자증권 고객정보 '추가 유출' 확인",
-   "description": "구글 뉴스에서 자동 수집한 보도 114건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 고객정보 '추가 유출' 확인” (세이프타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-04"
+   "summary": "NH투자증권 해킹 피해 확산…7961명 정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 114건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
+  },
+  {
+   "id": "auto-2026-11-30-509d8a21",
+   "org_name": "굿닥",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-05 08:31",
+   "sources": [
+    {
+     "title": "강남언니 이어 굿닥까지…반복되는 환자정보 유출, 예약서비스 보호체계 도마",
+     "publisher": "MEDI:GATE NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kTG5SN2V4V0xEeDFqXzNZWmJKUTBUckxBX0hZbHg0QVVVbVYzWGZ5NS1uU3FwaG9NUmZOYzhTOWVhVHVLdWJWVU15VUpheUhWNmVoOXR2TQ?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 08:31",
+     "aid": "01c24ec79053"
+    },
+    {
+     "title": "굿닥 개인정보 9만명 유출…\"비대면 플랫폼, 민감정보 보호장치 구멍\"",
+     "publisher": "약사공론",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tYnY4aC1aZ0cweDg0ZU82dnp0d3FHT3k4bHA1Z2tsVVlqLWxVeTlVZjlScDRmNENZTFRoNWMtbndIWkxPU0xEcU8tN0VfeWZvWUMxSnZkdEhnMGZPU1VBcWZlWHFwMmd3OHA4eA?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 20:37",
+     "aid": "fa32d26aa10f"
+    },
+    {
+     "title": "굿닥, 이용자 9만여명 개인정보 유출…병원 접수 내역도 포함",
+     "publisher": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92SldKbFlBQmU1SWtvaV85VXBmNXQ5elpRQVd1WWxnOWZiUmI4UENFdjVYODVwMFRpaG4wWWJ5dUZiZXNyaGZINVRLNWV0Z05aZ0hXMUMtMDZVMUtTR3NveWV1OUU?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 15:07",
+     "aid": "5eb537cfb1bf"
+    },
+    {
+     "title": "굿닥, 9만여명 개인정보 유출…병원 접수 내역까지 털려",
+     "publisher": "머니S",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50N2hPNzhSaS1fT2d3dHY5SlZKSUxyakhqc2p1ZFRudzB1Q1luOGFuT29ETTlOa0x4NXpxeXNJVHN5c05MQXpPNFJBczRuV0w3YUxDQ3hOT2tTS0g2WWc?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 13:45",
+     "aid": "6a962631bc13"
+    },
+    {
+     "title": "굿닥서 개인정보 9만3332명 유출…이름·주소·생년월일도 털렸다 > 뉴스포커스",
+     "publisher": "SeattleN",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjRVNBSVo4cWpwNnpERVNjdXZrVlRYcVhyN2ttRi1GS2hOUTBIX2ZLZzV0dTlZRFd4LTBBRXVfbG5ucVRGOTdUZHMwb3Q?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 11:11",
+     "aid": "6431164a881c"
+    },
+    {
+     "title": "굿닥 개인정보 9만 3332명 유출…‘병원 접수 내역·법정대리인 정보’까지 뚫렸다",
+     "publisher": "세계일보",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40V1hBeXFMdktLQkNEbks5Q3BfdjIxQW5NcDNCMEQ4cFZmbzZId0RybjhMT2R4bUZhenNmY0YtV1FEZ05uZ2Z5d2lBd2VlRFNYZ0dYeXZYcXpjLWpaLW1FdXpEOUh2ejM3b2Y00gFUQVVfeXFMUFhXTlRIZmM0RGh6TmlUcEtwM1JPZ2lrSHFDZ1NJN2xlLS1BTDgxZXR5VGpTOHg3bldSakl4ZXZyNVFGUVp5TDBQbHNlUVlTeDA5M3l0?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 10:39",
+     "aid": "dfb5cee25151"
+    },
+    {
+     "title": "굿닥서 개인정보 9만3332명 유출…이름·주소·생년월일도 털렸다",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nS1RZemFDVGFyUkRtUkk2eTNjajVSX2tXNU1razZxR1RKc0ppVUJ3UEdyMU1ReDVUMFRSdHY0Z0xTLU9fVi1UNGRiOTNxbkZhLWhQZ1cyaWVrQ0Rrb3l2bg?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 10:27",
+     "aid": "32996da319e0"
+    },
+    {
+     "title": "굿닥 해킹…5만3,552명 개인정보 유출, 병원 접수 내역까지",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jWVhjdmVQdFg5dkM3cWkwbjFzOXRBUS0tbHpaaTBPWHpzTlVXYnE1Uk02N2o4dDFZeGtzYTRGQ3duTnFxQ2h0VEt5SklaaTlmRnVuc2QyS3JkVVkwcXFHRjRGeW8xN0tNTDdTcQ?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 07:53",
+     "aid": "25b977d3f3a6"
+    },
+    {
+     "title": "굿닥, API 취약점에 개인정보 9만 3322명 유출",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BNmtnYTE4RDllbTdJNUlWOGJPdjNpRjROc0ZHbUNqSVc5anJ4aFdMQ0RZOWczaEtrVmhlSlJReG8yZVBOc1pCQlIxaEJvYVBIWXIzS1RWRFY5UlFBS19WSWR2WmxZckRPNUpV?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 10:32",
+     "aid": "430c2d46ae17"
+    },
+    {
+     "title": "굿닥, 한 달 만에 또 사고···API 취약점에 5만 3552명 유출",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BNmtnYTE4RDllbTdJNUlWOGJPdjNpRjROc0ZHbUNqSVc5anJ4aFdMQ0RZOWczaEtrVmhlSlJReG8yZVBOc1pCQlIxaEJvYVBIWXIzS1RWRFY5UlFBS19WSWR2WmxZckRPNUpV?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 18:37",
+     "aid": "1e0d2b0440d7"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-11-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-11-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 90000,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (약사공론 2026-12-04). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "강남언니 이어 굿닥까지…반복되는 환자정보 유출, 예약서비스 보호체계 도마",
+   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “강남언니 이어 굿닥까지…반복되는 환자정보 유출, 예약서비스 보호체계 도마” (MEDI:GATE NEWS). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
   },
   {
    "id": "auto-2026-12-04-87882d1b",
@@ -892,7 +892,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료",
-   "description": "구글 뉴스에서 자동 수집한 보도 74건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 73건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -1312,7 +1312,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 56건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 55건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -5262,24 +5262,24 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
-   "id": "auto-2026-12-05-7490deee",
-   "org_name": "이야기모바일",
+   "id": "auto-2026-12-05-14950197",
+   "org_name": "웅진씽크빅",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05 15:20",
+   "last_seen": "2026-12-05 17:31",
    "sources": [
     {
-     "title": "이야기모바일, 웹사이트 회원정보 유출…알뜰폰 개통 정보는 제외",
-     "publisher": "비건뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05MzloYkltaXRSU01sTFVVZnh5eFcwNkFZVGt1ZFNkaW9qS0lacWlLMnRGbzdUXzdhLWV4dEEtUDF4VUhNMlM5Zmlra0xFUG5DUUFfVUhKOW9LdV9Sb1BVYzdMb1psdw?oc=5",
+     "title": "웅진씽크빅 해킹…학부모·자녀 개인정보 유출",
+     "publisher": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oUTVHNGpaWWt5U2NWTXRrVHJzbzMtb1ZLZWhyRWtTdlFaTzVzdVhkYkx4cld0VVNPTnJfNkZqakdNaVBHd0JTWk04U1ctVGNLQW92ZVJpSWdaejFLdHlVQlVsLUkxdUJ4aVRyN0RrbXrSAXRBVV95cUxPMDFlQnNQTkFOdTI5SW91c043ajFhX1JJcjhncXdfTldfeWNRaTB0RzMyY1NDUkwxZmVvcXpLamZmOWhSaThnNktiX3hwOHp0YWFIck1XUDZMeFZkMWx6NW94cEJRbmRNNWNwWkYxLXgyU0JqQw?oc=5",
      "published_date": "2026-12-05",
-     "published_at": "2026-12-05 15:20",
-     "aid": "d4d702c33d4e"
+     "published_at": "2026-12-05 17:31",
+     "aid": "f5e2d672a227"
     }
    ],
    "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
+   "incident_type": "hacking",
    "pii": "confirmed",
    "occurred_date": "2026-12-05",
    "date_basis": "reported",
@@ -5293,44 +5293,8 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "이야기모바일, 웹사이트 회원정보 유출…알뜰폰 개통 정보는 제외",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “이야기모바일, 웹사이트 회원정보 유출…알뜰폰 개통 정보는 제외” (비건뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-05"
-  },
-  {
-   "id": "auto-2026-12-05-41c9fca0",
-   "org_name": "람보르기니",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05 12:51",
-   "sources": [
-    {
-     "title": "[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost",
-     "publisher": "Investing.com 한국어",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ILU1ENTVBUDVYTTBwVU1SZjVRaHVSN3o4alNEeEhMejhEUWlCdTBHUktLcWpUSHR4RExrUnFjRmNQbFhTNnFybWRPYVZPMWQ3ZTVYdnhFbzJRUlhmaUxhSmVwakJVSkxBcEdaU2FpM2s?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 12:51",
-     "aid": "c247f9cc031e"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-05",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-05",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost” (Investing.com 한국어). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "웅진씽크빅 해킹…학부모·자녀 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹…학부모·자녀 개인정보 유출” (IT조선). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -5339,8 +5303,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05 12:02",
+   "last_seen": "2026-12-05 17:14",
    "sources": [
+    {
+     "title": "산업은행도 고객정보 유출 가능성...'근원 대책' 시급",
+     "publisher": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DMjVlOFpkVkZ2RDY2TlNhVlROSDVYajYxcUpHeVJtVWVBUDBiNjhaR0JoZEc0TEE3OGF4RGRuR1o5NDBwU0NNOVdjYUJTM0FIR3FCRlktcmVMZVgzUEE?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 17:14",
+     "aid": "2c3b061a3f77"
+    },
     {
      "title": "산업은행 해킹 정황에 금융당국 현장점검",
      "publisher": "뉴시스",
@@ -5364,6 +5336,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-05",
      "published_at": "2026-12-05 11:02",
      "aid": "f30eb2616bb6"
+    },
+    {
+     "title": "산업은행 퇴직연금·뱅킹 시스템 해킹, 고객 개인정보 유출 가능성은? 🔐",
+     "publisher": "뉴닉",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10TkRkaC1TbFlsbmNmTUY4eFhoNDZKbkhxdkhkc1N4eDg3MWdVdXRBTnNHZ0VqakFBRy0wRFkta2JhN1MxTVZJSXlUN0U1VGxJd3FJ?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 10:21",
+     "aid": "a79db8ea0221"
     },
     {
      "title": "“퇴직연금 가입정보 유출 가능성”…국책은행인 산업은행서도 해킹 정황",
@@ -5644,22 +5624,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-04",
      "published_at": "2026-12-04 18:06",
      "aid": "0f1fff0072f4"
-    },
-    {
-     "title": "산업은행도 퇴직연금·뱅킹시스템 해킹 정황…\"개인정보 유출 조사 중\"",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xSndiMWxjeWlCNi1TMENrNFFFWl9zdjRuWmMzQzJfNm1xd1RUZy1ILWxaaExfLU01TTUySGh1bXF3UXBmSUgwb1kwSWxiSEZJVXBHNUhZREhvU19RTFJ0bNIBeEFVX3lxTE9Rem1PVmtEWUthbHpWTUxwTm5IR1FNTExnSlFwempjTHZOWEVoTVBJQU1UTTZFdnl4UXpTakVYUHlhaXdfYU9seElIazZRRVdYUWl1NDhIS2N6bG1DOXFZNHlBYWFlcFZJV1N1Z2wwZDZQNFdfV19LLQ?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 18:06",
-     "aid": "310b7b265583"
-    },
-    {
-     "title": "산업은행 해킹 정황 확인…퇴직연금 고객정보 유출 가능성",
-     "publisher": "아주경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zc3Fia21EUDdELXdZM3p5VVNWLVlmTEZIN3FkR0NjbEFHNU1DVmxua3FhVG0tejZkMTVOblBMYU01aTU5TndhTVVkb0MtYklsOW5JV0x5V2Mxd9IBWEFVX3lxTFBLbmdSMnBJVE1hcTNBX0szZXMzWjViVEZoYWR6NnU0WFhxNXAxcHY1SFdmV2NMN05ZR2VRSENXWkk3c05ZdzRHaDRINkZCcGdwa01xWEVxTk8?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 18:05",
-     "aid": "592db02178c2"
     }
    ],
    "org_sector": "finance",
@@ -5677,8 +5641,116 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "산업은행 해킹 정황에 금융당국 현장점검",
-   "description": "구글 뉴스에서 자동 수집한 보도 49건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 해킹 정황에 금융당국 현장점검” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "산업은행도 고객정보 유출 가능성...'근원 대책' 시급",
+   "description": "구글 뉴스에서 자동 수집한 보도 51건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행도 고객정보 유출 가능성...'근원 대책' 시급” (YTN). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
+  },
+  {
+   "id": "auto-2026-12-05-a417dc32",
+   "org_name": "절세로봇",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05 15:21",
+   "sources": [
+    {
+     "title": "절세로봇, 회원정보 유출 가능성 통지…외부 반출은 미확인",
+     "publisher": "비건뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzZFpnLXFodkwwSDFCdER2dzlYYjhjUmVZMmhZMUdjYnIxUnhJNXB6M0htbU5sR190MXQzZUNxNFFfTWkwTWRDYkVEOHliendYNXozRDgwRm82b3FVWXdVSWVuQ3RRZw?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 15:21",
+     "aid": "41d9c277d357"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "possible",
+   "occurred_date": "2026-12-05",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-05",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "절세로봇, 회원정보 유출 가능성 통지…외부 반출은 미확인",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “절세로봇, 회원정보 유출 가능성 통지…외부 반출은 미확인” (비건뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
+  },
+  {
+   "id": "auto-2026-12-05-7490deee",
+   "org_name": "이야기모바일",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05 15:20",
+   "sources": [
+    {
+     "title": "이야기모바일, 웹사이트 회원정보 유출…알뜰폰 개통 정보는 제외",
+     "publisher": "비건뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05MzloYkltaXRSU01sTFVVZnh5eFcwNkFZVGt1ZFNkaW9qS0lacWlLMnRGbzdUXzdhLWV4dEEtUDF4VUhNMlM5Zmlra0xFUG5DUUFfVUhKOW9LdV9Sb1BVYzdMb1psdw?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 15:20",
+     "aid": "d4d702c33d4e"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-05",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-05",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "이야기모바일, 웹사이트 회원정보 유출…알뜰폰 개통 정보는 제외",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “이야기모바일, 웹사이트 회원정보 유출…알뜰폰 개통 정보는 제외” (비건뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
+  },
+  {
+   "id": "auto-2026-12-05-41c9fca0",
+   "org_name": "람보르기니",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05 12:51",
+   "sources": [
+    {
+     "title": "[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost",
+     "publisher": "Investing.com 한국어",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ILU1ENTVBUDVYTTBwVU1SZjVRaHVSN3o4alNEeEhMejhEUWlCdTBHUktLcWpUSHR4RExrUnFjRmNQbFhTNnFybWRPYVZPMWQ3ZTVYdnhFbzJRUlhmaUxhSmVwakJVSkxBcEdaU2FpM2s?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 12:51",
+     "aid": "c247f9cc031e"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-05",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-05",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost” (Investing.com 한국어). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -13753,6 +13825,14 @@ window.SIT_AUTO = {
   ],
   "2026-10-douzone-bizon": [
    {
+    "title": "[이슈 진단] 해킹은 더존비즈온이 당했는데…사고 대응과 언론 노출 부담 떠안은 고객사들",
+    "publisher": "데일리시큐",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01TFVyVkFEZDJtRHFuLUFKaG8tUFgzcmJ1c3VmQXFRMWdXdXItbV93bGlSYTNOanVvQWRKMzI3UWkxeUhvN1B2ZFRmdGg5UURxWl9ZUVk1dU96aEU2Vzd6c3hwaWFSS1JNN1NWTw?oc=5",
+    "published_date": "2026-12-03",
+    "published_at": "2026-12-03 10:16",
+    "aid": "2f4a05f048ee"
+   },
+   {
     "title": "더존비즈온 백업서버 해킹 여파로 한화커넥트도 정보 유출 우려",
     "publisher": "데일리시큐",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wZ0tnR08wUGVvWWh1SkY0SS1TSXJwdnE1UXgtOElFOXBvZ1BKOGxla1prcW9sQnI4Qm41STV1c3l4RmVRUF9YSUd1SThsOER3SjludlQ1ajE0WGJGRXhXaHpjRkdsLXRKZmJwNA?oc=5",
@@ -14063,14 +14143,6 @@ window.SIT_AUTO = {
     "published_date": "2026-10-26",
     "published_at": "2026-10-26 16:00",
     "aid": "f61a3ad4a2d4"
-   },
-   {
-    "title": "우리 회사 '곳간' 맡긴 더존비즈온, 해킹당했다…정부 '중대 사고' 판단",
-    "publisher": "뉴스1",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFUkVpTUlTVmxsYlVvOE9yeHRfdVRmLTh0cEMyTjhaSUdYOGlSSWhTT1duTm9tZE03c2FSYmpWSVhMZjFSbEJ2ZVczdFVvblFGQklxRk9YRVNUSVdLNXplUQ?oc=5",
-    "published_date": "2026-10-26",
-    "published_at": "2026-10-26 16:00",
-    "aid": "54d5843516cb"
    }
   ],
   "2026-11-kurly": [
