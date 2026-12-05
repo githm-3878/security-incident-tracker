@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-05T22:03:40+09:00",
+ "generated_at": "2026-12-05T23:12:53+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6033,6 +6033,22 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "노란우산",
+     "date": "2026-11-14",
+     "type": "misconfig",
+     "pii": "confirmed",
+     "title": "노란우산도 개인정보 유출 가능성···192만 소상공인 불안감 커진다",
+     "dup": false
+    },
+    {
+     "org": "한국조폐공사",
+     "date": "2026-11-15",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "한국조폐공사 모바일 상품권 ‘착’, 해킹으로 3083명 개인정보 유출",
+     "dup": false
+    },
+    {
      "org": "코인원",
      "date": "2026-11-15",
      "type": "hacking",
@@ -6137,14 +6153,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "동의대학교",
-     "date": "2026-11-17",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "동의대학교 연구비관리시스템 해킹…개인정보 530명 유출",
-     "dup": false
-    },
-    {
      "org": "진스홀딩스",
      "date": "2026-11-18",
      "type": "privacy_leak",
@@ -6158,14 +6166,6 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "이영남 시의원 \"서울시설공단, 따릉이 개인정보 유출…책임 회피 논란 가중\"",
-     "dup": false
-    },
-    {
-     "org": "노란우산",
-     "date": "2026-11-18",
-     "type": "misconfig",
-     "pii": "confirmed",
-     "title": "노란우산 개인정보 유출 의심 36만명으로 확대…소상공인 5명 중 1명꼴",
      "dup": false
     },
     {
@@ -6197,7 +6197,7 @@ window.SIT_TREND = {
      "date": "2026-11-19",
      "type": "privacy_leak",
      "pii": "confirmed",
-     "title": "전주대·전북교육청 개인정보 대량 유출…“피해 우려”",
+     "title": "전북교육청서 1만 명 개인정보 유출…경찰 수사 의뢰",
      "dup": false
     },
     {
@@ -6385,20 +6385,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "수협은행",
+     "date": "2026-11-26",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "수협은행도 해킹에 뚫렸다…고객 54명 정보 유출",
+     "dup": false
+    },
+    {
      "org": "CJ올리브영",
      "date": "2026-11-26",
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함",
      "dup": true
-    },
-    {
-     "org": "수협은행",
-     "date": "2026-11-27",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "수협은행도 해킹 사고…고객 54명 정보 유출",
-     "dup": false
     },
     {
      "org": "국가안보실",
@@ -6438,6 +6438,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "이나인페이 해킹 피해 25억…역대 최대 규모",
+     "dup": false
+    },
+    {
+     "org": "전북은행",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "전북은행 상대 해킹 공격…고객 등 460여 명 정보 유출",
      "dup": false
     },
     {
@@ -6513,8 +6521,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 73,
-   "pii": 51
+   "count": 74,
+   "pii": 52
   },
   "2026-12": {
    "orgs": [
@@ -6783,14 +6791,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "액센츄어",
-     "date": "2026-12-03",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "액센츄어, 한 개 환경서 침해사고 조사…랜섬웨어 조직 ‘35GB 탈취’ 주장",
-     "dup": false
-    },
-    {
      "org": "크립트온",
      "date": "2026-12-03",
      "type": "ransomware",
@@ -6916,14 +6916,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "possible",
      "title": "드론 제어권 탈취·정찰 영상 유출 막는다…한전KDN, '이파워 크립토'로 국방 안보 방패 확장",
-     "dup": false
-    },
-    {
-     "org": "KT새노조",
-     "date": "2026-12-04",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "KT새노조 “스카이라이프·텔레캅 연쇄 개인정보 유출…계열사 낙하산 인사 중단해야”",
      "dup": false
     },
     {
@@ -7103,8 +7095,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 63,
-   "pii": 36
+   "count": 61,
+   "pii": 35
   }
  }
 };

@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-05T22:02:14+09:00",
+ "generated_at": "2026-12-05T23:11:32+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -9,8 +9,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05 21:25",
+   "last_seen": "2026-12-05 22:10",
    "sources": [
+    {
+     "title": "웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출",
+     "publisher": "공감신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvT1hUelZucHd2bnNKdEVlUkNJUmc0eE5DVnhFUE9vUzBvQXRMclc2dEhuS0E1Y2kwTmwzQzZPVmtHWVVFeTBUc2JQeWN4MkVocm5xdi1rUm9BUEU0WElkd05LNG1CNFE5?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 22:10",
+     "aid": "0d0af2a2ebbe"
+    },
     {
      "title": "웅진씽크빅 해킹에 고객·교사·직원 정보 유출",
      "publisher": "세이프타임즈",
@@ -96,11 +104,11 @@ window.SIT_AUTO = {
    "leak_count": 212,
    "leak_unit": "건",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (에너지경제신문 2026-12-05). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (공감신문 2026-12-05). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "웅진씽크빅 해킹에 고객·교사·직원 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 9건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹에 고객·교사·직원 정보 유출” (세이프타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -5398,6 +5406,74 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-11-27-d75b18a6",
+   "org_name": "쿠팡",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-05 20:04",
+   "sources": [
+    {
+     "title": "쿠팡 사태 1년, 이번엔 11번가…유통업계 잇단 개인정보 유출",
+     "publisher": "디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUVmZDR1F5dkFvbUl0aWFkbnY5V1hQLXdac3R1NEE3UE9DOGMtTW1ZOWFiMVhKbmt6SVJhVDUtT0FuUHA4ZGpSUXJJYktyT0tmM0FDVm54Vm5zRVkyaVhkRGln?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 20:04",
+     "aid": "718b695f14f9"
+    },
+    {
+     "title": "쿠팡 개인정보 유출 공동소송…‘피해자 특정’ 쟁점",
+     "publisher": "뉴스임팩트",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MTDBpWkViTjIxcjJhYVRDX2dZUFZ4NEhiLVNGNzdWcmVIeEg0NVQ4WE9IbHlfU2NYS3FlY1VaUnV1RkFoTWF4aUN2WV85S2dCVUdJcWJnOVJYa2I3dDJNRFQ5TFZJRUE5dlFuUDc3eHRtZw?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 18:22",
+     "aid": "55d7f5401415"
+    },
+    {
+     "title": "쿠팡 사고 1년, 털릴 곳 더 남았다… 매일 기관 3곳에서 정보 유출",
+     "publisher": "한국일보",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yZ2xuWUFidlJDQnlsN2tNUkVnUm83YXRqb09HS1M5cll3SEU4ZjNxV1lpVkVDR0lmaTNTT1U4RTdvaHg1NndsbHpvbGE2Q0FxUkdLNnZ3WHdob3B3aWtxSmJNOV9ZZlB0RVVtNGJB0gFzQVVfeXFMUHdDdllGeW5uXzdBekotTHpJS29JdGJVdm4tUGYwREcxeTBjREtvdGhPaUxxZW51M3NVT29qbVBkR3Z6VXJhd05LUDJJZENKRHNYcGppSkd5cG9CSTcyQU1OZ0JRMHEyT1BVQVFVZm1Bbks4UQ?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 04:30",
+     "aid": "720d1959e356"
+    },
+    {
+     "title": "쿠팡 개인정보 유출 1년…김범석 약속 지켰나?",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iSVg4aWlsYnB1ZVhkbXZOUGdUNi1GMXFEZHV2Q2F3NVlwZ0JZUjVKU0Qwa3RGSXhEU0hZY3Q4bjNualBjdFZQTTFGUzhMS1NJRDRCRW9vSFQ5aDg?oc=5",
+     "published_date": "2026-11-28",
+     "published_at": "2026-11-28 06:53",
+     "aid": "10e5c0aa306e"
+    },
+    {
+     "title": "쿠팡 대규모 개인정보 유출 1년…수사·피해 구제 어떻게? [뉴스in뉴스]",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tM1IwVl9pWWdGalIzX2RCZml0QUpIRF81Q1VlN0N3R1lCcC1kSjBrQlVpOUxYZXZ0WWlKRnRJeVliRXNyTnVaZzVMUlFDRTU0U00zWXhfMTZKSE0?oc=5",
+     "published_date": "2026-11-27",
+     "published_at": "2026-11-27 12:33",
+     "aid": "e75b062e1197"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-11-27",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-11-27",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "쿠팡 사태 1년, 이번엔 11번가…유통업계 잇단 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “쿠팡 사태 1년, 이번엔 11번가…유통업계 잇단 개인정보 유출” (디지털데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
+  },
+  {
    "id": "auto-2026-12-04-f085c980",
    "org_name": "대출중개법인",
    "org_subsector": null,
@@ -6963,66 +7039,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "NC, 홈페이지 해킹…회원 개인정보 유출",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “NC, 홈페이지 해킹…회원 개인정보 유출” (경남연합일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-03"
-  },
-  {
-   "id": "auto-2026-11-27-d75b18a6",
-   "org_name": "쿠팡",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03 18:22",
-   "sources": [
-    {
-     "title": "쿠팡 개인정보 유출 공동소송…‘피해자 특정’ 쟁점",
-     "publisher": "뉴스임팩트",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MTDBpWkViTjIxcjJhYVRDX2dZUFZ4NEhiLVNGNzdWcmVIeEg0NVQ4WE9IbHlfU2NYS3FlY1VaUnV1RkFoTWF4aUN2WV85S2dCVUdJcWJnOVJYa2I3dDJNRFQ5TFZJRUE5dlFuUDc3eHRtZw?oc=5",
-     "published_date": "2026-12-03",
-     "published_at": "2026-12-03 18:22",
-     "aid": "55d7f5401415"
-    },
-    {
-     "title": "쿠팡 사고 1년, 털릴 곳 더 남았다… 매일 기관 3곳에서 정보 유출",
-     "publisher": "한국일보",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yZ2xuWUFidlJDQnlsN2tNUkVnUm83YXRqb09HS1M5cll3SEU4ZjNxV1lpVkVDR0lmaTNTT1U4RTdvaHg1NndsbHpvbGE2Q0FxUkdLNnZ3WHdob3B3aWtxSmJNOV9ZZlB0RVVtNGJB0gFzQVVfeXFMUHdDdllGeW5uXzdBekotTHpJS29JdGJVdm4tUGYwREcxeTBjREtvdGhPaUxxZW51M3NVT29qbVBkR3Z6VXJhd05LUDJJZENKRHNYcGppSkd5cG9CSTcyQU1OZ0JRMHEyT1BVQVFVZm1Bbks4UQ?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 04:30",
-     "aid": "720d1959e356"
-    },
-    {
-     "title": "쿠팡 개인정보 유출 1년…김범석 약속 지켰나?",
-     "publisher": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iSVg4aWlsYnB1ZVhkbXZOUGdUNi1GMXFEZHV2Q2F3NVlwZ0JZUjVKU0Qwa3RGSXhEU0hZY3Q4bjNualBjdFZQTTFGUzhMS1NJRDRCRW9vSFQ5aDg?oc=5",
-     "published_date": "2026-11-28",
-     "published_at": "2026-11-28 06:53",
-     "aid": "10e5c0aa306e"
-    },
-    {
-     "title": "쿠팡 대규모 개인정보 유출 1년…수사·피해 구제 어떻게? [뉴스in뉴스]",
-     "publisher": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tM1IwVl9pWWdGalIzX2RCZml0QUpIRF81Q1VlN0N3R1lCcC1kSjBrQlVpOUxYZXZ0WWlKRnRJeVliRXNyTnVaZzVMUlFDRTU0U00zWXhfMTZKSE0?oc=5",
-     "published_date": "2026-11-27",
-     "published_at": "2026-11-27 12:33",
-     "aid": "e75b062e1197"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
-   "pii": "confirmed",
-   "occurred_date": "2026-11-27",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-11-27",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "쿠팡 개인정보 유출 공동소송…‘피해자 특정’ 쟁점",
-   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “쿠팡 개인정보 유출 공동소송…‘피해자 특정’ 쟁점” (뉴스임팩트). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -14683,6 +14699,14 @@ window.SIT_AUTO = {
     "aid": "f4226529c7f6"
    },
    {
+    "title": "삼성증권, 개인정보 유출 1만3895명으로 확대…1인당 3만원 지원",
+    "publisher": "메트로신문",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42ZW5wOEI5bnVGRVlob3dCNExra2NfM3NKVjVrVWN5c1J2TXhIX1lYN3gtQVgxbm9td0VuZGlTeERBcmlBZVN3MHdJTy1KejNtRzJ5aGNCZnpkNEhnbkljYw?oc=5",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 17:52",
+    "aid": "271d5c8c90d3"
+   },
+   {
     "title": "삼성증권, 개인정보 유출 고객 지원책 발표…1인당 3만원 지급",
     "publisher": "인더스트리뉴스",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WbFNUMTItQWdud1d5SENLOHpwbFV0TGxoQzM0ekJOdjR5bGpVTW1kblgtbE1MbERiOTRhenR6RDllby1peEtQMElXYjlJNU0wWm9lX1QtSUlaVFJEbFlLaV94OVdPQ0JLU2o4dnJwRzQ3Zw?oc=5",
@@ -14929,14 +14953,6 @@ window.SIT_AUTO = {
     "published_date": "2026-11-28",
     "published_at": "2026-11-28 11:09",
     "aid": "868422621b3e"
-   },
-   {
-    "title": "삼성증권 개인정보 유출, 8241명→1만2168명 확대",
-    "publisher": "보안뉴스",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92ZzRBdkg0aXNYTl9ZTW1WTHR4d0hVemZZSUgzWXRhWGk1Y0YxNy0yMjNodGRpMGRJOWdXREw4RjhINWJnWFpIN0FMRnZyV2dVREpxcVhnVW1OQXJEUW1uQXdDUUhHWXRhX1Nv?oc=5",
-    "published_date": "2026-11-28",
-    "published_at": "2026-11-28 10:44",
-    "aid": "0195e3076117"
    }
   ],
   "2026-11-hana-savings": [
