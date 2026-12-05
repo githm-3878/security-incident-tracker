@@ -1,7 +1,19 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-06T02:49:54+09:00",
+ "generated_at": "2026-12-06T03:53:51+09:00",
  "items": [
+  {
+   "id": "b3505570533a",
+   "title": "음원 플랫폼 오로라, 회원 2625명 개인정보 유출 - Dosya Haber",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HYUVFajVZd0FETmpzQ1dlRUhPR1ZxYmFaZHlfQ1BBYU9HMkRQUWdnS3piQ2UweDB4U0N2dF8tSVpuRW1FTWw3eXEwakE2Tk9wUWI0TzRuQ1R0cVNjZG9BZ1pSUEktSms?oc=5",
+   "source": "Dosya Haber",
+   "published": "2026-12-06 00:54",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "회원정보 유출"
+  },
   {
    "id": "a0f801b65438",
    "title": "\"우리 아이 이름도 털렸다\" 웅진씽크빅, 해킹으로 개인정보 유출 - 연합뉴스TV",
@@ -392,6 +404,18 @@ window.SIT_CANDIDATES = {
    "query": "쇼핑몰 회원 정보 유출"
   },
   {
+   "id": "888799b5428e",
+   "title": "11번가 7485명 개인정보 유출…외부 비정상적 시스템 침입 - 쿠키뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ocHFxcFZVRjBvM0JIcTVob3NUMjlHS0hKMWhhNzZiemxNYmE3TEhxMHoxOVQySlIycnNXVFMtSi1VRk02dlBMWkZaMVBtS1Rvc3BvSGVoaGRSckNpZDlIZU8zNA?oc=5",
+   "source": "쿠키뉴스",
+   "published": "2026-12-05 18:22",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
    "id": "7636bf49ec1f",
    "title": "11번가도 개인정보 유출…고객·판매자 7485명 피해 - 뉴스핌",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2QkJmVnFveUpWcTVZODdNWmxBYXZGN1RlN0pLZk1jTnNkMzkxTUtUZjc3YVBOemlMcUo1TkdId1Y4NDRuc0hsa3lwanVqUFJhblVaZGNFX241Q2xL?oc=5",
@@ -496,6 +520,18 @@ window.SIT_CANDIDATES = {
     "유출"
    ],
    "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "e3aab0a456f6",
+   "title": "11번가 개인정보 유출…7485명 피해 확인 : 기업·산업 - 재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xeWFDamJXX3Jvb3djR2l2Qk9PTjhLSldKSHhaQklkdms1OGxONVo1MFJHVnRVWTNoRS1RXzZtSFdvcVJoWHkxX0RmQQ?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-05 18:00",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "생명 해킹 개인정보 유출"
   },
   {
    "id": "e3f65454f7bc",
@@ -2369,41 +2405,6 @@ window.SIT_CANDIDATES = {
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sS2VMODM2TXFreGotTElWQzhybnVHM0JQWUNIWFFlaXZvTlpRaGVjSUplc3QxYllqVVM2UGxNLUV2X0pzSGlGUFFQV2JoSGs0eUlQU0FiOWhXWnk3OXRyNGJqSGFrN0U?oc=5",
    "source": "연합뉴스TV",
    "published": "2026-12-04 16:57",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "68029510dfdf",
-   "title": "NH투자증권, 해킹으로 고객 2859명 개인정보 유출 - 이데일리",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTVNQZ3VLOE41RExSZ2d0VjBRQ3FQeDhBaXdKei1TLTlzWkhCTl9RR1pBQ0FFRzFJMzd2dUhVMmJtRUd5dW0wMDJmazUzLS0xOWN2LVYwQWN1MWpBa2pLTVVkdmdyMFRtRVJaekR1ZzF4S1pFXzZSbEVYOVQxeTNYVg?oc=5",
-   "source": "이데일리",
-   "published": "2026-12-04 16:57",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "증권사 해킹 유출"
-  },
-  {
-   "id": "3b610db056f3",
-   "title": "삼성증권, 정보 유출 고객에 3만원 지급·보상보험 무료 가입 - 블로터",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41WnJ1V1J2ejl6ODBfN1VTUzJlU0daUUhLb1F0UWdaYWJlVW56SlVnYUFyeVRNVmhFazVrVGFsWUUzaVNvWUY3d0xaQ3JUN2NiV3BIMGZkdkZJOF94TkhxaUJLRnc3dEdlZThyZdIBbEFVX3lxTE41WnJ1V1J2ejl6ODBfN1VTUzJlU0daUUhLb1F0UWdaYWJlVW56SlVnYUFyeVRNVmhFazVrVGFsWUUzaVNvWUY3d0xaQ3JUN2NiV3BIMGZkdkZJOF94TkhxaUJLRnc3dEdlZThyZQ?oc=5",
-   "source": "블로터",
-   "published": "2026-12-04 16:55",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "5373592edfc7",
-   "title": "삼성증권, 정보유출 고객 보호책 마련…최대 1000만원 보상보험 제공 - 파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1meW9sa2lsVlFZS3ZFTVh3dU5Ra3plLW1RU3dvaUlZUm9XZ1N6RlAySUVEOWdDckI3d2dwWW5NSjVmZkd2TkpGSW50OGZfVFliN3lGeXFVdFh2QQ?oc=5",
-   "source": "파이낸셜뉴스",
-   "published": "2026-12-04 16:52",
    "keywords": [
     "유출"
    ],

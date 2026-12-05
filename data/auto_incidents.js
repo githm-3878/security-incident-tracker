@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-06T02:49:54+09:00",
+ "generated_at": "2026-12-06T03:53:51+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -596,7 +596,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 해킹 피해 확산…7961명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 112건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 113건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -1088,7 +1088,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료",
-   "description": "구글 뉴스에서 자동 수집한 보도 73건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 63건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -1508,7 +1508,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 57건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 59건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -14911,6 +14911,14 @@ window.SIT_AUTO = {
     "aid": "1711b0bedc5b"
    },
    {
+    "title": "삼성증권, 정보유출 고객에 3만원·보상보험 지원",
+    "publisher": "대한경제",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdFpybkRXSGFlalFHemVzcGk1SGdZbmdqY2J5MVVpamhlMTZGandla2NTSUlIQ2IyWl9Yd2xYeTFUWDlsM2FUT1R3Smxlck51QXhqTnFoTzlSNlMyYjVpWTBBUzhraGMtemdYYzRackZ2RTdadldDZFMwWHRZM3B1MkZySlRCZw?oc=5",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 16:29",
+    "aid": "9670ae6657ce"
+   },
+   {
     "title": "삼성증권, 정보유출 고객 보호 강화…2차 금융피해 전액 보상",
     "publisher": "뉴스투데이",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81Yk1pbFVXc1RNNXZoT20wUmRZQjJFYjhBRFFmakduTzdmZGptcUMyWWlOWVdYN3U3eDdrdUItTkJKZjlBdV8zcFJ2TXRWT3R3SEhUeFdkZi1TUVhiakE?oc=5",
@@ -15005,14 +15013,6 @@ window.SIT_AUTO = {
     "published_date": "2026-11-28",
     "published_at": "2026-11-28 15:05",
     "aid": "56f39699eb48"
-   },
-   {
-    "title": "삼성증권 해킹 피해 고객 1만2168명…처음 발표보다 47.7% 많아",
-    "publisher": "디지털데일리",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtUmN0Tm5BZHZjWUF3eDNEVHNpeHozcUczckY3OHZmSUNPUUhYVEcwd2JiMTJDeGVRQ3hHT0hHYVRfN3dGMFNWZzhFQUVIdVZxS3k2d2piSTV6OHd0aHZNeTB2d2w?oc=5",
-    "published_date": "2026-11-28",
-    "published_at": "2026-11-28 11:09",
-    "aid": "868422621b3e"
    }
   ],
   "2026-11-hana-savings": [
