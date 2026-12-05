@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T05:53:36+09:00",
+ "generated_at": "2026-12-06T06:51:09+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6089,14 +6089,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "NHN두레이",
-     "date": "2026-11-16",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "NHN두레이 해킹에 의료기기 임직원 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "삼성전자",
      "date": "2026-11-16",
      "type": "ransomware",
@@ -6110,6 +6102,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "[단독] 강원대·대구한의대 산학협력단 동시 해킹…오전 6시 22분, 똑같은 침해 시각에 주목",
+     "dup": false
+    },
+    {
+     "org": "NHN두레이",
+     "date": "2026-11-16",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "NHN두레이 개인정보 유출 확인... API 키도 유출",
      "dup": false
     },
     {
@@ -6221,7 +6221,7 @@ window.SIT_TREND = {
      "date": "2026-11-19",
      "type": "privacy_leak",
      "pii": "confirmed",
-     "title": "전북교육청서 1만 명 개인정보 유출…경찰 수사 의뢰",
+     "title": "전주대·전북교육청 개인정보 대량 유출…“피해 우려”",
      "dup": false
     },
     {
@@ -6245,7 +6245,7 @@ window.SIT_TREND = {
      "date": "2026-11-20",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "컬리서 1만여명 개인정보 유출…“최대 15만원 적립금 보상”",
+     "title": "컬리 개인정보 유출 사고, 큐레이터 1만699명·일반 고객 2명 피해",
      "dup": false
     },
     {
@@ -6345,14 +6345,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "가상자산",
-     "date": "2026-11-24",
-     "type": "hacking",
-     "pii": "none",
-     "title": "가상자산 해킹 피해, 사업자 과실 없어도 배상…금융사 수준 규제 도입",
-     "dup": true
-    },
-    {
      "org": "하나저축은행",
      "date": "2026-11-24",
      "type": "hacking",
@@ -6366,6 +6358,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "디지털자산업자, 해킹 피해 과실 없어도 배상…금융사 수준 규제",
+     "dup": false
+    },
+    {
+     "org": "가상자산업자",
+     "date": "2026-11-25",
+     "type": "hacking",
+     "pii": "none",
+     "title": "가상자산업자 '해킹피해' 과실 없어도 배상한다",
      "dup": false
     },
     {
@@ -6449,14 +6449,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "인도네시아",
-     "date": "2026-11-27",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "인도네시아의 랜섬웨어 공격은 거의 두 배로 증가했으며 정부와 은행이 목표가되었습니다.",
-     "dup": false
-    },
-    {
      "org": "팸텍",
      "date": "2026-11-27",
      "type": "ransomware",
@@ -6473,11 +6465,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "인터넷우체국",
-     "date": "2026-11-28",
+     "org": "전북은행",
+     "date": "2026-11-27",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "인터넷우체국 해킹에 등기우편 고객 개인정보 유출…하루치만 11만3천여명",
+     "title": "전북은행 상대 해킹 공격…고객 등 460여 명 정보 유출",
+     "dup": false
+    },
+    {
+     "org": "인터넷우체국",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "인터넷우체국 개인정보 유출…하루치만 11만명 이상",
      "dup": false
     },
     {
@@ -6545,8 +6545,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 76,
-   "pii": 52
+   "count": 77,
+   "pii": 53
   },
   "2026-12": {
    "orgs": [
@@ -6591,14 +6591,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "망고페이",
-     "date": "2026-12-01",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 망고페이 두 차례 해킹…결제·청구 고객 1,429명 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "쿠팡",
      "date": "2026-12-01",
      "type": "hacking",
@@ -6636,14 +6628,6 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "팔로알토 “연말 시즌 온라인 결제 랜섬웨어·결제정보 탈취 주의”",
-     "dup": false
-    },
-    {
-     "org": "스틸리언",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "none",
-     "title": "스틸리언, 국방부 주최 해킹대회 대학생부 1위 장관상 수상",
      "dup": false
     },
     {
@@ -6743,6 +6727,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "세이퍼존",
+     "date": "2026-12-02",
+     "type": "hacking",
+     "pii": "none",
+     "title": "세이퍼존, 10단계 방어 ‘사이버 아이언돔’으로 AI 해킹 대응",
+     "dup": false
+    },
+    {
      "org": "컨택센터",
      "date": "2026-12-02",
      "type": "hacking",
@@ -6756,6 +6748,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "possible",
      "title": "교계, 사이버 공격 노출 확산⋯ 보안 ‘비상등’ 켜졌다",
+     "dup": false
+    },
+    {
+     "org": "망고페이",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "망고페이, 잇단 해킹에 관리자 시스템 분리…가맹점 관리 시스템 전면 개편",
      "dup": false
     },
     {
@@ -7111,6 +7111,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "보호자",
+     "date": "2026-12-05",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "보호자·자녀 정보까지 뚫렸다…웅진씽크빅, 해킹으로 212건 유출",
+     "dup": false
+    },
+    {
      "org": "옴니커넥트",
      "date": "2026-12-05",
      "type": "privacy_leak",
@@ -7127,7 +7135,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 62,
+   "count": 63,
    "pii": 34
   }
  }

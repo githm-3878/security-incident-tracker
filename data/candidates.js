@@ -1,7 +1,27 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-06T05:52:14+09:00",
+ "generated_at": "2026-12-06T06:49:49+09:00",
  "items": [
+  {
+   "id": "668d39875070",
+   "title": "[단독] \"해커에 몸값 주지 마라\"…'암호 풀어주는 대가' 불응 원칙 - 뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wbWlIQ1lrTFRsbVdIQ3J0aGV2UnlGTVBrSGVCTnRLRE1YMklSUGpRd0Vadlhra20tdnpDb2JfWk5PUjVrRXZSOHNtbTF5Rkd1ekYzQkVVYzVwX2RCU1d2Vy1R?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-06 06:05",
+   "keywords": [],
+   "query": "랜섬웨어 감염"
+  },
+  {
+   "id": "71825656df72",
+   "title": "[단독]해킹 사고, CEO가 직접 대응해야…'셀프 면죄부'도 차단 - 뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NSkhDR1ZpNGdZdnlYMEZQbi1XVC1FNHNRcDdOYkhQQTB4Z0E0U3llQmxBd0ZVV005LWhCWEt6T0hOVDBNU29IaG9NRHBVMHpNQXB6RDBvcE9tblFMOV9pd3RB?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-06 06:00",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
   {
    "id": "2d28d5151f94",
    "title": "11번가도 개인정보 유출…판매자·고객 7485명 - 솔루션뉴스",
@@ -759,6 +779,17 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "해킹 피해 고객"
+  },
+  {
+   "id": "6d9ddc01a283",
+   "title": "바른손카드 또 털렸다... 이번엔 신랑·신부·혼주 연락처부터 축의금 계좌번호까지 유출 - 보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GTkpaVlMwSGVpSVQ4dUR1ZGl2SUxIRXhodi1iVmpfdTNoNDFIdjZsU2c5TXdMU3gzcldJNnNnTV9YakxGYVRIb2lvU3BrZUI2bTlTYktMdURyV1EtSUJFc01pVTN2RjJmSDkw?oc=5",
+   "source": "보안뉴스",
+   "published": "2026-12-05 14:20",
+   "keywords": [
+    "유출"
+   ],
+   "query": "카드사 개인정보 유출"
   },
   {
    "id": "ce92bab1da6b",
@@ -2381,39 +2412,6 @@ window.SIT_CANDIDATES = {
     "금융"
    ],
    "query": "고객정보 유출"
-  },
-  {
-   "id": "53d355e96469",
-   "title": "삼성증권, 정보유출 고객에 인당 3만원 지급 - 한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yNG9PQndwUTdJS21Ca2FTc0J6aGVFLTR1WVEwMnRDam5nYTBnWWd5TEpRS3UxS1BubGdrQU5EUHVtSnNJVWhKdjdFZFJUU1VCVmJxOGkwQ1FYdw?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-04 17:06",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "1d431db40a8d",
-   "title": "NH투자증권 고객 2,859명 성명·계좌번호 등 추가유출…유출정보로 출금·거래 불가 - 뉴스로드",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiQjF5MnNtc21ndWMtSFJlVWRHQlJfemxPdWNTbDFiaWxrOXFNczA0c2FobDEtZURnUDBpNnJ4YkVvcklCTGcyQ1RZM2xaTnV4a1VYUm9NbFJOSkFTWTNsNm1XR0lnaVA1c1Ew0gFvQVVfeXFMT0JuSzB2Wkt5M0x2VkkyZ3VmT09xa1lwanI2VE9DX040bV9qcUxqNG9xSUtXb3ZCLUVDZnRNenRYaDRmY1NwcGhvX1VQY1BoZHZlanA5RjRWMVFlbXdzQjBWeHNKZlFIZmZUUzJ3UmRn?oc=5",
-   "source": "뉴스로드",
-   "published": "2026-12-04 17:05",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "8c5f6b816122",
-   "title": "NH투자증권, 자체 보안 모니터링 통해 추가 해킹 피해 확인…\"고객보호 '총력'\" - 이투데이",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkam40UllTLVBfVVpRWDlrS25WZ2o2YjFzZWp5b0NWY2x0aXZ4YTFGOGhzVzMwbjdRcl9Gb0lNYkMtaVM5cFEtQ3R2OEpUT0U2T2dvVg?oc=5",
-   "source": "이투데이",
-   "published": "2026-12-04 17:02",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "해킹 피해 고객"
   }
  ]
 };

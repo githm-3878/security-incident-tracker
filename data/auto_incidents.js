@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-06T05:52:14+09:00",
+ "generated_at": "2026-12-06T06:49:49+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -1096,7 +1096,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료",
-   "description": "구글 뉴스에서 자동 수집한 보도 61건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 62건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -7952,15 +7952,23 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 22:20",
      "aid": "fa85c3283c4f"
+    },
+    {
+     "title": "카카오 김범수 무죄 확정…우체국 등기우편 개인정보 유출[뉴스잇(IT)쥬]",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTdmwyVUozcnJpOGxEZ3JESWMwaTQ5ZDdoTWdVMWVSM3luSmRpSG1Qd2FQYjB6cmZLbjY3dWp2TF9aRUJjVTJLRkFSN095MTRmS3lWUExWcENDOU1xbS1nVUd5VndPeEFy?oc=5",
+     "published_date": "2026-11-29",
+     "published_at": "2026-11-29 12:00",
+     "aid": "cbd81d8ca65d"
     }
    ],
    "org_sector": "enterprise",
    "incident_type": "privacy_leak",
    "pii": "confirmed",
-   "occurred_date": "2026-12-02",
+   "occurred_date": "2026-11-29",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-02",
+   "disclosed_date": "2026-11-29",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": null,
@@ -7970,7 +7978,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "카카오브이엑스, 개인정보 유출···소셜로그인 ID·카드 승인번호 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “카카오브이엑스, 개인정보 유출···소셜로그인 ID·카드 승인번호 포함” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “카카오브이엑스, 개인정보 유출···소셜로그인 ID·카드 승인번호 포함” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
