@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T04:58:56+09:00",
+ "generated_at": "2026-12-06T05:53:36+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6097,14 +6097,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "서울시립대",
-     "date": "2026-11-16",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "서울시립대 홈페이지 해킹으로 개인정보 유출...경찰에 수사 의뢰",
-     "dup": false
-    },
-    {
      "org": "삼성전자",
      "date": "2026-11-16",
      "type": "ransomware",
@@ -6126,6 +6118,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "독일군, 사이버 공격에 퀀텀시스템스 드론 운용 중단…무기체계 공급망 보안 비상",
+     "dup": false
+    },
+    {
+     "org": "서울시립대",
+     "date": "2026-11-16",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "서울시립대 홈페이지 해킹으로 개인정보 유출...경찰에 수사 의뢰",
      "dup": false
     },
     {
@@ -6345,6 +6345,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "가상자산",
+     "date": "2026-11-24",
+     "type": "hacking",
+     "pii": "none",
+     "title": "가상자산 해킹 피해, 사업자 과실 없어도 배상…금융사 수준 규제 도입",
+     "dup": true
+    },
+    {
      "org": "하나저축은행",
      "date": "2026-11-24",
      "type": "hacking",
@@ -6358,14 +6366,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "디지털자산업자, 해킹 피해 과실 없어도 배상…금융사 수준 규제",
-     "dup": false
-    },
-    {
-     "org": "가상자산업자",
-     "date": "2026-11-25",
-     "type": "hacking",
-     "pii": "none",
-     "title": "가상자산업자 '해킹피해' 과실 없어도 배상한다",
      "dup": false
     },
     {
@@ -6473,14 +6473,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "전북은행",
-     "date": "2026-11-27",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "전북은행 상대 해킹 공격…고객 등 460여 명 정보 유출",
-     "dup": false
-    },
-    {
      "org": "인터넷우체국",
      "date": "2026-11-28",
      "type": "hacking",
@@ -6553,8 +6545,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 78,
-   "pii": 53
+   "count": 76,
+   "pii": 52
   },
   "2026-12": {
    "orgs": [
@@ -6597,6 +6589,14 @@ window.SIT_TREND = {
      "pii": "possible",
      "title": "금융권 해킹 피해 눈덩이…거래소·금투협 이어 에프앤가이드도 유출",
      "dup": true
+    },
+    {
+     "org": "망고페이",
+     "date": "2026-12-01",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독] 망고페이 두 차례 해킹…결제·청구 고객 1,429명 개인정보 유출",
+     "dup": false
     },
     {
      "org": "쿠팡",
@@ -6759,14 +6759,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "망고페이",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "망고페이, 잇단 해킹에 관리자 시스템 분리…가맹점 관리 시스템 전면 개편",
-     "dup": false
-    },
-    {
      "org": "NC다이노스",
      "date": "2026-12-03",
      "type": "hacking",
@@ -6860,6 +6852,14 @@ window.SIT_TREND = {
      "type": "misconfig",
      "pii": "confirmed",
      "title": "[단독] KT텔레캅, 내부 시스템 오류로 개인정보 유출…개인정보위 신고",
+     "dup": false
+    },
+    {
+     "org": "바른컴퍼니",
+     "date": "2026-12-03",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고",
      "dup": false
     },
     {
@@ -6991,19 +6991,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "국책은행",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "국책은행 산은도 뚫렸다…퇴직연금 가입자 정보 유출 가능성",
+     "dup": false
+    },
+    {
      "org": "네이트",
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 네이트, 고객 이메일 주소 유출 가능성...외부 상담 시스템서 침해 정황",
-     "dup": false
-    },
-    {
-     "org": "국책은행",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "은행권 해킹 도미노···국책은행 산은도 고객정보 유출 가능성",
      "dup": false
     },
     {
@@ -7111,14 +7111,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "보호자",
-     "date": "2026-12-05",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "보호자·자녀 정보까지 뚫렸다…웅진씽크빅, 해킹으로 212건 유출",
-     "dup": false
-    },
-    {
      "org": "옴니커넥트",
      "date": "2026-12-05",
      "type": "privacy_leak",
@@ -7136,7 +7128,7 @@ window.SIT_TREND = {
     }
    ],
    "count": 62,
-   "pii": 33
+   "pii": 34
   }
  }
 };

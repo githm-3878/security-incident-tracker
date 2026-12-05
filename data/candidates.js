@@ -1,6 +1,6 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-06T04:57:35+09:00",
+ "generated_at": "2026-12-06T05:52:14+09:00",
  "items": [
   {
    "id": "2d28d5151f94",
@@ -11,6 +11,17 @@ window.SIT_CANDIDATES = {
    "keywords": [
     "유출",
     "개인정보"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "48ce041df43a",
+   "title": "11번가서 고객·판매자 7485명 정보 유출… KISA에 신고 - Dosya Haber",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SWVoxbDQtNnh0YlR4VmlEeHIyWHJmZmgzUVFEMjlvTU9GZnBtV29aOTZMMU5UMkl2WE9kY2hnOGd6OUhCVU9LOTd0aG44ZzhrLWtCcWJQdWw5NVlBVkZuWFFJU3FCVVZEVU5IZ0FDSVo4UQ?oc=5",
+   "source": "Dosya Haber",
+   "published": "2026-12-06 03:44",
+   "keywords": [
+    "유출"
    ],
    "query": "개인정보보호위원회 유출 신고"
   },
@@ -2403,17 +2414,6 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "해킹 피해 고객"
-  },
-  {
-   "id": "6d9ddc01a283",
-   "title": "바른손카드 또 털렸다... 이번엔 신랑·신부·혼주 연락처부터 축의금 계좌번호까지 유출 - 보안뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GTkpaVlMwSGVpSVQ4dUR1ZGl2SUxIRXhodi1iVmpfdTNoNDFIdjZsU2c5TXdMU3gzcldJNnNnTV9YakxGYVRIb2lvU3BrZUI2bTlTYktMdURyV1EtSUJFc01pVTN2RjJmSDkw?oc=5",
-   "source": "보안뉴스",
-   "published": "2026-12-04 17:02",
-   "keywords": [
-    "유출"
-   ],
-   "query": "카드사 개인정보 유출"
   }
  ]
 };

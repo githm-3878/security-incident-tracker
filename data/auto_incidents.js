@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-06T04:57:35+09:00",
+ "generated_at": "2026-12-06T05:52:14+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -1096,7 +1096,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료",
-   "description": "구글 뉴스에서 자동 수집한 보도 62건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 61건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -5638,6 +5638,14 @@ window.SIT_AUTO = {
      "aid": "2c3b061a3f77"
     },
     {
+     "title": "산업은행 '해킹'에 퇴직연금 가입정보 유출…\"정확한 규모 파악 중\"",
+     "publisher": "하이테크정보",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yb0RValZhMV9PYjlmSm9kSlNXWFYyaE9LM2dSUXpVeUlya3FncWREWXIxVmx4dGctMGpnQ1hjcjhXMGVCd0s2U3VYUHRjOVpEVGNGakNnd0IxVVcxNnN1N1F0dl9YdEZh?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 14:16",
+     "aid": "fd7cc62e181b"
+    },
+    {
      "title": "산업은행 해킹 정황에 금융당국 현장점검",
      "publisher": "뉴시스",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PTUtjY2RtbkVTYjQ3WHh6d3piM0NFSml6LWdzSGhud2picUM2aDBWaXQ2bWQ2RXl2RzZYSUZTSWZkM1hiMW95TjZ4NUZGZFBWcW95WkpHTzM5SEpCdEpCQ3FqU2hmQQ?oc=5",
@@ -5940,14 +5948,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-04",
      "published_at": "2026-12-04 18:10",
      "aid": "883c921f477c"
-    },
-    {
-     "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹…\"고객정보 유출 가능성 조사\"",
-     "publisher": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSkFYd3Q5eDFCLWgtMEk0RWtybUtkakNFekRJNWpqSndCY3NUZURoS0o2N3FUbjNxdGd6cXBsTjUxZXdfMmdJdUFNQjRUZzgxcjZtRnJGeTd3aEoxOERSUktkOVpWX1FsQVIwYUVOX3IxNHhqS0pUUDd6SnpaVWxLWQ?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 18:06",
-     "aid": "0f1fff0072f4"
     }
    ],
    "org_sector": "finance",
