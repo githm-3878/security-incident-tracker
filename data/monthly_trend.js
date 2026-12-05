@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-05T17:55:28+09:00",
+ "generated_at": "2026-12-05T18:57:43+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6057,19 +6057,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "NHN두레이",
-     "date": "2026-11-16",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "NHN두레이 해킹에 의료기기 임직원 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "서울시립대",
      "date": "2026-11-16",
      "type": "hacking",
      "pii": "confirmed",
      "title": "서울시립대 홈페이지 해킹으로 개인정보 유출...경찰에 수사 의뢰",
+     "dup": false
+    },
+    {
+     "org": "NHN두레이",
+     "date": "2026-11-16",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "NHN두레이 해킹에 의료기기 임직원 개인정보 유출",
      "dup": false
     },
     {
@@ -6102,14 +6102,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "메가MGC커피, 고객정보 유출…수탁사 해킹에 휴대전화번호 30건 피해",
-     "dup": false
-    },
-    {
-     "org": "외주업체",
-     "date": "2026-11-17",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "외주업체 해킹에 고객정보 줄줄이…가상자산거래소 보안 허점",
      "dup": false
     },
     {
@@ -6329,14 +6321,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "가상자산",
-     "date": "2026-11-24",
-     "type": "hacking",
-     "pii": "none",
-     "title": "가상자산 해킹 피해, 사업자 과실 없어도 배상…금융사 수준 규제 도입",
-     "dup": true
-    },
-    {
      "org": "하나저축은행",
      "date": "2026-11-24",
      "type": "hacking",
@@ -6353,11 +6337,27 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "가상자산업자",
+     "date": "2026-11-25",
+     "type": "hacking",
+     "pii": "none",
+     "title": "가상자산업자 '해킹피해' 과실 없어도 배상한다",
+     "dup": false
+    },
+    {
      "org": "한국생산성본부",
      "date": "2026-11-25",
      "type": "hacking",
      "pii": "possible",
      "title": "한국생산성본부, 개인정보 유출 가능성... 자체 교육 사이트 ‘에듀테크센터’ 해킹 탓",
+     "dup": false
+    },
+    {
+     "org": "한국투자저축은행",
+     "date": "2026-11-25",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "한국투자저축은행 해킹… 고객 8만6000여명 개인정보 유출",
      "dup": false
     },
     {
@@ -6367,14 +6367,6 @@ window.SIT_TREND = {
      "pii": "possible",
      "title": "빗썸, 해킹 피해 추가 확인… 보름 넘게 해킹 사실 몰라",
      "dup": true
-    },
-    {
-     "org": "한국투자저축은행",
-     "date": "2026-11-25",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "한국투자저축은행 해킹… 고객 8만6000여명 개인정보 유출",
-     "dup": false
     },
     {
      "org": "경남대",
@@ -6449,19 +6441,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "전북은행",
+     "org": "인터넷우체국",
      "date": "2026-11-27",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "전북은행 상대 해킹 공격…고객 등 460여 명 정보 유출",
-     "dup": false
-    },
-    {
-     "org": "인터넷우체국",
-     "date": "2026-11-28",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "인터넷우체국 해킹에 등기우편 고객 개인정보 유출…하루치만 11만3천여명",
+     "title": "인터넷우체국 개인정보 유출…하루치만 11만명 이상",
      "dup": false
     },
     {
@@ -6470,6 +6454,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "순창군립도서관 개인정보 유출 사고 대응 총력",
+     "dup": false
+    },
+    {
+     "org": "한국거래소",
+     "date": "2026-11-30",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "한국거래소 해킹에 개인정보 138명 유출… 자본시장 사이버 보안 ‘비상’",
      "dup": false
     },
     {
@@ -6486,14 +6478,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "KT스카이라이프, 고객 7만여명 개인정보 유출",
-     "dup": false
-    },
-    {
-     "org": "한국거래소",
-     "date": "2026-11-30",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "한국거래소도 해킹당했다…138명 개인정보 유출(종합2보)",
      "dup": false
     },
     {
@@ -6529,8 +6513,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 75,
-   "pii": 53
+   "count": 74,
+   "pii": 51
   },
   "2026-12": {
    "orgs": [
@@ -6623,19 +6607,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "삼성화재",
+     "date": "2026-12-02",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "삼성화재, 위탁업체 해킹에 고객 휴대전화번호 18건 유출",
+     "dup": false
+    },
+    {
      "org": "픽스앤컴",
      "date": "2026-12-02",
      "type": "ransomware",
      "pii": "none",
      "title": "픽스앤컴, 의료데이터 보안·랜섬웨어 실시간 복구 솔루션 도입 추진",
-     "dup": false
-    },
-    {
-     "org": "삼성화재",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "삼성화재 고객정보 18건 유출…위탁업체 메타엠 해킹 여파",
      "dup": false
     },
     {
@@ -6863,6 +6847,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "KT 계열사",
+     "date": "2026-12-03",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "KT 계열사 잇단 개인정보 유출…새노조, 박윤영에 경영 쇄신 촉구",
+     "dup": false
+    },
+    {
      "org": "NC",
      "date": "2026-12-03",
      "type": "hacking",
@@ -6991,19 +6983,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "국책은행",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "국책은행 산은도 뚫렸다…퇴직연금 가입자 정보 유출 가능성",
-     "dup": false
-    },
-    {
      "org": "네이트",
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 네이트, 고객 이메일 주소 유출 가능성...외부 상담 시스템서 침해 정황",
+     "dup": false
+    },
+    {
+     "org": "국책은행",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "은행권 해킹 도미노···국책은행 산은도 고객정보 유출 가능성",
      "dup": false
     },
     {
@@ -7095,8 +7087,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 60,
-   "pii": 35
+   "count": 61,
+   "pii": 36
   }
  }
 };

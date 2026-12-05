@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-05T17:54:07+09:00",
+ "generated_at": "2026-12-05T18:56:24+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -892,7 +892,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료",
-   "description": "구글 뉴스에서 자동 수집한 보도 73건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 74건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -5262,6 +5262,50 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-04-f085c980",
+   "org_name": "대출중개법인",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-05 17:44",
+   "sources": [
+    {
+     "title": "금감원, 대출중개법인 130여 곳에 AI 해킹 대응 주문…보험중개·금융 위탁업체 보안도 비상",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZRDUtbWp1bnlNSTI1ellXeTUxaHNoV2ZOZlVwYkR3dU4ta1MzaGRfWU5xRy1mdHNDc1JKRmQ0RWZ4V2FCdGdTM0lzWUxDcEVsbWJxSFp5cldvemdfNXpIa1R0U1o4TTJqQUtDMw?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 17:44",
+     "aid": "1c5bfef24b1b"
+    },
+    {
+     "title": "금감원, 대출중개법인 보안 '고삐'…AI 해킹 확산 대응",
+     "publisher": "아시아타임즈",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OX1MzaTBRNmNDcmxxYTFuNC1oQ25sMjNNWkNXOHJod3ktQVdlOUVVNjZoeFpKM0lYWi1CTVNJUjVCM2tTaEdwOU5ydWhfdTJUdXFUekZoS2hfdkNsS0E?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 16:00",
+     "aid": "5c19ebb03b8a"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "금감원, 대출중개법인 130여 곳에 AI 해킹 대응 주문…보험중개·금융 위탁업체 보안도 비상",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “금감원, 대출중개법인 130여 곳에 AI 해킹 대응 주문…보험중개·금융 위탁업체 보안도 비상” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
+  },
+  {
    "id": "auto-2026-12-05-14950197",
    "org_name": "웅진씽크빅",
    "org_subsector": null,
@@ -6327,42 +6371,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "중견·대규모 기업 랜섬웨어 몸값 요구 200만달러로 '껑충'... 복구 비용도 2배",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “중견·대규모 기업 랜섬웨어 몸값 요구 200만달러로 '껑충'... 복구 비용도 2배” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-04"
-  },
-  {
-   "id": "auto-2026-12-04-f085c980",
-   "org_name": "대출중개법인",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04 16:00",
-   "sources": [
-    {
-     "title": "금감원, 대출중개법인 보안 '고삐'…AI 해킹 확산 대응",
-     "publisher": "아시아타임즈",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OX1MzaTBRNmNDcmxxYTFuNC1oQ25sMjNNWkNXOHJod3ktQVdlOUVVNjZoeFpKM0lYWi1CTVNJUjVCM2tTaEdwOU5ydWhfdTJUdXFUekZoS2hfdkNsS0E?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 16:00",
-     "aid": "5c19ebb03b8a"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "none",
-   "occurred_date": "2026-12-04",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-04",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "금감원, 대출중개법인 보안 '고삐'…AI 해킹 확산 대응",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “금감원, 대출중개법인 보안 '고삐'…AI 해킹 확산 대응” (아시아타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
