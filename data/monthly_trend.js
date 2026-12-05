@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-05T19:58:15+09:00",
+ "generated_at": "2026-12-05T20:55:26+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6033,6 +6033,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "한국조폐공사",
+     "date": "2026-11-15",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "한국조폐공사 모바일 상품권 ‘착’, 해킹으로 3083명 개인정보 유출",
+     "dup": false
+    },
+    {
      "org": "코인원",
      "date": "2026-11-15",
      "type": "hacking",
@@ -6197,7 +6205,7 @@ window.SIT_TREND = {
      "date": "2026-11-19",
      "type": "privacy_leak",
      "pii": "confirmed",
-     "title": "전주대·전북교육청 개인정보 대량 유출…“피해 우려”",
+     "title": "전북교육청서 1만 명 개인정보 유출…경찰 수사 의뢰",
      "dup": false
     },
     {
@@ -6246,6 +6254,14 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "보이스루 ‘자메이크’, 비인가 접근으로 일부 회원정보 유출… 경로 차단·개별 통지",
+     "dup": false
+    },
+    {
+     "org": "경기도교육청",
+     "date": "2026-11-21",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "경기도교육청, 교원 158명 개인정보 유출 사고…\"점검 강화\"",
      "dup": false
     },
     {
@@ -6345,20 +6361,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "한국투자저축은행",
-     "date": "2026-11-25",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "한국투자저축은행 해킹… 고객 8만6000여명 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "빗썸",
      "date": "2026-11-25",
      "type": "hacking",
      "pii": "possible",
      "title": "빗썸, 해킹 피해 추가 확인… 보름 넘게 해킹 사실 몰라",
      "dup": true
+    },
+    {
+     "org": "한국투자저축은행",
+     "date": "2026-11-25",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "한국투자저축은행 해킹… 고객 8만6000여명 개인정보 유출",
+     "dup": false
     },
     {
      "org": "경남대",
@@ -6417,6 +6433,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "인도네시아",
+     "date": "2026-11-27",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "인도네시아의 랜섬웨어 공격은 거의 두 배로 증가했으며 정부와 은행이 목표가되었습니다.",
+     "dup": false
+    },
+    {
      "org": "팸텍",
      "date": "2026-11-27",
      "type": "ransomware",
@@ -6430,6 +6454,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "이나인페이 해킹 피해 25억…역대 최대 규모",
+     "dup": false
+    },
+    {
+     "org": "전북은행",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "전북은행 상대 해킹 공격…고객 등 460여 명 정보 유출",
      "dup": false
     },
     {
@@ -6505,8 +6537,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 72,
-   "pii": 50
+   "count": 76,
+   "pii": 53
   },
   "2026-12": {
    "orgs": [
@@ -6767,14 +6799,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "엔씨다이노스",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "엔씨다이노스, 개인정보 유출 사고…이름·비밀번호·전화번호·CI·DI 등",
-     "dup": false
-    },
-    {
      "org": "바른손카드",
      "date": "2026-12-03",
      "type": "hacking",
@@ -6807,6 +6831,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "엔씨다이노스",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "엔씨다이노스 회원 정보 유출…접속 키 차단·신고",
+     "dup": false
+    },
+    {
      "org": "KT텔레캅",
      "date": "2026-12-03",
      "type": "misconfig",
@@ -6815,19 +6847,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "중기부",
-     "date": "2026-12-03",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "중기부, '모두의 창업' 개인정보 유출 업체 선정 취소…1년간 참여 제한",
-     "dup": false
-    },
-    {
      "org": "그레이트북스",
      "date": "2026-12-03",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지",
+     "dup": false
+    },
+    {
+     "org": "웅진씽크빅",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
      "dup": false
     },
     {
@@ -7079,14 +7111,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "웅진씽크빅",
-     "date": "2026-12-05",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "웅진씽크빅 해킹…학부모·자녀 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "오로라",
      "date": "2026-12-05",
      "type": "privacy_leak",
@@ -7095,8 +7119,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 63,
-   "pii": 37
+   "count": 62,
+   "pii": 36
   }
  }
 };

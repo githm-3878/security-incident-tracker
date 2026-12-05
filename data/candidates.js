@@ -1,7 +1,80 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-05T19:56:57+09:00",
+ "generated_at": "2026-12-05T20:54:06+09:00",
  "items": [
+  {
+   "id": "80b90e502231",
+   "title": "웅진씽크빅도 해킹 사고…직원·교사·고객 정보 212건 유출 - 에너지경제신문",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSYUM3a1A2a2xiWTNDamd5cEFWRmhUaGQ5U2FRUnhLQzhUaW9uTlREYnR0Y2VhZkI1bmZxd0RjbkZIWjF5RDFyd1ltMUpWeEZqbjNKT0ZxVnBrQzNXMDFwcmlzZw?oc=5",
+   "source": "에너지경제신문",
+   "published": "2026-12-05 20:34",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "6262b28a32c9",
+   "title": "웅진씽크빅, 해킹 공격에 고객·교사 등 개인정보 212건 유출 - KBC광주방송",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BTU9qZDZFcVpkV0c0aFNSeTREWFJyUDJlZkp0VTdDd0VpNERKd1o2MTh2YXhyRmppdkVJbXlEemQxNHpZUlpMb0pUdDJ0VG9sXzdaZkZENmlFbVVoRE1sOA?oc=5",
+   "source": "KBC광주방송",
+   "published": "2026-12-05 20:31",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "45b59c6346c3",
+   "title": "11번가 판매자·고객 7485명 개인정보 유출…“외부 침입” - 한겨레",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40WmdfVVdmUldoZFR0OG1XaFhneElrZjRiQTMxRDV4b2dHR2hkS1RWbDhnZ0Z5bm9JME05SVJpRExBckNmb0Z1TkNBejFqcVdsYms1bEM4SDk4eXhRYzhRX2hqU1NnVHlj?oc=5",
+   "source": "한겨레",
+   "published": "2026-12-05 20:20",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "7cd31e7f5c2b",
+   "title": "웅진씽크빅 해킹에 개인정보 212건 유출… 자녀 이름·생년월일도 - Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbDBXYzVFRm1ROFRMeENlNkdFRUJxZG5qV1czak1sek1ORnMzdWJnaklFWUZXRWstZWEtZGpsZmpEV0xCaVhaMHhoRU9XR3JHSFJJRlFPWHhacUtzbkttRVR0eWJDNmVwY0U5WW5lUThleXpzYjZ4NVhTZDJGMkhhX3U2S3BmbGF1VUHSAZ4BQVVfeXFMT2NtN1RXa0JTUHlrZmdjUVhUbU1sOTNxQl9EbENYVVkycUc2Rld1WWtrRUVCbUozdHllWmxmc1ZpWHplb19oZTlkWkw0S043eWYtVTlocDd6YWhHRDFNN1V3b2F0SGFfRzZUd0JkMDUwQ1U1T0Vmd2NBS1pCeWJlbm9MQW1ac1huc3BHNjNPaVRFek5NYVJuQ2tGSzV0WGc?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-05 20:10",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "9aab359ecefd",
+   "title": "자녀 이름·생년월일 싹 털렸다…웅진씽크빅 또 개인정보 유출 - www.sidae.com",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13ckY4clZ0QXoza0E5OGItallZcXpRM3YtQ2V5UmladTJ1SXFDdnR2Y01ZNi1nLUxET3hHemlDYXlLM0oyTHVldUZvbTRYMmhQZ1dlQkd6ekRBQ0stM3c?oc=5",
+   "source": "www.sidae.com",
+   "published": "2026-12-05 20:07",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "병원 개인정보 유출"
+  },
+  {
+   "id": "f2e9dafc78c8",
+   "title": "잇따른 해킹…“건수보다 ’무엇’ 털렸나 살펴야“ - 연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HVzl3eHRTaUE5QUJnUFd5aVh5b0tzb2pwR21tT015UEVSZVBkUjdYY0JMTXlrVW5uSXdSX0t5Y21WTmF6RGdaa3FkTHc3bXhFVGZwdWt2TU9KSDJWTk1iLXJSTmQ5UDg?oc=5",
+   "source": "연합뉴스TV",
+   "published": "2026-12-05 19:55",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
   {
    "id": "021aee6cbe53",
    "title": "웅진씽크빅, 해킹으로 자녀 이름 등 개인정보 212건 유출 - 이투데이",
@@ -59,6 +132,18 @@ window.SIT_CANDIDATES = {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzNZcFFYbkthcVJDY2xoUjRGNzJ2OXNmeG9rNU9STGJ6ZW9BeExEUkYyUTQ1YndCeUhuTS01S2p6YlJXUWRBVWdZMy1iODVnTmpBYWZnY2xEUDRNMU44ZUJsLVdRYmxnSnVaSlFBUVhxQ1pwN1oyZjRmZUtrb05CbEdTMFTSAZgBQVVfeXFMTlpsX0I1cWw0a1F4cjk0Y3RqN0tLUjNSQWdiNlFXQVI0eC1xR2REOVZyRXF2WU15eS11UHEzN3JGY0V1OS1hQWxkUGNwOW14ZzQyRDFjNEppTXlXLTg4cWVTMGxRSGNsYmx1b1g4VmxFMm1iYVZZWGlHNnpwekExV0dWT3pDdjRPS1lPMWZaeWhRVnd1eFczTmE?oc=5",
    "source": "Chosunbiz",
    "published": "2026-12-05 19:22",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "62148887de02",
+   "title": "11번가도 개인정보 유출 사고…고객·판매자 7458명 정보 샜다 - 더팩트",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mb3ZQcjVKNjNxRDdqSzJBdGRHWGI0enBDaXhPbWpNVDRsRmMyZ05reVdWNTF0ZDdrRmF3bmpERDN5WFJPWnNHazktNWpmY0tYTU9ERNIBVEFVX3lxTE1mb3ZQcjVKNjNxRDdqSzJBdGRHWGI0enBDaXhPbWpNVDRsRmMyZ05reVdWNTF0ZDdrRmF3bmpERDN5WFJPWnNHazktNWpmY0tYTU9ERA?oc=5",
+   "source": "더팩트",
+   "published": "2026-12-05 19:05",
    "keywords": [
     "유출",
     "개인정보"
@@ -130,6 +215,18 @@ window.SIT_CANDIDATES = {
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NWW1KSnpnZ1l6SnA1dDZaTzZaeHF4anlIMm9PZU9BLVdSS2VmaWRCeE1uMkhqbkxVUkFrY3lYaHVEYWdXaGtBM3FfWERVWDBFTkxLdTBaVHFZaXNZOGJ3XzlJeUI4YV9ldUE?oc=5",
    "source": "www.hidomin.com",
    "published": "2026-12-05 18:33",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "4f186c6ceb4b",
+   "title": "11번가, 외부 시스템 침입으로 7천485명 개인정보 유출 - MBC 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJZ0dwb2FwNUlCS1JPTUFCR09Fb1FsRWRyaV8wSXpMQlNyaDlCRnV3RGhrYW1qWmFVUHZGRURfcl9mbURHSWx0OVIzUWhPOXJIWlZaYVVHRF82N0IxQzhDbDMxS1JnVGFoYVRibnVfVFVrNWY50gF0QVVfeXFMTnIzSVBLbDhkbzV0eUY0RXoxVHJBd3J6dmtXdmxubDJ6Sk8yWm9SSThpMWZxYUNTMzZGVUVYVERrR3lsQ0ljQWhBRlV3WFliRmVaNVJkWmoxeVVrZjExVHlwSjNvLVU1NUhfLU0xV2tpSi0ySXo?oc=5",
+   "source": "MBC 뉴스",
+   "published": "2026-12-05 18:28",
    "keywords": [
     "유출",
     "개인정보"
@@ -2292,97 +2389,6 @@ window.SIT_CANDIDATES = {
    "keywords": [
     "유출",
     "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "5fb72166e523",
-   "title": "삼성증권, 정보유출 고객 1만3895명에 인당 3만원 보상 - 뉴스포스트",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QQ1pqMy1fQVRURU9CWmx6WDh2MEZIdF9qWVowYzhZT3RGREtHbEVvY2kzN0RycUpBLXRjZHJxV3pWNDVxaWVZR3ZEekIzdFBxQ3Zkc2d4OVRhai1RUFQ5cFdYMFE0YVdUV2c?oc=5",
-   "source": "뉴스포스트",
-   "published": "2026-12-04 16:22",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "5200eb75b124",
-   "title": "삼성증권, 정보유출 고객에 3만원 지급…2차 금융피해 전액 보상 - www.ebn.co.kr",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tQmJsWUxUUkJ4T1RIVUdHaXVGOHgwN0VEWjA3Y0NfSW15bnprd3Z1MTRvZWIyQVU4MHUwQmRaUGRtNDE2eEt5bE5DUWw4U3pKWERtQjExOEFyVkY1cE93NUtkY0xUUW1w?oc=5",
-   "source": "www.ebn.co.kr",
-   "published": "2026-12-04 16:13",
-   "keywords": [
-    "유출",
-    "금융"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "e5c891a299c2",
-   "title": "저축은행 잇단 정보 유출…소형사 대응 인력 깜깜 - 대한데일리",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlRHBETGVfblU0NUdWVGJqYTRyZDkxOUxqMnhrTlJsVUZHWUs1bTEzSmFIaFJWY1BoaWhKM0x6VTctN29QRlI1UkFKdmlmcy1aM0c3bk1wZlpNd3pYOUdxSVBGc3NLcEx4X0dB?oc=5",
-   "source": "대한데일리",
-   "published": "2026-12-04 16:11",
-   "keywords": [
-    "유출",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "9860a3472d42",
-   "title": "삼성증권, 개인정보 유출 고객 보호 강화…보이스피싱 보상보험 가입비 전액 지원 - 백세시대",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuNndWVE1oeV9sZDFOWWNTd3lHUXk0N3RjVXV6WFEwS2JZUHJUZG50dzY3d1B1NlhoTUR5S3ozRTVBQ1BXYkMwdzctaDBzbmwtYjBXbnNJUWU4UnhEenBXWFJJai05aTR4MFIw?oc=5",
-   "source": "백세시대",
-   "published": "2026-12-04 16:04",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "5c19ebb03b8a",
-   "title": "금감원, 대출중개법인 보안 '고삐'…AI 해킹 확산 대응 - 아시아타임즈",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OX1MzaTBRNmNDcmxxYTFuNC1oQ25sMjNNWkNXOHJod3ktQVdlOUVVNjZoeFpKM0lYWi1CTVNJUjVCM2tTaEdwOU5ydWhfdTJUdXFUekZoS2hfdkNsS0E?oc=5",
-   "source": "아시아타임즈",
-   "published": "2026-12-04 16:00",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "저축은행 해킹"
-  },
-  {
-   "id": "3db4aa377df8",
-   "title": "삼성증권, 정보유출 고객에 지원금·보상보험 제공 - 머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wZjgxbUFKa3ZPck9wekxlMW1kX3ZPODJ4YXpnTnFXcEZtbVVmNG1UeUluYmowaHBkTm56OGIwMTc5Z3RSRk5WdFgtcFFtQkhvNDg1akcyWlBaeDZ5ZGdHdnQ4Y0JhVzUt0gFuQVVfeXFMTTJZc0tkd1gzV2paelhPLVNmOUVZekdQN0RxWmZoWGhlRy1Ed3paRWNnX3hHZUhaVXlLRGRsb0M5bkhXcUJRLVpVUHZ3ZW9BYU1XSDVvVnpQdUd3WGVYdlJBeGI3dDNwMDBjbkFVNmc?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-04 15:54",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "3fca24103500",
-   "title": "삼성증권, 정보유출 고객에 3만원·보상보험…2차 피해 전액 보상 - 뉴시안",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vRHhwSUtPMDh4OUc0eDZGdEsxd2dtWnhTaUdaclAtUWhONm9ETmhhb0NTM05KWWlMSTQ1eUpRNllodWNUY3l0RXBPcEtDNXIzeHdSQUxQTkhHWGh3X080aXdIQkpZQ08weG5qYw?oc=5",
-   "source": "뉴시안",
-   "published": "2026-12-04 15:53",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "cd31954dfc91",
-   "title": "삼성증권, 정보유출 고객에 3만원 지원금·1개월 수수료 면제 - 뉴시스",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ed3dRa1c1ajFuZmd5bFl1RWZ0NWNXVy1CcWVpZXpiTk9odHRyRWVOWjU5QmFhYUJKZEVEdWZUZ1M5blVCbFRvUVFXUGZrTU9QLUZ0alg5bWZSMjNKZGdPOHRn?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-04 15:43",
-   "keywords": [
-    "유출"
    ],
    "query": "고객정보 유출"
   }
