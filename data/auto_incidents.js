@@ -1,8 +1,104 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-05T18:56:24+09:00",
+ "generated_at": "2026-12-05T19:56:57+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
+  {
+   "id": "auto-2026-12-05-14950197",
+   "org_name": "웅진씽크빅",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05 19:46",
+   "sources": [
+    {
+     "title": "웅진씽크빅, 해킹으로 자녀 이름 등 개인정보 212건 유출",
+     "publisher": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EQkNfMkFoMzI3N1ZZSGJMdGx6U1lVS2dYVlFmRnZKcm1KeC1nUWc2UG13X3Y3OUg5QnhobnJ3NzI2NFpmWTR0RzVXcnJwRkFQNEFuTw?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 19:46",
+     "aid": "021aee6cbe53"
+    },
+    {
+     "title": "웅진씽크빅 해킹에 개인정보 212건 유출…고객·교사 정보 포함",
+     "publisher": "강원도민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qemI2X3FpRnBaVzBkblJoSnN4d1dyOWJaRThKNU5UMERub3I0ZVBLRllsZy1XX1l5YlVzcVkzVFQzOG5QMXZObm8tRDN2a3UxSmVWQ0ZJa2xhYWNndXBtd1U4ZEx6X2c?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 19:35",
+     "aid": "fd3a428ba908"
+    },
+    {
+     "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
+     "publisher": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MSmx6clhfczhRZzRjZ2tjMXl4RGhQcl9Fd002N0JlS0lUdDJQTkVuY0pjcnAtNWwxaXplSVdPR1pkYkFlYTBvNU4wSEF1UDctZEE?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 19:29",
+     "aid": "78513bfd0d1b"
+    },
+    {
+     "title": "웅진씽크빅 해킹…학부모·자녀 개인정보 유출",
+     "publisher": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oUTVHNGpaWWt5U2NWTXRrVHJzbzMtb1ZLZWhyRWtTdlFaTzVzdVhkYkx4cld0VVNPTnJfNkZqakdNaVBHd0JTWk04U1ctVGNLQW92ZVJpSWdaejFLdHlVQlVsLUkxdUJ4aVRyN0RrbXrSAXRBVV95cUxPMDFlQnNQTkFOdTI5SW91c043ajFhX1JJcjhncXdfTldfeWNRaTB0RzMyY1NDUkwxZmVvcXpLamZmOWhSaThnNktiX3hwOHp0YWFIck1XUDZMeFZkMWx6NW94cEJRbmRNNWNwWkYxLXgyU0JqQw?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 17:31",
+     "aid": "f5e2d672a227"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-05",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-05",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 212,
+   "leak_unit": "건",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (이투데이 2026-12-05). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "웅진씽크빅, 해킹으로 자녀 이름 등 개인정보 212건 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅, 해킹으로 자녀 이름 등 개인정보 212건 유출” (이투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
+  },
+  {
+   "id": "auto-2026-12-05-89894865",
+   "org_name": "오로라",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05 19:04",
+   "sources": [
+    {
+     "title": "오로라, 회원 2600여 명 개인정보 유출…외부 접근이 원인",
+     "publisher": "지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WQjc2aTJSRjVpRkhLUWU3UkxWcFVVRG5xNzlPZXNUdi1SdzQ3Y2p1UmlSbVlxdlNOZVpDd3Rwb1hqa0p1eExuNklLY0RfWUJwWmpOZG53?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 19:04",
+     "aid": "5913a4d16a4d"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-05",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-05",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 2600,
+   "leak_unit": "명",
+   "leak_estimate": true,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (지디넷코리아 2026-12-05). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "오로라, 회원 2600여 명 개인정보 유출…외부 접근이 원인",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “오로라, 회원 2600여 명 개인정보 유출…외부 접근이 원인” (지디넷코리아). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-05"
+  },
   {
    "id": "auto-2026-12-04-37872e88",
    "org_name": "프리텔레콤",
@@ -5303,42 +5399,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "금감원, 대출중개법인 130여 곳에 AI 해킹 대응 주문…보험중개·금융 위탁업체 보안도 비상",
    "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “금감원, 대출중개법인 130여 곳에 AI 해킹 대응 주문…보험중개·금융 위탁업체 보안도 비상” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-05"
-  },
-  {
-   "id": "auto-2026-12-05-14950197",
-   "org_name": "웅진씽크빅",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05 17:31",
-   "sources": [
-    {
-     "title": "웅진씽크빅 해킹…학부모·자녀 개인정보 유출",
-     "publisher": "IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oUTVHNGpaWWt5U2NWTXRrVHJzbzMtb1ZLZWhyRWtTdlFaTzVzdVhkYkx4cld0VVNPTnJfNkZqakdNaVBHd0JTWk04U1ctVGNLQW92ZVJpSWdaejFLdHlVQlVsLUkxdUJ4aVRyN0RrbXrSAXRBVV95cUxPMDFlQnNQTkFOdTI5SW91c043ajFhX1JJcjhncXdfTldfeWNRaTB0RzMyY1NDUkwxZmVvcXpLamZmOWhSaThnNktiX3hwOHp0YWFIck1XUDZMeFZkMWx6NW94cEJRbmRNNWNwWkYxLXgyU0JqQw?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 17:31",
-     "aid": "f5e2d672a227"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-05",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-05",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "웅진씽크빅 해킹…학부모·자녀 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹…학부모·자녀 개인정보 유출” (IT조선). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {

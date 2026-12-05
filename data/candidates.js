@@ -1,7 +1,94 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-05T18:56:24+09:00",
+ "generated_at": "2026-12-05T19:56:57+09:00",
  "items": [
+  {
+   "id": "021aee6cbe53",
+   "title": "웅진씽크빅, 해킹으로 자녀 이름 등 개인정보 212건 유출 - 이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EQkNfMkFoMzI3N1ZZSGJMdGx6U1lVS2dYVlFmRnZKcm1KeC1nUWc2UG13X3Y3OUg5QnhobnJ3NzI2NFpmWTR0RzVXcnJwRkFQNEFuTw?oc=5",
+   "source": "이투데이",
+   "published": "2026-12-05 19:46",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "3faf544fa665",
+   "title": "11번가도 뚫렸다…고객·판매자 7485명 개인정보 유출 - 지이코노미",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoT29PR2hOeVhaYXUzQVNkVGlKWUlsS1JiV210RUpNTVNCOVhUOW93ZEpzdWIxakpYSFdVenF4UEl6cWFlYjNlbi1MZzQtQ3RwNzZLeWo2ODBLUjZEVEJ2YnFrcmlmSlE?oc=5",
+   "source": "지이코노미",
+   "published": "2026-12-05 19:42",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "fd3a428ba908",
+   "title": "웅진씽크빅 해킹에 개인정보 212건 유출…고객·교사 정보 포함 - 강원도민일보",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qemI2X3FpRnBaVzBkblJoSnN4d1dyOWJaRThKNU5UMERub3I0ZVBLRllsZy1XX1l5YlVzcVkzVFQzOG5QMXZObm8tRDN2a3UxSmVWQ0ZJa2xhYWNndXBtd1U4ZEx6X2c?oc=5",
+   "source": "강원도민일보",
+   "published": "2026-12-05 19:35",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "78513bfd0d1b",
+   "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출 - 매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MSmx6clhfczhRZzRjZ2tjMXl4RGhQcl9Fd002N0JlS0lUdDJQTkVuY0pjcnAtNWwxaXplSVdPR1pkYkFlYTBvNU4wSEF1UDctZEE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-05 19:29",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "9597d628d4f9",
+   "title": "11번가, 7485명 개인정보 유출… 이름·전화번호·메일 빠져나가 - Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzNZcFFYbkthcVJDY2xoUjRGNzJ2OXNmeG9rNU9STGJ6ZW9BeExEUkYyUTQ1YndCeUhuTS01S2p6YlJXUWRBVWdZMy1iODVnTmpBYWZnY2xEUDRNMU44ZUJsLVdRYmxnSnVaSlFBUVhxQ1pwN1oyZjRmZUtrb05CbEdTMFTSAZgBQVVfeXFMTlpsX0I1cWw0a1F4cjk0Y3RqN0tLUjNSQWdiNlFXQVI0eC1xR2REOVZyRXF2WU15eS11UHEzN3JGY0V1OS1hQWxkUGNwOW14ZzQyRDFjNEppTXlXLTg4cWVTMGxRSGNsYmx1b1g4VmxFMm1iYVZZWGlHNnpwekExV0dWT3pDdjRPS1lPMWZaeWhRVnd1eFczTmE?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-05 19:22",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "5913a4d16a4d",
+   "title": "오로라, 회원 2600여 명 개인정보 유출…외부 접근이 원인 - 지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WQjc2aTJSRjVpRkhLUWU3UkxWcFVVRG5xNzlPZXNUdi1SdzQ3Y2p1UmlSbVlxdlNOZVpDd3Rwb1hqa0p1eExuNklLY0RfWUJwWmpOZG53?oc=5",
+   "source": "지디넷코리아",
+   "published": "2026-12-05 19:04",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "c8438e185163",
+   "title": "11번가도 털렸다…판매자·고객 7485명 개인정보 유출 - 강원도민일보",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fLXpGSXVJSFBlblhUY1E2Ylp1YVpVU2lYd24yTXZnLV92RlpuUHRjcmpjUlM0NGZtT3MyWGEyWFJscURaNVBKNlZuemw2QWxBTjJVQlBBdDJiaGFScGhjNno3UVJGQVE?oc=5",
+   "source": "강원도민일보",
+   "published": "2026-12-05 18:59",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
+  },
   {
    "id": "a29ba2e265b0",
    "title": "11번가도 고객 정보 유출…판매자 7485명 번호·메일 털렸다 - 경향신문",
@@ -50,6 +137,17 @@ window.SIT_CANDIDATES = {
    "query": "개인정보 유출"
   },
   {
+   "id": "dbec50fdce49",
+   "title": "11번가 “외부 시스템 침입으로 7천여 명 정보 유출…대부분 판매자” - KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0czJsbl9CcUc2R1owcVNyUzFMZVczZ3c4RzB2VDNvZGlROGVBMEd0NmRORjJ2SzF0TWhSZmZ3VGlYNml6NjBtYjRjOTVfVWxncEJqbU1vRmtBVnc?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2026-12-05 18:22",
+   "keywords": [
+    "유출"
+   ],
+   "query": "쇼핑몰 회원 정보 유출"
+  },
+  {
    "id": "7636bf49ec1f",
    "title": "11번가도 개인정보 유출…고객·판매자 7485명 피해 - 뉴스핌",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2QkJmVnFveUpWcTVZODdNWmxBYXZGN1RlN0pLZk1jTnNkMzkxTUtUZjc3YVBOemlMcUo1TkdId1Y4NDRuc0hsa3lwanVqUFJhblVaZGNFX241Q2xL?oc=5",
@@ -83,6 +181,18 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
+  },
+  {
+   "id": "0ffdd0f19e63",
+   "title": "[속보] 11번가, 고객·판매자 7485명 개인정보 유출 - 아이뉴스24",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wREwzZ3RQT2RQN2J5OTk2Q3M5dk5MRWE5MHI1ak1yVVkwMlZrVzFiU0RoY2VjRlUwcW5BQk9iQnNPb0p3SEZpdXY4MA?oc=5",
+   "source": "아이뉴스24",
+   "published": "2026-12-05 18:10",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
   },
   {
    "id": "e4ca81a536ed",
@@ -2275,110 +2385,6 @@ window.SIT_CANDIDATES = {
     "유출"
    ],
    "query": "고객정보 유출"
-  },
-  {
-   "id": "5958dffa2a6e",
-   "title": "서울시립대 \"15명 개인정보 유출… 경찰 수사 의뢰\" - 브런치",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54NTloWFhSVFJlZ3dHY1JCTUhfYVlZcDNVUndLeGdPU2hGd2tkSTRXTU0tNE9tb3hlZVBRYjZvc3pWRjY3RlRyRTc5MXc?oc=5",
-   "source": "브런치",
-   "published": "2026-12-04 15:35",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "대학 개인정보 유출"
-  },
-  {
-   "id": "b00342beccb5",
-   "title": "‘5102명 정보유출’ 악몽 가시기도 전에…NH투자증권, 홈페이지 또 접속 중단 - 뉴스로드",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzYWlZaWtpcmllQk5BVXBXeVhPRWdXRmJpMll2R1J2Y2hzcUhEVmN0dkp5bXJtY2paeThqdzcwLVRUMzBmY0lON3BjYjd2Y055aWhxVlBHbXljNm55bXFPdlozS3pvUlg3aTBz0gFvQVVfeXFMUEhuX2cyTHdGbVJWbjlIcDBJZXFiMkt5WHBBak5DRVJBS0Y4dW93S2FTRmtTdmwwRnRHNXphYzJfUnNmVWRJRjhOeG9mcXJscmZHNlUxZE9hYWhIYk15c0RkTWVGVmVaTHhnUWdxOXhn?oc=5",
-   "source": "뉴스로드",
-   "published": "2026-12-04 15:34",
-   "keywords": [
-    "유출"
-   ],
-   "query": "증권사 해킹 유출"
-  },
-  {
-   "id": "bd3944e08749",
-   "title": "삼성증권, 개인정보 유출 1만3895명으로 늘어…고객당 3만원 지급 - 경인방송 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FdU40MnBsMzN5Vzh6VzJ1QlduUy1uS0I4VUF0QzkzN3gwcWQ4eTlaejI4ZFRBbXNxWEtjQzhkN3ZLanlSdnZaZ213amc3eXh1a20xZDVBWmQzUXdZZFVpWEFvSUHSAWhBVV95cUxQaW5OTGk3U1VmRjdzMkhXV2J0ekQ2QXh2ZEJkaFczbWpFVzhwNHRvcW4yMUVYREp2bW5EMnRDa2t5X3lkM1FOckY3ME9Pd2ZTQTlqU2Z0ZmtnUmhOdDlrTDlRT0NNLTdtVg?oc=5",
-   "source": "경인방송 뉴스",
-   "published": "2026-12-04 15:30",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "de6816b1ebda",
-   "title": "‘핵심 시스템’ 침해 없다던 NH투자증권, 해킹 3일 만에 홈페이지 멈춘 까닭 - 일요신문",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3clZTbUNKQlpzcUg1dTREcmJ2WEJFSEVjSjY4M1F3SU53QTZjaDUxMk5KMUwzNk9CY3pMTkRxYlFJYzRnelRCSDNLM0ZrQ1NvY2FXZ1k5RDJJYW5iWEdkT295ZlV4Zw?oc=5",
-   "source": "일요신문",
-   "published": "2026-12-04 15:26",
-   "keywords": [
-    "해킹",
-    "침해"
-   ],
-   "query": "증권사 해킹 유출"
-  },
-  {
-   "id": "a0fd52a86a91",
-   "title": "삼성증권, 개인정보 유출 고객 보호안 발표…\"2차 피해 전액 보상\" - 뉴스드림",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GVkN1S2xoc2FfQW1rSE4wQVhVMURsSkxxMWRyVkNMX1VMYXJKWUdDSldRTTRzanZ5clA5TXRXTzh3MGRqOGVkWHdxMUNyVmVJUzlkTjRZem4xaUN0RVMyMEo4ZXFTaFJuc2tz?oc=5",
-   "source": "뉴스드림",
-   "published": "2026-12-04 15:25",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "8bb3f596f41e",
-   "title": "AI 해커가 공들인 금고는 비어 있었다 [AI 딥다이브] - 매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yMXgxNk9vSzZVcHlpazNRYll3dGJ6QVJYRUpQbHF1b1d5YlFXTGZ5RjN0UWFWMl9FeC1NaXh5cEN5ck1jOWdzckRIdW9aX1IzV3hkSA?oc=5",
-   "source": "매일경제",
-   "published": "2026-12-04 15:04",
-   "keywords": [],
-   "query": "저축은행 해킹"
-  },
-  {
-   "id": "a8062afae13a",
-   "title": "[단독] 캐시워크·트로스트 개인정보 유출…정신건강 민감정보까지 털려 - 매일일보",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FRXNGVDFuanlxT3NRcng2bDlYSUl6UlFvdmZYLW1qajhVV2ZlNDBnNWZnTG1EQkZTRHFzOWNaSXdWX2paMG9VX1ljM1R4azh4bm1zZzhPSjZmZFg5SWw4aEw5ZjQ?oc=5",
-   "source": "매일일보",
-   "published": "2026-12-04 14:30",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "5f802c8d3a5d",
-   "title": "[단독] 트로스트 개인정보 유출…정신건강 민감정보까지 털려 - 매일일보",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FRXNGVDFuanlxT3NRcng2bDlYSUl6UlFvdmZYLW1qajhVV2ZlNDBnNWZnTG1EQkZTRHFzOWNaSXdWX2paMG9VX1ljM1R4azh4bm1zZzhPSjZmZFg5SWw4aEw5ZjQ?oc=5",
-   "source": "매일일보",
-   "published": "2026-12-04 14:30",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "dd1391f7aae7",
-   "title": "원익H&X, 사명 바꾼 다음 날 '굿닥 개인정보 유출'…이민경 체제 관리·감독 시험대 - 데일리팝",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vcEd1ZE9HME92QXJSVUFlUVM2aUtZMTVqZTN1em1tT2FsRDhWMTdTLWhxb2xHeWdfLTNLcVRjdnRyRE4zX2FXREpDZVkxVmhwQ1VieGs3YkRpMUZDTFJsY2FXMDNueHNa?oc=5",
-   "source": "데일리팝",
-   "published": "2026-12-04 14:12",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "병원 개인정보 유출"
   }
  ]
 };
