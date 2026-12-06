@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-07T02:50:27+09:00",
+ "generated_at": "2026-12-07T03:53:44+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6017,6 +6017,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "SKT",
+     "date": "2026-11-13",
+     "type": "hacking",
+     "pii": "none",
+     "title": "SKT 침해사고 뒤 '성실성' 평가 90% 회복…고객을 직접 보호한 조치에 높은 평가",
+     "dup": false
+    },
+    {
      "org": "카카오",
      "date": "2026-11-13",
      "type": "privacy_leak",
@@ -6485,7 +6493,7 @@ window.SIT_TREND = {
      "date": "2026-11-30",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "KT스카이라이프, 고객 7만여명 개인정보 유출",
+     "title": "KT스카이라이프, 고객정보 유출에 접속 차단·개별 안내",
      "dup": false
     },
     {
@@ -6529,7 +6537,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 74,
+   "count": 75,
    "pii": 53
   },
   "2026-12": {
@@ -6755,7 +6763,7 @@ window.SIT_TREND = {
      "date": "2026-12-03",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "레진코믹스 해킹으로 개인정보 유출…회원 ID부터 환불계좌정보·상담 이력까지",
+     "title": "레진코믹스,고객센터 상담 내역 유출 사고 인정",
      "dup": false
     },
     {
@@ -6887,14 +6895,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "KCPO",
-     "date": "2026-12-04",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "KCPO, 개인정보 유출 대응 방안 논의",
-     "dup": false
-    },
-    {
      "org": "산업은행",
      "date": "2026-12-04",
      "type": "hacking",
@@ -6911,14 +6911,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "국책은행",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "국책은행 산은도 뚫렸다…퇴직연금 가입자 정보 유출 가능성",
-     "dup": false
-    },
-    {
      "org": "네이트",
      "date": "2026-12-04",
      "type": "hacking",
@@ -6927,19 +6919,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "국책은행",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "은행권 해킹 도미노···국책은행 산은도 고객정보 유출 가능성",
+     "dup": false
+    },
+    {
      "org": "산은",
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "possible",
      "title": "산은 해킹 정황…퇴직연금 고객 정보 유출 가능성",
-     "dup": false
-    },
-    {
-     "org": "로슈",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "none",
-     "title": "로슈, 사이버 공격 의혹에 비상 대응 절차 가동",
      "dup": false
     },
     {
@@ -7119,8 +7111,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 63,
-   "pii": 37
+   "count": 61,
+   "pii": 36
   }
  }
 };

@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-07T02:49:04+09:00",
+ "generated_at": "2026-12-07T03:52:23+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -5922,6 +5922,22 @@ window.SIT_AUTO = {
      "aid": "9eb7e343e2fd"
     },
     {
+     "title": "산업은행도 퇴직연금·뱅킹시스템 해킹 정황",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HZEszOGNMS3k5WkV1b2tuRTQ3cEtEb0oxRE5ONWV6WlR6LWVHRk9OZnUxRXFYT0I1bnJWNlpyNk1zSGViSTVkeWl5Yw?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 14:20",
+     "aid": "00ee6172a072"
+    },
+    {
+     "title": "산업은행에 해킹 정황… 퇴직연금 가입정보 유출 가능성",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zb3Jwek9zN2J0dmRDdnpXdXRTNjZKLVJzUVFZUUs5cEMzdmFqZUIwbTVHREt2UXh4SmV3SHU1dTBEMERfR09HOEkyTQ?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 14:20",
+     "aid": "07f9aefcfdbf"
+    },
+    {
      "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 정황…고객정보 유출 가능성 조사",
      "publisher": "매일일보",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WODZWamRIWEZfX0xmNEs4VkhINnluU0I1b0xnWlpZT0pOWUxQaHQ0UGdaS1hESFY0NDZwaXFhdDdxZXJwUEJ5R18xUmpMNThTaUUwMjBGRmFwbzFoRXk0SW9jQXI?oc=5",
@@ -6216,22 +6232,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-04",
      "published_at": "2026-12-04 18:12",
      "aid": "67a985338d2c"
-    },
-    {
-     "title": "산업은행 해킹 정황 확인…퇴직연금 정보 유출 조사",
-     "publisher": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FYWdrVHhrY1BzdEozYmlSUGhlQTRCSFpqY0xoVmNxMEdGbVJ3U3FtRm5QY05QS21ZcFEzMjcwb2x3ZkxrbEN1S1dfem8yeFZPWnZ3?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 18:11",
-     "aid": "261af8022d59"
-    },
-    {
-     "title": "산업은행, 해킹 정황에 긴급 보안조치…고객정보 유출 여부 조사",
-     "publisher": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qYTFZYktkWHFIbmZZZ3FKM0NyOURJdV9BTmwtUXk3LWNzUnBJeXUzVzVRS3BKUHJBd2RiQmJyTmk5Y181cjhLa2w2Nm1TbVlXLWtUYXZYMGlNYURW?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 18:10",
-     "aid": "f587f4f9517c"
     }
    ],
    "org_sector": "finance",
@@ -6250,7 +6250,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "산업은행, 퇴직연금·뱅킹 시스템 해킹 정황...개인정보 유출 가능성",
-   "description": "구글 뉴스에서 자동 수집한 보도 52건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행, 퇴직연금·뱅킹 시스템 해킹 정황...개인정보 유출 가능성” (뉴스핌). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 54건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행, 퇴직연금·뱅킹 시스템 해킹 정황...개인정보 유출 가능성” (뉴스핌). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-06"
   },
   {

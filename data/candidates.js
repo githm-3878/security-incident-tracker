@@ -1,6 +1,6 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-07T02:49:04+09:00",
+ "generated_at": "2026-12-07T03:52:23+09:00",
  "items": [
   {
    "id": "2cc1e5519329",
@@ -368,6 +368,18 @@ window.SIT_CANDIDATES = {
    "query": "지자체 개인정보 유출"
   },
   {
+   "id": "2b3504db0e4b",
+   "title": "공소청 직원 전용 사이트도 털렸다…1만3927명 개인정보 유출 - 문화일보",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiTVd4bUo1M19xTDZZT3ZGcFNmSk5oeWVHX3k4WUJ0Yjl5bHZvZkEzb2JJdmhYajZqd3ZyXzdwc0VxQlFBWGp4dVRHRG1wNXNL?oc=5",
+   "source": "문화일보",
+   "published": "2026-12-06 15:29",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
    "id": "90afd2c72c16",
    "title": "[속보] 공소청 직원 전용 사이트서 1.4만명 개인정보 유출 - 국민일보",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zcVp5NTdaa0l0MkhfdE5WbkhTREtVN3AwQmFmMmF3aHRVamF4eTRfWERZSG9hSWRUSWkxQmswb3ZIVm5KWDRoR3hBdjFuVktFaU5nb3VEMGw?oc=5",
@@ -426,6 +438,31 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "00ee6172a072",
+   "title": "산업은행도 퇴직연금·뱅킹시스템 해킹 정황 - 뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HZEszOGNMS3k5WkV1b2tuRTQ3cEtEb0oxRE5ONWV6WlR6LWVHRk9OZnUxRXFYT0I1bnJWNlpyNk1zSGViSTVkeWl5Yw?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-06 14:20",
+   "keywords": [
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
+   "id": "07f9aefcfdbf",
+   "title": "산업은행에 해킹 정황… 퇴직연금 가입정보 유출 가능성 - 뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zb3Jwek9zN2J0dmRDdnpXdXRTNjZKLVJzUVFZUUs5cEMzdmFqZUIwbTVHREt2UXh4SmV3SHU1dTBEMERfR09HOEkyTQ?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-06 14:20",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
   },
   {
    "id": "2e1fecab9be5",
@@ -2362,39 +2399,6 @@ window.SIT_CANDIDATES = {
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5La3BndXlaWGlsaVhRWnJtRllGd2hEN05xRmdzdXZGSi10a3dnQ0xaNEp5UzN2dDVXWndMVkxtTEVVcFlYc3ZiNTA1ZXVXRWdhSDZVNGo3STJQeEw2M3hqaERFZndOSFFjQzd4S0tB?oc=5",
    "source": "데일리브리프",
    "published": "2026-12-04 19:19",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "adcec4058fe2",
-   "title": "NH투자증권서 고객 2,800여 명 정보 추가 유출 - 연합뉴스TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1ZjBocVZidEktazZGNVR6TXBpYlRyMGowNGFHbnRHcXJhU2lKYmpHNGMtX2R3bjB4eHdWM3ZKU0dHaDBxN2xBR3E5clJIS3d1TFVTem1EcjRwQWh1NXVwUHdZY0F6X0U?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-04 19:11",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "a983cbbbd9ef",
-   "title": "삼성증권, 정보 유출 고객에 3만원 지급 - 코리아리포트",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83Qm5UTHdxUlh3OXJWRDBIaGZ6elpOU2hyUGhDRlFObmVhOFpPTEZXLVdTNGI3bllPdU9NM2NmOG1UY3dnalZXbEFURk9IMXJaU29UNnBsYzAtcTlJNzNfbnZNUlB1S3B0U2FFRVhjT2M?oc=5",
-   "source": "코리아리포트",
-   "published": "2026-12-04 19:10",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "2be7f4a2c254",
-   "title": "NH투자증권, 고객 정보 유출 60명→2919명으로 늘어 - 매일일보",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nN2RCcUJQZGh5enhaRERHUktaYVJwczlUNDVWTUJTWHlybS1UeENjX0ZLMmpmSHdNV1hrMEJuOGpwbGF1Q1ZJMmdwRXdWdW10T2xSQ19MejVoNVh3Yl9iWmZMT2E?oc=5",
-   "source": "매일일보",
-   "published": "2026-12-04 19:03",
    "keywords": [
     "유출"
    ],
