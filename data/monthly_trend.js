@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-07T05:53:25+09:00",
+ "generated_at": "2026-12-07T06:52:40+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5969,6 +5969,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "메타엠",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
+     "dup": false
+    },
+    {
      "org": "멀티캠퍼스",
      "date": "2026-11-12",
      "type": "privacy_leak",
@@ -5982,14 +5990,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "‘코인마켓 1호 신고’ 플라이빗도 개인정보 유출⋯고객 40명 피해",
-     "dup": false
-    },
-    {
-     "org": "메타엠",
-     "date": "2026-11-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
      "dup": false
     },
     {
@@ -6014,6 +6014,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "한화오션, 해킹 방어시스템 VLCC 인도 국내 첫 선박 인도 전 사이버 보안 인증",
+     "dup": false
+    },
+    {
+     "org": "SKT",
+     "date": "2026-11-13",
+     "type": "hacking",
+     "pii": "none",
+     "title": "SKT 침해사고 뒤 '성실성' 평가 90% 회복…고객을 직접 보호한 조치에 높은 평가",
      "dup": false
     },
     {
@@ -6461,7 +6469,7 @@ window.SIT_TREND = {
      "date": "2026-11-27",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "인터넷우체국 개인정보 유출…하루치만 11만명 이상",
+     "title": "인터넷우체국도 털렸다…하루치만 11.3만명 개인정보 유출",
      "dup": false
     },
     {
@@ -6485,7 +6493,7 @@ window.SIT_TREND = {
      "date": "2026-11-30",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "KT스카이라이프, 고객정보 유출에 접속 차단·개별 안내",
+     "title": "KT스카이라이프, 고객 7만여명 개인정보 유출",
      "dup": false
     },
     {
@@ -6529,7 +6537,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 74,
+   "count": 75,
    "pii": 53
   },
   "2026-12": {
@@ -6538,7 +6546,7 @@ window.SIT_TREND = {
      "org": "골프존카운티",
      "date": "2026-12-01",
      "type": "hacking",
-     "pii": "possible",
+     "pii": "confirmed",
      "title": "[단독] 골프존카운티 해킹…고객 이름·연락처·골프장 예약정보 유출 가능성",
      "dup": false
     },
@@ -6627,7 +6635,7 @@ window.SIT_TREND = {
      "date": "2026-12-02",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "삼성화재, 위탁업체 해킹에 고객정보 유출⋯휴대전화번호 18건",
+     "title": "삼성화재 위탁업체 해킹으로 고객 18명 '정보유출'",
      "dup": false
     },
     {
@@ -6641,7 +6649,7 @@ window.SIT_TREND = {
     {
      "org": "세이퍼존",
      "date": "2026-12-02",
-     "type": "hacking",
+     "type": "privacy_leak",
      "pii": "confirmed",
      "title": "세이퍼존, ‘사이버 아이언돔’ 10계층 보안 체계 공개…침투·정보유출 대응",
      "dup": false
@@ -6887,6 +6895,14 @@ window.SIT_TREND = {
      "dup": true
     },
     {
+     "org": "KCPO",
+     "date": "2026-12-04",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "KCPO, 개인정보 유출 대응 방안 논의",
+     "dup": false
+    },
+    {
      "org": "산업은행",
      "date": "2026-12-04",
      "type": "hacking",
@@ -6988,14 +7004,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "도어대시, AI 쓴 해커에 고객 연락처 유출…결제 정보는 무사",
-     "dup": false
-    },
-    {
-     "org": "람보르기니",
-     "date": "2026-12-05",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost",
      "dup": false
     },
     {
@@ -7112,7 +7120,7 @@ window.SIT_TREND = {
     }
    ],
    "count": 61,
-   "pii": 36
+   "pii": 37
   }
  }
 };

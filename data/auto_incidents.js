@@ -1,8 +1,44 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-07T05:52:02+09:00",
+ "generated_at": "2026-12-07T06:51:20+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
+  {
+   "id": "auto-2026-12-07-ee2afe3b",
+   "org_name": "DHL코리아",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07 06:05",
+   "sources": [
+    {
+     "title": "DHL코리아 임직원 개인정보 잇단 유출…최소 1천31명",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MWXpOdmxUNktGbXZBQll0OVVlQ19KcGZseDRBa0ZDZVRPdEE4c2Y5N1FNZVFGNUd0b2FPclh2RjRRd2pCWjE0dUJsZndxYnc2Vy1HdnNsYk9aTlnSAWBBVV95cUxOTkU3VHpLRkY3amRsRFV6TEowMlRNUm1KVTM5bmJrcnhnZlNDY1EwR19la3pkSmxBQkNsMl9CQmhFaFN2ZVZ6ZG5xU3VwV0tkOGQxZktPTEY0RERwMktzbFI?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 06:05",
+     "aid": "27bddc788bf6"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-07",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-07",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 1031,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (연합뉴스 2026-12-07). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "DHL코리아 임직원 개인정보 잇단 유출…최소 1천31명",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “DHL코리아 임직원 개인정보 잇단 유출…최소 1천31명” (연합뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-07"
+  },
   {
    "id": "auto-2026-12-06-dd2ea84d",
    "org_name": "공소청",
@@ -1756,7 +1792,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 61건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 59건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {

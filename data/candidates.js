@@ -1,7 +1,19 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-07T05:52:02+09:00",
+ "generated_at": "2026-12-07T06:51:20+09:00",
  "items": [
+  {
+   "id": "27bddc788bf6",
+   "title": "DHL코리아 임직원 개인정보 잇단 유출…최소 1천31명 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MWXpOdmxUNktGbXZBQll0OVVlQ19KcGZseDRBa0ZDZVRPdEE4c2Y5N1FNZVFGNUd0b2FPclh2RjRRd2pCWjE0dUJsZndxYnc2Vy1HdnNsYk9aTlnSAWBBVV95cUxOTkU3VHpLRkY3amRsRFV6TEowMlRNUm1KVTM5bmJrcnhnZlNDY1EwR19la3pkSmxBQkNsMl9CQmhFaFN2ZVZ6ZG5xU3VwV0tkOGQxZktPTEY0RERwMktzbFI?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-07 06:05",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
   {
    "id": "9ed85180f23b",
    "title": "AI發 암호체계 위협·해킹 부각…한달새 보안주 '급등' - 이투데이",
@@ -2391,18 +2403,6 @@ window.SIT_CANDIDATES = {
     "은행"
    ],
    "query": "고객정보 유출"
-  },
-  {
-   "id": "b9e6319b690e",
-   "title": "해킹에 흔들리는 자본시장...NH투자증권 추가 정보 유출 - 포쓰저널",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NeGd1TVlDalFnRDNQd2VDVktVRjdiSGRpWlBfRndTR1lEdV9MUTByS1oyT0Ixdl9qRm42RnhIRDM5d2RCYldOVTRwTkRxR1gtYzJtTmF4ZzFpWnp1emtQeFlQcVU?oc=5",
-   "source": "포쓰저널",
-   "published": "2026-12-04 19:29",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "증권사 해킹 유출"
   }
  ]
 };
