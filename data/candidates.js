@@ -1,7 +1,31 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-06T18:55:22+09:00",
+ "generated_at": "2026-12-06T19:54:57+09:00",
  "items": [
+  {
+   "id": "2c76e4fa5e4b",
+   "title": "공소청 직원 전용 사이트 해킹…1만 3천여 명 정보 유출 - JTBC",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4TmtDb3l2WmVxSmRMcm9KUGh0RkVXWnlveE1NNU03ejRuVTV4VUYxWjhfTV9zQUFyMzdZSmFYclpSTXFKVXRoaE1UWkpVVGFyUlhoSQ?oc=5",
+   "source": "JTBC",
+   "published": "2026-12-06 19:20",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "해킹 정보 유출"
+  },
+  {
+   "id": "6468483ec471",
+   "title": "공소청 검사 등 1.4만 명 개인정보 유출...추가 범죄 우려 - YTN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtUVhHNk1vSzJUZEpoaW1BVDNBZEJ5OG1iRlhvbzVMQmtxc3NmQ0xnX2VHRkc1S0Q2eTl5OFpQQ1EwSkVfTW1jdmx4NHRVNktJaThHaFJtdzNEcmVfM0E?oc=5",
+   "source": "YTN",
+   "published": "2026-12-06 19:16",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
   {
    "id": "f9e3439df0a8",
    "title": "LG엔솔, 사이버 공격에 시스템 차단…\"피해 규모 확인 중\" - 머니투데이",
@@ -1431,6 +1455,19 @@ window.SIT_CANDIDATES = {
    "query": "카드사 개인정보 유출"
   },
   {
+   "id": "fd7cc62e181b",
+   "title": "산업은행 '해킹'에 퇴직연금 가입정보 유출…\"정확한 규모 파악 중\" - 하이테크정보",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yb0RValZhMV9PYjlmSm9kSlNXWFYyaE9LM2dSUXpVeUlya3FncWREWXIxVmx4dGctMGpnQ1hjcjhXMGVCd0s2U3VYUHRjOVpEVGNGakNnd0IxVVcxNnN1N1F0dl9YdEZh?oc=5",
+   "source": "하이테크정보",
+   "published": "2026-12-05 14:16",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "해킹 정보 유출"
+  },
+  {
    "id": "ce92bab1da6b",
    "title": "올해 1월-11월 개인정보 유출 5억 8000만 건 넘을 가능성 - NHKニュース",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XQTl1QUYtMkgwWlM0eDBHTFJ0bmVhRW1fWjFsV18wLWhfVUVTTVZWZjlWUG1mTzdCTURuaVBReUNBSGZxYl9zT2lsdC1uVzhNZ3IzV2FWVjktR2RVWWZVZmpsM1A?oc=5",
@@ -2373,46 +2410,6 @@ window.SIT_CANDIDATES = {
     "유출"
    ],
    "query": "증권사 해킹 유출"
-  },
-  {
-   "id": "c8674dc5d1db",
-   "title": "한국산업은행, 해킹 의심 정황 확인…퇴직연금 고객정보 유출 여부 조사 - 아시아투데이",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04ZmhMcnNVdG1VT3E1TDBmRG4yVmtJMTgwWFBYNUhhaE9MRVZOVzhmbURmRGNTSTEyLU1LX0VOQU1zRlVlSmZBVThfOXBpTTZCTW1DRG4tdEVMXzN5eUZuLWFjWVl6ZlM4RXBMaWRB?oc=5",
-   "source": "아시아투데이",
-   "published": "2026-12-04 18:29",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "1bc95f6bf6bb",
-   "title": "산업은행 '해킹'에 퇴직연금 등 정보 유출 정황…금융당국, 5일 현장점검(종합) - 뉴시스",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCRncwc0xiYWdtZEhaYmJ4bUpyWmswNGtDVVV6RTdsQ2JkSkJpOGRUcFFac3FnVU41anJ5WFp5T2lwNGh0MkVwVDVHZUNnUTg5bVV1YVk0UGU1YU5VVXVqczhJZ05uZGI4dC1ES09YcGtIQ0NEUHFEWdIBeEFVX3lxTFBCRncwc0xiYWdtZEhaYmJ4bUpyWmswNGtDVVV6RTdsQ2JkSkJpOGRUcFFac3FnVU41anJ5WFp5T2lwNGh0MkVwVDVHZUNnUTg5bVV1YVk0UGU1YU5VVXVqczhJZ05uZGI4dC1ES09YcGtIQ0NEUHFEWQ?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-04 18:27",
-   "keywords": [
-    "유출",
-    "해킹",
-    "금융",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "c4995e7e8c0d",
-   "title": "산업은행도 해킹…퇴직연금 가입정보 유출 가능성 - 한겨레",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UalBLdWR1bWQ5Z3o5SG5PcGF1UXIyY2NmUFU0aXU4dER1OTNlcko2MHNkaHJMQ0N5T1kyb2w2bmpuTm1uZlpSMG0xZk5vYlFlODB0b1N0cWY1MEwzUHFlcGJKUXNOUHc?oc=5",
-   "source": "한겨레",
-   "published": "2026-12-04 18:26",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "개인정보 유출 해킹"
   }
  ]
 };

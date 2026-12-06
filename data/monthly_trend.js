@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T18:56:44+09:00",
+ "generated_at": "2026-12-06T19:56:21+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5969,6 +5969,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "메타엠",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
+     "dup": false
+    },
+    {
      "org": "멀티캠퍼스",
      "date": "2026-11-12",
      "type": "privacy_leak",
@@ -5982,14 +5990,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "‘코인마켓 1호 신고’ 플라이빗도 개인정보 유출⋯고객 40명 피해",
-     "dup": false
-    },
-    {
-     "org": "메타엠",
-     "date": "2026-11-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
      "dup": false
     },
     {
@@ -6847,19 +6847,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "웅진씽크빅",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
-     "dup": false
-    },
-    {
      "org": "소개팅",
      "date": "2026-12-03",
      "type": "hacking",
      "pii": "confirmed",
      "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
+     "dup": false
+    },
+    {
+     "org": "웅진씽크빅",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
      "dup": false
     },
     {
