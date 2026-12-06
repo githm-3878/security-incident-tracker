@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-07T03:53:44+09:00",
+ "generated_at": "2026-12-07T04:57:38+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6113,19 +6113,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "레고랜드",
-     "date": "2026-11-17",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "레고랜드서 개인정보 유출 사태...연간회원 정보 털려",
-     "dup": false
-    },
-    {
      "org": "메가커피",
      "date": "2026-11-17",
      "type": "hacking",
      "pii": "confirmed",
      "title": "메가커피 고객정보 유출 사고…\"위탁업체 서버 해킹이 원인\"",
+     "dup": false
+    },
+    {
+     "org": "레고랜드",
+     "date": "2026-11-17",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "레고랜드서 개인정보 유출 사태...연간회원 정보 털려",
      "dup": false
     },
     {
@@ -6305,14 +6305,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "가상자산",
-     "date": "2026-11-23",
-     "type": "hacking",
-     "pii": "none",
-     "title": "가상자산 해킹 피해, 사업자 과실 없어도 배상…금융사 수준 규제 도입",
-     "dup": true
-    },
-    {
      "org": "삼성그룹",
      "date": "2026-11-23",
      "type": "ransomware",
@@ -6350,6 +6342,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "디지털자산업자, 해킹 피해 과실 없어도 배상…금융사 수준 규제",
+     "dup": false
+    },
+    {
+     "org": "가상자산업자",
+     "date": "2026-11-25",
+     "type": "hacking",
+     "pii": "none",
+     "title": "가상자산업자 '해킹피해' 과실 없어도 배상한다",
      "dup": false
     },
     {
@@ -6449,14 +6449,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "이나인페이",
-     "date": "2026-11-27",
-     "type": "hacking",
-     "pii": "none",
-     "title": "이나인페이 해킹 피해 25억…역대 최대 규모",
-     "dup": false
-    },
-    {
      "org": "팸텍",
      "date": "2026-11-27",
      "type": "ransomware",
@@ -6529,6 +6521,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "이나인페이",
+     "date": "2026-11-30",
+     "type": "hacking",
+     "pii": "none",
+     "title": "25억 해킹 피해 이나인페이 “고객 돈 아닌 운영자금”",
+     "dup": false
+    },
+    {
      "org": "900연구소",
      "date": "2026-11-30",
      "type": "hacking",
@@ -6537,7 +6537,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 75,
+   "count": 76,
    "pii": 53
   },
   "2026-12": {
@@ -6951,6 +6951,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "절세로봇",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "[단독] 절세로봇 서버 11개월간 해킹 정황…주민등록번호·홈택스 비밀번호 유출 가능성",
+     "dup": false
+    },
+    {
      "org": "이나인페이",
      "date": "2026-12-04",
      "type": "hacking",
@@ -7007,14 +7015,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "절세로봇",
-     "date": "2026-12-05",
-     "type": "privacy_leak",
-     "pii": "possible",
-     "title": "절세로봇, 회원정보 유출 가능성 통지…외부 반출은 미확인",
-     "dup": false
-    },
-    {
      "org": "오로라",
      "date": "2026-12-05",
      "type": "privacy_leak",
@@ -7029,14 +7029,6 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "쿠팡 사태 1년, 이번엔 11번가…유통업계 잇단 개인정보 유출",
      "dup": true
-    },
-    {
-     "org": "보호자",
-     "date": "2026-12-05",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "보호자·자녀 정보까지 뚫렸다…웅진씽크빅, 해킹으로 212건 유출",
-     "dup": false
     },
     {
      "org": "옴니커넥트",
@@ -7111,7 +7103,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 61,
+   "count": 60,
    "pii": 36
   }
  }
