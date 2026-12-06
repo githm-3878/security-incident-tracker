@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-07T01:51:51+09:00",
+ "generated_at": "2026-12-07T02:50:27+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6017,14 +6017,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "SKT",
-     "date": "2026-11-13",
-     "type": "hacking",
-     "pii": "none",
-     "title": "SKT 침해사고 뒤 '성실성' 평가 90% 회복…고객을 직접 보호한 조치에 높은 평가",
-     "dup": false
-    },
-    {
      "org": "카카오",
      "date": "2026-11-13",
      "type": "privacy_leak",
@@ -6365,7 +6357,7 @@ window.SIT_TREND = {
      "date": "2026-11-25",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "한국투자저축은행 해킹… 고객 8만6000여명 개인정보 유출",
+     "title": "업계서 최대규모 해킹…8.6만 고객 정보 유출된 한국투자저축은행",
      "dup": false
     },
     {
@@ -6493,7 +6485,7 @@ window.SIT_TREND = {
      "date": "2026-11-30",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "KT스카이라이프, 고객정보 유출에 접속 차단·개별 안내",
+     "title": "KT스카이라이프, 고객 7만여명 개인정보 유출",
      "dup": false
     },
     {
@@ -6537,7 +6529,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 75,
+   "count": 74,
    "pii": 53
   },
   "2026-12": {
@@ -6695,6 +6687,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "티오더",
+     "date": "2026-12-02",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독] 티오더, 개인정보 유출사고…어디서 언제 밥 먹었는지까지 털렸다",
+     "dup": false
+    },
+    {
      "org": "컨택센터",
      "date": "2026-12-02",
      "type": "hacking",
@@ -6708,14 +6708,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "망고페이, 잇단 해킹에 관리자 시스템 분리…가맹점 관리 시스템 전면 개편",
-     "dup": false
-    },
-    {
-     "org": "티오더",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "티오더 해킹에 점주·고객 정보 유출…매장 비밀번호·고객 이용기록까지",
      "dup": false
     },
     {
@@ -6919,19 +6911,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "국책은행",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "국책은행 산은도 뚫렸다…퇴직연금 가입자 정보 유출 가능성",
+     "dup": false
+    },
+    {
      "org": "네이트",
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 네이트, 고객 이메일 주소 유출 가능성...외부 상담 시스템서 침해 정황",
-     "dup": false
-    },
-    {
-     "org": "국책은행",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "은행권 해킹 도미노···국책은행 산은도 고객정보 유출 가능성",
      "dup": false
     },
     {
@@ -7111,19 +7103,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "LG엔솔",
-     "date": "2026-12-06",
-     "type": "hacking",
-     "pii": "none",
-     "title": "LG엔솔, 사이버 공격에 시스템 차단…\"피해 규모 확인 중\"",
-     "dup": false
-    },
-    {
      "org": "중견",
      "date": "2026-12-06",
      "type": "ransomware",
      "pii": "none",
      "title": "중견·대규모 기업 랜섬웨어 몸값 요구 200만달러로 '껑충'... 복구 비용도 2배",
+     "dup": false
+    },
+    {
+     "org": "LG엔솔",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "none",
+     "title": "LG엔솔, 사이버 공격에 시스템 차단…\"피해 규모 확인 중\"",
      "dup": false
     }
    ],

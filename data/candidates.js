@@ -1,6 +1,6 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-07T01:50:25+09:00",
+ "generated_at": "2026-12-07T02:49:04+09:00",
  "items": [
   {
    "id": "2cc1e5519329",
@@ -551,6 +551,18 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "해킹 피해 고객"
+  },
+  {
+   "id": "262b838fb89c",
+   "title": "11번가 개인정보 7485건 유출, 판매자·고객 이름·연락처 빠져나간 이유는? 🔓 - 뉴닉",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qSmlURVZzTWs2XzdvZ3JQVEgwVm1sby03SC1xZHNfTGdlejg4MTVKdWhnejR2ZVNTN3pyTEpWaFZvaXptaGYxVmdJRFVhMzV5Tjg0?oc=5",
+   "source": "뉴닉",
+   "published": "2026-12-06 11:00",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "대학 개인정보 유출"
   },
   {
    "id": "c31a38118ff7",
@@ -1341,6 +1353,18 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "회원정보 유출"
+  },
+  {
+   "id": "547e18b75bb6",
+   "title": "11번가 개인정보 7485명분 유출…피해자 대부분 판매자 - 한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03Ump5RHpaRGtCdkFjV2dfd1JhVzM4dENreWd3ampvUFZfM3EzaWhBcTNVTXlDYWkySjNjZjhxemg2VEZoSDR4VFdvVHNxUUFsQ2pacEt1cjFvUQ?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-05 18:15",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
   },
   {
    "id": "510b72e1fa1e",
@@ -2375,31 +2399,6 @@ window.SIT_CANDIDATES = {
     "유출"
    ],
    "query": "고객정보 유출"
-  },
-  {
-   "id": "d84f34134a33",
-   "title": "산업은행 전산망 외부 침입 정황…퇴직연금·뱅킹 고객정보 유출 우려 - 매일일보",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VUmg5N3hvcXBCbDdFbmgxc1NpRkc4YXlEZTZfSVNldWZndU5TTDM3MzZzajRkdmR4Yzk2azI1SjFfb0FISTVmbnhTTVJXczNXS2ZweV9wVjk0V1dLbTRnNXVqcGk?oc=5",
-   "source": "매일일보",
-   "published": "2026-12-04 19:03",
-   "keywords": [
-    "유출",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "bbb4b06fdb94",
-   "title": "네이트, 외주 상담망 침해…\"개인정보 유출 여부 조사 중\" - 디지털데일리",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YNTlKcVlhV3NvZndmaFVhb2NzUVZsckhiNzUzbkVWaTdFbk9FbGRTWThRVTNYYUNGVEVLUFlvX281RkI4NUxzOGFHNjFtcXJGX0VCV2I3OUNXcEhySzBlTkcyS1A?oc=5",
-   "source": "디지털데일리",
-   "published": "2026-12-04 19:02",
-   "keywords": [
-    "유출",
-    "침해",
-    "개인정보"
-   ],
-   "query": "침해사고 신고"
   }
  ]
 };
