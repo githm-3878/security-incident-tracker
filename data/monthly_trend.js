@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-07T06:52:40+09:00",
+ "generated_at": "2026-12-07T08:48:05+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5922,10 +5922,10 @@ window.SIT_TREND = {
     },
     {
      "org": "에브리존",
-     "date": "2026-11-07",
+     "date": "2026-11-06",
      "type": "ransomware",
      "pii": "none",
-     "title": "에브리존, AIS 2026서 ‘화이트디펜더’ 소개…랜섬웨어 실시간 차단부터 파일 복원까지",
+     "title": "에브리존, 리눅스 서버용 랜섬웨어 대응 솔루션 GS인증 1등급 획득",
      "dup": true
     },
     {
@@ -6142,6 +6142,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "메가MGC커피도 개인정보 유출…\"고객센터 위탁업체 해킹\"",
+     "dup": false
+    },
+    {
+     "org": "한성대학교",
+     "date": "2026-11-17",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "한성대학교 해킹으로 웹메일 계정 2만5천 건 유출…암호화된 비밀번호까지 노출",
      "dup": false
     },
     {
@@ -6409,14 +6417,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "전북은행",
-     "date": "2026-11-26",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "전북은행도 AI에이전트 해킹에 당했다…467건 정보유출",
-     "dup": false
-    },
-    {
      "org": "과기공제회",
      "date": "2026-11-27",
      "type": "hacking",
@@ -6462,6 +6462,14 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "랜섬웨어, 고영테크놀러지·팸텍 공격...반도체·전자업계도 '해킹 비상'",
+     "dup": false
+    },
+    {
+     "org": "전북은행",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "전북은행 상대 해킹 공격…고객 등 460여 명 정보 유출",
      "dup": false
     },
     {
@@ -6537,7 +6545,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 75,
+   "count": 76,
    "pii": 53
   },
   "2026-12": {
@@ -6546,7 +6554,7 @@ window.SIT_TREND = {
      "org": "골프존카운티",
      "date": "2026-12-01",
      "type": "hacking",
-     "pii": "confirmed",
+     "pii": "possible",
      "title": "[단독] 골프존카운티 해킹…고객 이름·연락처·골프장 예약정보 유출 가능성",
      "dup": false
     },
@@ -6719,14 +6727,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "NC다이노스",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "NC다이노스, 사이버 침해로 개인정보 유출…“2차 피해 주의”",
-     "dup": false
-    },
-    {
      "org": "폭스콘",
      "date": "2026-12-03",
      "type": "ransomware",
@@ -6815,6 +6815,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "NC다이노스",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "NC다이노스 홈페이지 회원 개인정보 털렸다",
+     "dup": false
+    },
+    {
      "org": "KT텔레캅",
      "date": "2026-12-03",
      "type": "misconfig",
@@ -6868,6 +6876,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "나노기술연구협의회, 회원정보·관리자 메모 등 19종 유출",
+     "dup": false
+    },
+    {
+     "org": "원주경찰",
+     "date": "2026-12-04",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "원주경찰서 “신고 내용 개인정보 유출 사과…재발 방지 약속”",
      "dup": false
     },
     {
@@ -6943,6 +6959,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "로슈",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "none",
+     "title": "로슈, 사이버 공격 의혹에 비상 대응 절차 가동",
+     "dup": false
+    },
+    {
      "org": "화순전남대병원",
      "date": "2026-12-04",
      "type": "ransomware",
@@ -6956,14 +6980,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 프리텔레콤 뒤늦게 5만 7731명 유출 안내···납부정보도 포함",
-     "dup": false
-    },
-    {
-     "org": "절세로봇",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "[단독] 절세로봇 서버 11개월간 해킹 정황…주민등록번호·홈택스 비밀번호 유출 가능성",
      "dup": false
     },
     {
@@ -7007,11 +7023,27 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "람보르기니",
+     "date": "2026-12-05",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost",
+     "dup": false
+    },
+    {
      "org": "이야기모바일",
      "date": "2026-12-05",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "이야기모바일, 웹사이트 회원정보 유출…알뜰폰 개통 정보는 제외",
+     "dup": false
+    },
+    {
+     "org": "절세로봇",
+     "date": "2026-12-05",
+     "type": "privacy_leak",
+     "pii": "possible",
+     "title": "절세로봇, 회원정보 유출 가능성 통지…외부 반출은 미확인",
      "dup": false
     },
     {
@@ -7111,6 +7143,30 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "DHL코리아",
+     "date": "2026-12-07",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "DHL코리아 임직원 개인정보 잇단 유출…최소 1천31명",
+     "dup": false
+    },
+    {
+     "org": "NHN클라우드",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "none",
+     "title": "NHN클라우드, 해킹 사고 발생…“개인정보 유출 확인 안 돼”",
+     "dup": false
+    },
+    {
+     "org": "광주센터",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "none",
+     "title": "NHN클라우드, 광주센터 침해사고 확인…KISA에 신고 : 테크/과학",
+     "dup": false
+    },
+    {
      "org": "LG엔솔",
      "date": "2026-12-07",
      "type": "hacking",
@@ -7119,8 +7175,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 61,
-   "pii": 37
+   "count": 67,
+   "pii": 39
   }
  }
 };

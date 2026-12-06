@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-07T06:51:20+09:00",
+ "generated_at": "2026-12-07T08:46:38+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -844,7 +844,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 해킹 피해 확산…7961명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 112건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 113건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -1792,7 +1792,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 59건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 58건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -2932,6 +2932,22 @@ window.SIT_AUTO = {
      "aid": "7301093c15a4"
     },
     {
+     "title": "거래소 이어 금투협도 해킹 공격…자본시장 유관기관도 보안 비상",
+     "publisher": "비즈워치",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2TE5NdnR0YkZRUlBOR1cxcXpweGNUbWphQUtDX05BSVpPVkRlc28wMFhrZ0IzNDFtemJWaDNSaWJOSmZJTjFIVXJBOUR6MlpnYWFBSnNwQmU0YkVrZXJNTFhNcmhuZW8temc?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 15:15",
+     "aid": "58c9ddde3364"
+    },
+    {
+     "title": "거래소 이어 금융투자협회에도 해킹 공격… 피해 여부 확인 중",
+     "publisher": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NamRLWFFFNjBOdC1BZDNrVGk0RlVHVWNqVVM1VlFaQk5pOHhVR0JmWGVDaXEzSjYwNXdjdFk0SDFRd19MTWhvOGxpU1c5eDVFWVFmLXd0RHFmM01VY2luZmlHRm1nZkw20gFuQVVfeXFMTzJ4dlgyU0ljSHNXV2JYUUk4NzFIOXFEUERka21CTVZkMWl4UVZwMThVdzJybU9EYm0zTFY1Rko3WEJkYUk4clUyT2t4YUV2bG0wUU00ZEpUNG1FNGs1U0xnbm1DYTBwSWtha2N5bmc?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 14:45",
+     "aid": "05cbf51b3c6e"
+    },
+    {
      "title": "한국거래소 이어 금융투자협회도 해킹 공격…금감원 신고, 피해 여부 조사",
      "publisher": "데일리시큐",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hR0YzUFVnWnNwRnFoQWwtaXhNNDUwdUdib0NtRXpicGRWQ0RRaldLSWJPcjBJUHExSFNaZGtCenNaUEpEZGpIWmhvX3A5MjVPQXFZeEJUbWJVZTl4VjhkY0pobFdZeVk0eDNrbw?oc=5",
@@ -2956,7 +2972,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 21건을 하나의 사고로 묶었습니다. 최신 보도: “거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 23건을 하나의 사고로 묶었습니다. 최신 보도: “거래소 이어 금투협도 해킹...회원사 담당자 16명 개인정보 유출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -5765,6 +5781,78 @@ window.SIT_AUTO = {
   }
  ],
  "pending": [
+  {
+   "id": "auto-2026-12-07-ee081cdb",
+   "org_name": "광주센터",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07 08:16",
+   "sources": [
+    {
+     "title": "NHN클라우드, 광주센터 침해사고 확인…KISA에 신고 : 테크/과학",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0eEFKeGxQQlNhRzVUY1Nkem8yMkc2QkhLNmkyRmxpajMwVV9wcHptWUk5MDVHd0dEY0NBNm5rbm52UHlPeDFmSkU5NA?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 08:16",
+     "aid": "a30465c502d2"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-07",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-07",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "NHN클라우드, 광주센터 침해사고 확인…KISA에 신고 : 테크/과학",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “NHN클라우드, 광주센터 침해사고 확인…KISA에 신고 : 테크/과학” (재경일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "auto-2026-12-07-d5b7ec35",
+   "org_name": "NHN클라우드",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07 07:42",
+   "sources": [
+    {
+     "title": "NHN클라우드, 해킹 사고 발생…“개인정보 유출 확인 안 돼”",
+     "publisher": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QMzJkOFJxY1huVUx3YUFhUVRxY1AtNGJHNnFjeHFwSjBkcnRFRVJSRUhmVmxHdEtuTUhWam9RSWY4NnRNSGVpZnNRODVjdm4tbUdnOElJZUdUeTJzdzJldHRQMUw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 07:42",
+     "aid": "01767108e0bf"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-07",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-07",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "NHN클라우드, 해킹 사고 발생…“개인정보 유출 확인 안 돼”",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “NHN클라우드, 해킹 사고 발생…“개인정보 유출 확인 안 돼”” (서울경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-07"
+  },
   {
    "id": "auto-2026-12-06-efaae89b",
    "org_name": "LG엔솔",
@@ -8978,6 +9066,14 @@ window.SIT_AUTO = {
      "aid": "35d213df686b"
     },
     {
+     "title": "거래소·에프앤가이드도 뚫렸다",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZaGpNM1JwUi1wMGw1d0ZObGVLTkd5MkxScnBJQ0xKVm94U1lmc1BYZVBvSGFLOUlXSU5lZUdVZkZ2XzhhbTJBb3NldjhaeTdjMGFXSmVfVFNQcEl5NjdHV04tS3VNMF9r?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 19:26",
+     "aid": "9a9d14d0ee99"
+    },
+    {
      "title": "한국거래소 이어 금투협·에프앤가이드까지…금투업계 연쇄 해킹(종합2보)",
      "publisher": "뉴시스",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRR0RlY2RKRm5pcnVRSEFEVmxfSjdOUC10RmRTN2o4VVk0aXlFdVNoQl9LeXhQVVVJMDQxYUZDNzZNY0pUQV95TFpJT3B1S1NGbk1XOGFhZXRtRU5keUgwTdIBeEFVX3lxTE1FZmVhbFRreEx3QkNUZlBBeDVuU0xFUzc5dGtoaHBobjdrbllhY2hLSnJBelQzMWRSMzBNdDV4U2JwUUFiRDFUemljUV94cTN4RzJDblpoWl9CbUh3bl9XcU16VEZGTXFucUFHRzVHZU84Qjd2NmJ5Ug?oc=5",
@@ -9082,7 +9178,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "에프앤가이드, 고객 휴대전화번호 유출…\"이용·문의 과정서 제공받아\"",
-   "description": "구글 뉴스에서 자동 수집한 보도 17건을 하나의 사고로 묶었습니다. 최신 보도: “에프앤가이드, 고객 휴대전화번호 유출…\"이용·문의 과정서 제공받아\"” (지디넷코리아). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 18건을 하나의 사고로 묶었습니다. 최신 보도: “에프앤가이드, 고객 휴대전화번호 유출…\"이용·문의 과정서 제공받아\"” (지디넷코리아). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {

@@ -1,7 +1,102 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-07T06:51:20+09:00",
+ "generated_at": "2026-12-07T08:46:38+09:00",
  "items": [
+  {
+   "id": "87d8491a4117",
+   "title": "\"AI 해킹에 보안시장 판 바뀐다\"…주목할 보안株 4곳은 - 이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNjl5UDNnWW9fTGhYOVFrcXBVci1DdmhWYkVIVkhnOXlGYUx5b3ZFcTVmYmdXdDUxSU00TG56M2VBV0pQNEw0YWpfZExVZ2FFelAtMXRUZEdud2gzVm9YVTI4bXZpNTJyZUo0YWhDLXd4eUhrVk5hbGpiOFBhOGZSdA?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-07 08:38",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "97b638f43a74",
+   "title": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출 확인 안돼\" - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpS29lQ2J2VEJuT1NaZ1FBQ1U3WGx1YXQxWlQtTUp2dDF3RVVYLTZWNU9UQnVZcVZsYldudnFPSklwaE9kNDhWdFNJVWliSGpUSWU4QllIWVFDQlU4SXFrNtIBeEFVX3lxTE5xd21GZnQzODZqT2RNR2dEbWtrSzZpazZCMEdkYlFoTXVhRGQyd3hhUUZtYTVyZHR1RWkxMHU3NUFKaHlPRTRLaWNpaS1FY0d6TnNnV1NKLU1XNTh5TWk4OWg1elI4RHZGT1A4akpEUTJxQW4tcjhobA?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-07 08:34",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "a30465c502d2",
+   "title": "NHN클라우드, 광주센터 침해사고 확인…KISA에 신고 : 테크/과학 - 재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0eEFKeGxQQlNhRzVUY1Nkem8yMkc2QkhLNmkyRmxpajMwVV9wcHptWUk5MDVHd0dEY0NBNm5rbm52UHlPeDFmSkU5NA?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-07 08:16",
+   "keywords": [
+    "침해"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "20948b1848ac",
+   "title": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출은 미확인\" - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fY3d1bUdHLUd1Qm5mMmprSm5NbmszM0JWR0lIMHlQTUI4TGhxRmRsZXo1a0tYaGo2YVRnbG1HMnhSM0ZwNHQ0OVItMkhua1dXNmhJeFdoZFprTm_SAWBBVV95cUxOSml2Yjl2N0s4NnVGZmdWblludm93VjVKelVlUTVhbGw1SkxtbVl4RmpvMDNpOWVHMUVJeFpRWXNrNG1RVmNYQkpjMEcyRkZncjdqVDlQdFRqeXhucEJ1T2U?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-07 08:05",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "527063695247",
+   "title": "공소청 직원 1만3927명 정보 유출…실제 검사 이름 대도 신원 확인부터 - 프리진뉴스",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90T21NcHBqekR5Rkk5RERvOGpHYlBEX1hERDZjM0xEZDNTenpySEtIX3RTa3l6emxQYnRGVHZXSHBkUUJVR0tTUWlZREthRm51ckpHQ04zLWN2RnZBZ0NsRXktbzVCcVF5NFg5Tm1pVQ?oc=5",
+   "source": "프리진뉴스",
+   "published": "2026-12-07 08:04",
+   "keywords": [
+    "유출"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "d537a9a491d0",
+   "title": "NHN클라우드 보안 비상…광주 리전 해킹·평촌 공공기관용 클라우드 디도스 공격 - 데일리시큐",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qUUpDV2VEWEFSU2VTcjVSMEt6SHY0a2NlOGF3TDJfRmJrVXNOUzVPTmR5MDVaMGRUclZZNDJxRi1BSmdtaWhTMG9lQUJjZEctWnplSklZRzVoXy1BUHM3Xzk3b3hDdlcxbzJfMg?oc=5",
+   "source": "데일리시큐",
+   "published": "2026-12-07 07:43",
+   "keywords": [
+    "해킹",
+    "공공"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "01767108e0bf",
+   "title": "NHN클라우드, 해킹 사고 발생…“개인정보 유출 확인 안 돼” - 서울경제TV",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QMzJkOFJxY1huVUx3YUFhUVRxY1AtNGJHNnFjeHFwSjBkcnRFRVJSRUhmVmxHdEtuTUhWam9RSWY4NnRNSGVpZnNRODVjdm4tbUdnOElJZUdUeTJzdzJldHRQMUw?oc=5",
+   "source": "서울경제TV",
+   "published": "2026-12-07 07:42",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "9e1af70cb2ad",
+   "title": "NHN클라우드 광주리전 해킹…피해 범위 조사 - 이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbXQ2LXBETVlUU3llN0dIN3JWaWdVbEFGN0RORDUwY2dsMVMwb0J3b2xmb0p5RmVPT18tX0ptaUM5V0l4ODBVLTZqSFV2ckRKcGF2TnNWR01KaTgzaGNFR1hxSnQxeWlnQmxyN3pRTnNiUVcxbEhIZ3VnakkxaVlaMg?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-07 07:36",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
   {
    "id": "27bddc788bf6",
    "title": "DHL코리아 임직원 개인정보 잇단 유출…최소 1천31명 - 연합뉴스",
@@ -804,6 +899,18 @@ window.SIT_CANDIDATES = {
    "title": "[산업 직썰] 한전 개인정보 152만명 유출에 ‘공기업 긴장’…국가 기반시설 보안망 ‘비상등’ - 직썰",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWRnZvZmhRNVJ5WEN1U2RuUzZvNk5KRVUya1BVdF96VENYcDdMN0lhMlliclpGRnZwdThJR21YSkd5VE54dFI0LVRDcXpkR0dyY3dUMkpZWlJzSHpydzVQUnkwTUtUV2Qx0gFsQVVfeXFMTWNLYXhUYkZGTDNHVXdSTVBNbmdoZTRhWTY0RC1MbEhQbE5KWk1uX01OcmJ5N3dWNkxramJ6aktCWUJtcG1HSHU3cy1QRTZSdk12eC00bWpvWjJpSFljcElIeHdEcURVSmZHdlNM?oc=5",
    "source": "직썰",
+   "published": "2026-12-06 06:00",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "8e430115b688",
+   "title": "소비자단체협의회 \"개인정보 유출 피해 복합·장기화 우려\" - 국민기자뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoa3NzZkRUTjM1Rl9ZUWNBY1ZlQmRLMTYzNXBxSWc5OC03MjdUTmZYRHFCaVBjclpoSzNOTGFsckxPSkZzcTZFM0w3MlpWU3FvOFVISVNGcFB0aVdtX1JjTmlrb1A?oc=5",
+   "source": "국민기자뉴스",
    "published": "2026-12-06 06:00",
    "keywords": [
     "유출",
@@ -2288,121 +2395,6 @@ window.SIT_CANDIDATES = {
     "은행"
    ],
    "query": "은행 해킹"
-  },
-  {
-   "id": "c15a422737e8",
-   "title": "산업은행, 퇴직연금 시스템 해킹 정황…개인정보 유출 가능성 - 팍스경제TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzaU54WHlXRFdOcC0yd01jUEhwZXFYcENxb3RDZ0lDTklLd010UkZNZUdPcF81a2Mtam9vQ3BPY0RrN043ZUpsTzl3bEJvZzlwR0V3V2x4V1pVR09wMEE3ZEZOc3poVmM?oc=5",
-   "source": "팍스경제TV",
-   "published": "2026-12-04 21:01",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "35f118d3938f",
-   "title": "산업은행 해킹 정황, 개인정보 유출 조사 - 톱스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2TmJYM1U1eEsxRFg4Z1FzTHVHM0paQjhTT2lnb1l1aTR3Sl94WVRDM1VWTk5iZ0VzaEh3OThuRmt6MFhZMHZqNmMtYnlDX0ZOSjNRQUdfaVZ5d1VXREV0dmwyeXR5Y1J2ZzRZYVhaekhaUQ?oc=5",
-   "source": "톱스타뉴스",
-   "published": "2026-12-04 20:44",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "23857e50866e",
-   "title": "산업은행도 해킹 정황… \"비정상적 외부 접근, 정보유출 가능성 조사\" - 한국일보",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqX3lNdE5HX3BZbXVfUW9jUWpMNGVPY0dyRzNaZmJzRnBsR0VBSThnZTZ2dXhMX2Y2ZkNyYm5lU3RwYUNteFVneHVlTUpTemEtOG51a1FvUHg4OEVIWU55NTBPWW9HSTBrZE5nRHBIajZyQ2fSAXNBVV95cUxQal95TXROR19wWW11X1FvY1FqTDRlT2NHckczWmZic0ZwbEdFQUk4Z2U2dnV4TF9mNmZDcmJuZVN0cGFDbXhVZ3h1ZU1KU3phLThudWtRb1B4ODhFSFlOeTUwT1lvR0kwa2ROZ0RwSGo2ckNn?oc=5",
-   "source": "한국일보",
-   "published": "2026-12-04 20:39",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "fa32d26aa10f",
-   "title": "굿닥 개인정보 9만명 유출…\"비대면 플랫폼, 민감정보 보호장치 구멍\" - 약사공론",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tYnY4aC1aZ0cweDg0ZU82dnp0d3FHT3k4bHA1Z2tsVVlqLWxVeTlVZjlScDRmNENZTFRoNWMtbndIWkxPU0xEcU8tN0VfeWZvWUMxSnZkdEhnMGZPU1VBcWZlWHFwMmd3OHA4eA?oc=5",
-   "source": "약사공론",
-   "published": "2026-12-04 20:37",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "aeaccc3e4685",
-   "title": "산업은행 퇴직연금·뱅킹 시스템서 해킹 정황, 고객 정보 유출 가능성 조사 - 비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrWmtwM2FNWGxxUmlNS2dVMjNNNDZWZmNBUWxnemZZMWJrNTNFcmtoX3Q0VWdiS1I4LWkwWlNMeFkxZzJVWEJVWjdROFZUTUVWSUJVOHJvMGRQbHdDd0Q1dHhNSVBWOEdDOXI3ek9lMzRYRm8?oc=5",
-   "source": "비즈니스포스트",
-   "published": "2026-12-04 20:18",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "0d19b483aa8a",
-   "title": "산업은행 퇴직연금·뱅킹 시스템 외부접근…고객정보 유출 가능성 - 뉴시안",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4aEJiTDRDMTRPajVYRk9aTkFFTm9qaXpKTEJ4OUxVMWw5TVcxUkRoQmtmU0Y5UHNEYThiUGo0Q05VenRQZTRXVHBmOWtHR1lIelZQVmRwdkFfaGRYYXhRMzZvU0I2QW5RZDVQNA?oc=5",
-   "source": "뉴시안",
-   "published": "2026-12-04 20:13",
-   "keywords": [
-    "유출",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "748e8f3191d7",
-   "title": "NH투자증권 고객정보 '추가 유출' 확인 - 세이프타임즈",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wOTE1N0QxRjNNNUZ1OHlWcnUxbkk0eUJuemM0SmppNzZHSVBvdGZrRWpvYUszSmVfbTNzUG5nQ2tvZDI4R0xsa2xYLUhlZGRacFFCcDlWZUY0XzdNdGFWeGFaZTN5Njl2WERIcGdWZ9IBc0FVX3lxTE5XVjYxNXpfODVTVHh2bG1vRWEzQ1hsdUhveElxR05hXy1PVnBYb2tpX2oxdlZaRHNpckZwemE4T0owTDJ2UVU0cEd0bjlYNDI1SFNaN0h0YVI4WUFSZ1o5M2lzMFEyOXdmOHNxVk9hV2c4X0k?oc=5",
-   "source": "세이프타임즈",
-   "published": "2026-12-04 19:55",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "4b830dd98be3",
-   "title": "산업은행 해킹…\"퇴직연금 가입정보 유출 가능성\" - www.sidae.com",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LX01USkpMZU1kVVNkd0JDU0FGUEdlWWZoaF9RUVNZUUZqelRHUzBmQ2ZqemFQcG9sNVdXM1dVbERnRFBBQlJmZjRWRUJvWjRYckU5V0FVWFZ1OEdqVXc?oc=5",
-   "source": "www.sidae.com",
-   "published": "2026-12-04 19:47",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "저축은행 해킹"
-  },
-  {
-   "id": "1a5a3eacbe53",
-   "title": "산업은행 고객정보 유출 정황..금융당국 현장점검 예정 By EBN - Investing.com 한국어",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qZjUyNVRDOTV2Zl9ReDRBTnU1MEthM3R0dXh1Umw1SnpYcHFVajJsUzJWSUZFZV9rMGY2NjRaZzRDMlMwVjExZzFnTTh4a2dxb2NGMGVwd1RncXlIT19rX0t1eW9mS18yV3loNlN0N28?oc=5",
-   "source": "Investing.com 한국어",
-   "published": "2026-12-04 19:38",
-   "keywords": [
-    "유출",
-    "금융",
-    "은행"
-   ],
-   "query": "고객정보 유출"
   }
  ]
 };
