@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T20:52:28+09:00",
+ "generated_at": "2026-12-06T21:59:50+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5969,6 +5969,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "메타엠",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
+     "dup": false
+    },
+    {
      "org": "멀티캠퍼스",
      "date": "2026-11-12",
      "type": "privacy_leak",
@@ -5982,14 +5990,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "‘코인마켓 1호 신고’ 플라이빗도 개인정보 유출⋯고객 40명 피해",
-     "dup": false
-    },
-    {
-     "org": "메타엠",
-     "date": "2026-11-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
      "dup": false
     },
     {
@@ -6014,6 +6014,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "한화오션, 해킹 방어시스템 VLCC 인도 국내 첫 선박 인도 전 사이버 보안 인증",
+     "dup": false
+    },
+    {
+     "org": "SKT",
+     "date": "2026-11-13",
+     "type": "hacking",
+     "pii": "none",
+     "title": "SKT 침해사고 뒤 '성실성' 평가 90% 회복…고객을 직접 보호한 조치에 높은 평가",
      "dup": false
     },
     {
@@ -6521,7 +6529,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 74,
+   "count": 75,
    "pii": 52
   },
   "2026-12": {
@@ -6557,14 +6565,6 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "정부, 해킹당한 인터넷우체국 전면 재구축…\"보안취약점 조치\"(종합)",
      "dup": true
-    },
-    {
-     "org": "망고페이",
-     "date": "2026-12-01",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 망고페이 두 차례 해킹…결제·청구 고객 1,429명 개인정보 유출",
-     "dup": false
     },
     {
      "org": "한전",
@@ -6708,6 +6708,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "possible",
      "title": "교계, 사이버 공격 노출 확산⋯ 보안 ‘비상등’ 켜졌다",
+     "dup": false
+    },
+    {
+     "org": "망고페이",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "망고페이, 잇단 해킹에 관리자 시스템 분리…가맹점 관리 시스템 전면 개편",
      "dup": false
     },
     {
@@ -6907,7 +6915,7 @@ window.SIT_TREND = {
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "삼성증권, 개인정보 유출 고객 보호안 발표…\"2차 피해 전액 보상\"",
+     "title": "삼성증권, 개인정보 유출 1만3895명으로 늘어…고객당 3만원 지급",
      "dup": true
     },
     {
@@ -6916,14 +6924,6 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "KCPO, 개인정보 유출 대응 방안 논의",
-     "dup": false
-    },
-    {
-     "org": "중견",
-     "date": "2026-12-04",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "중견·대규모 기업 랜섬웨어 몸값 요구 200만달러로 '껑충'... 복구 비용도 2배",
      "dup": false
     },
     {
@@ -7039,14 +7039,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "람보르기니",
-     "date": "2026-12-05",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost",
-     "dup": false
-    },
-    {
      "org": "이야기모바일",
      "date": "2026-12-05",
      "type": "privacy_leak",
@@ -7149,10 +7141,18 @@ window.SIT_TREND = {
      "pii": "none",
      "title": "LG엔솔, 사이버 공격에 시스템 차단…\"피해 규모 확인 중\"",
      "dup": false
+    },
+    {
+     "org": "중견",
+     "date": "2026-12-06",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "중견·대규모 기업 랜섬웨어 몸값 요구 200만달러로 '껑충'... 복구 비용도 2배",
+     "dup": false
     }
    ],
-   "count": 67,
-   "pii": 38
+   "count": 66,
+   "pii": 37
   }
  }
 };
