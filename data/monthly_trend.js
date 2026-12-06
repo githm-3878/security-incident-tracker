@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T15:03:31+09:00",
+ "generated_at": "2026-12-06T17:55:14+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5922,10 +5922,10 @@ window.SIT_TREND = {
     },
     {
      "org": "에브리존",
-     "date": "2026-11-07",
+     "date": "2026-11-06",
      "type": "ransomware",
      "pii": "none",
-     "title": "에브리존, AIS 2026서 ‘화이트디펜더’ 소개…랜섬웨어 실시간 차단부터 파일 복원까지",
+     "title": "에브리존, 리눅스 서버용 랜섬웨어 대응 솔루션 GS인증 1등급 획득",
      "dup": true
     },
     {
@@ -5969,14 +5969,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "메타엠",
-     "date": "2026-11-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
-     "dup": false
-    },
-    {
      "org": "멀티캠퍼스",
      "date": "2026-11-12",
      "type": "privacy_leak",
@@ -5990,6 +5982,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "‘코인마켓 1호 신고’ 플라이빗도 개인정보 유출⋯고객 40명 피해",
+     "dup": false
+    },
+    {
+     "org": "메타엠",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
      "dup": false
     },
     {
@@ -6221,7 +6221,7 @@ window.SIT_TREND = {
      "date": "2026-11-20",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "컬리서 1만여명 개인정보 유출…“최대 15만원 적립금 보상”",
+     "title": "컬리 개인정보 유출 사고, 큐레이터 1만699명·일반 고객 2명 피해",
      "dup": false
     },
     {
@@ -6385,20 +6385,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "CJ올리브영",
-     "date": "2026-11-26",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
-     "dup": true
-    },
-    {
      "org": "수협은행",
      "date": "2026-11-26",
      "type": "hacking",
      "pii": "confirmed",
      "title": "수협은행도 해킹에 뚫렸다…고객 54명 정보 유출",
      "dup": false
+    },
+    {
+     "org": "CJ올리브영",
+     "date": "2026-11-26",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
+     "dup": true
     },
     {
      "org": "전북은행",
@@ -6485,7 +6485,7 @@ window.SIT_TREND = {
      "date": "2026-11-30",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "KT스카이라이프, 고객 7만여명 개인정보 유출",
+     "title": "KT스카이라이프, 고객정보 유출에 접속 차단·개별 안내",
      "dup": false
     },
     {
@@ -6623,19 +6623,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "삼성화재",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "삼성화재, 위탁업체 해킹에 고객 휴대전화번호 18건 유출",
-     "dup": false
-    },
-    {
      "org": "픽스앤컴",
      "date": "2026-12-02",
      "type": "ransomware",
      "pii": "none",
      "title": "픽스앤컴, 의료데이터 보안·랜섬웨어 실시간 복구 솔루션 도입 추진",
+     "dup": false
+    },
+    {
+     "org": "삼성화재",
+     "date": "2026-12-02",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "삼성화재 위탁업체 해킹으로 고객 18명 '정보유출'",
      "dup": false
     },
     {
@@ -6652,14 +6652,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "인제대·부산대·충남대 등 대학 18곳 약 7만 계정 해킹 피해…부산대 공지·교육부 집계 24배 차이(종합)",
-     "dup": false
-    },
-    {
-     "org": "소개팅",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[속보] 소개팅 앱 '아만다' 해킹…익명 게시판 작성자 정보까지 유출",
      "dup": false
     },
     {
@@ -6716,6 +6708,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "메타엠 AI 컨택센터 해킹, 코인원·번개장터 등 개인정보 유출… AICC 보안망 흔들",
+     "dup": false
+    },
+    {
+     "org": "교계",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "교계, 사이버 공격 노출 확산⋯ 보안 ‘비상등’ 켜졌다",
      "dup": false
     },
     {
@@ -6855,6 +6855,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "소개팅",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
+     "dup": false
+    },
+    {
      "org": "NC",
      "date": "2026-12-03",
      "type": "hacking",
@@ -6895,19 +6903,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "삼성전자",
-     "date": "2026-12-04",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "[개인정보 유출 사건] ‘삼성전자 고객정보 유출’ 집단 소송 3라운드 본격적 시작",
-     "dup": false
-    },
-    {
      "org": "웰컴페이먼츠",
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "possible",
      "title": "웰컴페이먼츠 해킹, 카드번호 일부도 유출됐다…고객 35명 추가 통지",
+     "dup": false
+    },
+    {
+     "org": "한전KDN",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "드론 제어권 탈취·정찰 영상 유출 막는다…한전KDN, '이파워 크립토'로 국방 안보 방패 확장",
      "dup": false
     },
     {
@@ -6923,7 +6931,7 @@ window.SIT_TREND = {
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "삼성증권, 개인정보 유출 고객 보호안 발표…\"2차 피해 전액 보상\"",
+     "title": "삼성증권, 개인정보 유출 1만3895명으로 늘어…고객당 3만원 지급",
      "dup": true
     },
     {
@@ -6994,7 +7002,7 @@ window.SIT_TREND = {
      "org": "화순전남대병원",
      "date": "2026-12-04",
      "type": "ransomware",
-     "pii": "none",
+     "pii": "possible",
      "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
      "dup": false
     },
@@ -7015,6 +7023,14 @@ window.SIT_TREND = {
      "dup": true
     },
     {
+     "org": "큰사람커넥트",
+     "date": "2026-12-04",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "큰사람커넥트, 알뜰폰 '이야기모바일' 회원정보 유출",
+     "dup": false
+    },
+    {
      "org": "AI로",
      "date": "2026-12-05",
      "type": "hacking",
@@ -7025,7 +7041,7 @@ window.SIT_TREND = {
     {
      "org": "해비치호텔앤드리조트",
      "date": "2026-12-05",
-     "type": "privacy_leak",
+     "type": "hacking",
      "pii": "confirmed",
      "title": "[단독]해비치호텔앤드리조트, 회원 개인정보 유출",
      "dup": false
@@ -7133,10 +7149,18 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "평강제일교회, 위탁업체 해킹으로 교인 4,788명 개인정보 유출",
      "dup": false
+    },
+    {
+     "org": "공소청",
+     "date": "2026-12-06",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야",
+     "dup": false
     }
    ],
-   "count": 65,
-   "pii": 38
+   "count": 68,
+   "pii": 39
   }
  }
 };
