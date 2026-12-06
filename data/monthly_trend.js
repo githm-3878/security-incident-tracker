@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-07T04:57:38+09:00",
+ "generated_at": "2026-12-07T05:53:25+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5969,14 +5969,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "메타엠",
-     "date": "2026-11-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
-     "dup": false
-    },
-    {
      "org": "멀티캠퍼스",
      "date": "2026-11-12",
      "type": "privacy_leak",
@@ -5990,6 +5982,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "‘코인마켓 1호 신고’ 플라이빗도 개인정보 유출⋯고객 40명 피해",
+     "dup": false
+    },
+    {
+     "org": "메타엠",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
      "dup": false
     },
     {
@@ -6014,14 +6014,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "한화오션, 해킹 방어시스템 VLCC 인도 국내 첫 선박 인도 전 사이버 보안 인증",
-     "dup": false
-    },
-    {
-     "org": "SKT",
-     "date": "2026-11-13",
-     "type": "hacking",
-     "pii": "none",
-     "title": "SKT 침해사고 뒤 '성실성' 평가 90% 회복…고객을 직접 보호한 조치에 높은 평가",
      "dup": false
     },
     {
@@ -6113,19 +6105,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "메가커피",
-     "date": "2026-11-17",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메가커피 고객정보 유출 사고…\"위탁업체 서버 해킹이 원인\"",
-     "dup": false
-    },
-    {
      "org": "레고랜드",
      "date": "2026-11-17",
      "type": "hacking",
      "pii": "confirmed",
      "title": "레고랜드서 개인정보 유출 사태...연간회원 정보 털려",
+     "dup": false
+    },
+    {
+     "org": "메가커피",
+     "date": "2026-11-17",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메가커피 고객정보 유출 사고…\"위탁업체 서버 해킹이 원인\"",
      "dup": false
     },
     {
@@ -6305,6 +6297,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "가상자산",
+     "date": "2026-11-23",
+     "type": "hacking",
+     "pii": "none",
+     "title": "가상자산 해킹 피해, 사업자 과실 없어도 배상…금융사 수준 규제 도입",
+     "dup": true
+    },
+    {
      "org": "삼성그룹",
      "date": "2026-11-23",
      "type": "ransomware",
@@ -6342,14 +6342,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "디지털자산업자, 해킹 피해 과실 없어도 배상…금융사 수준 규제",
-     "dup": false
-    },
-    {
-     "org": "가상자산업자",
-     "date": "2026-11-25",
-     "type": "hacking",
-     "pii": "none",
-     "title": "가상자산업자 '해킹피해' 과실 없어도 배상한다",
      "dup": false
     },
     {
@@ -6449,6 +6441,14 @@ window.SIT_TREND = {
      "dup": true
     },
     {
+     "org": "이나인페이",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "none",
+     "title": "이나인페이 해킹 피해 25억…역대 최대 규모",
+     "dup": false
+    },
+    {
      "org": "팸텍",
      "date": "2026-11-27",
      "type": "ransomware",
@@ -6461,7 +6461,7 @@ window.SIT_TREND = {
      "date": "2026-11-27",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "인터넷우체국도 털렸다…하루치만 11.3만명 개인정보 유출",
+     "title": "인터넷우체국 개인정보 유출…하루치만 11만명 이상",
      "dup": false
     },
     {
@@ -6521,14 +6521,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "이나인페이",
-     "date": "2026-11-30",
-     "type": "hacking",
-     "pii": "none",
-     "title": "25억 해킹 피해 이나인페이 “고객 돈 아닌 운영자금”",
-     "dup": false
-    },
-    {
      "org": "900연구소",
      "date": "2026-11-30",
      "type": "hacking",
@@ -6537,7 +6529,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 76,
+   "count": 74,
    "pii": 53
   },
   "2026-12": {
@@ -6635,7 +6627,7 @@ window.SIT_TREND = {
      "date": "2026-12-02",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "삼성화재 위탁업체 해킹으로 고객 18명 '정보유출'",
+     "title": "삼성화재, 위탁업체 해킹에 고객정보 유출⋯휴대전화번호 18건",
      "dup": false
     },
     {
@@ -6649,7 +6641,7 @@ window.SIT_TREND = {
     {
      "org": "세이퍼존",
      "date": "2026-12-02",
-     "type": "privacy_leak",
+     "type": "hacking",
      "pii": "confirmed",
      "title": "세이퍼존, ‘사이버 아이언돔’ 10계층 보안 체계 공개…침투·정보유출 대응",
      "dup": false
@@ -7031,6 +7023,14 @@ window.SIT_TREND = {
      "dup": true
     },
     {
+     "org": "보호자",
+     "date": "2026-12-05",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "보호자·자녀 정보까지 뚫렸다…웅진씽크빅, 해킹으로 212건 유출",
+     "dup": false
+    },
+    {
      "org": "옴니커넥트",
      "date": "2026-12-05",
      "type": "hacking",
@@ -7053,6 +7053,14 @@ window.SIT_TREND = {
      "pii": "possible",
      "title": "호주 최대 슈퍼마켓 울워스 해킹…1400만명 고객 정보 유출 우려",
      "dup": false
+    },
+    {
+     "org": "다나와",
+     "date": "2026-12-06",
+     "type": "hacking",
+     "pii": "none",
+     "title": "해킹 사고 열흘 지났는데…다나와, 서비스 완전 정상화는 언제",
+     "dup": true
     },
     {
      "org": "평강제일교회",
@@ -7103,7 +7111,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 60,
+   "count": 61,
    "pii": 36
   }
  }

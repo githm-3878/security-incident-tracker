@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-07T04:56:18+09:00",
+ "generated_at": "2026-12-07T05:52:02+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -180,6 +180,14 @@ window.SIT_AUTO = {
      "aid": "1a18a594121b"
     },
     {
+     "title": "웅진씽크빅 개인정보 유출…내 정보 확인하려면",
+     "publisher": "CBC뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TblFVc3RoY0I4VmdQWlZoZTZ2MlJFNWZ0NktxamxoN3JqdDVQLVh0UFA1SHc2dVR0RVU3bXVKYjh5STEybUhXUXhfWU1XY2pUdHhyLUlFTnpyTjRlcThIWHVfLUFydW9r?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 20:48",
+     "aid": "1c9007b27b41"
+    },
+    {
      "title": "웅진씽크빅도 해킹 사고…직원·교사·고객 정보 212건 유출",
      "publisher": "에너지경제신문",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSYUM3a1A2a2xiWTNDamd5cEFWRmhUaGQ5U2FRUnhLQzhUaW9uTlREYnR0Y2VhZkI1bmZxd0RjbkZIWjF5RDFyd1ltMUpWeEZqbjNKT0ZxVnBrQzNXMDFwcmlzZw?oc=5",
@@ -292,7 +300,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "웅진씽크빅 해킹에 개인정보 212건 유출…자녀 정보도 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 20건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹에 개인정보 212건 유출…자녀 정보도 포함” (애드뉴스인천). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 21건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹에 개인정보 212건 유출…자녀 정보도 포함” (애드뉴스인천). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-06"
   },
   {
@@ -1572,6 +1580,14 @@ window.SIT_AUTO = {
      "aid": "f92f2a43bb96"
     },
     {
+     "title": "삼성화재, 위탁업체 해킹 사고로 고객 18명 휴대전화번호 유출",
+     "publisher": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iNEFNcHdVQ2RaenhOUzFkZkpVaFByVks1RGYtY211b3hsREFfMDhObnM3azhUYnBFMDRod3Q1M2w1ZklIS3llRkY5aXZxaXJwUDlSeWNpM21KUXRi?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 17:12",
+     "aid": "fbb29e50c0c2"
+    },
+    {
      "title": "삼성화재 위탁업체서 고객정보 18건 유출",
      "publisher": "한국금융경제신문",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OS1lrMXBqN3BFUDVOYUdVdDBfY2FQN1NCOEJyT1ZUT2dnZHhnc1k1cUZDMDVKNmF3elNvanNQbVhGRk1idnZoMmx0dkJxeXlTdm56ZXFBTEpxNTdiSHNXUEtzRjhwTzRXV3BQaTVtT0PSAXBBVV95cUxNTktZazFwajdwRVA1TmFHVXQwX2NhUDdTQjhCck9WVE9nZ2R4Z3NZNXFGQzA1SjZhd3pTb2pzUG1YRkZNYnZ2aDJsdHZCcXl5U3ZuemVxQUxKcTU3YkhzV1BLc0Y4cE80V1dwUGk1bU9D?oc=5",
@@ -1722,14 +1738,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 15:53",
      "aid": "9ace7db8019d"
-    },
-    {
-     "title": "삼성화재 고객 18명 개인정보 유출…위탁업체 해킹 여파",
-     "publisher": "동아일보",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Xay1sUkJpSEN5QmFFMzFCeU1KTVoxbk8xWktna19RR0x0bWJYcGh2UzFBWEVFVlZZVDc1TXlpRlU0ME5vNFR1THFOaFpyVUhoOS1HUkZ2RFVNV2dQbEtNNDAwV2Ffd9IBZkFVX3lxTE1Xay1sUkJpSEN5QmFFMzFCeU1KTVoxbk8xWktna19RR0x0bWJYcGh2UzFBWEVFVlZZVDc1TXlpRlU0ME5vNFR1THFOaFpyVUhoOS1HUkZ2RFVNV2dQbEtNNDAwV2Ffdw?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:51",
-     "aid": "8356e3386bac"
     }
    ],
    "org_sector": "finance",
@@ -1748,7 +1756,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 54건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 61건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
