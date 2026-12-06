@@ -1,7 +1,30 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-06T23:54:33+09:00",
+ "generated_at": "2026-12-07T01:50:25+09:00",
  "items": [
+  {
+   "id": "2cc1e5519329",
+   "title": "공소청마저 뚫렸다…반복되는 개인정보 유출, 대책은 없나 - 탐사일보",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzbU5hbWdfakFMck5EcUtyM1ZaemdQUDdfVzk5c3JmckF4TkttOURMOFFHaXNjSUVJVmRlWXRWVTZsZGc2Y3pISTZCUW1qODdpc0JxUmUyZ0VucEpidGxqSFAwaE5MMkw5dEE?oc=5",
+   "source": "탐사일보",
+   "published": "2026-12-07 00:19",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "95ec7c972cbd",
+   "title": "진짜 검사 이름으로 걸려온 가짜 전화…공소청 해킹이 더 위험한 이유 - 뉴스피릿",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqQkRTdmRrWmhSZlpNNDJGYnlVdWVXQ3VzS2k3Y0t6eUlJRy1aYVd2d2w2VWJhd2F4aW9GUmI5dTFReXh0Q3NpVTNHMlhKbmx5VjRIVkNhSk9yWHgybV8tWE9GNVE2ekVKZGRn?oc=5",
+   "source": "뉴스피릿",
+   "published": "2026-12-07 00:00",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "공공기관 해킹 개인정보"
+  },
   {
    "id": "9d6f37b1592d",
    "title": "AI가 앞당긴 해킹 속도…'패치 전 선제 방어 체계 필수' - Dosya Haber",
@@ -252,6 +275,17 @@ window.SIT_CANDIDATES = {
    "query": "쇼핑몰 회원 정보 유출"
   },
   {
+   "id": "3eb4c78e6e51",
+   "title": "화순전남대병원 랜섬웨어 공격받아…“전산장애는 없어” - 전남일보|진일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hWUhraFRBWlk1TFctMVI0a3hDV01uMU81cVdLOFgxclhkQzQycXVsb2dqRTMwX2lzOG1xYjdoMHNkdXlZZ1dkZG41V0hNbVY1dmt5OUhCUWZpd3hUOGhMcmFwcHUzTXdXT3Y0UmszVQ?oc=5",
+   "source": "전남일보|진일보",
+   "published": "2026-12-06 15:49",
+   "keywords": [
+    "랜섬웨어"
+   ],
+   "query": "랜섬웨어 공격 피해"
+  },
+  {
    "id": "bd858e627264",
    "title": "정신건강의학과 진료 경험까지 털렸다, 석 달 새 의료·상담 앱 세 곳 뚫려 - 서울일보",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYMmJKWmtxUFVDUkthdGZyQV9TS1pxNVlKNTY3THNsM21SSVBwWXVpWUJCVGlSUm9zQkhLUlYyLUtCOUZabWVUNGJGYlFQcmdXOWdGbVlXVUJDai1FdDZYa3dacTBVbnN6cE9lZ9IBb0FVX3lxTFBPN0kxYzcxTjN4RUJsSEFveTZfSTR4bFlodjBKMVRYdFhBeGxwNC01WndkaVhLWENMSGhwcEZqTXlzaHhvWDM2YmxqSDhlX1luVzlITmtDT3Voa1V4ZmFZSzBWVmJjQWZadGE0b09LQQ?oc=5",
@@ -356,6 +390,18 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
+  },
+  {
+   "id": "f7c9ae887b2b",
+   "title": "공소청 복지사이트 1.4만명 개인정보 유출…사건 처리 영향 없어 - SBS Biz",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjY0kydlNVOWlHRW5vMklkYi1VTE5SS2VxV2hSZ3Z4ZHh5MGRrZWZFdGdKR3Z4YV9ObllNbFpXNkNMZUszOV9NanlwTUhfY0ZrZVNZ0gFYQVVfeXFMUHhpME05N3N5RkhVYlJWVEVqU3BBTWt0S3ZiVGNhOXNlSmU3SDhfaVI0VHUyZzhQd3hDWDM3bktkRG4talRjeWYxQUlBcFJZQkJkQ1VqTUwtUA?oc=5",
+   "source": "SBS Biz",
+   "published": "2026-12-06 15:20",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "병원 개인정보 유출"
   },
   {
    "id": "64399dc5005a",
@@ -2354,59 +2400,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "침해사고 신고"
-  },
-  {
-   "id": "8225297d821a",
-   "title": "산업은행에 해킹 공격… 퇴직연금 가입정보 유출 - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTVVUSDBESTFDVzlMa3lXR3lnN2FXMm5YNjhBNXpRWlpkM1ZoOGc5RDI1NHRscXhPRGJwbVM5b0I4YkdoLXZKZ0NLbWFpWnoxMlFLbEJSbHV3MGRXSkdZdUh4anJMc3VIWW5UcjFwNWJRaFNLd1pyRnItVVAycnF5ZtIBlAFBVV95cUxQNFh1YXVfUGttMUZhUGdlWkVVX3lEMnRmNVBGNEQ0UV80NHNjWE9HcGFUdWhwd2RBVDJCTTMzbklvYXZWRHBqQW5td1BHVy1zcjBrWk02cktPSEpncGRIbW9ucVlDMDZtTm5mLUJSRHVjYlk3NUJURGlIRHNpRVN0RWloNzNEM3JhcC02SXdSOXhTMmRN?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-04 18:57",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "해킹 정보 유출"
-  },
-  {
-   "id": "e34a26bae161",
-   "title": "은행권 해킹 도미노···국책은행 산은도 고객정보 유출 가능성 - 뉴스웨이",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWWU04NDUyWG5WNWhIQW9lOXFtRmRtOS1KZ0w5Unl2SXlndGY0RUZHQ1lkemVrYnZOU1FMd1J5ckxOVFlhQmpHUU5oc29xUHZvQlZkMGF4b3BfOWZhbzdIWm9BLWlTdHhKN2c?oc=5",
-   "source": "뉴스웨이",
-   "published": "2026-12-04 18:57",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "c54508780042",
-   "title": "한국산업은행 “퇴직연금·뱅킹 시스템 해킹 정황… 개인정보 유출 여부 조사 중” - 천지일보",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uMzJBakgxQ1J3OWFpRWZRTnh1XzdfcEI1TTdWQjUtZWlnYTVUeDJkbTAwWWcxUTJ3OVhfM2lqTzBmRk5FZ0RCX3cyQTVBcHljMjJmSU1oYWNxSjFWTlc1M1puSnpEQVZ4anc?oc=5",
-   "source": "천지일보",
-   "published": "2026-12-04 18:52",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "573ef8c6c6b9",
-   "title": "산업은행도 해킹 피해...금융당국, 5일 현장점검 착수 - MTN 머니투데이방송",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XZmJzQ0s0c1BfVFFpYmNXMFhubGdBTkxSN2dtWXlYR3IzZUxHd1JBeXM4OGNXYmxZV3VMME1sV0xaczBuaWpEODR1bG9LS0tfMF9tZkZ2SHVpNVFiTVVn?oc=5",
-   "source": "MTN 머니투데이방송",
-   "published": "2026-12-04 18:47",
-   "keywords": [
-    "해킹",
-    "금융",
-    "은행"
-   ],
-   "query": "은행 해킹"
   }
  ]
 };

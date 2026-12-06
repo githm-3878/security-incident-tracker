@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T23:55:51+09:00",
+ "generated_at": "2026-12-07T01:51:51+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5833,19 +5833,19 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "한국공인중개사협회",
-     "date": "2026-11-02",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "[단독] 한국공인중개사협회 교육원 서버 해킹 당해…유출 범위 조사중",
-     "dup": false
-    },
-    {
      "org": "G마켓",
      "date": "2026-11-02",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "[단독] G마켓 \"개인정보 유출 고객 전원에 1만 원 지급\"…회원들은 \"난 못 받았다\"",
+     "dup": false
+    },
+    {
+     "org": "한국공인중개사협회",
+     "date": "2026-11-02",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "[단독] 한국공인중개사협회 교육원 서버 해킹 당해…유출 범위 조사중",
      "dup": false
     },
     {
@@ -5922,10 +5922,10 @@ window.SIT_TREND = {
     },
     {
      "org": "에브리존",
-     "date": "2026-11-06",
+     "date": "2026-11-07",
      "type": "ransomware",
      "pii": "none",
-     "title": "에브리존, 리눅스 서버용 랜섬웨어 대응 솔루션 GS인증 1등급 획득",
+     "title": "에브리존, AIS 2026서 ‘화이트디펜더’ 소개…랜섬웨어 실시간 차단부터 파일 복원까지",
      "dup": true
     },
     {
@@ -6145,6 +6145,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "동의대학교",
+     "date": "2026-11-17",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "동의대학교 연구비관리시스템 해킹…개인정보 530명 유출",
+     "dup": false
+    },
+    {
      "org": "진스홀딩스",
      "date": "2026-11-18",
      "type": "privacy_leak",
@@ -6297,6 +6305,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "가상자산",
+     "date": "2026-11-23",
+     "type": "hacking",
+     "pii": "none",
+     "title": "가상자산 해킹 피해, 사업자 과실 없어도 배상…금융사 수준 규제 도입",
+     "dup": true
+    },
+    {
      "org": "삼성그룹",
      "date": "2026-11-23",
      "type": "ransomware",
@@ -6334,14 +6350,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "디지털자산업자, 해킹 피해 과실 없어도 배상…금융사 수준 규제",
-     "dup": false
-    },
-    {
-     "org": "가상자산업자",
-     "date": "2026-11-25",
-     "type": "hacking",
-     "pii": "none",
-     "title": "가상자산업자 '해킹피해' 과실 없어도 배상한다",
      "dup": false
     },
     {
@@ -6401,6 +6409,14 @@ window.SIT_TREND = {
      "dup": true
     },
     {
+     "org": "전북은행",
+     "date": "2026-11-26",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "전북은행도 AI에이전트 해킹에 당했다…467건 정보유출",
+     "dup": false
+    },
+    {
      "org": "과기공제회",
      "date": "2026-11-27",
      "type": "hacking",
@@ -6449,19 +6465,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "전북은행",
-     "date": "2026-11-27",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "전북은행 상대 해킹 공격…고객 등 460여 명 정보 유출",
-     "dup": false
-    },
-    {
      "org": "인터넷우체국",
      "date": "2026-11-27",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "인터넷우체국 개인정보 유출…하루치만 11만명 이상",
+     "title": "인터넷우체국도 털렸다…하루치만 11.3만명 개인정보 유출",
      "dup": false
     },
     {
@@ -6485,7 +6493,7 @@ window.SIT_TREND = {
      "date": "2026-11-30",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "KT스카이라이프, 고객 7만여명 개인정보 유출",
+     "title": "KT스카이라이프, 고객정보 유출에 접속 차단·개별 안내",
      "dup": false
     },
     {
@@ -6530,7 +6538,7 @@ window.SIT_TREND = {
     }
    ],
    "count": 75,
-   "pii": 52
+   "pii": 53
   },
   "2026-12": {
    "orgs": [
@@ -6565,14 +6573,6 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "정부, 해킹당한 인터넷우체국 전면 재구축…\"보안취약점 조치\"(종합)",
      "dup": true
-    },
-    {
-     "org": "망고페이",
-     "date": "2026-12-01",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 망고페이 두 차례 해킹…결제·청구 고객 1,429명 개인정보 유출",
-     "dup": false
     },
     {
      "org": "한전",
@@ -6703,6 +6703,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "망고페이",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "망고페이, 잇단 해킹에 관리자 시스템 분리…가맹점 관리 시스템 전면 개편",
+     "dup": false
+    },
+    {
      "org": "티오더",
      "date": "2026-12-03",
      "type": "hacking",
@@ -6815,14 +6823,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "웅진씽크빅",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
-     "dup": false
-    },
-    {
      "org": "그레이트북스",
      "date": "2026-12-03",
      "type": "privacy_leak",
@@ -6836,6 +6836,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
+     "dup": false
+    },
+    {
+     "org": "웅진씽크빅",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
      "dup": false
     },
     {
@@ -6935,6 +6943,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "로슈",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "none",
+     "title": "로슈, 사이버 공격 의혹에 비상 대응 절차 가동",
+     "dup": false
+    },
+    {
      "org": "화순전남대병원",
      "date": "2026-12-04",
      "type": "ransomware",
@@ -6988,14 +7004,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "도어대시, AI 쓴 해커에 고객 연락처 유출…결제 정보는 무사",
-     "dup": false
-    },
-    {
-     "org": "누적",
-     "date": "2026-12-05",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "[이슈 진단] 더존비즈온·메타엠 이어 누적 고객사 400곳 이상 스펙트라 해킹...네이트 유출 정황, 추가 피해 기업 확산 우려",
      "dup": false
     },
     {

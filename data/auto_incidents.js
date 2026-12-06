@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-06T23:54:33+09:00",
+ "generated_at": "2026-12-07T01:50:25+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -1292,7 +1292,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료",
-   "description": "구글 뉴스에서 자동 수집한 보도 61건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 60건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -1426,6 +1426,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-03",
      "published_at": "2026-12-03 17:01",
      "aid": "bf45a6f4dced"
+    },
+    {
+     "title": "삼성화재, 위탁업체 해킹에 고객 18명 개인정보 유출",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tR0hpaGZpUklSdjZWWDhZWVFwQWpHTmI0ODNYSkpsM0p0R2ZGcG94c01YT1hpY3hDRlFSdldqZ0VZS3FPZnhDdkR5cWNKTGFsT29hV1l5R0xyM1ZWVENOVQ?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 14:00",
+     "aid": "a2792d8077e6"
     },
     {
      "title": "삼성화재, 위탁업체 해킹에 고객 18명 정보 유출",
@@ -1722,14 +1730,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 15:51",
      "aid": "8356e3386bac"
-    },
-    {
-     "title": "삼성화재, 위탁업체 해킹으로 고객 번호 유출",
-     "publisher": "스마트투데이",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JRFI3NWhaVlgwRThINTlTXzA3aGNoaDl1NFVJWVZYSW8yeDFJX1VZdWx0amVaeW9JUHpxT01CYlhlRXoxWXNiaVZfRmRtTDF5NWpIMVpFRVZnUTZ6NFo0?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:51",
-     "aid": "7fdfc81da3e0"
     }
    ],
    "org_sector": "finance",
@@ -1748,7 +1748,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 54건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 55건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -6254,6 +6254,130 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-06"
   },
   {
+   "id": "auto-2026-12-04-785c55c0",
+   "org_name": "화순전남대병원",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-06 15:49",
+   "sources": [
+    {
+     "title": "화순전남대병원 랜섬웨어 공격받아…“전산장애는 없어”",
+     "publisher": "전남일보|진일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hWUhraFRBWlk1TFctMVI0a3hDV01uMU81cVdLOFgxclhkQzQycXVsb2dqRTMwX2lzOG1xYjdoMHNkdXlZZ1dkZG41V0hNbVY1dmt5OUhCUWZpd3hUOGhMcmFwcHUzTXdXT3Y0UmszVQ?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 15:49",
+     "aid": "3eb4c78e6e51"
+    },
+    {
+     "title": "화순전남대병원 해킹 피해…환자 개인정보 유출 가능성",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2MGRYV2dhWkl1SUxUem1JVmNsUW9CbnZfQldndDBJYUJ5VHBrMUpKR0pKMkk4bmR6WHEzUE1EbVFIQmhpUi1NaGdmMEZjRU5LaEc4NFhOWU9hZXJFUlFIaXRqUTM1dw?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 21:44",
+     "aid": "1ac18b78f5f3"
+    },
+    {
+     "title": "화순전남대병원 랜섬웨어 공격 정황…수술 등 차질 無",
+     "publisher": "남도일보",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfeUx5MTRBZVQ3eEpxSGx5S0xzNXFodUZGMGk5SE5EdzRXaklZUFFiTTV0MW1NSDdaTFN0Um1JMG9ONHJYZHpScHJSRU1FaGFlT0RrVzdPaFE3VThOalJLQllMa0VYTDdZTmhiMdIBcEFVX3lxTE9OOFo5SlJmUndERnllV2xqbVFKSDcyQmJWS0JiRHFnTE9VLXA1Mzk2dU5EWmtTdnZXZE4tTUd3a0ZVUGJQYTFmR2tCZUNxbzZBMHFUZE1fZ0h2ZVpoQjVOTTBMRGRnVGxoa0wwTkJPaVg?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 11:13",
+     "aid": "b1d42784f9f9"
+    },
+    {
+     "title": "'랜섬웨어' 화순전남대병원 전산장애…진료·수술도 정상",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xelV0WXNvbmYtQU1IN2tWV0ZZbmkzMkdnSjJkYUNGbEtjekJIUnQtMFB4ZGFzTFVKcVZhT0Y3WThSa01HSEJiTkwzem1RSjl2VWl2VkZ1NFV5VFdWQUlaMNIBeEFVX3lxTE9pdmJCSlpocnhWWG1hMWt4LTFEMmQzWWZaWGhFeFg4Y1g2RFY0djdLTHVObzlIaXNpTVRNQUZtWlJSZFR4aXJmOXg2eFBBSmlkV0pqMmdBUG1ScWNsY2xmZy12R0pwYkZ4ZG9XZHhGVzlOaEJ3QWxXVw?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 10:03",
+     "aid": "71841749fccb"
+    },
+    {
+     "title": "화순전남대병원 랜섬웨어 공격에 전산 장애…\"진료·수술 피해 없어\"",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85d2ZRSlM5MUVoVUZUZWxrNUdjMGlHQ1k4WGdHZHhNMGNMa3JVSGRFNjh6aVJ3QnFUT3VhT1FhYVZyRHBTX2pSSVRqM0dwU3NoX29zaXVpem9ldFlucEZv?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 09:04",
+     "aid": "16be07673ddf"
+    },
+    {
+     "title": "화순전남대병원 전산망 마비…해킹 공격 정황 포착",
+     "publisher": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QVkpMOTY4bF9ERmdYLXFIQlp2UXBwSWdPblJYS05oa0o2YTFadWxmbUotNlVXUkhqSGQyVGFTUFU5Y2ZRc1FPZEprbmpSSkhBRW1N?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 00:09",
+     "aid": "50f26bfc0608"
+    },
+    {
+     "title": "화순전남대병원, 랜섬웨어 추정 전산장애…진료는 정상 진행",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DeVR6SmZ4MmdfZElDS0g1UWxwSHFYaWFXQ0Vnd3hTSndVWXg4cXhTZWo2aFUxSnd0cF9lNHQ0bkVqSFRKZmJZYTY1S3ZVODRmUE1UOHdjNlIyNVlTM3cwWkdtZkdTNjA?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 00:08",
+     "aid": "59a0a87be93b"
+    },
+    {
+     "title": "화순전남대병원 랜섬웨어 공격 전산장애 진료 정상",
+     "publisher": "의약일보",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mdU5tTVdOUzFneUVvdEpYVHJUTW9QdGpwQWxkSXAxYXJ1LUdBNUJLXzd2TUtzQ1lBR0JtdC1JMWVHbEtZUnljcWtzbmlMMXB6d3R1Zg?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 00:00",
+     "aid": "7b6778702484"
+    },
+    {
+     "title": "화순전남대병원 전산망 마비…해킹 공격 정황 포착 : 기업·산업",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ldjd4R3VnYmdoOGtlRzhrVUs1aHNuS2Q2UFQ3Y19mT3BFQXlkd08zRXhEOTVfdEpuRkt4VkZNcktPY1ZNT3lfOXRTOA?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 00:00",
+     "aid": "6acd90713824"
+    },
+    {
+     "title": "화순전남대병원 랜섬웨어 추정 전산장애…국정원 조사 착수",
+     "publisher": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CWjFlSFdhMVBpaGE5V3VTYTkyc25QTndYMEg1b2hjQkpkTm5rWTY5TkhCUG1NZFZQZFJSMUl5NHpud1FKTXRzbnhzSUdiT3NjR2FrbEJVREtBZHkxV2NxQUtrT3c?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 23:10",
+     "aid": "b586d1720b17"
+    },
+    {
+     "title": "화순전남대병원, 랜섬웨어 공격···진료는 정상",
+     "publisher": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0YzNJMk9RYWpwd2lIZEtHMm9SekRpbndhSk1IVVVBOXozRHg0VlNFbkxqV3hIbWNkd3c2LVpWam9tcF9zX1MyMG5uaEJTZEhMdHR5eHcxVUpDd9IBX0FVX3lxTE9xQUFVTVdvN1loRkRoUzZzMkpwb1htVjdtVTBTTWM4aVFnVzBiTUV6c1NSQkpOR2lXTnY4TkdxQ1dxbE1YRWNRdUctM3J4VC1LcGxLbENKenl4WlAwa0ZZ?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 22:50",
+     "aid": "9450c21f54c7"
+    },
+    {
+     "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UR2M0eVFfWFBjc3lfU0VhQjJubTRYbms1M1lzcmZhX1BLbklfODNoR1JhaU9fblNuZV8xcU1aU3MtVUQ4S24yeFh3NXQyZUpjRUxvbGFCckE5ZVozbTBabdIBYEFVX3lxTE5UR2M0eVFfWFBjc3lfU0VhQjJubTRYbms1M1lzcmZhX1BLbklfODNoR1JhaU9fblNuZV8xcU1aU3MtVUQ4S24yeFh3NXQyZUpjRUxvbGFCckE5ZVozbTBabQ?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 22:33",
+     "aid": "250cb8a32135"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "ransomware",
+   "pii": "possible",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "화순전남대병원 랜섬웨어 공격받아…“전산장애는 없어”",
+   "description": "구글 뉴스에서 자동 수집한 보도 12건을 하나의 사고로 묶었습니다. 최신 보도: “화순전남대병원 랜섬웨어 공격받아…“전산장애는 없어”” (전남일보|진일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-06"
+  },
+  {
    "id": "auto-2026-12-05-7234bf53",
    "org_name": "해비치호텔앤드리조트",
    "org_subsector": null,
@@ -6464,122 +6588,6 @@ window.SIT_AUTO = {
    "summary": "미네소타, 랜섬웨어 두 번 당한 위노나 카운티에 36만 달러 지원…몸값 12만 달러는 뺐다",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “미네소타, 랜섬웨어 두 번 당한 위노나 카운티에 36만 달러 지원…몸값 12만 달러는 뺐다” (위키트리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-06"
-  },
-  {
-   "id": "auto-2026-12-04-785c55c0",
-   "org_name": "화순전남대병원",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05 21:44",
-   "sources": [
-    {
-     "title": "화순전남대병원 해킹 피해…환자 개인정보 유출 가능성",
-     "publisher": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2MGRYV2dhWkl1SUxUem1JVmNsUW9CbnZfQldndDBJYUJ5VHBrMUpKR0pKMkk4bmR6WHEzUE1EbVFIQmhpUi1NaGdmMEZjRU5LaEc4NFhOWU9hZXJFUlFIaXRqUTM1dw?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 21:44",
-     "aid": "1ac18b78f5f3"
-    },
-    {
-     "title": "화순전남대병원 랜섬웨어 공격 정황…수술 등 차질 無",
-     "publisher": "남도일보",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfeUx5MTRBZVQ3eEpxSGx5S0xzNXFodUZGMGk5SE5EdzRXaklZUFFiTTV0MW1NSDdaTFN0Um1JMG9ONHJYZHpScHJSRU1FaGFlT0RrVzdPaFE3VThOalJLQllMa0VYTDdZTmhiMdIBcEFVX3lxTE9OOFo5SlJmUndERnllV2xqbVFKSDcyQmJWS0JiRHFnTE9VLXA1Mzk2dU5EWmtTdnZXZE4tTUd3a0ZVUGJQYTFmR2tCZUNxbzZBMHFUZE1fZ0h2ZVpoQjVOTTBMRGRnVGxoa0wwTkJPaVg?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 11:13",
-     "aid": "b1d42784f9f9"
-    },
-    {
-     "title": "'랜섬웨어' 화순전남대병원 전산장애…진료·수술도 정상",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xelV0WXNvbmYtQU1IN2tWV0ZZbmkzMkdnSjJkYUNGbEtjekJIUnQtMFB4ZGFzTFVKcVZhT0Y3WThSa01HSEJiTkwzem1RSjl2VWl2VkZ1NFV5VFdWQUlaMNIBeEFVX3lxTE9pdmJCSlpocnhWWG1hMWt4LTFEMmQzWWZaWGhFeFg4Y1g2RFY0djdLTHVObzlIaXNpTVRNQUZtWlJSZFR4aXJmOXg2eFBBSmlkV0pqMmdBUG1ScWNsY2xmZy12R0pwYkZ4ZG9XZHhGVzlOaEJ3QWxXVw?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 10:03",
-     "aid": "71841749fccb"
-    },
-    {
-     "title": "화순전남대병원 랜섬웨어 공격에 전산 장애…\"진료·수술 피해 없어\"",
-     "publisher": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85d2ZRSlM5MUVoVUZUZWxrNUdjMGlHQ1k4WGdHZHhNMGNMa3JVSGRFNjh6aVJ3QnFUT3VhT1FhYVZyRHBTX2pSSVRqM0dwU3NoX29zaXVpem9ldFlucEZv?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 09:04",
-     "aid": "16be07673ddf"
-    },
-    {
-     "title": "화순전남대병원 전산망 마비…해킹 공격 정황 포착",
-     "publisher": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QVkpMOTY4bF9ERmdYLXFIQlp2UXBwSWdPblJYS05oa0o2YTFadWxmbUotNlVXUkhqSGQyVGFTUFU5Y2ZRc1FPZEprbmpSSkhBRW1N?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 00:09",
-     "aid": "50f26bfc0608"
-    },
-    {
-     "title": "화순전남대병원, 랜섬웨어 추정 전산장애…진료는 정상 진행",
-     "publisher": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DeVR6SmZ4MmdfZElDS0g1UWxwSHFYaWFXQ0Vnd3hTSndVWXg4cXhTZWo2aFUxSnd0cF9lNHQ0bkVqSFRKZmJZYTY1S3ZVODRmUE1UOHdjNlIyNVlTM3cwWkdtZkdTNjA?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 00:08",
-     "aid": "59a0a87be93b"
-    },
-    {
-     "title": "화순전남대병원 랜섬웨어 공격 전산장애 진료 정상",
-     "publisher": "의약일보",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mdU5tTVdOUzFneUVvdEpYVHJUTW9QdGpwQWxkSXAxYXJ1LUdBNUJLXzd2TUtzQ1lBR0JtdC1JMWVHbEtZUnljcWtzbmlMMXB6d3R1Zg?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 00:00",
-     "aid": "7b6778702484"
-    },
-    {
-     "title": "화순전남대병원 전산망 마비…해킹 공격 정황 포착 : 기업·산업",
-     "publisher": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ldjd4R3VnYmdoOGtlRzhrVUs1aHNuS2Q2UFQ3Y19mT3BFQXlkd08zRXhEOTVfdEpuRkt4VkZNcktPY1ZNT3lfOXRTOA?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 00:00",
-     "aid": "6acd90713824"
-    },
-    {
-     "title": "화순전남대병원 랜섬웨어 추정 전산장애…국정원 조사 착수",
-     "publisher": "Dosya Haber",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CWjFlSFdhMVBpaGE5V3VTYTkyc25QTndYMEg1b2hjQkpkTm5rWTY5TkhCUG1NZFZQZFJSMUl5NHpud1FKTXRzbnhzSUdiT3NjR2FrbEJVREtBZHkxV2NxQUtrT3c?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 23:10",
-     "aid": "b586d1720b17"
-    },
-    {
-     "title": "화순전남대병원, 랜섬웨어 공격···진료는 정상",
-     "publisher": "경향신문",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0YzNJMk9RYWpwd2lIZEtHMm9SekRpbndhSk1IVVVBOXozRHg0VlNFbkxqV3hIbWNkd3c2LVpWam9tcF9zX1MyMG5uaEJTZEhMdHR5eHcxVUpDd9IBX0FVX3lxTE9xQUFVTVdvN1loRkRoUzZzMkpwb1htVjdtVTBTTWM4aVFnVzBiTUV6c1NSQkpOR2lXTnY4TkdxQ1dxbE1YRWNRdUctM3J4VC1LcGxLbENKenl4WlAwa0ZZ?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 22:50",
-     "aid": "9450c21f54c7"
-    },
-    {
-     "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UR2M0eVFfWFBjc3lfU0VhQjJubTRYbms1M1lzcmZhX1BLbklfODNoR1JhaU9fblNuZV8xcU1aU3MtVUQ4S24yeFh3NXQyZUpjRUxvbGFCckE5ZVozbTBabdIBYEFVX3lxTE5UR2M0eVFfWFBjc3lfU0VhQjJubTRYbms1M1lzcmZhX1BLbklfODNoR1JhaU9fblNuZV8xcU1aU3MtVUQ4S24yeFh3NXQyZUpjRUxvbGFCckE5ZVozbTBabQ?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 22:33",
-     "aid": "250cb8a32135"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "ransomware",
-   "pii": "possible",
-   "occurred_date": "2026-12-04",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-04",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "화순전남대병원 해킹 피해…환자 개인정보 유출 가능성",
-   "description": "구글 뉴스에서 자동 수집한 보도 11건을 하나의 사고로 묶었습니다. 최신 보도: “화순전남대병원 해킹 피해…환자 개인정보 유출 가능성” (KBS 뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-05"
   },
   {
    "id": "auto-2026-11-27-d75b18a6",
