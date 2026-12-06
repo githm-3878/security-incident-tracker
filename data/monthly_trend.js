@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T12:59:54+09:00",
+ "generated_at": "2026-12-06T14:07:07+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6073,19 +6073,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "서울시립대",
-     "date": "2026-11-16",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "서울시립대 홈페이지 해킹으로 개인정보 유출...경찰에 수사 의뢰",
-     "dup": false
-    },
-    {
      "org": "NHN두레이",
      "date": "2026-11-16",
      "type": "hacking",
      "pii": "confirmed",
      "title": "NHN두레이 해킹에 의료기기 임직원 개인정보 유출",
+     "dup": false
+    },
+    {
+     "org": "서울시립대",
+     "date": "2026-11-16",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "서울시립대 홈페이지 해킹으로 개인정보 유출...경찰에 수사 의뢰",
      "dup": false
     },
     {
@@ -6145,14 +6145,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "동의대학교",
-     "date": "2026-11-17",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "동의대학교 연구비관리시스템 해킹…개인정보 530명 유출",
-     "dup": false
-    },
-    {
      "org": "진스홀딩스",
      "date": "2026-11-18",
      "type": "privacy_leak",
@@ -6209,19 +6201,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "스웨즈락코리아",
-     "date": "2026-11-19",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 스웨즈락코리아 개인정보 침해사고…3만명 정보 영향",
-     "dup": false
-    },
-    {
      "org": "배재대",
      "date": "2026-11-19",
      "type": "hacking",
      "pii": "confirmed",
      "title": "배재대, LMS·학사시스템 해킹에 개인정보 유출",
+     "dup": false
+    },
+    {
+     "org": "스웨즈락코리아",
+     "date": "2026-11-19",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독] 스웨즈락코리아 개인정보 침해사고…3만명 정보 영향",
      "dup": false
     },
     {
@@ -6361,20 +6353,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "한국투자저축은행",
+     "date": "2026-11-25",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "한국투자저축은행 해킹… 고객 8만6000여명 개인정보 유출",
+     "dup": false
+    },
+    {
      "org": "빗썸",
      "date": "2026-11-25",
      "type": "hacking",
      "pii": "possible",
      "title": "빗썸, 해킹 피해 추가 확인… 보름 넘게 해킹 사실 몰라",
      "dup": true
-    },
-    {
-     "org": "한국투자저축은행",
-     "date": "2026-11-25",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "한국투자저축은행 8만6천여 명 고객정보 유출…모바일웹 해킹",
-     "dup": false
     },
     {
      "org": "경남대",
@@ -6393,6 +6385,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "CJ올리브영",
+     "date": "2026-11-26",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
+     "dup": true
+    },
+    {
      "org": "수협은행",
      "date": "2026-11-26",
      "type": "hacking",
@@ -6401,12 +6401,12 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "CJ올리브영",
+     "org": "전북은행",
      "date": "2026-11-26",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
-     "dup": true
+     "title": "전북은행도 AI에이전트 해킹에 당했다…467건 정보유출",
+     "dup": false
     },
     {
      "org": "과기공제회",
@@ -6454,14 +6454,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "이나인페이 해킹 피해 25억…역대 최대 규모",
-     "dup": false
-    },
-    {
-     "org": "전북은행",
-     "date": "2026-11-27",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "전북은행 상대 해킹 공격…고객 등 460여 명 정보 유출",
      "dup": false
     },
     {
@@ -6537,8 +6529,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 76,
-   "pii": 53
+   "count": 75,
+   "pii": 52
   },
   "2026-12": {
    "orgs": [
@@ -6546,7 +6538,7 @@ window.SIT_TREND = {
      "org": "골프존카운티",
      "date": "2026-12-01",
      "type": "hacking",
-     "pii": "possible",
+     "pii": "confirmed",
      "title": "[단독] 골프존카운티 해킹…고객 이름·연락처·골프장 예약정보 유출 가능성",
      "dup": false
     },
@@ -6572,14 +6564,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "정부, 해킹당한 인터넷우체국 전면 재구축…\"보안취약점 조치\"(종합)",
-     "dup": true
-    },
-    {
-     "org": "쿠팡",
-     "date": "2026-12-01",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "과기부 \"국내 온라인 쇼핑몰·대학 등 해킹 확인…쿠팡 미포함\"",
      "dup": true
     },
     {
@@ -6871,14 +6855,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "KT 계열사",
-     "date": "2026-12-03",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "KT 계열사 잇단 개인정보 유출…새노조, 박윤영에 경영 쇄신 촉구",
-     "dup": false
-    },
-    {
      "org": "NC",
      "date": "2026-12-03",
      "type": "hacking",
@@ -7119,6 +7095,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "쿠팡",
+     "date": "2026-12-05",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "쿠팡 사태 1년, 이번엔 11번가…유통업계 잇단 개인정보 유출",
+     "dup": true
+    },
+    {
      "org": "보호자",
      "date": "2026-12-05",
      "type": "hacking",
@@ -7159,7 +7143,7 @@ window.SIT_TREND = {
      "dup": true
     }
    ],
-   "count": 67,
+   "count": 66,
    "pii": 37
   }
  }
