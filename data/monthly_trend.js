@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T19:56:21+09:00",
+ "generated_at": "2026-12-06T20:52:28+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5969,14 +5969,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "메타엠",
-     "date": "2026-11-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
-     "dup": false
-    },
-    {
      "org": "멀티캠퍼스",
      "date": "2026-11-12",
      "type": "privacy_leak",
@@ -5990,6 +5982,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "‘코인마켓 1호 신고’ 플라이빗도 개인정보 유출⋯고객 40명 피해",
+     "dup": false
+    },
+    {
+     "org": "메타엠",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
      "dup": false
     },
     {
@@ -6014,14 +6014,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "한화오션, 해킹 방어시스템 VLCC 인도 국내 첫 선박 인도 전 사이버 보안 인증",
-     "dup": false
-    },
-    {
-     "org": "SKT",
-     "date": "2026-11-13",
-     "type": "hacking",
-     "pii": "none",
-     "title": "SKT 침해사고 뒤 '성실성' 평가 90% 회복…고객을 직접 보호한 조치에 높은 평가",
      "dup": false
     },
     {
@@ -6529,7 +6521,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 75,
+   "count": 74,
    "pii": 52
   },
   "2026-12": {
@@ -6657,7 +6649,7 @@ window.SIT_TREND = {
     {
      "org": "세이퍼존",
      "date": "2026-12-02",
-     "type": "privacy_leak",
+     "type": "hacking",
      "pii": "confirmed",
      "title": "세이퍼존, ‘사이버 아이언돔’ 10계층 보안 체계 공개…침투·정보유출 대응",
      "dup": false
@@ -6724,6 +6716,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "티오더 해킹에 점주·고객 정보 유출…매장 비밀번호·고객 이용기록까지",
+     "dup": false
+    },
+    {
+     "org": "NC다이노스",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "NC다이노스, 사이버 침해로 개인정보 유출…“2차 피해 주의”",
      "dup": false
     },
     {
@@ -6815,14 +6815,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "NC다이노스",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "NC다이노스 홈페이지 회원 개인정보 털렸다",
-     "dup": false
-    },
-    {
      "org": "KT텔레캅",
      "date": "2026-12-03",
      "type": "misconfig",
@@ -6847,19 +6839,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "소개팅",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
-     "dup": false
-    },
-    {
      "org": "웅진씽크빅",
      "date": "2026-12-03",
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
+     "dup": false
+    },
+    {
+     "org": "소개팅",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
      "dup": false
     },
     {
@@ -6900,14 +6892,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "AWS \"AI 확산 속 소프트웨어 공급망 침해 사고 3배 늘어\"",
-     "dup": false
-    },
-    {
-     "org": "웰컴페이먼츠",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "웰컴페이먼츠 해킹, 카드번호 일부도 유출됐다…고객 35명 추가 통지",
      "dup": false
     },
     {
@@ -7167,7 +7151,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 68,
+   "count": 67,
    "pii": 38
   }
  }

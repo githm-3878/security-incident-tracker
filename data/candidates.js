@@ -1,7 +1,19 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-06T19:54:57+09:00",
+ "generated_at": "2026-12-06T20:51:06+09:00",
  "items": [
+  {
+   "id": "50d0e98b9682",
+   "title": "공소청 복지망 침해로 1만3927명 정보 유출... 검사 사칭 피싱 주의 - 보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91QVJtMTBnNWFQakNoXzgtUlNaeWdXcUZ1VHZFN3lJSVZxQWhpZ2tLOFo1cVRnRXNLTlVpNlRudUZmb1k4SHVsRHF2aWw4WnlVbUF5Y3U0VExuZmFNYS1MN25qSWZ1em9Vc2E4?oc=5",
+   "source": "보안뉴스",
+   "published": "2026-12-06 20:10",
+   "keywords": [
+    "유출",
+    "침해"
+   ],
+   "query": "침해사고 신고"
+  },
   {
    "id": "2c76e4fa5e4b",
    "title": "공소청 직원 전용 사이트 해킹…1만 3천여 명 정보 유출 - JTBC",
@@ -1398,6 +1410,19 @@ window.SIT_CANDIDATES = {
    "query": "회원정보 유출"
   },
   {
+   "id": "c4995e7e8c0d",
+   "title": "산업은행도 해킹…퇴직연금 가입정보 유출 가능성 - 한겨레",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UalBLdWR1bWQ5Z3o5SG5PcGF1UXIyY2NmUFU0aXU4dER1OTNlcko2MHNkaHJMQ0N5T1kyb2w2bmpuTm1uZlpSMG0xZk5vYlFlODB0b1N0cWY1MEwzUHFlcGJKUXNOUHc?oc=5",
+   "source": "한겨레",
+   "published": "2026-12-05 16:08",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
    "id": "f9578d8356e5",
    "title": "프리텔레콤, 5만7731명 개인정보 유출 확인…요금 납부·셀프개통 주문정보도 - 비건뉴스",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ObC1DRFBmdm5wQUNKTGNPYnpHZTM1dHVIUDA2YlFOSTBHWVJKR0tHZ0tLRFJic3A4YUNXN1NjMTRMNmloUjEzZDE0SFZqZnZISS1tSWRpTFkxdFk1V1UxajZEVk9iQQ?oc=5",
@@ -2386,30 +2411,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
-  },
-  {
-   "id": "e6f99051a04e",
-   "title": "산업은행 ‘퇴직연금·뱅킹 시스템’ 해킹 정황…“신용정보 유출 가능성” - KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OR0pZWjhGejZueDFBMmVCckNramYwQzZpSXRGcGYyYm5QM1hJOUo5Z0tPNEVUdXJaNXRiall5bXFmR19HYllZNFdmQ1FITjE4QkF0d2UyYnJrQVFUSlZfZ0ZCZE9wdw?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-12-04 18:32",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "f9c131b0f1e7",
-   "title": "NH투자증권, 고객 2859명 정보 추가 유출…계좌번호도 포함 - 뉴스저널리즘",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SYlotVGc1ak5RUmZYamhrazFBTzR6SzF0eXNPUThpWmFLV21MRXNQX21CaUIyN1A5WEtIYTllNHlfY2dWeGdIb1oyT2lXS18wVUJ6WVcyVF9sbGtpUzFLR3Z1SEVxRHVHdmE4?oc=5",
-   "source": "뉴스저널리즘",
-   "published": "2026-12-04 18:32",
-   "keywords": [
-    "유출"
-   ],
-   "query": "증권사 해킹 유출"
   }
  ]
 };
