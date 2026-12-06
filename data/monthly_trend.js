@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T17:55:14+09:00",
+ "generated_at": "2026-12-06T18:56:44+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6113,19 +6113,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "레고랜드",
+     "date": "2026-11-17",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "레고랜드서 개인정보 유출 사태...연간회원 정보 털려",
+     "dup": false
+    },
+    {
      "org": "메가커피",
      "date": "2026-11-17",
      "type": "hacking",
      "pii": "confirmed",
      "title": "메타엠 해킹에 ‘메가커피’ 고객 정보도 털려... 휴대전화번호 30건 유출",
-     "dup": false
-    },
-    {
-     "org": "레고랜드",
-     "date": "2026-11-17",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "레고랜드·씨라이프 부산 개인정보 유출 가능성... 입장객 예약 시스템 ‘액세소’ 해킹",
      "dup": false
     },
     {
@@ -6385,20 +6385,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "수협은행",
-     "date": "2026-11-26",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "수협은행도 해킹에 뚫렸다…고객 54명 정보 유출",
-     "dup": false
-    },
-    {
      "org": "CJ올리브영",
      "date": "2026-11-26",
      "type": "hacking",
      "pii": "confirmed",
      "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
      "dup": true
+    },
+    {
+     "org": "수협은행",
+     "date": "2026-11-26",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "수협은행도 해킹에 뚫렸다…고객 54명 정보 유출",
+     "dup": false
     },
     {
      "org": "전북은행",
@@ -6485,7 +6485,7 @@ window.SIT_TREND = {
      "date": "2026-11-30",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "KT스카이라이프, 고객정보 유출에 접속 차단·개별 안내",
+     "title": "KT스카이라이프도 해킹…고객 개인정보 7만여건 유출 피해",
      "dup": false
     },
     {
@@ -6657,10 +6657,18 @@ window.SIT_TREND = {
     {
      "org": "세이퍼존",
      "date": "2026-12-02",
-     "type": "hacking",
+     "type": "privacy_leak",
      "pii": "confirmed",
      "title": "세이퍼존, ‘사이버 아이언돔’ 10계층 보안 체계 공개…침투·정보유출 대응",
      "dup": false
+    },
+    {
+     "org": "대학교",
+     "date": "2026-12-02",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "대학교 18곳서 6만8000개 계정 개인정보 유출…주진우 “해킹 근원지 찾아야”",
+     "dup": true
     },
     {
      "org": "제르코닉스",
@@ -6695,14 +6703,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "티오더",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 티오더, 개인정보 유출사고…어디서 언제 밥 먹었는지까지 털렸다",
-     "dup": false
-    },
-    {
      "org": "컨택센터",
      "date": "2026-12-02",
      "type": "hacking",
@@ -6716,6 +6716,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "possible",
      "title": "교계, 사이버 공격 노출 확산⋯ 보안 ‘비상등’ 켜졌다",
+     "dup": false
+    },
+    {
+     "org": "티오더",
+     "date": "2026-12-03",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "티오더 해킹에 점주·고객 정보 유출…매장 비밀번호·고객 이용기록까지",
      "dup": false
     },
     {
@@ -6756,14 +6764,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "레진코믹스 해킹으로 개인정보 유출…회원 ID부터 환불계좌정보·상담 이력까지",
-     "dup": false
-    },
-    {
-     "org": "비대면진료",
-     "date": "2026-12-03",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "비대면진료 '굿닥'서 환자 9만 명 개인정보 유출",
      "dup": false
     },
     {
@@ -6911,14 +6911,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "한전KDN",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "드론 제어권 탈취·정찰 영상 유출 막는다…한전KDN, '이파워 크립토'로 국방 안보 방패 확장",
-     "dup": false
-    },
-    {
      "org": "트로스트",
      "date": "2026-12-04",
      "type": "hacking",
@@ -6931,7 +6923,7 @@ window.SIT_TREND = {
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "삼성증권, 개인정보 유출 1만3895명으로 늘어…고객당 3만원 지급",
+     "title": "삼성증권, 개인정보 유출 고객 보호안 발표…\"2차 피해 전액 보상\"",
      "dup": true
     },
     {
@@ -7155,12 +7147,28 @@ window.SIT_TREND = {
      "date": "2026-12-06",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야",
+     "title": "공소청 \"전·현직 직원 1만3927명 개인정보 유출\"",
+     "dup": false
+    },
+    {
+     "org": "LG에너지솔루션",
+     "date": "2026-12-06",
+     "type": "hacking",
+     "pii": "none",
+     "title": "[단독]LG에너지솔루션, 외부 사이버 공격에 국내외 시스템 차단",
+     "dup": false
+    },
+    {
+     "org": "LG엔솔",
+     "date": "2026-12-06",
+     "type": "hacking",
+     "pii": "none",
+     "title": "LG엔솔, 사이버 공격에 시스템 차단…\"피해 규모 확인 중\"",
      "dup": false
     }
    ],
    "count": 68,
-   "pii": 39
+   "pii": 38
   }
  }
 };
