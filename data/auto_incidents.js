@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-06T08:45:39+09:00",
+ "generated_at": "2026-12-06T12:58:33+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -9,8 +9,24 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06 08:22",
+   "last_seen": "2026-12-06 11:38",
    "sources": [
+    {
+     "title": "웅진씽크빅, 해킹으로 개인정보 212건 유출",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81RWdyQUthcmhWUGFrOTlvcU1FUW5JczZOUFZjb0JUS09VMzFnczFxczhyRVZ6dVRRYkVwM0xjRXkwLTRTcmlJZE1td0toekkyM0dxdTZjNFlqMUkwYnpqa1Fxb0w2TXc?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 11:38",
+     "aid": "182a77f31018"
+    },
+    {
+     "title": "11번가 이어 웅진씽크빅도 개인정보 유출…자녀 이름·생년월일·진단 이력까지",
+     "publisher": "녹색경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BaWwyajR6SW1pVDNiTmFUeElBOGJhRzJDdUdxOUJoSW9lTWVmM3l6R2VoTnNWenlTUFBuQlBFRU4xeFdUMkRXM0h3S25VQlhBakswbzk0Rk5MOE5CTWlYOFVEMjgzY05Y?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 08:33",
+     "aid": "220a5855169b"
+    },
     {
      "title": "웅진씽크빅 외부 공격에 개인정보 212건 유출…고객·교사·직원 포함",
      "publisher": "국제뉴스",
@@ -18,6 +34,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-06",
      "published_at": "2026-12-06 08:22",
      "aid": "ace583eb57b4"
+    },
+    {
+     "title": "웅진씽크빅 해킹에 고객 자녀 정보까지 털렸다..개인정보 212건 유출",
+     "publisher": "한국정경신문",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zeGRMeGp0VmRrS1pZbkllRE9RakNrNkNsZTZhSnhVSW5fRWQwNGc4M0J1VlpVaDdQdjN6bDA2czhKYnRzMVA2NDFHTDVGNmlBQlE?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 06:48",
+     "aid": "f787771eeb3b"
     },
     {
      "title": "웅진씽크빅 해킹에 고객 자녀 이름·진단이력까지…개인정보 212건 유출",
@@ -152,11 +176,47 @@ window.SIT_AUTO = {
    "leak_count": 212,
    "leak_unit": "건",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (국제뉴스 2026-12-06). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (연합뉴스TV 2026-12-06). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "웅진씽크빅 외부 공격에 개인정보 212건 유출…고객·교사·직원 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 16건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 외부 공격에 개인정보 212건 유출…고객·교사·직원 포함” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "웅진씽크빅, 해킹으로 개인정보 212건 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 19건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅, 해킹으로 개인정보 212건 유출” (연합뉴스TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "auto-2026-12-06-3354fc4b",
+   "org_name": "슈퍼마켓",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06 09:42",
+   "sources": [
+    {
+     "title": "호주 최대 슈퍼마켓 울워스 해킹…1400만명 고객 정보 유출 우려",
+     "publisher": "지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KOEtweUpqa2FuVGp6NnAtempaY0s4UEljVGxyZ01HMVJPY0lObDVUYkVBbVNvc21zMjU2c0ZtMnIxYUN0LXFoeDBMQ0ZRRW94blRPQlR3?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 09:42",
+     "aid": "b0ebfbf3d109"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-06",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-06",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 14000000,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (지디넷코리아 2026-12-06). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "호주 최대 슈퍼마켓 울워스 해킹…1400만명 고객 정보 유출 우려",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “호주 최대 슈퍼마켓 울워스 해킹…1400만명 고객 정보 유출 우려” (지디넷코리아). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-06"
   },
   {
@@ -628,7 +688,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 해킹 피해 확산…7961명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 113건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 115건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -1120,7 +1180,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료",
-   "description": "구글 뉴스에서 자동 수집한 보도 62건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 63건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -1576,7 +1636,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 58건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 56건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -5550,6 +5610,174 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-06-b15a1f1c",
+   "org_name": "지엘아이넷",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06 11:03",
+   "sources": [
+    {
+     "title": "지엘아이넷, 공유기 해킹 조사 중 고객 장비에 원격 접속…시간대와 목적지 공개",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85aHh3bXNqRUhyaGlpYV9feEtvbHRBWGUtLWtoYUlna2NFNlE4WGxkNFo0VGtmRm9zbDdCU2NBX1pxcHE5U0ltUnBjRGxLTVhiOF9QREVUb0lLaVJuNzdlMHZ4eWdId3VZOXJUdw?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 11:03",
+     "aid": "498f442b107b"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-06",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-06",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "지엘아이넷, 공유기 해킹 조사 중 고객 장비에 원격 접속…시간대와 목적지 공개",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “지엘아이넷, 공유기 해킹 조사 중 고객 장비에 원격 접속…시간대와 목적지 공개” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "auto-2026-12-06-c719bd00",
+   "org_name": "옴니커넥트",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06 10:06",
+   "sources": [
+    {
+     "title": "옴니커넥트 해킹, 마인드게이즈 회원 비밀번호·성격검사 결과·시선추적 기록 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sdEpyNDRaXzltNm43dFE0TWtYeDgtTWI5d2VrdGllNjAxZlFpVF95ZHNpbzFxeWJ6S3l0TEhtUEJxX3RTNDdySHlIazk2TjdmYUZqRnJnQWFfUjFEYUJJWHhpYlJ0ZU82MlBLQQ?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 10:06",
+     "aid": "c31a38118ff7"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-06",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-06",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "옴니커넥트 해킹, 마인드게이즈 회원 비밀번호·성격검사 결과·시선추적 기록 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “옴니커넥트 해킹, 마인드게이즈 회원 비밀번호·성격검사 결과·시선추적 기록 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "auto-2026-12-01-f0408820",
+   "org_name": "골프존카운티",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-06 10:02",
+   "sources": [
+    {
+     "title": "골프존카운티, 정보유출 가능성…\"이름·연락처 등\"",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zSUtGMGl3eUs1LWNnSlVCcWRwR19IV0hCR0xJai0ydkdQOHJxRTcwOUlrTzZJelpWQ1NFZjlhY2xRQUFReS1taUplaGF0QUlCZDdFWTQyY3VvYnNQQVhMZNIBeEFVX3lxTFA4Z244b2l6YlVXUlR0QnVrZjJlU0g4QnplbU9ROFgwbFNoOFRvWHpmMXE1YlBESzZ3bzlBOVdqRnkzODh6RGtlcWtFTnpxU3ZnMlRxSmVzb2tzMHZ6ZkxSV2pYUjN0Qi02aHdHX1lhdUFqdGdpdnhRdw?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 10:02",
+     "aid": "2562ba57344f"
+    },
+    {
+     "title": "골프존카운티, 예약정보 유출 위험에 \"정밀 조사 중\"",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzUHljWk8xSmNsTV9HQ0RfR1FOeXMwRUh0ajVrZlN5SG1yVk5BeUt1U3k4RlBYN1I2dVRQYVVZc0RYVXJ3b29VUzBnSERWY3hEemZzc1lFbjV6SXdzVmZGYXk0RnRMQ0dsUmVZ?oc=5",
+     "published_date": "2026-12-05",
+     "published_at": "2026-12-05 02:01",
+     "aid": "4e90d1a91399"
+    },
+    {
+     "title": "골프존카운티, 고객 정보 유출 가능성…이름·연락처·예약정보 등",
+     "publisher": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83WC01N2l6eG81QUUwTDVHUXNKNVRBUnlwUWxTalQwYWlMVW41YkhGWEdwR2dDT3RTcWtjRHBkekpJZWpnRzNwUUs3Rm1IemR6NFAwZ1RJTVBfUUw3eEVJVlo0eFFjdGJMcHlWY0swNNIBb0FVX3lxTE83WC01N2l6eG81QUUwTDVHUXNKNVRBUnlwUWxTalQwYWlMVW41YkhGWEdwR2dDT3RTcWtjRHBkekpJZWpnRzNwUUs3Rm1IemR6NFAwZ1RJTVBfUUw3eEVJVlo0eFFjdGJMcHlWY0swNA?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 16:52",
+     "aid": "bdd118549496"
+    },
+    {
+     "title": "[단독] 골프존카운티 해킹…고객 이름·연락처·골프장 예약정보 유출 가능성",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uMGZsdFFKUzRkQi1MMl9xc183U2M1cllnTVZVOGM4aUFkYUtNZ1hhQ3lUZ3R6alQta2ZycUdSa21DQzQ4TXFDRWR1ZE1oeVlrREJ3Z3YtUmJSdWduYkZGckUwWjNvMG1iQkFQLQ?oc=5",
+     "published_date": "2026-12-01",
+     "published_at": "2026-12-01 17:00",
+     "aid": "b283f99e4f73"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-01",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-01",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "골프존카운티, 정보유출 가능성…\"이름·연락처 등\"",
+   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “골프존카운티, 정보유출 가능성…\"이름·연락처 등\"” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "auto-2026-12-06-2dae63f6",
+   "org_name": "미네소타",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06 00:21",
+   "sources": [
+    {
+     "title": "미네소타, 랜섬웨어 두 번 당한 위노나 카운티에 36만 달러 지원…몸값 12만 달러는 뺐다",
+     "publisher": "위키트리",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41c0Z1MDNpYXJfbnI3MU9YbnZOeEZoZ2JUME9zMDlaamloSFJ0R1ZxUWxrZmRMdlFmbDBpX0FDVTRZZ3RkdG1XVmU2R2duNjhOVkg5Z2ln?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 00:21",
+     "aid": "2d208c4a369d"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "ransomware",
+   "pii": "none",
+   "occurred_date": "2026-12-06",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-06",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "미네소타, 랜섬웨어 두 번 당한 위노나 카운티에 36만 달러 지원…몸값 12만 달러는 뺐다",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “미네소타, 랜섬웨어 두 번 당한 위노나 카운티에 36만 달러 지원…몸값 12만 달러는 뺐다” (위키트리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-06"
+  },
+  {
    "id": "auto-2026-11-27-d75b18a6",
    "org_name": "쿠팡",
    "org_subsector": null,
@@ -6303,58 +6531,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "[단독]해비치호텔앤드리조트, 회원 개인정보 유출",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독]해비치호텔앤드리조트, 회원 개인정보 유출” (경인매일). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-05"
-  },
-  {
-   "id": "auto-2026-12-01-f0408820",
-   "org_name": "골프존카운티",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-05 02:01",
-   "sources": [
-    {
-     "title": "골프존카운티, 예약정보 유출 위험에 \"정밀 조사 중\"",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzUHljWk8xSmNsTV9HQ0RfR1FOeXMwRUh0ajVrZlN5SG1yVk5BeUt1U3k4RlBYN1I2dVRQYVVZc0RYVXJ3b29VUzBnSERWY3hEemZzc1lFbjV6SXdzVmZGYXk0RnRMQ0dsUmVZ?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 02:01",
-     "aid": "4e90d1a91399"
-    },
-    {
-     "title": "골프존카운티, 고객 정보 유출 가능성…이름·연락처·예약정보 등",
-     "publisher": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83WC01N2l6eG81QUUwTDVHUXNKNVRBUnlwUWxTalQwYWlMVW41YkhGWEdwR2dDT3RTcWtjRHBkekpJZWpnRzNwUUs3Rm1IemR6NFAwZ1RJTVBfUUw3eEVJVlo0eFFjdGJMcHlWY0swNNIBb0FVX3lxTE83WC01N2l6eG81QUUwTDVHUXNKNVRBUnlwUWxTalQwYWlMVW41YkhGWEdwR2dDT3RTcWtjRHBkekpJZWpnRzNwUUs3Rm1IemR6NFAwZ1RJTVBfUUw3eEVJVlo0eFFjdGJMcHlWY0swNA?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 16:52",
-     "aid": "bdd118549496"
-    },
-    {
-     "title": "[단독] 골프존카운티 해킹…고객 이름·연락처·골프장 예약정보 유출 가능성",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uMGZsdFFKUzRkQi1MMl9xc183U2M1cllnTVZVOGM4aUFkYUtNZ1hhQ3lUZ3R6alQta2ZycUdSa21DQzQ4TXFDRWR1ZE1oeVlrREJ3Z3YtUmJSdWduYkZGckUwWjNvMG1iQkFQLQ?oc=5",
-     "published_date": "2026-12-01",
-     "published_at": "2026-12-01 17:00",
-     "aid": "b283f99e4f73"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "possible",
-   "occurred_date": "2026-12-01",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-01",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "골프존카운티, 예약정보 유출 위험에 \"정밀 조사 중\"",
-   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “골프존카운티, 예약정보 유출 위험에 \"정밀 조사 중\"” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -9179,6 +9355,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "아비즈, 개인정보 유출···외부서 퍼블로그 DB 불법 접근",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “아비즈, 개인정보 유출···외부서 퍼블로그 DB 불법 접근” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-11-30"
+  },
+  {
+   "id": "auto-2026-11-30-c8dbe85b",
+   "org_name": "외교부",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30 19:15",
+   "sources": [
+    {
+     "title": "외교부, 개인정보 추가 유출…주민번호·여권번호·국외 계좌번호까지",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14bGpGeExkRHA2SUVjbXJVMUVMZ2NCcFZpbXhJVnl6OXA1N25VQWpKbEdVYjlNam5WSERZbFlLRnI5aW8yZmIyRWJVRFFmam9nR1NYT3FsbEl3MkVPcC1LNXBTNFBodEk?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 19:15",
+     "aid": "fc7e23e52333"
+    }
+   ],
+   "org_sector": "public",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-11-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-11-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "외교부, 개인정보 추가 유출…주민번호·여권번호·국외 계좌번호까지",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “외교부, 개인정보 추가 유출…주민번호·여권번호·국외 계좌번호까지” (뉴스1). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
   },
   {
@@ -14787,6 +14999,14 @@ window.SIT_AUTO = {
   ],
   "2026-11-samsung-securities": [
    {
+    "title": "삼성증권, 정보유출 1727명 추가 확인…임직원 포함 1만3895명",
+    "publisher": "더퍼블릭",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwVmhMWmotTlZhSExwUnVYMmFBVDNrQ3gyclBseUZlQlRoU1BsNzV4OEJYSXM0S3FvM0NvYnpyR0gxLXZVLUhhMWRKc0wxa3B1SEZJY2ZSWFBkcm15QmVVbmF4aHdHQndhb1VV0gFvQVVfeXFMTVAtZ3VmMVBNX2k0bGx2RDRQS0RFcEtzQ3pPS1RjS3hHUWExeER5VzgycHE4SXM0ZUpGb2UwUWtKaUdrcnRLb3R3dFNwUlI3Z0tuUWIyd2tRQXpxVGU4b0sxMEIwTjVxbTJmalRTZUxZ?oc=5",
+    "published_date": "2026-12-06",
+    "published_at": "2026-12-06 08:49",
+    "aid": "6229b697f1a7"
+   },
+   {
     "title": "삼성증권, 개인정보 유출 고객에 최대 1000만원 보상보험 지원",
     "publisher": "라이센스뉴스",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwMG5QcG1kR01paWpnenFZQnVHdUhkNEZYdXpldkMwd2o0Wl9NRjZWR2toQVlWUmN2SkpKeWZ2ZjdqbVNBbUQwS09IdFhDdjVzMF9aNzhibUJvcGwtOFItcndDeWFDUnplU1FV?oc=5",
@@ -15097,14 +15317,6 @@ window.SIT_AUTO = {
     "published_date": "2026-12-04",
     "published_at": "2026-12-04 15:30",
     "aid": "bd3944e08749"
-   },
-   {
-    "title": "삼성증권, 개인정보 유출 고객 보호안 발표…\"2차 피해 전액 보상\"",
-    "publisher": "뉴스드림",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GVkN1S2xoc2FfQW1rSE4wQVhVMURsSkxxMWRyVkNMX1VMYXJKWUdDSldRTTRzanZ5clA5TXRXTzh3MGRqOGVkWHdxMUNyVmVJUzlkTjRZem4xaUN0RVMyMEo4ZXFTaFJuc2tz?oc=5",
-    "published_date": "2026-12-04",
-    "published_at": "2026-12-04 15:25",
-    "aid": "a0fd52a86a91"
    }
   ],
   "2026-11-hana-savings": [
