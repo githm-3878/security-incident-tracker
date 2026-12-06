@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T23:05:28+09:00",
+ "generated_at": "2026-12-06T23:55:51+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6401,14 +6401,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "전북은행",
-     "date": "2026-11-26",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "전북은행도 AI에이전트 해킹에 당했다…467건 정보유출",
-     "dup": false
-    },
-    {
      "org": "과기공제회",
      "date": "2026-11-27",
      "type": "hacking",
@@ -6433,14 +6425,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "팸텍",
-     "date": "2026-11-27",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "랜섬웨어, 고영테크놀러지·팸텍 공격...반도체·전자업계도 '해킹 비상'",
-     "dup": false
-    },
-    {
      "org": "국가안보실",
      "date": "2026-11-27",
      "type": "hacking",
@@ -6454,6 +6438,22 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "이나인페이 해킹 피해 25억…역대 최대 규모",
+     "dup": false
+    },
+    {
+     "org": "팸텍",
+     "date": "2026-11-27",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "랜섬웨어, 고영테크놀러지·팸텍 공격...반도체·전자업계도 '해킹 비상'",
+     "dup": false
+    },
+    {
+     "org": "전북은행",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "전북은행 상대 해킹 공격…고객 등 460여 명 정보 유출",
      "dup": false
     },
     {
@@ -6647,14 +6647,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "인제대",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "none",
-     "title": "인제대·부산대·충남대 등 대학 18곳 약 7만 계정 해킹 피해…부산대 공지·교육부 집계 24배 차이(종합)",
-     "dup": false
-    },
-    {
      "org": "세이퍼존",
      "date": "2026-12-02",
      "type": "privacy_leak",
@@ -6708,14 +6700,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "메타엠 AI 컨택센터 해킹, 코인원·번개장터 등 개인정보 유출… AICC 보안망 흔들",
-     "dup": false
-    },
-    {
-     "org": "교계",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "교계, 사이버 공격 노출 확산⋯ 보안 ‘비상등’ 켜졌다",
      "dup": false
     },
     {
@@ -6831,14 +6815,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "바른컴퍼니",
-     "date": "2026-12-03",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고",
-     "dup": false
-    },
-    {
      "org": "웅진씽크빅",
      "date": "2026-12-03",
      "type": "hacking",
@@ -6884,14 +6860,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "나노기술연구협의회, 회원정보·관리자 메모 등 19종 유출",
-     "dup": false
-    },
-    {
-     "org": "원주경찰",
-     "date": "2026-12-04",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "원주경찰서 “신고 내용 개인정보 유출 사과…재발 방지 약속”",
      "dup": false
     },
     {
@@ -6967,14 +6935,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "로슈",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "none",
-     "title": "로슈, 사이버 공격 의혹에 비상 대응 절차 가동",
-     "dup": false
-    },
-    {
      "org": "화순전남대병원",
      "date": "2026-12-04",
      "type": "ransomware",
@@ -7036,6 +6996,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "possible",
      "title": "[이슈 진단] 더존비즈온·메타엠 이어 누적 고객사 400곳 이상 스펙트라 해킹...네이트 유출 정황, 추가 피해 기업 확산 우려",
+     "dup": false
+    },
+    {
+     "org": "람보르기니",
+     "date": "2026-12-05",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost",
      "dup": false
     },
     {
@@ -7103,14 +7071,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "다나와",
-     "date": "2026-12-06",
-     "type": "hacking",
-     "pii": "none",
-     "title": "해킹 사고 열흘 지났는데…다나와, 서비스 완전 정상화는 언제",
-     "dup": true
-    },
-    {
      "org": "평강제일교회",
      "date": "2026-12-06",
      "type": "hacking",
@@ -7124,6 +7084,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "공소청 \"전·현직 직원 1만3927명 개인정보 유출\"",
+     "dup": false
+    },
+    {
+     "org": "검사",
+     "date": "2026-12-06",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[속보]검사 정보도 털렸다…공소청 복지사이트 1만3927명 정보 유출",
      "dup": false
     },
     {
@@ -7151,7 +7119,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 66,
+   "count": 63,
    "pii": 37
   }
  }

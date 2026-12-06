@@ -1,7 +1,18 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-06T23:04:07+09:00",
+ "generated_at": "2026-12-06T23:54:33+09:00",
  "items": [
+  {
+   "id": "9d6f37b1592d",
+   "title": "AI가 앞당긴 해킹 속도…'패치 전 선제 방어 체계 필수' - Dosya Haber",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16b05VZkV5OWZOaGhpbE84WVBnVnJmOVlKU1VQUllnVWhpMzhZWExUeno2bmx0aHh4NlBCYXVjNFVwWlYtaDlYUVpveUx0OFZ5cWxOcWhITWppU3VPZVE1SW5RV1c?oc=5",
+   "source": "Dosya Haber",
+   "published": "2026-12-06 22:24",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
   {
    "id": "112110ec2e9f",
    "title": "중견·대규모 기업 랜섬웨어 몸값 요구 200만달러로 '껑충'... 복구 비용도 2배 - 보안뉴스",
@@ -91,6 +102,18 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "해킹 정보 유출"
+  },
+  {
+   "id": "66450f3aa791",
+   "title": "검사 등 공소청 직원 1만4000명 개인정보 유출…보이스피싱 주의보 - 주간조선",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nQml2U08xOXo1UWcyb1JMUWpTWXVnZC1lY2ZrVm5qRnFZRkRMaVhHLTQtbkJmZkNzX2lfYTBIUlFVUE4zYjB2eThrMWhsNEd3X0pEeUJ1c0hrS1M0LWc5RkxRWUZVUkVtT2xJ?oc=5",
+   "source": "주간조선",
+   "published": "2026-12-06 17:23",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
   },
   {
    "id": "0830a3ce4f22",
@@ -2384,28 +2407,6 @@ window.SIT_CANDIDATES = {
     "은행"
    ],
    "query": "은행 해킹"
-  },
-  {
-   "id": "14c9b65bbbd8",
-   "title": "Boston Scientific의 정보 유출로 100,000명 이상의 데이터가 노출됐을 가능성 - Mezha.net",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcDM0UURsZEFVMjZlRWpQanNtYnVISU1uR1Axd1EtLVZCWWo2dmc2cEstbkpUci1WS3c4clZsLVdCLWFQSDlQX3NOelJEZTZYa19CdjVfaHFROWRuTS1JWTNrc2h5dkxFTWJyTzZ1WlJ0UXNMSzFMMVVxQy0wYXNxZVFHOHRKYWVUcVRaNWJSLWlJNjFiVm1LeWt1MUs2UVRp?oc=5",
-   "source": "Mezha.net",
-   "published": "2026-12-04 18:45",
-   "keywords": [
-    "유출"
-   ],
-   "query": "쇼핑몰 회원 정보 유출"
-  },
-  {
-   "id": "cdff4e8c8939",
-   "title": "NH투자증권, 고객 2천8백여 명 정보 ‘추가 유출’…홈페이지 일시 폐쇄 - KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JTk5nc2h3eGp4NXpWY051bUZtalkxS2NWWU9tX1kta1F6ekR5WjRVbzBfMGhQaEp3NE5xOE8tVjhDWXVlakMtZEFZekVfQnhPaUNodmJoZWxnc0U?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-12-04 18:44",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
   }
  ]
 };
