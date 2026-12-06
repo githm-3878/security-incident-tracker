@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T21:59:50+09:00",
+ "generated_at": "2026-12-06T23:05:28+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6125,7 +6125,7 @@ window.SIT_TREND = {
      "date": "2026-11-17",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "메타엠 해킹에 ‘메가커피’ 고객 정보도 털려... 휴대전화번호 30건 유출",
+     "title": "메가커피 고객정보 유출 사고…\"위탁업체 서버 해킹이 원인\"",
      "dup": false
     },
     {
@@ -6221,7 +6221,7 @@ window.SIT_TREND = {
      "date": "2026-11-20",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "컬리 개인정보 유출 사고, 큐레이터 1만699명·일반 고객 2명 피해",
+     "title": "컬리서 1만여명 개인정보 유출…“최대 15만원 적립금 보상”",
      "dup": false
     },
     {
@@ -6385,20 +6385,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "CJ올리브영",
-     "date": "2026-11-26",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
-     "dup": true
-    },
-    {
      "org": "수협은행",
      "date": "2026-11-26",
      "type": "hacking",
      "pii": "confirmed",
      "title": "수협은행도 해킹에 뚫렸다…고객 54명 정보 유출",
      "dup": false
+    },
+    {
+     "org": "CJ올리브영",
+     "date": "2026-11-26",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
+     "dup": true
     },
     {
      "org": "전북은행",
@@ -6485,7 +6485,7 @@ window.SIT_TREND = {
      "date": "2026-11-30",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "KT스카이라이프도 해킹…고객 개인정보 7만여건 유출 피해",
+     "title": "KT스카이라이프, 고객 7만여명 개인정보 유출",
      "dup": false
     },
     {
@@ -6565,6 +6565,14 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "정부, 해킹당한 인터넷우체국 전면 재구축…\"보안취약점 조치\"(종합)",
      "dup": true
+    },
+    {
+     "org": "망고페이",
+     "date": "2026-12-01",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독] 망고페이 두 차례 해킹…결제·청구 고객 1,429명 개인정보 유출",
+     "dup": false
     },
     {
      "org": "한전",
@@ -6649,7 +6657,7 @@ window.SIT_TREND = {
     {
      "org": "세이퍼존",
      "date": "2026-12-02",
-     "type": "hacking",
+     "type": "privacy_leak",
      "pii": "confirmed",
      "title": "세이퍼존, ‘사이버 아이언돔’ 10계층 보안 체계 공개…침투·정보유출 대응",
      "dup": false
@@ -6708,14 +6716,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "possible",
      "title": "교계, 사이버 공격 노출 확산⋯ 보안 ‘비상등’ 켜졌다",
-     "dup": false
-    },
-    {
-     "org": "망고페이",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "망고페이, 잇단 해킹에 관리자 시스템 분리…가맹점 관리 시스템 전면 개편",
      "dup": false
     },
     {
@@ -6839,19 +6839,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "그레이트북스",
-     "date": "2026-12-03",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지",
-     "dup": false
-    },
-    {
      "org": "웅진씽크빅",
      "date": "2026-12-03",
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
+     "dup": false
+    },
+    {
+     "org": "그레이트북스",
+     "date": "2026-12-03",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지",
      "dup": false
     },
     {
