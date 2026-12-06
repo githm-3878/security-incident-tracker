@@ -1,7 +1,45 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-06T14:05:47+09:00",
+ "generated_at": "2026-12-06T15:02:06+09:00",
  "items": [
+  {
+   "id": "7e6f1e0a334b",
+   "title": "11번가, 판매자·고객 개인정보 7485건 유출…“실질 피해 발생 시 보상” - 이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWJVR3NsVkwxYlhxT2hFc0ZEUGY4TmI0VG14WHpMZm5WMnZHV09MWjhWNlB5ZTRnM0dQMENFVHF6SzRYT3p3NFMyZV9Sbkh0aDNFRTR4WFJUeHVrQTVPallWRTNhUV96V0tVOHcteUNXM21wZEJPU2x5YkJQTzEwbA?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-06 14:22",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "2e1fecab9be5",
+   "title": "평강제일교회, 위탁업체 해킹으로 교인 4,788명 개인정보 유출 - 데일리시큐",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVHhLd3J3WHRjNExyU1lObVFaZmxhM1AzOGR1aFhxeGxPRWR0c2JhdldvWlR3TmFveDVEQ0FLeFByOFI5ME1Fd1hMQmh2OVBET1MzWWlUM1g5d01jNXJJdTJCTlV2cnNELXhWVg?oc=5",
+   "source": "데일리시큐",
+   "published": "2026-12-06 13:59",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "b2a7e7353106",
+   "title": "웅진씽크빅 또 뚫렸다…해킹으로 개인정보 212건 유출 - 이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT2YyaGZ4Vk5mODF5NXpyaHYtcVpYRUJKOWdiTG11czUyV2VEakNfUWRzVmxCU1NEdHYzUVRBajVyLXh5OEZPYXduTkZKeUItNjl1akdGaVdJMjNoS1BOaUdjazN1aEkwLWYwUERRUlRZVXZZcEkxT2JmeTNzUHdxYQ?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-06 13:24",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
   {
    "id": "dbe8e0735083",
    "title": "웅진씽크빅 해킹에 개인정보 212건 유출…자녀 정보도 포함 - 애드뉴스인천",
@@ -2289,6 +2327,18 @@ window.SIT_CANDIDATES = {
    "query": "고객정보 유출"
   },
   {
+   "id": "e7d47af03404",
+   "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 정황 - IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NTnpval9wMWF1RUc2bVZyaTVPYzM0MzYtVHl0dl9UbjQ0LTM2WTVKZ1pvYzBuNFpKc2ctd3F3eVdCemkyaFVxSEJsdHJjeUR5ZlN2TnhlSHZPYTFOeUZjbHhvMWMtbEpKNmJZaGRwN23SAXRBVV95cUxQUWlUMmE1djRSdFBYd0R0ZUVZQk5XWUptN2NqVEhQWklCbFJVY3NQRU1QT2FTb2hyOTNab1lfT0NKY1Z2czNucDV6ejNxcHNxS2NNQkpvR2d4WVVOZklIY3EzbjdCVk9Ed3F0dXgwSWxVUFRNQg?oc=5",
+   "source": "IT조선",
+   "published": "2026-12-04 18:06",
+   "keywords": [
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
    "id": "592db02178c2",
    "title": "산업은행 해킹 정황 확인…퇴직연금 고객정보 유출 가능성 - 아주경제",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zc3Fia21EUDdELXdZM3p5VVNWLVlmTEZIN3FkR0NjbEFHNU1DVmxua3FhVG0tejZkMTVOblBMYU01aTU5TndhTVVkb0MtYklsOW5JV0x5V2Mxd9IBWEFVX3lxTFBLbmdSMnBJVE1hcTNBX0szZXMzWjViVEZoYWR6NnU0WFhxNXAxcHY1SFdmV2NMN05ZR2VRSENXWkk3c05ZdzRHaDRINkZCcGdwa01xWEVxTk8?oc=5",
@@ -2374,51 +2424,6 @@ window.SIT_CANDIDATES = {
     "은행"
    ],
    "query": "은행 해킹"
-  },
-  {
-   "id": "74d4dfb1ee29",
-   "title": "국책은행인 산업은행도 해킹 피해...퇴직연금 가입자 정보 유출 가능성 - 조선일보",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbmhSUGtTWEJCWUROdmVtT2ZqTFNJcEVpOWtyZF9TRUJRM1ZGaHlVcEktTmt0enRiZDRrbmI2Q0dlRkQwWGQyTE54NzZfWEgteS15eDVibXJ0aG1OQ1RsZWh4ZDFfVUV0eXhpTVdHRmRrX3BXTVVzTEN0RkF2NzlJUU9xRklEbHJxODdpcW1B?oc=5",
-   "source": "조선일보",
-   "published": "2026-12-04 17:59",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "b92a32221185",
-   "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 의심 정황⋯긴급 보안 조치 - 이투데이",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1WkFaVnNtbEsyS254RUVuZS02SldJWFUzdWc2MTZHMzdsTmlFZjdzSzk4YjRYNGxhU3ByejdicGdCdHhqdkhod3Y4NmpYcE5DeUlPbQ?oc=5",
-   "source": "이투데이",
-   "published": "2026-12-04 17:59",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "77680cef7e08",
-   "title": "ISMS 딴 지 1년여 만에···알뜰폰 프리티 회원정보 뚫렸다 - 내외경제TV",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Vc1JHckRoYW5TMnhRTzBNWlRTOFhMUmtQYXdkdjhFM2RqdTQwV1hORkFLN3VwMlBpOHNvcXhQZDUxS1g5Nl9mY2J1aV9NSy0tTmtCWFZSaWszc3pqejBSYmVRYXdjSjBUaTlz?oc=5",
-   "source": "내외경제TV",
-   "published": "2026-12-04 17:55",
-   "keywords": [],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "f4226529c7f6",
-   "title": "삼성증권, 해킹 피해 1만3895명에 지원금 3만원·수수료 면제 - 강원도민일보",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NWHBFRnJwRUZMZThpT2pabUdUemY4eXBGcFdZbDFpNndPMXhRQ0NwZU9KamRCSFRQS1hHT3RiaWhMTlVkVVhPV1BIYW5aMWpjTWVycV9yVFl3WjBsTVlldUpNNE5Obmli?oc=5",
-   "source": "강원도민일보",
-   "published": "2026-12-04 17:54",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "해킹 피해 고객"
   }
  ]
 };

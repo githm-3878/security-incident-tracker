@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-06T14:07:07+09:00",
+ "generated_at": "2026-12-06T15:03:31+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5993,6 +5993,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "포렌식센터",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "개인정보 침해 잇따르자 \"분석 시간 단축한다\"...KISA, 포렌식센터 구축",
+     "dup": false
+    },
+    {
      "org": "KB캐피탈",
      "date": "2026-11-13",
      "type": "hacking",
@@ -6105,14 +6113,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "메가MGC커피",
-     "date": "2026-11-17",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메가MGC커피, 고객정보 유출…수탁사 해킹에 휴대전화번호 30건 피해",
-     "dup": false
-    },
-    {
      "org": "메가커피",
      "date": "2026-11-17",
      "type": "hacking",
@@ -6125,15 +6125,7 @@ window.SIT_TREND = {
      "date": "2026-11-17",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "레고랜드서 고객 개인정보 유출 사태… 연간권 바코드까지 털려",
-     "dup": false
-    },
-    {
-     "org": "외주업체",
-     "date": "2026-11-17",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "외주업체 해킹에 고객정보 줄줄이…가상자산거래소 보안 허점",
+     "title": "레고랜드·씨라이프 부산 개인정보 유출 가능성... 입장객 예약 시스템 ‘액세소’ 해킹",
      "dup": false
     },
     {
@@ -6142,6 +6134,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "영남대학교 도서관·취업 홈페이지 해킹…학생 개인정보 유출",
+     "dup": false
+    },
+    {
+     "org": "메가MGC커피",
+     "date": "2026-11-17",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메가MGC커피도 개인정보 유출…\"고객센터 위탁업체 해킹\"",
      "dup": false
     },
     {
@@ -6538,7 +6538,7 @@ window.SIT_TREND = {
      "org": "골프존카운티",
      "date": "2026-12-01",
      "type": "hacking",
-     "pii": "confirmed",
+     "pii": "possible",
      "title": "[단독] 골프존카운티 해킹…고객 이름·연락처·골프장 예약정보 유출 가능성",
      "dup": false
     },
@@ -6565,6 +6565,14 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "정부, 해킹당한 인터넷우체국 전면 재구축…\"보안취약점 조치\"(종합)",
      "dup": true
+    },
+    {
+     "org": "망고페이",
+     "date": "2026-12-01",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독] 망고페이 두 차례 해킹…결제·청구 고객 1,429명 개인정보 유출",
+     "dup": false
     },
     {
      "org": "한전",
@@ -6650,8 +6658,16 @@ window.SIT_TREND = {
      "org": "소개팅",
      "date": "2026-12-02",
      "type": "hacking",
-     "pii": "possible",
+     "pii": "confirmed",
      "title": "[속보] 소개팅 앱 '아만다' 해킹…익명 게시판 작성자 정보까지 유출",
+     "dup": false
+    },
+    {
+     "org": "세이퍼존",
+     "date": "2026-12-02",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "세이퍼존, ‘사이버 아이언돔’ 10계층 보안 체계 공개…침투·정보유출 대응",
      "dup": false
     },
     {
@@ -6695,27 +6711,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "세이퍼존",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "none",
-     "title": "세이퍼존, 10단계 방어 ‘사이버 아이언돔’으로 AI 해킹 대응",
-     "dup": false
-    },
-    {
      "org": "컨택센터",
      "date": "2026-12-02",
      "type": "hacking",
      "pii": "confirmed",
      "title": "메타엠 AI 컨택센터 해킹, 코인원·번개장터 등 개인정보 유출… AICC 보안망 흔들",
-     "dup": false
-    },
-    {
-     "org": "망고페이",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "망고페이, 잇단 해킹에 관리자 시스템 분리…가맹점 관리 시스템 전면 개편",
      "dup": false
     },
     {
@@ -6911,14 +6911,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "한전KDN",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "드론 제어권 탈취·정찰 영상 유출 막는다…한전KDN, '이파워 크립토'로 국방 안보 방패 확장",
-     "dup": false
-    },
-    {
      "org": "트로스트",
      "date": "2026-12-04",
      "type": "hacking",
@@ -7021,14 +7013,6 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
      "dup": true
-    },
-    {
-     "org": "큰사람커넥트",
-     "date": "2026-12-04",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "큰사람커넥트, 알뜰폰 '이야기모바일' 회원정보 유출",
-     "dup": false
     },
     {
      "org": "AI로",
@@ -7141,10 +7125,18 @@ window.SIT_TREND = {
      "pii": "none",
      "title": "해킹 사고 열흘 지났는데…다나와, 서비스 완전 정상화는 언제",
      "dup": true
+    },
+    {
+     "org": "평강제일교회",
+     "date": "2026-12-06",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "평강제일교회, 위탁업체 해킹으로 교인 4,788명 개인정보 유출",
+     "dup": false
     }
    ],
-   "count": 66,
-   "pii": 37
+   "count": 65,
+   "pii": 38
   }
  }
 };

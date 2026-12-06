@@ -1,8 +1,60 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-06T14:05:47+09:00",
+ "generated_at": "2026-12-06T15:02:06+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
+  {
+   "id": "auto-2026-11-29-e953eb81",
+   "org_name": "평강제일교회",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-06 13:59",
+   "sources": [
+    {
+     "title": "평강제일교회, 위탁업체 해킹으로 교인 4,788명 개인정보 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVHhLd3J3WHRjNExyU1lObVFaZmxhM1AzOGR1aFhxeGxPRWR0c2JhdldvWlR3TmFveDVEQ0FLeFByOFI5ME1Fd1hMQmh2OVBET1MzWWlUM1g5d01jNXJJdTJCTlV2cnNELXhWVg?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 13:59",
+     "aid": "2e1fecab9be5"
+    },
+    {
+     "title": "번호·소속 다 털렸다…평강제일교회 개인정보 유출",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFcC1NMThZOGdFQXVaLU1fbl9hUkFWV1ZMSHpxZGFGMWQzcmRQeUJCZFUzSktZX2d0eWgwUWZoRU5PdnE4bGg5X0hfdHJLbnBuZkVVcUNnbTJOdHhsSlduNdIBeEFVX3lxTE1IaTl1Y2ROWjc4VkpSWDd3bThuWkJxN0RXNjdjS0pGZm9McGE5bTVTLWI0Zy1OZGNUNmsxUkJyTVh1VW1qeUVYdmVGNlhJbHZfSHRPMWhGSEdqM1BaUm1UbXJrZHVfSGVZZk9xY0xmMkxPSi1TR3h1UA?oc=5",
+     "published_date": "2026-11-29",
+     "published_at": "2026-11-29 10:14",
+     "aid": "02a81666bb40"
+    },
+    {
+     "title": "[단독] 교인 7만 명 규모 평강제일교회 해킹…개인정보·신앙·건강 민감정보까지 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fS0ZBU0hRRl9IQWpWbGdfalItUERaVVR0eENBOW9oT2JlT2xOVkhmUGRqekFHM3dCY05ZRTRONnRZNTlWeFBlZ3EwNkdqX3UwTlJQcnpEcUwwS0VPZFh6d2ZCTFBsdHIxcUNwUg?oc=5",
+     "published_date": "2026-11-29",
+     "published_at": "2026-11-29 05:12",
+     "aid": "35b844c94a3e"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-11-29",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-11-29",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 4788,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-06). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "평강제일교회, 위탁업체 해킹으로 교인 4,788명 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “평강제일교회, 위탁업체 해킹으로 교인 4,788명 개인정보 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-06"
+  },
   {
    "id": "auto-2026-12-05-14950197",
    "org_name": "웅진씽크빅",
@@ -7502,6 +7554,50 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-03"
   },
   {
+   "id": "auto-2026-12-02-d19afb20",
+   "org_name": "소개팅",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-03 17:00",
+   "sources": [
+    {
+     "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Yd0RDUl94X3BfWmNiT3kwc2hkZTNIOGZVRk1mZ0RlOXRfVTZTMU5fOWxHUXVEcDRLNkFGWlFvM3g1b0ZmWFBWd2xZMnZ0cUhLLU1vc1J2aklkLUNJMEx0aW5TUTR3QWFWUnM0UQ?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 17:00",
+     "aid": "105cbf9dca3e"
+    },
+    {
+     "title": "[속보] 소개팅 앱 '아만다' 해킹…익명 게시판 작성자 정보까지 유출",
+     "publisher": "한경매거진",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OeDFTUjh2Nk9OeEdPT0NFRHctYkdIeEN3NDZiWjk4a1V4dDlWMlhocTI5Q2w1QnQxSEp1aW8ta3JqZkExSlZPTlVpRS0yamw1OHl4aUpvMFZZbjlQOVdhbW9BOFZKdTBuVXpj?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 15:35",
+     "aid": "147e62ef1486"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-03"
+  },
+  {
    "id": "auto-2026-12-03-c3d7c896",
    "org_name": "중기부",
    "org_subsector": null,
@@ -8363,42 +8459,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "대학교 18곳서 6만8000개 계정 개인정보 유출…주진우 “해킹 근원지 찾아야”",
    "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “대학교 18곳서 6만8000개 계정 개인정보 유출…주진우 “해킹 근원지 찾아야”” (시사저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-02"
-  },
-  {
-   "id": "auto-2026-12-02-d19afb20",
-   "org_name": "소개팅",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02 15:35",
-   "sources": [
-    {
-     "title": "[속보] 소개팅 앱 '아만다' 해킹…익명 게시판 작성자 정보까지 유출",
-     "publisher": "한경매거진",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OeDFTUjh2Nk9OeEdPT0NFRHctYkdIeEN3NDZiWjk4a1V4dDlWMlhocTI5Q2w1QnQxSEp1aW8ta3JqZkExSlZPTlVpRS0yamw1OHl4aUpvMFZZbjlQOVdhbW9BOFZKdTBuVXpj?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 15:35",
-     "aid": "147e62ef1486"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "possible",
-   "occurred_date": "2026-12-02",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-02",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "[속보] 소개팅 앱 '아만다' 해킹…익명 게시판 작성자 정보까지 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[속보] 소개팅 앱 '아만다' 해킹…익명 게시판 작성자 정보까지 유출” (한경매거진). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -9628,50 +9688,6 @@ window.SIT_AUTO = {
    "summary": "다보스병원, 홈페이지 해킹에 개인정보 유출 우려…환자 의료정보는 안전한가",
    "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “다보스병원, 홈페이지 해킹에 개인정보 유출 우려…환자 의료정보는 안전한가” (메가경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-30"
-  },
-  {
-   "id": "auto-2026-11-29-e953eb81",
-   "org_name": "평강제일교회",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29 10:14",
-   "sources": [
-    {
-     "title": "번호·소속 다 털렸다…평강제일교회 개인정보 유출",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFcC1NMThZOGdFQXVaLU1fbl9hUkFWV1ZMSHpxZGFGMWQzcmRQeUJCZFUzSktZX2d0eWgwUWZoRU5PdnE4bGg5X0hfdHJLbnBuZkVVcUNnbTJOdHhsSlduNdIBeEFVX3lxTE1IaTl1Y2ROWjc4VkpSWDd3bThuWkJxN0RXNjdjS0pGZm9McGE5bTVTLWI0Zy1OZGNUNmsxUkJyTVh1VW1qeUVYdmVGNlhJbHZfSHRPMWhGSEdqM1BaUm1UbXJrZHVfSGVZZk9xY0xmMkxPSi1TR3h1UA?oc=5",
-     "published_date": "2026-11-29",
-     "published_at": "2026-11-29 10:14",
-     "aid": "02a81666bb40"
-    },
-    {
-     "title": "[단독] 교인 7만 명 규모 평강제일교회 해킹…개인정보·신앙·건강 민감정보까지 유출",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fS0ZBU0hRRl9IQWpWbGdfalItUERaVVR0eENBOW9oT2JlT2xOVkhmUGRqekFHM3dCY05ZRTRONnRZNTlWeFBlZ3EwNkdqX3UwTlJQcnpEcUwwS0VPZFh6d2ZCTFBsdHIxcUNwUg?oc=5",
-     "published_date": "2026-11-29",
-     "published_at": "2026-11-29 05:12",
-     "aid": "35b844c94a3e"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-11-29",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-11-29",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "번호·소속 다 털렸다…평강제일교회 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “번호·소속 다 털렸다…평강제일교회 개인정보 유출” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-11-29"
   },
   {
    "id": "auto-2026-11-29-dc7eb8a6",
