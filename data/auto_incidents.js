@@ -1,8 +1,152 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-07T22:21:23+09:00",
+ "generated_at": "2026-12-08T00:07:30+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
+  {
+   "id": "auto-2026-12-07-ee2afe3b",
+   "org_name": "DHL코리아",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07 23:29",
+   "sources": [
+    {
+     "title": "DHL코리아, 두 차례 해킹 피해…임직원 최소 1,031명 개인정보 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UN2I3RnppUXl6bzgzMllaMXFoVVlwUkcwOUVpYWI3eWVxbmRkMlVoUTgzRU5acDhVd2t1NF9hZkUxOHJJT1V1UWNZaEgzOEx2RHR1OUZKSXpzRUowX2c0SE84QlhXNnJoVFNSVw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 23:29",
+     "aid": "8e7febd52e27"
+    },
+    {
+     "title": "DHL코리아, 올해 두 차례 개인정보 유출 … 국내 임직원 최소 1031명 피해",
+     "publisher": "뉴데일리 경제",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUnR6MkNxQU5McVcwYlhzR3g1NFJPWGZxQXF4UG5Kd0pRMngybjBKeXU0azZ0S3B1R3U5akxvOC1fRWljQlpoLXI5QzlPNFRDR05DOVltWUtDV0dCWFE3MjBzdkVYV2tRemxQTUp6NWVTbXhvekpWVFpuVkdTbGRiT9IBgAFBVV95cUxQUnR6MkNxQU5McVcwYlhzR3g1NFJPWGZxQXF4UG5Kd0pRMngybjBKeXU0azZ0S3B1R3U5akxvOC1fRWljQlpoLXI5QzlPNFRDR05DOVltWUtDV0dCWFE3MjBzdkVYV2tRemxQTUp6NWVTbXhvekpWVFpuVkdTbGRiTw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:30",
+     "aid": "a96957b40e2c"
+    },
+    {
+     "title": "DHL코리아, 임직원 개인정보 두 차례 유출…2차 사고만 1031명",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzaFJGUS1Oa1g5amhtRThGWmY4UVlLZHRJZnN2OFpGNjJqSUpqV2dXWnk4WHlFa2NCaWt6Q3VlUVNKWkV0Q2U2ZTFwaFRzTGZHMktoYlExS1RuVGN5?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 10:51",
+     "aid": "3bd533db595a"
+    },
+    {
+     "title": "DHL코리아 본사·위탁업체서 두 차례 개인정보 유출...임직원 1천여명 피해",
+     "publisher": "생생비즈플러스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LVmlCZlpoVllHTFFaQy0tdEpkSG9jZWxEdmNURjZuOTdQX2RPOW00V2xGQnFVemFiTEQxTjJrXzZaTkFpX0RZTXpVUGlJSUs5ZE8yM2diTmRwWmI1RUVVNmtiNlIzTHVUaEsxRQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 09:30",
+     "aid": "e202b4c828a0"
+    },
+    {
+     "title": "DHL코리아 임직원 개인정보 잇단 유출…최소 1,031명",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uSG5BLWRqNmEtb3VwekRzaUVRTFR6YVBmTWRBWXdPd0d3RmNZcW91RVdfc2hVZ3ZhOGJyXzQ2VlNJMU5SbzBiMFJIUjVpS3pxZ1Z6OVIyOVl0N1lZekpGVDd3ZXBVODg?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 09:09",
+     "aid": "f88550637dca"
+    },
+    {
+     "title": "*DHL코리아, 임직원 개인정보 두 차례 유출…1천31명 피해",
+     "publisher": "해사신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yWTI1T1RIeUlPRDJOUkcyZ2tXMEJDRTdNeDBNNEItYVhWUUZGUDJKeE9Bb1JfM2ZTbURMSWhsNi1LeDBBUTU4VUlkZzRhNEdDc2JYYlFWMUItMlkxVUo1UThQVmJBdWVjLWtR?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 08:46",
+     "aid": "f19f7cdddaf0"
+    },
+    {
+     "title": "DHL코리아 임직원 개인정보 잇단 유출…최소 1천31명",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MWXpOdmxUNktGbXZBQll0OVVlQ19KcGZseDRBa0ZDZVRPdEE4c2Y5N1FNZVFGNUd0b2FPclh2RjRRd2pCWjE0dUJsZndxYnc2Vy1HdnNsYk9aTlnSAWBBVV95cUxOTkU3VHpLRkY3amRsRFV6TEowMlRNUm1KVTM5bmJrcnhnZlNDY1EwR19la3pkSmxBQkNsMl9CQmhFaFN2ZVZ6ZG5xU3VwV0tkOGQxZktPTEY0RERwMktzbFI?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 06:05",
+     "aid": "27bddc788bf6"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-07",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-07",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 1031,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-07). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "DHL코리아, 두 차례 해킹 피해…임직원 최소 1,031명 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “DHL코리아, 두 차례 해킹 피해…임직원 최소 1,031명 개인정보 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "auto-2026-12-04-25786a42",
+   "org_name": "산은",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-07 23:11",
+   "sources": [
+    {
+     "title": "산은 해킹에 216명 정보 유출…주민번호 등 포함",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tU1J5RVFmUkxsYVZpRklnQlJfSzcyQlVLYVE1LW5jZ0JCajl6cmtjdzJ1dGF1UTBKY2FPa1JsQ0JRcDF2X3k1bHQzc080TXNKLUhTZWZnOW4wMmF2YXduNE5RZmZtS1k?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 23:11",
+     "aid": "96c30efb7437"
+    },
+    {
+     "title": "산은, 외부 해킹…주민번호·계좌번호 등 13개 정보 유출",
+     "publisher": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wbEtYWnEzeExOcjBrWkFRWE42QzNSM0dsWV83a2xQQzlJZFBTUm16U2VlcEFTNGNRYXBpWjBDMWhWdTlETVR3M3hVZU9sSXE4ZlJsTmhlOTEzd2xTNkxYblV5eHY5YTFiaEtYSmdVR1M?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 11:52",
+     "aid": "ad7ac4161d9d"
+    },
+    {
+     "title": "산은, 해킹에 주민번호·계좌번호까지 유출…13개 항목 피해 확인",
+     "publisher": "금융소비자뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJY1RfeFY0Tl9WSk03cmJTbHl2cW5DZWNVYVhRNjVBZkhnYlhNRXItU3VhV1E1bUFwRVI3UEh3amdOTnNjcU9vSV9uNElQcWt4MjhaSWdpa1dUZVgwd01RR0M1dFgxaXMteFE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 11:50",
+     "aid": "d1d92b4eae48"
+    },
+    {
+     "title": "산은 해킹 정황…퇴직연금 고객 정보 유출 가능성",
+     "publisher": "동아일보",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mUG1UcExYSWQ3cHNKUEFNRGlEbURXWV9FVjF1WGpNd08wWnNXTnlGck94RFllT3VlRmUyc2xKdHJRM1IzMjJJR0RvcXhLMklHM0VwMV80RElYRlZSUXNYVS1waGtra19McWotODFHQ0ZzVlZ0TWfSAWZBVV95cUxQR0lXNUVwakh2MTA3bWFGM25WY1k1YTgxdnhHRVFvdWFEN1U5dW1fTWJRc1FfLUN4dzdaQU9zOC1JOW5CVUJPMlpwOXlILVc3V1AzRkZXa0xsX3BkSF9wYWtONDVGUVE?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 19:20",
+     "aid": "db34f3d7dfcb"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 216,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (연합뉴스TV 2026-12-07). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "산은 해킹에 216명 정보 유출…주민번호 등 포함",
+   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “산은 해킹에 216명 정보 유출…주민번호 등 포함” (연합뉴스TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-07"
+  },
   {
    "id": "auto-2026-12-04-57fdeb54",
    "org_name": "산업은행",
@@ -348,7 +492,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 100건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 99건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-07"
   },
   {
@@ -868,265 +1012,21 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-07"
   },
   {
-   "id": "auto-2026-12-07-ee2afe3b",
-   "org_name": "DHL코리아",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07 15:30",
-   "sources": [
-    {
-     "title": "DHL코리아, 올해 두 차례 개인정보 유출 … 국내 임직원 최소 1031명 피해",
-     "publisher": "뉴데일리 경제",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUnR6MkNxQU5McVcwYlhzR3g1NFJPWGZxQXF4UG5Kd0pRMngybjBKeXU0azZ0S3B1R3U5akxvOC1fRWljQlpoLXI5QzlPNFRDR05DOVltWUtDV0dCWFE3MjBzdkVYV2tRemxQTUp6NWVTbXhvekpWVFpuVkdTbGRiT9IBgAFBVV95cUxQUnR6MkNxQU5McVcwYlhzR3g1NFJPWGZxQXF4UG5Kd0pRMngybjBKeXU0azZ0S3B1R3U5akxvOC1fRWljQlpoLXI5QzlPNFRDR05DOVltWUtDV0dCWFE3MjBzdkVYV2tRemxQTUp6NWVTbXhvekpWVFpuVkdTbGRiTw?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:30",
-     "aid": "a96957b40e2c"
-    },
-    {
-     "title": "DHL코리아, 임직원 개인정보 두 차례 유출…2차 사고만 1031명",
-     "publisher": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzaFJGUS1Oa1g5amhtRThGWmY4UVlLZHRJZnN2OFpGNjJqSUpqV2dXWnk4WHlFa2NCaWt6Q3VlUVNKWkV0Q2U2ZTFwaFRzTGZHMktoYlExS1RuVGN5?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 10:51",
-     "aid": "3bd533db595a"
-    },
-    {
-     "title": "DHL코리아 본사·위탁업체서 두 차례 개인정보 유출...임직원 1천여명 피해",
-     "publisher": "생생비즈플러스",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LVmlCZlpoVllHTFFaQy0tdEpkSG9jZWxEdmNURjZuOTdQX2RPOW00V2xGQnFVemFiTEQxTjJrXzZaTkFpX0RZTXpVUGlJSUs5ZE8yM2diTmRwWmI1RUVVNmtiNlIzTHVUaEsxRQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 09:30",
-     "aid": "e202b4c828a0"
-    },
-    {
-     "title": "DHL코리아 임직원 개인정보 잇단 유출…최소 1,031명",
-     "publisher": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uSG5BLWRqNmEtb3VwekRzaUVRTFR6YVBmTWRBWXdPd0d3RmNZcW91RVdfc2hVZ3ZhOGJyXzQ2VlNJMU5SbzBiMFJIUjVpS3pxZ1Z6OVIyOVl0N1lZekpGVDd3ZXBVODg?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 09:09",
-     "aid": "f88550637dca"
-    },
-    {
-     "title": "*DHL코리아, 임직원 개인정보 두 차례 유출…1천31명 피해",
-     "publisher": "해사신문",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yWTI1T1RIeUlPRDJOUkcyZ2tXMEJDRTdNeDBNNEItYVhWUUZGUDJKeE9Bb1JfM2ZTbURMSWhsNi1LeDBBUTU4VUlkZzRhNEdDc2JYYlFWMUItMlkxVUo1UThQVmJBdWVjLWtR?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 08:46",
-     "aid": "f19f7cdddaf0"
-    },
-    {
-     "title": "DHL코리아 임직원 개인정보 잇단 유출…최소 1천31명",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MWXpOdmxUNktGbXZBQll0OVVlQ19KcGZseDRBa0ZDZVRPdEE4c2Y5N1FNZVFGNUd0b2FPclh2RjRRd2pCWjE0dUJsZndxYnc2Vy1HdnNsYk9aTlnSAWBBVV95cUxOTkU3VHpLRkY3amRsRFV6TEowMlRNUm1KVTM5bmJrcnhnZlNDY1EwR19la3pkSmxBQkNsMl9CQmhFaFN2ZVZ6ZG5xU3VwV0tkOGQxZktPTEY0RERwMktzbFI?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 06:05",
-     "aid": "27bddc788bf6"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-07",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-07",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 1031,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (뉴데일리 경제 2026-12-07). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "DHL코리아, 올해 두 차례 개인정보 유출 … 국내 임직원 최소 1031명 피해",
-   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “DHL코리아, 올해 두 차례 개인정보 유출 … 국내 임직원 최소 1031명 피해” (뉴데일리 경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-07"
-  },
-  {
-   "id": "auto-2026-12-07-450c656e",
-   "org_name": "자사몰",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07 14:42",
-   "sources": [
-    {
-     "title": "LF, 이름·전화번호 등 자사몰 15만명 고객정보 유출",
-     "publisher": "더팩트",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFRnJ2V2pFdkNzejE0aHBIV0VEQWNtVE1KQ2VyOUFsVWVQTHdQdEpkWVRKVm5SblFhdVBuV0dXMDE0blplNG45aC1rNGVxeWNfUmc5THJYQk1tQdIBVEFVX3lxTE92TnVJUS12dGc2bGZCdWYxcnlFeFFwdjVqdG8ta0lDRFUyM2h0QXZSMnBJSkZjMmNaUjNSNEZfckhKS0hXeGZZUkVQeHh4QzExZXViVw?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:42",
-     "aid": "42ffadfd9b00"
-    },
-    {
-     "title": "LF \"자사몰 소비자 15만3376명 개인정보 유출\"",
-     "publisher": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbDVuR1Z6Um5VVmZqZXltTVZmd3lrX2pUZ2RqMmhqTFZycld6SWhrbzJxb0ZZMFFTbHJmMjJRVE1xZkdtdFBvOTlQbldCQzQ3RnJFeDhvSkFuQjM1SWdGdEF1cHhubnpkUmxtb1lsc3djOFJCa0JCOTFIbHJ2Y3Nsb1B0OF9mUVYyQUE?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 13:44",
-     "aid": "017e113de58d"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-07",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-07",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 150000,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (더팩트 2026-12-07). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "LF, 이름·전화번호 등 자사몰 15만명 고객정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “LF, 이름·전화번호 등 자사몰 15만명 고객정보 유출” (더팩트). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-07"
-  },
-  {
-   "id": "auto-2026-12-07-a7c664ee",
-   "org_name": "LF",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07 14:15",
-   "sources": [
-    {
-     "title": "LF, 회원 15만명 개인정보 유출...외부 비인가 접근",
-     "publisher": "데일리한국",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KbHN5VjVsd1Z1Z0c0UTdYTVlNZ2JhNGhyYnI3Z3BWdUZGMFpEUHdVeW5hREd0WERiYzFZRTlyeWpUTDVoRlNyQ0diZ0JzTDh6UHpBVXdhWXgwSG05Y2FCYmZrQ05UUHNnOFB3Wm9mb9IBc0FVX3lxTFAwUkxvUWpCWmxQWkw0c0h6aFdRRzd2R3JPYTlXemo0b1Y3eEFodEwwWVJobGR2QjRKSW8ta1hUbmItdlQwV2t3UVZ0c1ZmeG9ReFp1dHB3OGpsbk1xM1ZpbE1qOWNMTUxvYm5QZlFvRmZRcWs?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:15",
-     "aid": "eedae3ed2fbd"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-07",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-07",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 150000,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리한국 2026-12-07). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "LF, 회원 15만명 개인정보 유출...외부 비인가 접근",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “LF, 회원 15만명 개인정보 유출...외부 비인가 접근” (데일리한국). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-07"
-  },
-  {
-   "id": "auto-2026-12-06-dd2ea84d",
-   "org_name": "공소청",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06 16:12",
-   "sources": [
-    {
-     "title": "공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FaVk5Y084cU5POTdiUFJpVFVCOFFIUVlkNnBXLUdoMHdVYXpXMzJsTjIwLVpwaXh2Z1gxcUFwTFRva01weHVZZUVxbEpIQ29QeGpXeWVQUWhWRDR3TDBMc29naGdVaTRKTW9aSw?oc=5",
-     "published_date": "2026-12-06",
-     "published_at": "2026-12-06 16:12",
-     "aid": "57b882c75252"
-    },
-    {
-     "title": "공소청 개인정보 유출 사고…전·현직 직원 1만 3,927명 피해, 금융 손실 전액 보상 방침",
-     "publisher": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSRzBLeTlrX2lDNU51OWVRTUNKeWUxMDBfY0dlcUxORnNaYWdJWDVDdjU2VlpxckJzOHNsYmJZUVMzZmZGMURySjVkUzVmTy1RUmFaMlhQbFdteEhxTE9yWEFwb2JEQQ?oc=5",
-     "published_date": "2026-12-06",
-     "published_at": "2026-12-06 15:58",
-     "aid": "223439a8c76a"
-    },
-    {
-     "title": "공소청 \"전·현직 직원 1만3927명 개인정보 유출\"",
-     "publisher": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVEZ5Wnc4UUhua0FXMmh3V29pT2I0ak0xWnRjemZLYkllS0RxOUhsU2U2RlZqelhRQkEzOVFVTnhuRmVZc2wzTzJja09uRzJXN2NUQmc4TlpUOUMtekdwYjNPR2MtVGFTaVRJYlNJRTRSRzBucG9LbTZPd1MwNWRmTjlia3hnNDg?oc=5",
-     "published_date": "2026-12-06",
-     "published_at": "2026-12-06 15:27",
-     "aid": "3cbc067d204a"
-    }
-   ],
-   "org_sector": "public",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-06",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-06",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 13927,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-06). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야",
-   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-06"
-  },
-  {
-   "id": "auto-2026-12-06-de0accd0",
-   "org_name": "검사",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06 16:06",
-   "sources": [
-    {
-     "title": "검사 정보도 털렸다… 공소청 해킹",
-     "publisher": "www.dt.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05a3FUTjhTYzl3U1Vnb2MxcG03ZmxwRTZhNXVIWHhPSnN4RlhpRVZFeXpva3drdURGV25pY1BrUzdtRUdmcjBEVGk5ZjBSQQ?oc=5",
-     "published_date": "2026-12-06",
-     "published_at": "2026-12-06 16:06",
-     "aid": "f24b651658c2"
-    },
-    {
-     "title": "[속보]검사 정보도 털렸다…공소청 복지사이트 1만3927명 정보 유출",
-     "publisher": "국제신문",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY1pPRGZEb0MyWkZkbUVTS2JTX1JnVmotWkZYZmZQcnFMR1VlVGc4SFFBNXJJak5yS1ZWenJKN2Z6QTNUa2dtd0gzcVVnYnRZN0psSEwxLWFFMXdNUVM2WS1SNXBvRkFSd1Y0bWh1MjViRDZ1NWtZczJKYzc4WjVRQlZsZkozR1J5dDN2R1F3?oc=5",
-     "published_date": "2026-12-06",
-     "published_at": "2026-12-06 15:43",
-     "aid": "474470e554ae"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-06",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-06",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 13927,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (국제신문 2026-12-06). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "검사 정보도 털렸다… 공소청 해킹",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “검사 정보도 털렸다… 공소청 해킹” (www.dt.co.kr). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-06"
-  },
-  {
    "id": "auto-2026-12-05-14950197",
    "org_name": "웅진씽크빅",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06 15:25",
+   "last_seen": "2026-12-07 16:01",
    "sources": [
+    {
+     "title": "웅진씽크빅, 해킹에 고객·교사 등 정보 212건 유출",
+     "publisher": "세이프머니",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14cHpYUnZUc2VJcE8ySE0tal8zMFhfaUtpZ2o4UWMyVDlKdUxFQlB2WVlOc0RIb1pEVTk2WFFCMnQtVGNZazFCQkJDanQ3bm5EclQzTWNQa0FSR2dJOU5KTEFCSnBPSXJfTVY0SEV3?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:01",
+     "aid": "fc8e67cc703c"
+    },
     {
      "title": "웅진씽크빅, 회원 개인정보 일부 유출 확인…홈페이지서 조회",
      "publisher": "비건뉴스",
@@ -1332,11 +1232,187 @@ window.SIT_AUTO = {
    "leak_count": 212,
    "leak_unit": "건",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (애드뉴스인천 2026-12-06). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (세이프머니 2026-12-07). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "웅진씽크빅, 회원 개인정보 일부 유출 확인…홈페이지서 조회",
-   "description": "구글 뉴스에서 자동 수집한 보도 24건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅, 회원 개인정보 일부 유출 확인…홈페이지서 조회” (비건뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "웅진씽크빅, 해킹에 고객·교사 등 정보 212건 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 25건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅, 해킹에 고객·교사 등 정보 212건 유출” (세이프머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "auto-2026-12-07-450c656e",
+   "org_name": "자사몰",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07 14:42",
+   "sources": [
+    {
+     "title": "LF, 이름·전화번호 등 자사몰 15만명 고객정보 유출",
+     "publisher": "더팩트",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFRnJ2V2pFdkNzejE0aHBIV0VEQWNtVE1KQ2VyOUFsVWVQTHdQdEpkWVRKVm5SblFhdVBuV0dXMDE0blplNG45aC1rNGVxeWNfUmc5THJYQk1tQdIBVEFVX3lxTE92TnVJUS12dGc2bGZCdWYxcnlFeFFwdjVqdG8ta0lDRFUyM2h0QXZSMnBJSkZjMmNaUjNSNEZfckhKS0hXeGZZUkVQeHh4QzExZXViVw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 14:42",
+     "aid": "42ffadfd9b00"
+    },
+    {
+     "title": "LF \"자사몰 소비자 15만3376명 개인정보 유출\"",
+     "publisher": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbDVuR1Z6Um5VVmZqZXltTVZmd3lrX2pUZ2RqMmhqTFZycld6SWhrbzJxb0ZZMFFTbHJmMjJRVE1xZkdtdFBvOTlQbldCQzQ3RnJFeDhvSkFuQjM1SWdGdEF1cHhubnpkUmxtb1lsc3djOFJCa0JCOTFIbHJ2Y3Nsb1B0OF9mUVYyQUE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 13:44",
+     "aid": "017e113de58d"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-07",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-07",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 150000,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (더팩트 2026-12-07). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "LF, 이름·전화번호 등 자사몰 15만명 고객정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “LF, 이름·전화번호 등 자사몰 15만명 고객정보 유출” (더팩트). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "auto-2026-12-07-a7c664ee",
+   "org_name": "LF",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07 14:15",
+   "sources": [
+    {
+     "title": "LF, 회원 15만명 개인정보 유출...외부 비인가 접근",
+     "publisher": "데일리한국",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KbHN5VjVsd1Z1Z0c0UTdYTVlNZ2JhNGhyYnI3Z3BWdUZGMFpEUHdVeW5hREd0WERiYzFZRTlyeWpUTDVoRlNyQ0diZ0JzTDh6UHpBVXdhWXgwSG05Y2FCYmZrQ05UUHNnOFB3Wm9mb9IBc0FVX3lxTFAwUkxvUWpCWmxQWkw0c0h6aFdRRzd2R3JPYTlXemo0b1Y3eEFodEwwWVJobGR2QjRKSW8ta1hUbmItdlQwV2t3UVZ0c1ZmeG9ReFp1dHB3OGpsbk1xM1ZpbE1qOWNMTUxvYm5QZlFvRmZRcWs?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 14:15",
+     "aid": "eedae3ed2fbd"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-07",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-07",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 150000,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리한국 2026-12-07). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "LF, 회원 15만명 개인정보 유출...외부 비인가 접근",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “LF, 회원 15만명 개인정보 유출...외부 비인가 접근” (데일리한국). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "auto-2026-12-06-dd2ea84d",
+   "org_name": "공소청",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06 16:12",
+   "sources": [
+    {
+     "title": "공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FaVk5Y084cU5POTdiUFJpVFVCOFFIUVlkNnBXLUdoMHdVYXpXMzJsTjIwLVpwaXh2Z1gxcUFwTFRva01weHVZZUVxbEpIQ29QeGpXeWVQUWhWRDR3TDBMc29naGdVaTRKTW9aSw?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 16:12",
+     "aid": "57b882c75252"
+    },
+    {
+     "title": "공소청 개인정보 유출 사고…전·현직 직원 1만 3,927명 피해, 금융 손실 전액 보상 방침",
+     "publisher": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSRzBLeTlrX2lDNU51OWVRTUNKeWUxMDBfY0dlcUxORnNaYWdJWDVDdjU2VlpxckJzOHNsYmJZUVMzZmZGMURySjVkUzVmTy1RUmFaMlhQbFdteEhxTE9yWEFwb2JEQQ?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 15:58",
+     "aid": "223439a8c76a"
+    },
+    {
+     "title": "공소청 \"전·현직 직원 1만3927명 개인정보 유출\"",
+     "publisher": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVEZ5Wnc4UUhua0FXMmh3V29pT2I0ak0xWnRjemZLYkllS0RxOUhsU2U2RlZqelhRQkEzOVFVTnhuRmVZc2wzTzJja09uRzJXN2NUQmc4TlpUOUMtekdwYjNPR2MtVGFTaVRJYlNJRTRSRzBucG9LbTZPd1MwNWRmTjlia3hnNDg?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 15:27",
+     "aid": "3cbc067d204a"
+    }
+   ],
+   "org_sector": "public",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-06",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-06",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 13927,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-06). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야",
+   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "auto-2026-12-06-de0accd0",
+   "org_name": "검사",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06 16:06",
+   "sources": [
+    {
+     "title": "검사 정보도 털렸다… 공소청 해킹",
+     "publisher": "www.dt.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05a3FUTjhTYzl3U1Vnb2MxcG03ZmxwRTZhNXVIWHhPSnN4RlhpRVZFeXpva3drdURGV25pY1BrUzdtRUdmcjBEVGk5ZjBSQQ?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 16:06",
+     "aid": "f24b651658c2"
+    },
+    {
+     "title": "[속보]검사 정보도 털렸다…공소청 복지사이트 1만3927명 정보 유출",
+     "publisher": "국제신문",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY1pPRGZEb0MyWkZkbUVTS2JTX1JnVmotWkZYZmZQcnFMR1VlVGc4SFFBNXJJak5yS1ZWenJKN2Z6QTNUa2dtd0gzcVVnYnRZN0psSEwxLWFFMXdNUVM2WS1SNXBvRkFSd1Y0bWh1MjViRDZ1NWtZczJKYzc4WjVRQlZsZkozR1J5dDN2R1F3?oc=5",
+     "published_date": "2026-12-06",
+     "published_at": "2026-12-06 15:43",
+     "aid": "474470e554ae"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-06",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-06",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 13927,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (국제신문 2026-12-06). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "검사 정보도 털렸다… 공소청 해킹",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “검사 정보도 털렸다… 공소청 해킹” (www.dt.co.kr). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-06"
   },
   {
@@ -1896,7 +1972,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 해킹 피해 확산…7961명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 104건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 106건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -2844,7 +2920,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 51건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 53건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -6834,13 +6910,81 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-07-624c1f45",
+   "org_name": "행복ICT",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07 23:39",
+   "sources": [
+    {
+     "title": "행복ICT, 서버 침해···세종·김포로컬푸드 유출 정황",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jbE9vNlNuZXhSSzlrT2p1N1ByVnByclF3RmFjSEFWZGhzZTRVS3hnUzZhekQ3VFBlVHZxWEVpSmVPNTdUSnJUNkNkNUZycFg3WldQYVdCSWwtb3NpVl9KT29FV0g3dTJCVXZF?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 23:39",
+     "aid": "b2d08c039908"
+    },
+    {
+     "title": "[단독] 행복ICT 해킹, 2022년 서비스 종료한 김포로컬푸드 개인정보까지 유출 정황",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qdDdvY3BlNGZOeGh6dVc1WVdXYjBFS1BhUlNISTBCMnplQUN6SzhpSzlaSnUzRk5UU3RHWlNMS2ZCWWhXSmtGRTZqbmZHbUF1emlIR3F1WWhIRmVnbzB4MzI5NDczai1vd3FfUg?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 22:30",
+     "aid": "4a254aeb3909"
+    },
+    {
+     "title": "행복ICT 서버 해킹…세종로컬푸드 회원·생산자 개인정보 유출 우려",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XZGd5MnA4MmFzRDkydzducVFnc3JzTDJmWGFRZ0xMNU9UOGtrcVVvYW5hR1NVaEhjV3FxMDBfaTRWclIxYUFwWTJTc2h3OXUxVGdTV1YtRmJZblBRbHdmWnRlOTU1TmlqdWEzWg?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 22:16",
+     "aid": "379701ebd8c8"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-07",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-07",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "행복ICT, 서버 침해···세종·김포로컬푸드 유출 정황",
+   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “행복ICT, 서버 침해···세종·김포로컬푸드 유출 정황” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-07"
+  },
+  {
    "id": "auto-2026-12-07-4a844e03",
    "org_name": "세종로컬푸드",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07 21:46",
+   "last_seen": "2026-12-07 23:23",
    "sources": [
+    {
+     "title": "세종로컬푸드, 행복ICT DB 침해···회원·생산자 정보 유출 우려",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlVHRFTk9oc0tYcUpvbG1MZ2NLWER5QXFqNEZNUlU4YmZkWmkzRzFoWVZ4MmxfbzdyNXk3NG9LYmJiWk9TQ3RScHppVlo4U1pRbC1OTWk4c1dmYjc2Q3R6U0FSeURjbS0xUWI0?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 23:23",
+     "aid": "0ae838da61a1"
+    },
+    {
+     "title": "세종로컬푸드 서버 해킹 정황…회원·판매자 개인정보 유출 우려",
+     "publisher": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zeXhGRXg2WjlYSUtqdm9aMmJmQld4bGhCYXJnSWtMNnBsSFZzOGg2MXV4SGVXcE9CYXBJckcxSHhjM3I1Qi1fb1ZkcEJXaHhGWllINmkwUmhTOHhtSUZ4bldidGE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 22:06",
+     "aid": "f87cfadaa3cc"
+    },
     {
      "title": "세종로컬푸드 회원·생산자 정보 유출 가능성…해킹 정황",
      "publisher": "뉴시스",
@@ -6881,8 +7025,116 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "세종로컬푸드 회원·생산자 정보 유출 가능성…해킹 정황",
-   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “세종로컬푸드 회원·생산자 정보 유출 가능성…해킹 정황” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "세종로컬푸드, 행복ICT DB 침해···회원·생산자 정보 유출 우려",
+   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “세종로컬푸드, 행복ICT DB 침해···회원·생산자 정보 유출 우려” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "auto-2026-12-07-49bcbd9e",
+   "org_name": "폴라리스오피스",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07 23:10",
+   "sources": [
+    {
+     "title": "폴라리스오피스, AI 해킹 시대 '기업 문서 보안' 수요 증가…첨단산업·금융·공공기관 문의 잇따라",
+     "publisher": "테크수다",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tX3lmc3pkei13SEVnUElGaHQ5c3BYVEJKZVBqNXpjc2xnYWNKQjE4RU10UjNKcEZYbzdsaldLRkM3a0trSjhmekxlamRiYklUYS1uQUdqa3VtMjd0bU9tdWphZUItaVRreU5lX054RzZYUlBF0gF6QVVfeXFMTzlXb2RUVVZCMkxQd3hWek9Yci16VE5ZNVJrMHlNX0Z5bWhKd1F5QUFKUUNkbW9oQmNaa1VMWW1fc2VnNTZfSERqSmx4X19SRjM3RFlkTDhPRmlMSXlVVEtiR3RoZE9GSlJ4bmtGTkhzN2NJdnBGYVZkTVE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 23:10",
+     "aid": "efc6138f589e"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-07",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-07",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "폴라리스오피스, AI 해킹 시대 '기업 문서 보안' 수요 증가…첨단산업·금융·공공기관 문의 잇따라",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “폴라리스오피스, AI 해킹 시대 '기업 문서 보안' 수요 증가…첨단산업·금융·공공기관 문의 잇따라” (테크수다). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "auto-2026-12-07-e19d0e6c",
+   "org_name": "부산시설공단",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07 22:51",
+   "sources": [
+    {
+     "title": "부산시설공단 해킹…공영주차장 이용객 차량번호·신용카드 번호 유출 우려",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sNW5uaWVNd09zTDRYOHJfbzhYZlg0bmo1Ym03VUFyT3Zma1JSdDdkYjJLeXNfbE1jN2pUeDVrd291SWVhX0VJRHp2by0xTWRncl9GMjBxMER0MEFrUnNYY0xITC14NnZDM19yVQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 22:51",
+     "aid": "9e52248fe7f7"
+    }
+   ],
+   "org_sector": "public",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-07",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-07",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "부산시설공단 해킹…공영주차장 이용객 차량번호·신용카드 번호 유출 우려",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “부산시설공단 해킹…공영주차장 이용객 차량번호·신용카드 번호 유출 우려” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "auto-2026-12-07-40783ae8",
+   "org_name": "부산디자인진흥원",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07 22:40",
+   "sources": [
+    {
+     "title": "[단독] 부산디자인진흥원 아시아디자인플랫폼 해킹…개인정보 유출 확인, 서비스 전면 중단",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zSkNqQzhrcUlQUm9hcmhhcnMxTzJManFzTFhHdy11NkdWd0ctZXdTeENFcmQwUXMwbHR6dTVTU0xXQmd4MFNoaDJXZDZXRl9idGFIS1BXZDRWeHR5SVRWdUVXT3pZdHpaUDVwYg?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 22:40",
+     "aid": "c18e67e264d9"
+    }
+   ],
+   "org_sector": "public",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-07",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-07",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "[단독] 부산디자인진흥원 아시아디자인플랫폼 해킹…개인정보 유출 확인, 서비스 전면 중단",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] 부산디자인진흥원 아시아디자인플랫폼 해킹…개인정보 유출 확인, 서비스 전면 중단” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-07"
   },
   {
@@ -7146,6 +7398,14 @@ window.SIT_AUTO = {
      "aid": "656bfeecc1af"
     },
     {
+     "title": "LG에너지솔루션 랜섬웨어 공격으로 전 세계 공장 가동 중단, 반도체 업계 사이버 공격 괜찮은 거야? 👾",
+     "publisher": "뉴닉",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03d2FNTmJwd2s4QXFWbEh4NUN3ZHpwazIwdDU5cTBsYkctOER1WXJ1a1hvVlVxS3FoNXpEY3VmVzFVeE9hc1BMMDJpYjIxQUlTZVcw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:51",
+     "aid": "e8105e59eca6"
+    },
+    {
      "title": "LG에너지솔루션, 사이버 공격에 전 세계 15개 공장 '셧다운'",
      "publisher": "포인트데일리",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94VnJKZk1HYm1QRWtrNXZBNjczNU85ZE05eWZjX3ZSYUVhNjRtSXlpRUhvNUpoNXhFaEMxTktqUHMweWZnWXhlOVhSNWlqcXJYWUlDakVNUGkyRjZaLVg2MkJ6LWhUeU5BZlZEV25GYThXcEtu0gF0QVVfeXFMT3hWckpmTUdibVBFa2s1dkE2NzM1TzlkTTl5ZmNfdlJhRWE2NG1JeWlFSG81Smg1eEVoQzFOS2pQczB5ZmdZeGU5WFI1aWpxclhZSUNqRU1QaTJGNlotWDYyQnotaFR5TkFmVkRXbkZhOFdwS24?oc=5",
@@ -7187,7 +7447,7 @@ window.SIT_AUTO = {
     }
    ],
    "org_sector": "enterprise",
-   "incident_type": "hacking",
+   "incident_type": "ransomware",
    "pii": "none",
    "occurred_date": "2026-12-06",
    "date_basis": "reported",
@@ -7202,7 +7462,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "LG에너지솔루션, 사이버 공격에 세계 공장 ‘일시 멈춤’",
-   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “LG에너지솔루션, 사이버 공격에 세계 공장 ‘일시 멈춤’” (부산일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “LG에너지솔루션, 사이버 공격에 세계 공장 ‘일시 멈춤’” (부산일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-07"
   },
   {
@@ -8158,58 +8418,6 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-07"
   },
   {
-   "id": "auto-2026-12-04-25786a42",
-   "org_name": "산은",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07 11:52",
-   "sources": [
-    {
-     "title": "산은, 외부 해킹…주민번호·계좌번호 등 13개 정보 유출",
-     "publisher": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wbEtYWnEzeExOcjBrWkFRWE42QzNSM0dsWV83a2xQQzlJZFBTUm16U2VlcEFTNGNRYXBpWjBDMWhWdTlETVR3M3hVZU9sSXE4ZlJsTmhlOTEzd2xTNkxYblV5eHY5YTFiaEtYSmdVR1M?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 11:52",
-     "aid": "ad7ac4161d9d"
-    },
-    {
-     "title": "산은, 해킹에 주민번호·계좌번호까지 유출…13개 항목 피해 확인",
-     "publisher": "금융소비자뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJY1RfeFY0Tl9WSk03cmJTbHl2cW5DZWNVYVhRNjVBZkhnYlhNRXItU3VhV1E1bUFwRVI3UEh3amdOTnNjcU9vSV9uNElQcWt4MjhaSWdpa1dUZVgwd01RR0M1dFgxaXMteFE?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 11:50",
-     "aid": "d1d92b4eae48"
-    },
-    {
-     "title": "산은 해킹 정황…퇴직연금 고객 정보 유출 가능성",
-     "publisher": "동아일보",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mUG1UcExYSWQ3cHNKUEFNRGlEbURXWV9FVjF1WGpNd08wWnNXTnlGck94RFllT3VlRmUyc2xKdHJRM1IzMjJJR0RvcXhLMklHM0VwMV80RElYRlZSUXNYVS1waGtra19McWotODFHQ0ZzVlZ0TWfSAWZBVV95cUxQR0lXNUVwakh2MTA3bWFGM25WY1k1YTgxdnhHRVFvdWFEN1U5dW1fTWJRc1FfLUN4dzdaQU9zOC1JOW5CVUJPMlpwOXlILVc3V1AzRkZXa0xsX3BkSF9wYWtONDVGUVE?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 19:20",
-     "aid": "db34f3d7dfcb"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-04",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-04",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "산은, 외부 해킹…주민번호·계좌번호 등 13개 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “산은, 외부 해킹…주민번호·계좌번호 등 13개 정보 유출” (연합인포맥스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-07"
-  },
-  {
    "id": "auto-2026-12-07-95fc7e29",
    "org_name": "LG디스플레이",
    "org_subsector": null,
@@ -8310,6 +8518,14 @@ window.SIT_AUTO = {
      "aid": "1dd280ee9e36"
     },
     {
+     "title": "NHN클라우드, 광주 데이터센터 해킹 발생···개인정보 유출 여부 조사 중",
+     "publisher": "스마트비즈",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lenZsQ0FEekYtWHgxbGtDdnIxbzhha25nbXBLc1YtV0ZTTVhrVWdqM25tYTRteVhidXNZVDk3R3dlTWlTNmh3ejdRNkRTbHFITmdhYkhUTExPMHVEcTlwSnZ3YW9LOEdhOFdZRA?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 09:21",
+     "aid": "9fb028042a27"
+    },
+    {
      "title": "NHN클라우드, 광주 클라우드 인프라 해킹당해…엔비디아 GPU 취약점 뚫려",
      "publisher": "뉴스핌",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qTnVuYkZMX2w2NE5KY0Zhd3JkVENaRFRsSUduWmp4UmhHbVJWbktIWHh1dEI0c3VTS2dBV2JUbVl3bFFvaGdIS0dtRFdTTDlwVS1pU0t4Szloa245?oc=5",
@@ -8350,7 +8566,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NHN두레이 이어 NHN클라우드 해킹... 엔비디아 GPU 드라이버 취약점 때문",
-   "description": "구글 뉴스에서 자동 수집한 보도 9건을 하나의 사고로 묶었습니다. 최신 보도: “NHN두레이 이어 NHN클라우드 해킹... 엔비디아 GPU 드라이버 취약점 때문” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “NHN두레이 이어 NHN클라우드 해킹... 엔비디아 GPU 드라이버 취약점 때문” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-07"
   },
   {
