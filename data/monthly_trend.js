@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-08T00:08:54+09:00",
+ "generated_at": "2026-12-08T02:07:37+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5993,6 +5993,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "포렌식센터",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "개인정보 침해 잇따르자 \"분석 시간 단축한다\"...KISA, 포렌식센터 구축",
+     "dup": false
+    },
+    {
      "org": "진에어",
      "date": "2026-11-13",
      "type": "hacking",
@@ -6100,8 +6108,8 @@ window.SIT_TREND = {
      "org": "강원대",
      "date": "2026-11-16",
      "type": "hacking",
-     "pii": "confirmed",
-     "title": "강원대 연구통합관리시스템 해킹…27명 개인정보 유출",
+     "pii": "none",
+     "title": "[단독] 강원대·대구한의대 산학협력단 동시 해킹…오전 6시 22분, 똑같은 침해 시각에 주목",
      "dup": false
     },
     {
@@ -6161,19 +6169,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "서울시설공단",
-     "date": "2026-11-18",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "이영남 시의원 \"서울시설공단, 따릉이 개인정보 유출…책임 회피 논란 가중\"",
-     "dup": false
-    },
-    {
      "org": "노란우산",
      "date": "2026-11-18",
      "type": "misconfig",
      "pii": "confirmed",
      "title": "노란우산 개인정보 유출 의심 36만명으로 확대…소상공인 5명 중 1명꼴",
+     "dup": false
+    },
+    {
+     "org": "서울시설공단",
+     "date": "2026-11-18",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "이영남 시의원 \"서울시설공단, 따릉이 개인정보 유출…책임 회피 논란 가중\"",
      "dup": false
     },
     {
@@ -6297,6 +6305,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "가상자산",
+     "date": "2026-11-23",
+     "type": "hacking",
+     "pii": "none",
+     "title": "가상자산 해킹 피해, 사업자 과실 없어도 배상…금융사 수준 규제 도입",
+     "dup": true
+    },
+    {
      "org": "삼성그룹",
      "date": "2026-11-23",
      "type": "ransomware",
@@ -6334,14 +6350,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "디지털자산업자, 해킹 피해 과실 없어도 배상…금융사 수준 규제",
-     "dup": false
-    },
-    {
-     "org": "가상자산업자",
-     "date": "2026-11-25",
-     "type": "hacking",
-     "pii": "none",
-     "title": "가상자산업자 '해킹피해' 과실 없어도 배상한다",
      "dup": false
     },
     {
@@ -6385,14 +6393,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "CJ올리브영",
-     "date": "2026-11-26",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
-     "dup": true
-    },
-    {
      "org": "수협은행",
      "date": "2026-11-26",
      "type": "hacking",
@@ -6401,11 +6401,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "국가안보실",
-     "date": "2026-11-27",
+     "org": "CJ올리브영",
+     "date": "2026-11-26",
      "type": "hacking",
-     "pii": "none",
-     "title": "국가안보실, 금융당국 긴급 소집‥해킹 2차 피해 대책 점검",
+     "pii": "confirmed",
+     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
      "dup": true
     },
     {
@@ -6417,20 +6417,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "따릉이",
-     "date": "2026-11-27",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "따릉이 개인정보 유출 보상 이용권, 오늘 밤 12시 전까지 안 고르면 소멸",
-     "dup": false
-    },
-    {
      "org": "인도네시아",
      "date": "2026-11-27",
      "type": "ransomware",
      "pii": "none",
      "title": "인도네시아의 랜섬웨어 공격은 거의 두 배로 증가했으며 정부와 은행이 목표가되었습니다.",
      "dup": false
+    },
+    {
+     "org": "국가안보실",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "none",
+     "title": "국가안보실, 금융 관계기관 소집 ’해킹 2차 피해 방지’ 회의",
+     "dup": true
     },
     {
      "org": "팸텍",
@@ -6453,7 +6453,7 @@ window.SIT_TREND = {
      "date": "2026-11-27",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "인터넷우체국도 털렸다…하루치만 11.3만명 개인정보 유출",
+     "title": "인터넷우체국 개인정보 유출…하루치만 11만명 이상",
      "dup": false
     },
     {
@@ -6513,8 +6513,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 73,
-   "pii": 52
+   "count": 72,
+   "pii": 51
   },
   "2026-12": {
    "orgs": [
@@ -6719,6 +6719,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "부산디자인진흥원",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독] 부산디자인진흥원 아시아디자인플랫폼 해킹…개인정보 유출 확인, 서비스 전면 중단",
+     "dup": false
+    },
+    {
      "org": "NH투자증권",
      "date": "2026-12-04",
      "type": "hacking",
@@ -6751,19 +6759,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "화순전남대병원",
+     "date": "2026-12-04",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
+     "dup": false
+    },
+    {
      "org": "프리텔레콤",
      "date": "2026-12-04",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "[단독] 프리텔레콤 뒤늦게 5만 7731명 유출 안내···납부정보도 포함",
-     "dup": false
-    },
-    {
-     "org": "화순전남대병원",
-     "date": "2026-12-04",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "화순전남대병원, 랜섬웨어 공격···진료는 정상",
      "dup": false
     },
     {
@@ -6863,14 +6871,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "다나와",
-     "date": "2026-12-06",
-     "type": "hacking",
-     "pii": "none",
-     "title": "해킹 사고 열흘 지났는데…다나와, 서비스 완전 정상화는 언제",
-     "dup": true
-    },
-    {
      "org": "평강제일교회",
      "date": "2026-12-06",
      "type": "hacking",
@@ -6890,7 +6890,7 @@ window.SIT_TREND = {
      "org": "국책은행",
      "date": "2026-12-06",
      "type": "hacking",
-     "pii": "confirmed",
+     "pii": "possible",
      "title": "국책은행 산업은행 고객정보 유출 가능성",
      "dup": false
     },
@@ -6932,6 +6932,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "NHN클라우드, 광주센터 침해사고 확인…KISA에 신고 : 테크/과학",
+     "dup": false
+    },
+    {
+     "org": "광주데이터센터",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "국가 AI거점 광주데이터센터 뚫렸다…NHN클라우드 \"개인정보 유출 미확인\"",
      "dup": false
     },
     {
@@ -7023,14 +7031,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "과기부",
-     "date": "2026-12-07",
-     "type": "hacking",
-     "pii": "none",
-     "title": "과기부, LG엔솔·LG CNS 침해사고 조사…원인·피해규모 파악",
-     "dup": false
-    },
-    {
      "org": "메타엠",
      "date": "2026-12-07",
      "type": "hacking",
@@ -7111,15 +7111,15 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "부산디자인진흥원",
+     "org": "과기부",
      "date": "2026-12-07",
      "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 부산디자인진흥원 아시아디자인플랫폼 해킹…개인정보 유출 확인, 서비스 전면 중단",
+     "pii": "none",
+     "title": "과기부, LG엔솔·LG CNS 침해사고 조사 착수",
      "dup": false
     }
    ],
-   "count": 68,
+   "count": 69,
    "pii": 40
   }
  }

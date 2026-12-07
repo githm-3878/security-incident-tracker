@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-08T00:07:30+09:00",
+ "generated_at": "2026-12-08T02:06:05+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -492,7 +492,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 99건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 100건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-07"
   },
   {
@@ -1972,7 +1972,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 해킹 피해 확산…7961명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 106건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 107건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -6910,6 +6910,90 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-07-4a844e03",
+   "org_name": "세종로컬푸드",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-08 00:18",
+   "sources": [
+    {
+     "title": "세종로컬푸드, 위탁운영사 서버 침해로 개인정보 유출 정황",
+     "publisher": "충청뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1abnBXSVpSbW1LYnpyMUJXakE0Z252RTdqZFBSNzkxU052bU5od2wwQ0ctMU9DWkVjNVpwU011cWV5QmkxLUNoMXpyb2tyU3RRd3J4TjFfcXotaGlmUVVpb3FqdVJfT1lXRXNN?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 00:18",
+     "aid": "1d94d1e0753a"
+    },
+    {
+     "title": "세종로컬푸드, 행복ICT DB 침해···회원·생산자 정보 유출 우려",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlVHRFTk9oc0tYcUpvbG1MZ2NLWER5QXFqNEZNUlU4YmZkWmkzRzFoWVZ4MmxfbzdyNXk3NG9LYmJiWk9TQ3RScHppVlo4U1pRbC1OTWk4c1dmYjc2Q3R6U0FSeURjbS0xUWI0?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 23:23",
+     "aid": "0ae838da61a1"
+    },
+    {
+     "title": "세종로컬푸드 서버 해킹 정황…회원·판매자 개인정보 유출 우려",
+     "publisher": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zeXhGRXg2WjlYSUtqdm9aMmJmQld4bGhCYXJnSWtMNnBsSFZzOGg2MXV4SGVXcE9CYXBJckcxSHhjM3I1Qi1fb1ZkcEJXaHhGWllINmkwUmhTOHhtSUZ4bldidGE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 22:06",
+     "aid": "f87cfadaa3cc"
+    },
+    {
+     "title": "세종로컬푸드 회원·생산자 정보 유출 가능성…해킹 정황",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sZERVUlZyRnRoZllkN0xaS2w2MmIyb0FTMmRxNllESlBmUy05Um8zQUtVRm1RWEEzZnd1bWFucDVuazBETEZTUU1MdXJURVZVVTZjSGNNdGxCQjB5ZC1NONIBeEFVX3lxTFA5NVplTVljTV96eTlEb3hTYzZpT1M5TEtuY2ZWLTNTV3RrY2VBMVF3eWc1MGZJN3hsRmJNY05qRDJ4TDg1OG9fcXVlLWU2b01RZ1g1ZDM3N2FJRkNOMGZSV2Z5NUMtSWtYa2g1X1dXQnBoeG82UVdkTA?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 21:46",
+     "aid": "b31118f0df8a"
+    },
+    {
+     "title": "세종로컬푸드㈜, 위탁업체 서버 침해로 개인정보 유출 가능성 확인…“긴급 대응 착수”",
+     "publisher": "중부매일",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pSkRza3hPNzBEN3g1OTh6U2dDNEtLNFZkWGhxU3kzVlNiY3MyMmVFQnl5a2d6X2V3Vk9RZ3NjQ2FHeUZCcG1HbHViM0N4MnhqRzFXZFFaZnliaVFORV8wYUphclJlU3F4YXRQRDRn0gFuQVVfeXFMTWlKRHNreE83MEQ3eDU5OHpTZ0M0S0s0VmRYaHFTeTNWU2JjczIyZUVCeXlrZ3pfZXdWT1Fnc2NDYUd5RkJwbUdsdWIzQ3gyeGpHMVdkUVpmeWJpUU5FXzBhSmFyUmVTcXhhdFBENGc?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 21:43",
+     "aid": "85545f5d5228"
+    },
+    {
+     "title": "세종로컬푸드 회원 이름·주소 등 유출 정황…관계기관 신고",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZVi10aVktMnNYTEJQR0h3WXJ5WTFvdWxuTDlGWnJHdUc3YTVJZWZ4S2ZySk9KY3JfRXY5SEcxRkFUdTl2WE9VVUpjMA?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 20:19",
+     "aid": "e828832fb656"
+    },
+    {
+     "title": "세종로컬푸드, 시스템 서버 침해 신고…회원·판매자 정보 유출 정황",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vYmV4QzFKbDB5cE10YlBDckJSWDZWalBJYUFhZ09OLWY5bGZYenNQVVp3S3FtMHNmOVp6SzhxWmhiVS0tS3B0emtOWnloQlo2bFlQcmpMeFp0UTDSAWBBVV95cUxOb1R0RDNCYVpJTFp1cFhyOHEtSGtYOHk3bktXa2J4VHVnSmZIYzNwbUh6ckFQbFlPVEZZV01LajNFRjlZOGY3NHFBTTFXOXllcHBNWkFxY0llckRJYnRRbXo?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 20:02",
+     "aid": "2cf2d9a75f29"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-07",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-07",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "세종로컬푸드, 위탁운영사 서버 침해로 개인정보 유출 정황",
+   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “세종로컬푸드, 위탁운영사 서버 침해로 개인정보 유출 정황” (충청뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-08"
+  },
+  {
    "id": "auto-2026-12-07-624c1f45",
    "org_name": "행복ICT",
    "org_subsector": null,
@@ -6959,74 +7043,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "행복ICT, 서버 침해···세종·김포로컬푸드 유출 정황",
    "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “행복ICT, 서버 침해···세종·김포로컬푸드 유출 정황” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-07"
-  },
-  {
-   "id": "auto-2026-12-07-4a844e03",
-   "org_name": "세종로컬푸드",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07 23:23",
-   "sources": [
-    {
-     "title": "세종로컬푸드, 행복ICT DB 침해···회원·생산자 정보 유출 우려",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlVHRFTk9oc0tYcUpvbG1MZ2NLWER5QXFqNEZNUlU4YmZkWmkzRzFoWVZ4MmxfbzdyNXk3NG9LYmJiWk9TQ3RScHppVlo4U1pRbC1OTWk4c1dmYjc2Q3R6U0FSeURjbS0xUWI0?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 23:23",
-     "aid": "0ae838da61a1"
-    },
-    {
-     "title": "세종로컬푸드 서버 해킹 정황…회원·판매자 개인정보 유출 우려",
-     "publisher": "Dosya Haber",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zeXhGRXg2WjlYSUtqdm9aMmJmQld4bGhCYXJnSWtMNnBsSFZzOGg2MXV4SGVXcE9CYXBJckcxSHhjM3I1Qi1fb1ZkcEJXaHhGWllINmkwUmhTOHhtSUZ4bldidGE?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 22:06",
-     "aid": "f87cfadaa3cc"
-    },
-    {
-     "title": "세종로컬푸드 회원·생산자 정보 유출 가능성…해킹 정황",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sZERVUlZyRnRoZllkN0xaS2w2MmIyb0FTMmRxNllESlBmUy05Um8zQUtVRm1RWEEzZnd1bWFucDVuazBETEZTUU1MdXJURVZVVTZjSGNNdGxCQjB5ZC1NONIBeEFVX3lxTFA5NVplTVljTV96eTlEb3hTYzZpT1M5TEtuY2ZWLTNTV3RrY2VBMVF3eWc1MGZJN3hsRmJNY05qRDJ4TDg1OG9fcXVlLWU2b01RZ1g1ZDM3N2FJRkNOMGZSV2Z5NUMtSWtYa2g1X1dXQnBoeG82UVdkTA?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 21:46",
-     "aid": "b31118f0df8a"
-    },
-    {
-     "title": "세종로컬푸드 회원 이름·주소 등 유출 정황…관계기관 신고",
-     "publisher": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZVi10aVktMnNYTEJQR0h3WXJ5WTFvdWxuTDlGWnJHdUc3YTVJZWZ4S2ZySk9KY3JfRXY5SEcxRkFUdTl2WE9VVUpjMA?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 20:19",
-     "aid": "e828832fb656"
-    },
-    {
-     "title": "세종로컬푸드, 시스템 서버 침해 신고…회원·판매자 정보 유출 정황",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vYmV4QzFKbDB5cE10YlBDckJSWDZWalBJYUFhZ09OLWY5bGZYenNQVVp3S3FtMHNmOVp6SzhxWmhiVS0tS3B0emtOWnloQlo2bFlQcmpMeFp0UTDSAWBBVV95cUxOb1R0RDNCYVpJTFp1cFhyOHEtSGtYOHk3bktXa2J4VHVnSmZIYzNwbUh6ckFQbFlPVEZZV01LajNFRjlZOGY3NHFBTTFXOXllcHBNWkFxY0llckRJYnRRbXo?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 20:02",
-     "aid": "2cf2d9a75f29"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "possible",
-   "occurred_date": "2026-12-07",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-07",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "세종로컬푸드, 행복ICT DB 침해···회원·생산자 정보 유출 우려",
-   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “세종로컬푸드, 행복ICT DB 침해···회원·생산자 정보 유출 우려” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-07"
   },
   {
@@ -7162,6 +7178,22 @@ window.SIT_AUTO = {
      "aid": "ce739211dc65"
     },
     {
+     "title": "파르나스호텔, 고객 개인정보 유출…식음 예약정보",
+     "publisher": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWFRzeWg5OV9KbUFlck9zSmlMSmctMFB1RmZUR21YZ3ktYi1sSDc0alBpcE9sSk5pLTBIMGFDSEtkeTA3Uk9USE5GREN6ZHNoN2NyRm1LTVByY2twUGU5c19Lb1VQckdpWWtrai1EX0s2Vk9QUGRDeXJKcG00STRKQg?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 20:51",
+     "aid": "076221556e0a"
+    },
+    {
+     "title": "파르나스호텔, 식음 예약 고객 개인정보 유출…사고 경위 조사",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oa3RyelpLV3VRVUl0ZlFVU3h5RWlxbEZKTmI0Z29rdXJlbTA1U0t6a3NfOUlhUlRJay1Fa3ItUVFYUDRqXzlxMW5ieWxfdEVWLWF2endueGU0dk9kVmZBQtIBeEFVX3lxTE5BRFNna0JNdEpZR0lxWmV2Nm04WEJMTGpTaXhoOTNJM05iS05jVDJqeVJrUkJublphajNQMkpCVk5KOHQzbTBRa1RnMkZXU0s5NWNxbVd2RFVmNDN6WlJneExCZ2FpNjEwckpTSmJ2MTlrcnlvd3VUYQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 20:35",
+     "aid": "6cd4da2d3ee4"
+    },
+    {
      "title": "멤버십 이어 식음 예약정보까지…파르나스호텔, 개인정보 유출",
      "publisher": "쿠키뉴스",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83Sm15MVFyendtUklaenppWHdKNEZVZGFFRTZrUl9LbWUwYjZmZmJUU0J6VzcxUkpFTU94cmNncHJYeEpmeG8zN2pacE55QkFfQzU4TTVMQ1lPVXlkQmRkWUh2MA?oc=5",
@@ -7210,7 +7242,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "파르나스호텔, 식음 예약 고객 개인정보 유출… “피해 규모 조사 중\"",
-   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “파르나스호텔, 식음 예약 고객 개인정보 유출… “피해 규모 조사 중\"” (Chosunbiz). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 8건을 하나의 사고로 묶었습니다. 최신 보도: “파르나스호텔, 식음 예약 고객 개인정보 유출… “피해 규모 조사 중\"” (Chosunbiz). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-07"
   },
   {
