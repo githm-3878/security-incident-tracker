@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-08T02:06:05+09:00",
+ "generated_at": "2026-12-08T03:08:15+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -260,6 +260,14 @@ window.SIT_AUTO = {
      "aid": "9ee9154dce64"
     },
     {
+     "title": "산업은행 해킹에 216명 정보유출...주민번호 등 털려",
+     "publisher": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MMUlxLTB4WE1TQ29KR0FGTi1xd0k3ZFNHaC11RWxLYUtPLWFCS2pDS28xcWFESnhHMG1ycUFJbzZEVHNEWnhOQkVZZlNQMVRtem96NTRjd3piM3ZLb1E?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 17:21",
+     "aid": "1ee07278e567"
+    },
+    {
      "title": "산업은행, 해킹에 고객 216명 정보유출…주민번호·계좌번호 등",
      "publisher": "아시아경제",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XMjQxOEJZYWVkcmtLXzNJcnc1c2JpZHNnSzNzVklCMzN3ZkdrNmpWZUFxMXpDZm8yQVRzSTFaWUdmajRDV1haRHktZ2VyeGh1eUtGX0t0ZlkwRUh5NzIxNA?oc=5",
@@ -466,14 +474,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-07",
      "published_at": "2026-12-07 14:18",
      "aid": "a9c754fc4546"
-    },
-    {
-     "title": "한국산업은행, 퇴직연금·뱅킹 해킹 확인... 고객 정보 13종 유출",
-     "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4a1FCczVBSldFQXVjdkNFVDlCSGRMd1pMeEFub0l5X21IYXk5TVFyUVR2WnZFaFIxc1BEeW9FZ2V2YVBYZGh3dHV1ZmNPdTdqVTZMTmRoWTV0WDdCSy14X25aVTBocFRCdGlJ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:06",
-     "aid": "e2218c123645"
     }
    ],
    "org_sector": "finance",
@@ -492,7 +492,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 100건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 102건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-07"
   },
   {
@@ -518,6 +518,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-07",
      "published_at": "2026-12-07 19:25",
      "aid": "b2d8ef8c4d78"
+    },
+    {
+     "title": "LF몰 고객 15만 명 개인정보 유출, 아이디·휴대폰번호 등 7개 항목 피해 🔓",
+     "publisher": "뉴닉",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oM2dkb3M3WmNkWDV2UUZjUGQwSXZhRm1xMGFiV0RTb3RWbTJqUUw3TmRIaFU3Q0VYbFhXemlFS05TaWhpMmxwZjRPLUJKanBWb1JF?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 18:15",
+     "aid": "59d0695ab23f"
     },
     {
      "title": "LF몰, 외부 불법 접근에 고객 개인정보 유출…긴급 보안 조치",
@@ -814,14 +822,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-07",
      "published_at": "2026-12-07 14:25",
      "aid": "c91333cda8f9"
-    },
-    {
-     "title": "LF몰 회원 15만명 개인정보 털려… 아이디·비번·연락처 유출",
-     "publisher": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLXNDeDhtbFY3Rld4ZkIyajJuakRuWXFDU2MwTkI1Q1gteDVuZk5wcC1ienRkX043RWlmWnd0d1dOTUhZb0FkR283X0ViSkJKbkNWOW9fbVh5aEQtTGxyTjk2eS10TmNTQTBhcVRlXy02dE5IeGZ2RnQxaVp5REJnNXVsandvdlpHVG85c3g2S2F3OWPSAacBQVVfeXFMTVhmdl8xWFlsMEl6Yk5KbVlnTWxCRDFCNmFsZkRqLXJyWlpWQkFTN19TWGwySnpjTUtydmVud3M2ZHlzdFhCQjBuOUVpVWtKcWVTNzFoRUswRFpQTDFxa1RFRmR3Nnk0bjNHeU9rbGh0Wm02clFxdVZWaWR2QjhqTDI4OU82LS1ueHQ2QndSTGQxb0lnZDZJZEZsUWJ0ZURHemJpaTJCczg?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:05",
-     "aid": "9673d38eccda"
     }
    ],
    "org_sector": "enterprise",
@@ -840,7 +840,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "LF몰 개인정보 유출 사고…고객 15만여명 피해",
-   "description": "구글 뉴스에서 자동 수집한 보도 43건을 하나의 사고로 묶었습니다. 최신 보도: “LF몰 개인정보 유출 사고…고객 15만여명 피해” (포쓰저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 44건을 하나의 사고로 묶었습니다. 최신 보도: “LF몰 개인정보 유출 사고…고객 15만여명 피해” (포쓰저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-07"
   },
   {
@@ -1972,7 +1972,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 해킹 피해 확산…7961명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 107건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 105건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -2920,7 +2920,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 53건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 52건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -7246,6 +7246,82 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-07"
   },
   {
+   "id": "auto-2026-12-07-22630133",
+   "org_name": "AI데이터센터",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07 20:15",
+   "sources": [
+    {
+     "title": "광주 국가AI데이터센터 해킹 논란…통합특별시 “공공서비스 피해 확인 안 돼”",
+     "publisher": "일등방송",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5pWDdHRHVSNXNfVjBDZktjSGNfMHVYR0FFOUl5WmxGb2pOVjlFWWM2cF9vTnZRZGFBeG90OVhVYWZ5LVAw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 20:15",
+     "aid": "9c19c665055b"
+    },
+    {
+     "title": "국가 AI데이터센터도 당했다⋯ “개인정보 유출 확인 안 돼”",
+     "publisher": "국민일보",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XeFUyS3BaVVhRMnhMOUZocVd2TXY3QlFhSUVqb1hPNERyUFdFaFhxMzVTbjA3WTFDV0IwOHZLQk10WXFBZkJ3VTdIVXNua3Q4a0VjMUNpV1E?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 18:55",
+     "aid": "b0ba63fed989"
+    },
+    {
+     "title": "NHN 계열사 잇단 침해사고...이번엔 국가 AI데이터센터",
+     "publisher": "디일렉",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tcl9FOG5qd1d3eWVsVkdpcmIyb3pSVE1CbVRuTkduOXRuNkNJaFdpSXZPQ2pxTnFEZTdXRkdMQzNvY1JfZTdWRXhTUUVCRE94Tl9fTS1sYWVobnNRaGFXeF9UVGlMQQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:18",
+     "aid": "a443c627e12d"
+    },
+    {
+     "title": "NHN클라우드 광주 국가 AI데이터센터 해킹…일부 고객 서버 피해",
+     "publisher": "노컷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51Z2NYUEpyNXl0Y256bEY1MldKMjdWRk9Zc19meXoxUlV0Q1RfbFNPcUdWanI0bDViM0JsMWhLM0J1Z2o3QUpBa2hpaVpmeU45MFE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 11:03",
+     "aid": "2277e85a4a61"
+    },
+    {
+     "title": "광주, NHN 국가 AI데이터센터 해킹…GPU 보안망 뚫렸다",
+     "publisher": "OBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95TENLV255Q081RUNCZlQ2Tk9ubzhDR3BQYkctV1BfT1J4Q0FpMk5TQ19JcVR2UWFoM3h5RFJaemF0dzN5aW9Cc3docGQ5MWEweHhSZlpNZzFzQ3dULUZkZmpickVYYUg5bUE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 10:14",
+     "aid": "b2a3caaab6d4"
+    },
+    {
+     "title": "국가 AI데이터센터도 무방비...NHN클라우드 광주 데이터센터 해킹, 정보유출 대란 오나",
+     "publisher": "생생비즈플러스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4cWJkczBsc0RwZlpJWnZISXVIYTlsN0xEM2VxRVRRTGNuYkJlc2xnVTlwQ1FpSTdQcDJpZ3daMWlyRi1xYW5iSlBnbHNfZlhWb3ZlRnVDMlBBMnVDVW9zUHh0NjREbkVTaFdIdA?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 09:08",
+     "aid": "5d9a50ac6c47"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-07",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-07",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "광주 국가AI데이터센터 해킹 논란…통합특별시 “공공서비스 피해 확인 안 돼”",
+   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “광주 국가AI데이터센터 해킹 논란…통합특별시 “공공서비스 피해 확인 안 돼”” (일등방송). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-07"
+  },
+  {
    "id": "auto-2026-12-07-ee081cdb",
    "org_name": "광주센터",
    "org_subsector": null,
@@ -8191,66 +8267,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "개인정보위원장 \"KT 해킹 은폐 확인되면 추가 처분 검토\"",
    "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “개인정보위원장 \"KT 해킹 은폐 확인되면 추가 처분 검토\"” (노컷뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-07"
-  },
-  {
-   "id": "auto-2026-12-07-22630133",
-   "org_name": "AI데이터센터",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07 15:18",
-   "sources": [
-    {
-     "title": "NHN 계열사 잇단 침해사고...이번엔 국가 AI데이터센터",
-     "publisher": "디일렉",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tcl9FOG5qd1d3eWVsVkdpcmIyb3pSVE1CbVRuTkduOXRuNkNJaFdpSXZPQ2pxTnFEZTdXRkdMQzNvY1JfZTdWRXhTUUVCRE94Tl9fTS1sYWVobnNRaGFXeF9UVGlMQQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:18",
-     "aid": "a443c627e12d"
-    },
-    {
-     "title": "NHN클라우드 광주 국가 AI데이터센터 해킹…일부 고객 서버 피해",
-     "publisher": "노컷뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51Z2NYUEpyNXl0Y256bEY1MldKMjdWRk9Zc19meXoxUlV0Q1RfbFNPcUdWanI0bDViM0JsMWhLM0J1Z2o3QUpBa2hpaVpmeU45MFE?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 11:03",
-     "aid": "2277e85a4a61"
-    },
-    {
-     "title": "광주, NHN 국가 AI데이터센터 해킹…GPU 보안망 뚫렸다",
-     "publisher": "OBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95TENLV255Q081RUNCZlQ2Tk9ubzhDR3BQYkctV1BfT1J4Q0FpMk5TQ19JcVR2UWFoM3h5RFJaemF0dzN5aW9Cc3docGQ5MWEweHhSZlpNZzFzQ3dULUZkZmpickVYYUg5bUE?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 10:14",
-     "aid": "b2a3caaab6d4"
-    },
-    {
-     "title": "국가 AI데이터센터도 무방비...NHN클라우드 광주 데이터센터 해킹, 정보유출 대란 오나",
-     "publisher": "생생비즈플러스",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4cWJkczBsc0RwZlpJWnZISXVIYTlsN0xEM2VxRVRRTGNuYkJlc2xnVTlwQ1FpSTdQcDJpZ3daMWlyRi1xYW5iSlBnbHNfZlhWb3ZlRnVDMlBBMnVDVW9zUHh0NjREbkVTaFdIdA?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 09:08",
-     "aid": "5d9a50ac6c47"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-07",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-07",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "NHN 계열사 잇단 침해사고...이번엔 국가 AI데이터센터",
-   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “NHN 계열사 잇단 침해사고...이번엔 국가 AI데이터센터” (디일렉). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-07"
   },
   {

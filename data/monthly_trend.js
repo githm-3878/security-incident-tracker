@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-08T02:07:37+09:00",
+ "generated_at": "2026-12-08T03:09:43+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6057,6 +6057,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "노란우산",
+     "date": "2026-11-14",
+     "type": "misconfig",
+     "pii": "confirmed",
+     "title": "노란우산도 개인정보 유출 가능성···192만 소상공인 불안감 커진다",
+     "dup": false
+    },
+    {
      "org": "한국조폐공사",
      "date": "2026-11-15",
      "type": "hacking",
@@ -6108,8 +6116,8 @@ window.SIT_TREND = {
      "org": "강원대",
      "date": "2026-11-16",
      "type": "hacking",
-     "pii": "none",
-     "title": "[단독] 강원대·대구한의대 산학협력단 동시 해킹…오전 6시 22분, 똑같은 침해 시각에 주목",
+     "pii": "confirmed",
+     "title": "강원대 연구통합관리시스템 해킹…27명 개인정보 유출",
      "dup": false
     },
     {
@@ -6118,6 +6126,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "독일군, 사이버 공격에 퀀텀시스템스 드론 운용 중단…무기체계 공급망 보안 비상",
+     "dup": false
+    },
+    {
+     "org": "메가MGC커피",
+     "date": "2026-11-17",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메가MGC커피 고객 30명 연락처 유출…상담 수탁업체 서버 해킹",
      "dup": false
     },
     {
@@ -6133,7 +6149,7 @@ window.SIT_TREND = {
      "date": "2026-11-17",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "메타엠 해킹에 ‘메가커피’ 고객 정보도 털려... 휴대전화번호 30건 유출",
+     "title": "메가커피 고객정보 유출 사고…\"위탁업체 서버 해킹이 원인\"",
      "dup": false
     },
     {
@@ -6145,35 +6161,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "메가MGC커피",
-     "date": "2026-11-17",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메가MGC커피도 개인정보 유출…\"고객센터 위탁업체 해킹\"",
-     "dup": false
-    },
-    {
-     "org": "한성대학교",
-     "date": "2026-11-17",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "한성대학교 해킹으로 웹메일 계정 2만5천 건 유출…암호화된 비밀번호까지 노출",
-     "dup": false
-    },
-    {
      "org": "진스홀딩스",
      "date": "2026-11-18",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "진스홀딩스, 회원정보 유출…최대 1829만 계정 영향 가능성",
-     "dup": false
-    },
-    {
-     "org": "노란우산",
-     "date": "2026-11-18",
-     "type": "misconfig",
-     "pii": "confirmed",
-     "title": "노란우산 개인정보 유출 의심 36만명으로 확대…소상공인 5명 중 1명꼴",
      "dup": false
     },
     {
@@ -6409,6 +6401,14 @@ window.SIT_TREND = {
      "dup": true
     },
     {
+     "org": "국가안보실",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "none",
+     "title": "국가안보실, 금융당국 긴급 소집‥해킹 2차 피해 대책 점검",
+     "dup": true
+    },
+    {
      "org": "과기공제회",
      "date": "2026-11-27",
      "type": "hacking",
@@ -6423,14 +6423,6 @@ window.SIT_TREND = {
      "pii": "none",
      "title": "인도네시아의 랜섬웨어 공격은 거의 두 배로 증가했으며 정부와 은행이 목표가되었습니다.",
      "dup": false
-    },
-    {
-     "org": "국가안보실",
-     "date": "2026-11-27",
-     "type": "hacking",
-     "pii": "none",
-     "title": "국가안보실, 금융 관계기관 소집 ’해킹 2차 피해 방지’ 회의",
-     "dup": true
     },
     {
      "org": "팸텍",
@@ -6513,8 +6505,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 72,
-   "pii": 51
+   "count": 71,
+   "pii": 52
   },
   "2026-12": {
    "orgs": [
@@ -6711,14 +6703,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "LF몰",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "LF몰 해킹으로 고객 개인정보 유출…아이디·비밀번호·휴대전화번호 등 7개 항목",
-     "dup": false
-    },
-    {
      "org": "부산디자인진흥원",
      "date": "2026-12-04",
      "type": "hacking",
@@ -6735,19 +6719,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "새빛회계법인",
-     "date": "2026-12-04",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "[더존비즈온 사태] 12월4일 현황... 새빛회계법인 개인정보 3건 유출 확인",
-     "dup": false
-    },
-    {
      "org": "산업은행",
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "[속보] 산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+     "title": "산업은행도 해킹 피해 … 퇴직연금 가입자 정보 유출 가능성",
      "dup": false
     },
     {
@@ -6772,14 +6748,6 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "[단독] 프리텔레콤 뒤늦게 5만 7731명 유출 안내···납부정보도 포함",
-     "dup": false
-    },
-    {
-     "org": "이나인페이",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
      "dup": false
     },
     {
@@ -6871,6 +6839,22 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "다나와",
+     "date": "2026-12-06",
+     "type": "hacking",
+     "pii": "none",
+     "title": "해킹 사고 열흘 지났는데…다나와, 서비스 완전 정상화는 언제",
+     "dup": true
+    },
+    {
+     "org": "이나인페이",
+     "date": "2026-12-06",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "보안주 엔키화이트햇 이번주 코스닥 입성…이나인페이는 해킹에 공모 차질 |",
+     "dup": false
+    },
+    {
      "org": "평강제일교회",
      "date": "2026-12-06",
      "type": "hacking",
@@ -6890,7 +6874,7 @@ window.SIT_TREND = {
      "org": "국책은행",
      "date": "2026-12-06",
      "type": "hacking",
-     "pii": "possible",
+     "pii": "confirmed",
      "title": "국책은행 산업은행 고객정보 유출 가능성",
      "dup": false
     },
@@ -6983,6 +6967,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "LF몰",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독] 유통업계 개인정보 연쇄 유출…LF몰, 비인가 접근에 당했다",
+     "dup": false
+    },
+    {
      "org": "자사몰",
      "date": "2026-12-07",
      "type": "privacy_leak",
@@ -6996,6 +6988,14 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "LF, 회원 15만명 개인정보 유출...외부 비인가 접근",
+     "dup": false
+    },
+    {
+     "org": "경실련",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "none",
+     "title": "경실련 “LGU+ 해킹 은폐 의혹 수사 조속히 마무리해야”",
      "dup": false
     },
     {
