@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-07T08:48:05+09:00",
+ "generated_at": "2026-12-07T10:13:53+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5833,19 +5833,19 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "G마켓",
-     "date": "2026-11-02",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "[단독] G마켓 \"개인정보 유출 고객 전원에 1만 원 지급\"…회원들은 \"난 못 받았다\"",
-     "dup": false
-    },
-    {
      "org": "한국공인중개사협회",
      "date": "2026-11-02",
      "type": "hacking",
      "pii": "possible",
      "title": "[단독] 한국공인중개사협회 교육원 서버 해킹 당해…유출 범위 조사중",
+     "dup": false
+    },
+    {
+     "org": "G마켓",
+     "date": "2026-11-02",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "[단독] G마켓 \"개인정보 유출 고객 전원에 1만 원 지급\"…회원들은 \"난 못 받았다\"",
      "dup": false
     },
     {
@@ -6100,8 +6100,8 @@ window.SIT_TREND = {
      "org": "강원대",
      "date": "2026-11-16",
      "type": "hacking",
-     "pii": "none",
-     "title": "[단독] 강원대·대구한의대 산학협력단 동시 해킹…오전 6시 22분, 똑같은 침해 시각에 주목",
+     "pii": "confirmed",
+     "title": "강원대 연구통합관리시스템 해킹…27명 개인정보 유출",
      "dup": false
     },
     {
@@ -6397,7 +6397,7 @@ window.SIT_TREND = {
      "date": "2026-11-26",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "다나와, 해킹 사고로 서비스 중단…회원 개인정보 유출 여부 촉각",
+     "title": "[단독] 다나와, 보안 사고로 서비스 이용 중단…“개인정보 유출 여부 확인 중”",
      "dup": false
     },
     {
@@ -6546,7 +6546,7 @@ window.SIT_TREND = {
     }
    ],
    "count": 76,
-   "pii": 53
+   "pii": 54
   },
   "2026-12": {
    "orgs": [
@@ -6581,6 +6581,14 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "정부, 해킹당한 인터넷우체국 전면 재구축…\"보안취약점 조치\"(종합)",
      "dup": true
+    },
+    {
+     "org": "망고페이",
+     "date": "2026-12-02",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "조성민 엠피솔루션스 대표 \"망고페이 개인정보 유출, 변명의 여지 없는 잘못\"",
+     "dup": false
     },
     {
      "org": "한전",
@@ -6620,14 +6628,6 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "팔로알토 “연말 시즌 온라인 결제 랜섬웨어·결제정보 탈취 주의”",
-     "dup": false
-    },
-    {
-     "org": "스틸리언",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "none",
-     "title": "스틸리언, 국방부 주최 해킹대회 대학생부 1위 장관상 수상",
      "dup": false
     },
     {
@@ -6687,14 +6687,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "메타엠",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "none",
-     "title": "메타엠 해킹에 금융·항공·교육·유통업계 피해 확산…콜센터 위탁 보안관리 도마 위",
-     "dup": true
-    },
-    {
      "org": "에이에프아이",
      "date": "2026-12-02",
      "type": "privacy_leak",
@@ -6716,14 +6708,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "메타엠 AI 컨택센터 해킹, 코인원·번개장터 등 개인정보 유출… AICC 보안망 흔들",
-     "dup": false
-    },
-    {
-     "org": "망고페이",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "망고페이, 잇단 해킹에 관리자 시스템 분리…가맹점 관리 시스템 전면 개편",
      "dup": false
     },
     {
@@ -6783,14 +6767,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "KT",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "none",
-     "title": "박윤영 KT 대표, 해킹 조사 방해 혐의로 전 정보보안실장 등 2명 송치",
-     "dup": true
-    },
-    {
      "org": "크립트온",
      "date": "2026-12-03",
      "type": "ransomware",
@@ -6844,14 +6820,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
-     "dup": false
-    },
-    {
-     "org": "웅진씽크빅",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
      "dup": false
     },
     {
@@ -6935,19 +6903,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "네이트",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 네이트, 고객 이메일 주소 유출 가능성...외부 상담 시스템서 침해 정황",
-     "dup": false
-    },
-    {
      "org": "국책은행",
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "possible",
      "title": "은행권 해킹 도미노···국책은행 산은도 고객정보 유출 가능성",
+     "dup": false
+    },
+    {
+     "org": "네이트",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "네이트, 외주 상담망 침해…\"개인정보 유출 여부 조사 중\"",
      "dup": false
     },
     {
@@ -6989,14 +6957,6 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
      "dup": true
-    },
-    {
-     "org": "큰사람커넥트",
-     "date": "2026-12-04",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "큰사람커넥트, 알뜰폰 '이야기모바일' 회원정보 유출",
-     "dup": false
     },
     {
      "org": "AI로",
@@ -7047,6 +7007,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "웅진씽크빅",
+     "date": "2026-12-05",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "웅진씽크빅 해킹…학부모·자녀 개인정보 유출",
+     "dup": false
+    },
+    {
      "org": "오로라",
      "date": "2026-12-05",
      "type": "privacy_leak",
@@ -7076,6 +7044,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "possible",
      "title": "옴니커넥트, 마인드게이즈(MindGaze) 검사 기록 유출",
+     "dup": false
+    },
+    {
+     "org": "다날엔터테인먼트",
+     "date": "2026-12-05",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "다날엔터테인먼트, 오로라 취약점 침해···2,625명 주민번호·계좌 유출",
      "dup": false
     },
     {
@@ -7173,10 +7149,34 @@ window.SIT_TREND = {
      "pii": "none",
      "title": "LG엔솔, 사이버 공격에 시스템 차단…\"피해 규모 확인 중\"",
      "dup": false
+    },
+    {
+     "org": "AI데이터센터",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "국가 AI데이터센터도 무방비...NHN클라우드 광주 데이터센터 해킹, 정보유출 대란 오나",
+     "dup": false
+    },
+    {
+     "org": "폴라리스오피스",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "none",
+     "title": "폴라리스오피스 \"잇단 해킹에 기업 문서 보안 수요 증가\"",
+     "dup": false
+    },
+    {
+     "org": "LG디스플레이",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "none",
+     "title": "LG엔솔 이어 LG디스플레이도 외부 사이버 공격 정황",
+     "dup": false
     }
    ],
-   "count": 67,
-   "pii": 39
+   "count": 69,
+   "pii": 40
   }
  }
 };

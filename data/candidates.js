@@ -1,7 +1,302 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-07T08:46:38+09:00",
+ "generated_at": "2026-12-07T10:12:27+09:00",
  "items": [
+  {
+   "id": "03503f1ad1d4",
+   "title": "국책은행 산업은행도 뚫렸다…주민등록번호·계좌번호 유출 - PRESS9",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45ZEdmejlHX3BUWWFFdzJveWNMZGtvUDg3NGV3d1V0NGlsY0daaTZmbEdfeUl5dWZfYXlUdjVYSkdRanRVMG1TZDNoWFhNdW9TSWpoeVBoQ3l3UmE1OHJreGhCcDk?oc=5",
+   "source": "PRESS9",
+   "published": "2026-12-07 10:09",
+   "keywords": [
+    "유출",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
+   "id": "2191af6e55de",
+   "title": "NHN클라우드, 클라우드 서비스 침해사고 발생…긴급 보안 조치 착수 - 뉴시안",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPcmdRN0FQNUtYSUlJTHRLNl9YNC0zay1ydkhQWTB5RFBSLW9jTHZCSm1FaXlXdm0wNUljSm5KaHhxS0w5M3BVRVFkUDBHcV81TzZuVkVYMlJVRFFtR2tDVzhSZkx6amJZbm92aw?oc=5",
+   "source": "뉴시안",
+   "published": "2026-12-07 10:08",
+   "keywords": [
+    "침해"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "1081a63c11d2",
+   "title": "AI 해커 공습에 보안시장 ‘선제 취약점 검증’으로 판 바뀐다 - 천지일보",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvODVHeVFBNWJ5dWd5MzFfdFZzYWtpQ2g3b3hKTW9tb2pveURYMDd6cFVuVnZ6R184V3d3OWp0S29UQTl2R0FIUGs1YnRvcWg3X2NKTzlpaEJrSDBxbDFSQW8tc01hNEhwN3c?oc=5",
+   "source": "천지일보",
+   "published": "2026-12-07 10:02",
+   "keywords": [],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "ee777bbc0b99",
+   "title": "산업은행 해킹에 주민번호·계좌번호까지 털렸다…고객 개별 통지 - 뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjR25ncnBPTW9hX3RxV2VsNGJnQVBYOEp5V1Z0ZDZrbmF0bGoxc2lPb2ZCSWVXTHM3eWdRcFhqWjAzLXg5dWtLbEJXb3Y3ZHBfR0pV?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-07 10:02",
+   "keywords": [
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
+   "id": "306eead3c389",
+   "title": "해비치호텔앤드리조트 해킹 피해…성명·주소·회원번호 노출 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiYTJhV3dITmw2OHZON3lKbW8yMUVUZGZtT29mS3hZTUhfRGVYZUI5d1RUTVFsYk84cVlkWEkySFExWE8zRlh0bFQ1Tkd6VTRqVXlQZWpLTDhCeWfSAWBBVV95cUxOMVo4N2pfd2tIWmZWeVNtZWVYWGhLQzZyMU5kbXl5cUE4QlR0TTIwY202V0hVVktiNFMzMmEtMVNFUjl2dHRiSkpETThCZ1h5WnJnaEdrRVJCY1ZTb09rT2g?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-07 09:46",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "해킹 피해 고객"
+  },
+  {
+   "id": "4782f94ac618",
+   "title": "허술한 공공기관 보안…공소청 전·현직 직원 1만4000명 신상 털렸다 - nbn 시사경제",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NR3pVZkJ5OFItRFVSNUJsOHBVbllEbGxDQlVNSGk2MXIzendBTFdLcE5kY2VBUnJGaG8tZmxZQjZLSy1jOERYVnBTeW5HLVN4bEN4anFncDdKQmNYWXpVS3l6NkNxOWUtc0E?oc=5",
+   "source": "nbn 시사경제",
+   "published": "2026-12-07 09:44",
+   "keywords": [
+    "공공"
+   ],
+   "query": "공공기관 해킹 개인정보"
+  },
+  {
+   "id": "6f1bc9c41e1c",
+   "title": "NHN클라우드 광주 데이터센터 해킹...고객사 정보 유출 가능성 - 금융소비자뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CR1NzNDIweElnblN2a1dfRXBsYUVsSVlDdElRLXB1UUJhM1d2SERJeC15aElla19CajNBVGp5OVVyY2xmcmp1ODlxY1RTZDNWdFoyX2c0Wl9FSEFBS1NFQXJuemZaelpqd3c?oc=5",
+   "source": "금융소비자뉴스",
+   "published": "2026-12-07 09:40",
+   "keywords": [
+    "유출",
+    "해킹",
+    "금융"
+   ],
+   "query": "해킹 정보 유출"
+  },
+  {
+   "id": "1dd280ee9e36",
+   "title": "NHN클라우드, 국가 AIDC 첫 해킹 사고 … “현재까지 개인정보 유출 無” - 뉴데일리 경제",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GbmJfcHlrSXZuanlsS0VHa2pjNHRyR3o1QkpDU3RYV2MwM3kzRUxXZXBpYTdwOHRRRnF4YWJ2VTluUm9acjNiSG5XMTZVQUNBbzFkWUdfZmJSem9rWTMySW05YlhYcVRZeFRBZlNkUVhFeDdFS3ZER2lpRdIBgAFBVV95cUxNTmdvc1U4STNLUWFYenhGa0xmODlMcjRqSVdJX09jaUpwOUEzbXBrZVlwVk9pU0Y1TWhmaDZHblRJd2JfZTdpZXEwdU1waVB4R3BVUU5PY20xbFpnXzNhT0lVUWI0OHZuVDd5cDV6YmpMckVDQXZackhiWng5NkctWQ?oc=5",
+   "source": "뉴데일리 경제",
+   "published": "2026-12-07 09:37",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "e202b4c828a0",
+   "title": "DHL코리아 본사·위탁업체서 두 차례 개인정보 유출...임직원 1천여명 피해 - 생생비즈플러스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LVmlCZlpoVllHTFFaQy0tdEpkSG9jZWxEdmNURjZuOTdQX2RPOW00V2xGQnFVemFiTEQxTjJrXzZaTkFpX0RZTXpVUGlJSUs5ZE8yM2diTmRwWmI1RUVVNmtiNlIzTHVUaEsxRQ?oc=5",
+   "source": "생생비즈플러스",
+   "published": "2026-12-07 09:30",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "생명 해킹 개인정보 유출"
+  },
+  {
+   "id": "d79ee0bd19d0",
+   "title": "NHN클라우드 광주 데이터센터 해킹 피해…고객 서버 외부 통신 흔적 확인 - 싱글리스트",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MUE51NlNWVUUweU05cjRsNnNWTmNTQzJLOGVrbGhsamFiWmo4T1BuNno4cnBWRHEwV2RPeWRVU3REenRhUFY2TjM5R0dNb05NaThvWVYtRVl1b2ViLWxhX3JtNC1YUQ?oc=5",
+   "source": "싱글리스트",
+   "published": "2026-12-07 09:29",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "해킹 피해 고객"
+  },
+  {
+   "id": "5984d4f4b9f7",
+   "title": "상장 이끌고 랜섬웨어 위기 넘겼다...이명순 SGI서울보증 대표의 '해결사 리더십' - 뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50MjA4czdXUjBBX1dYcGZXVEY0VkVOYkFUaGNRWVVjc2ozWkgwc21PeTZEMmJxQ3Q1XzJWdnhIem9HX0VWR3o1Z1otVUpKaTRpOE84ZDU0STQ5eHg2?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-07 09:22",
+   "keywords": [
+    "랜섬웨어"
+   ],
+   "query": "랜섬웨어 공격 피해"
+  },
+  {
+   "id": "1b5ff4b574cb",
+   "title": "광주 국가AI 데이터센터 해킹 사고 - 광주드림",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85RFpLVkF6eWl0WDQxbm1jcWdJdFpEalRHbmNZSURXbXFYMmFtU2ZTWllIbmtqZXZ6OHpGUjZuT0x4c1RrM25JZGd2ZEhHd3I2QmdPMkc0QWtDNkVPb25uOUJOUVg2T1BwZmc?oc=5",
+   "source": "광주드림",
+   "published": "2026-12-07 09:22",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "5e3c0054bc6a",
+   "title": "NHN 계열사 잇따른 해킹…이번엔 클라우드 데이터센터 뚫렸다 - 경기일보",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15aldNcFlDY2tNUVd5YjNtUjlCTEJ1eXU5UXFvTUx6ZndNNE9lRjZwVHA3WkZRd2hxQnV4VnVFakNsQldiN0hSOEJ3UndQY1B1UHZvbDVTc3F1eTQ?oc=5",
+   "source": "경기일보",
+   "published": "2026-12-07 09:15",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "7c4fb4d6963b",
+   "title": "NHN클라우드 광주 데이터센터 해킹…“개인정보 유출 미확인” - 서울경제",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16dEVHMGpCTkxyazNDRktnYURrTUNvdndVWTVQSmlKMVlMbjRPeklib2RUY3JOdFB6OVVNcE85UlZ4VEJ2VTB3c2hTbE5jU0hPenfSAVNBVV95cUxOVGR1X1A4anpUTnVQMUt4cGRLcE5fNUw4NkJVNkNvS2dHc2NOeU90QlFybFV3OFhwdmVvMDc0WXR1Mk14MWZ5YzRfOWV1UDZibVc3bw?oc=5",
+   "source": "서울경제",
+   "published": "2026-12-07 09:12",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "0f7d59dd3d84",
+   "title": "[단독] 산업은행 고객정보 유출 확인…주민번호·계좌번호까지 털렸다 - 한스경제",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sa2lKSzBPa1JHZ1ZHUXpSNEtqem9NVFhrWUxlMW5XaGFFOW0zX1FoWFVsbUNyUnhDTFBFWU5JZHM3QXp5M3lZeTdlNFNNM053ZUZDa0xmUjhhLVZSU3kzUWZDUTF6SzRTV2NF0gFvQVVfeXFMT1ZVbVF0bEJISHk0Znh3NmdiYUVnbXNMTkRUdXhiRGtPenpTYllrMndMWTZsbzZ1VU5MLUZQQ1YtejRtNWxVeXhHUTJjemhNT0k2d084THpfY2ZCNndCc2kwb0lIZEZQMHE4cVdHWlNv?oc=5",
+   "source": "한스경제",
+   "published": "2026-12-07 09:10",
+   "keywords": [
+    "유출",
+    "은행"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "be725ba3febb",
+   "title": "NHN클라우드, 광주 클라우드 인프라 해킹당해…엔비디아 GPU 취약점 뚫려 - 뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qTnVuYkZMX2w2NE5KY0Zhd3JkVENaRFRsSUduWmp4UmhHbVJWbktIWHh1dEI0c3VTS2dBV2JUbVl3bFFvaGdIS0dtRFdTTDlwVS1pU0t4Szloa245?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-07 09:08",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "5d9a50ac6c47",
+   "title": "국가 AI데이터센터도 무방비...NHN클라우드 광주 데이터센터 해킹, 정보유출 대란 오나 - 생생비즈플러스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4cWJkczBsc0RwZlpJWnZISXVIYTlsN0xEM2VxRVRRTGNuYkJlc2xnVTlwQ1FpSTdQcDJpZ3daMWlyRi1xYW5iSlBnbHNfZlhWb3ZlRnVDMlBBMnVDVW9zUHh0NjREbkVTaFdIdA?oc=5",
+   "source": "생생비즈플러스",
+   "published": "2026-12-07 09:08",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "0155313994e0",
+   "title": "NHN클라우드 광주 데이터센터 해킹…개인정보 유출 여부 조사 중 - 지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XbnFNSVFfVmhtY3JuMXdYSmZJYU5zel9jV0duZERqU25uR1BJY1A0VTNrRUZIRFh0bEJVVUZoenlNN3ZVMWg4YUpzejA4OTJSQ0dhbFl3?oc=5",
+   "source": "지디넷코리아",
+   "published": "2026-12-07 09:07",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "7eaa5ef6ec44",
+   "title": "NHN클라우드 광주 데이터센터 침해사고…GPU 드라이버 취약점 악용 추정 - 전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5Y3NwNDlRV3JOSFN0eXM4NnBiMFVUa1VEMUs2TU14dDhhc2JtUDUzLXN0enlkNGlJcU82d3VMM2FENWR4bHBobXMtMGFvUQ?oc=5",
+   "source": "전자신문",
+   "published": "2026-12-07 09:07",
+   "keywords": [
+    "침해"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "75c8cbb2fa5a",
+   "title": "NHN클라우드 광주 데이터센터 해킹…현재까지 개인정보 유출 미확인 - 뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBja1VLbUszMWdPZ1kyYWY2cDVWN0VXNEhjVGkzQlJuSDdaRndtMlJUQ1dXSFE5a2FpXzRSd3hFb2JXOU1ZM0xTbXZNeG55ZmxTbWtSVG9EWVJMYzFDQjNFblhxTk8tZ2s?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-07 09:00",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "3b77c58c6369",
+   "title": "[속보] NHN클라우드 광주 데이터센터 해킹공격 받아…“개인정보 유출 확인 안돼” - 강원도민일보",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00WEd5eHNpSUVZc0tjSjN6c0tWUFEyUDgxLWxUZ3R3Z2VLQlFJNGJIZ0U3aWNuSkpENGpJUHBqOVIzOGY4TmpUZHJJSWg5bTV2c1NCdDJqZ24yMFA0TVVjZVRBNVg3aFU?oc=5",
+   "source": "강원도민일보",
+   "published": "2026-12-07 08:59",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "d8bc0d3a707a",
+   "title": "NHN클라우드, 광주 데이터센터 해킹…\"개인정보 유출은 아직 확인 안 돼\" - MTN 머니투데이방송",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YQ3dId2lMZE12TW1BNXUzeVhqVDR3M0VfS1Q4VGJtaGhWakRNbmNub1dGUDBFMzNpVnl1OUdJZE9qazVHSWowV2FDdVZuUHdsQjZrdVBveE45Ym9DcE5n?oc=5",
+   "source": "MTN 머니투데이방송",
+   "published": "2026-12-07 08:51",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "3396416d8b22",
+   "title": "NHN클라우드 데이터센터 해킹‥\"개인정보 유출은 미확인\" - MBC 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZSVdvX1FCWnNPd0tvU1JUR2p0WWJsN2Rrb25XODVFc1p5RXM5Nkl6djQ3U2NHX2c1aFU3NGx0ZG9LYVVCNUJxSlRwRVE3V1UxLUt3RkdTUlRyeUtQU1lNQkVWdVR4Wk9ZNjhGYnNjeVRXRmNn0gF0QVVfeXFMT29uU09fZGl5Z0JibENYakEtTGJ6YVN1MjU0MEktZWVvX3FRTUlWQVhBUlVCeHN3LVdlVFZiaW13WXdHSWRTc3p6WjJGblpFcEU0UVlUV0RiZGJoc2VoVk9CYXUtT3hMYnBQczMwaFU5NUcxbk0?oc=5",
+   "source": "MBC 뉴스",
+   "published": "2026-12-07 08:50",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "eb6da1d65090",
+   "title": "11번가 개인정보 7485명 유출...판매자 정보 다수 - 디일렉",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WRXpQZXBYRjdUUnF0QnFyZUszSWRLMG5vSW9XSjI5WGJkaVRHZlN2dll2bHpKYzdmMmFaeW1JMXlna3lLaEN4dmpYS1QxcTdUbHlsMWlQV3NMSjJzcE1VTGMyeFkxUQ?oc=5",
+   "source": "디일렉",
+   "published": "2026-12-07 08:47",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "91ba713b5a5b",
+   "title": "NHN클라우드 광주 리전 해킹…GPU 취약점 악용 - IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZQTR4NlpPdVFjdXpJM0JEVkJqa3NuYUs1TkN3MXdieHhBMlV5TVhINFVvQ2tiSnBOR1g4OWVhTmMwaF92LWdzNFJFTGpCQUIyZXdaVTh0UHBtYmFSU2pwQjRBNWpXejRlSklUMFhGdE7SAXRBVV95cUxNOU9fNEhJcHZaNU1QMXYxSmJGZVkzeU1qNHdOS3BoTmlzcGFOWW5QWXd0WVVVd3ZtYkJyLTg5WXlZQWhXVmUwa3R4TUlJZVJxWlJzQlNzU3lMNVFVUmd1V3p1bS0xbXRGbkY3eWVHMDlHY3VzSA?oc=5",
+   "source": "IT조선",
+   "published": "2026-12-07 08:40",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
   {
    "id": "87d8491a4117",
    "title": "\"AI 해킹에 보안시장 판 바뀐다\"…주목할 보안株 4곳은 - 이데일리",
@@ -25,6 +320,17 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "fc91d42375ae",
+   "title": "NHN클라우드 광주 데이터센터 해킹 사고 발생, GPU 취약점 악용 - 비즈니스포스트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiVHh2T2luTWl6VldNdTk0dHRKVy05RkZDXzNxbDNXRmMxMG1tLThWYTVMQmpRSXR4UC1sUWVIRkhYNkQyYXlkMWdTOHo2QWJLWnZxbktMUWVqRDFRaURKQ2xlR2djMDdRUzFPU1kyYmpkbFE?oc=5",
+   "source": "비즈니스포스트",
+   "published": "2026-12-07 08:28",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
   },
   {
    "id": "a30465c502d2",
@@ -292,6 +598,17 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "853777776a6b",
+   "title": "검사도 털렸다…공소청 1.4만명 정보유출에 ‘검사 사칭 보이스피싱’ 우려 - 동아일보",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xemV4OExlVDFIeVhmSERvQm1mdENpWUhGRmNzNGJSRXhkNndwSXduc1o1M3MzWEpycVF4LTJVazhReE1hLXdiY256YjhyVWV6N0lmZzFXWmVqcVgzVDJjc21McjVrem1HUGxnT1BOeEEtbzY3YVHSAWZBVV95cUxOQkQ1Y3I2MUdHRWNPcFo3QU5CanIyUEZhY3ZVZHNGX1ljTXpmMkZ2aWNpd2lidWJGQnNxU2xJdGFCZkZ0MjQ5MUs3aGk1Y3EwUFRrYnNENWFQcXVpY2pqT0thZ3VQU3c?oc=5",
+   "source": "동아일보",
+   "published": "2026-12-06 16:07",
+   "keywords": [
+    "유출"
+   ],
+   "query": "개인정보 유출"
   },
   {
    "id": "41970b7bcd55",
@@ -741,6 +1058,17 @@ window.SIT_CANDIDATES = {
     "유출"
    ],
    "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "2a49a9abbe3c",
+   "title": "해킹 사고 열흘 지났는데…다나와, 서비스 완전 정상화는 언제 - 월요신문",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkVG5OaTBKd2ZSRUV5emt0TmtCRmFyNHNhcGVSM0hBTmtwQnRFVEVuSmlPT3NhajA4XzJGcXh1NjkzaVVLRExUQnVRRmdNRXhMVWUyZTN5YmJMY2c2N2VKQjNiRHpmSkdmVFE?oc=5",
+   "source": "월요신문",
+   "published": "2026-12-06 09:51",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "회원정보 유출"
   },
   {
    "id": "ab853f4e076d",
@@ -1429,6 +1757,18 @@ window.SIT_CANDIDATES = {
    "query": "고객정보 유출"
   },
   {
+   "id": "232b2c57e400",
+   "title": "11번가도 개인정보 유출...권태섭 신임 대표 취임 전부터 '보안 시험대' - 월요신문",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qUlBJUU1xZ2NrX0VNMDhWbjVEeTlvMzl3QTZDVmJ2UkRCb19SNFBHTVV3dVlqcEdMZURVdjd4a2RDR0M3eEppNUJjdm1KNEZMbmxsUDdDaVZ3bXk2dlZjcDBURzhXVTc1OVE?oc=5",
+   "source": "월요신문",
+   "published": "2026-12-05 18:38",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
    "id": "b6911b4f8edc",
    "title": "[속보] 11번가서도 개인정보 유출 사고 발생…7485명 정보 유출 - 프레시안",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaEl2VnEzd1p0THBrUGI1bTVacFF0ZDFSQ0E4dzgxVU9maXdxcDNaMTBMYWhId29tUkk2VlZadURzQml0SGs3c0RRNWdyMWh1RExKdjhTS1N4a2g3NTkwbDJpVURYbUhPSmNvdWJSTVVhVmFaZnRUalg4dVoyc1hVbTE4MWp0elpSYkU2dnFhMW1WblMwdFBGMkZ3?oc=5",
@@ -1599,6 +1939,18 @@ window.SIT_CANDIDATES = {
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGOW5DcXI4M210SklTWm5Gb0NRZXFIckdVcy0tWmNXN2hFblpORjFFWnJBak1jN1ZiSXVZZnJvSWxtTXA3REJsNGZ2ZmN3ZnMtbHNPVTZfVmFlRHY3QlotYWFB?oc=5",
    "source": "경기신문",
    "published": "2026-12-05 18:09",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "be06c620a509",
+   "title": "11번가서 7485명 개인정보 유출…외부 비정상 접근 - 이코노미스트",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rajFiUDh6QWpSU0lkME56cWp3SUlfWEhQVzFicHkxbkpkdDZIVEo5S1prT2k5eFNPZjFUYVVZMlkxT0NjTnN1TGZubTlTNjlyZEpqb0JBRXZSSHhmNkw2WjRn?oc=5",
+   "source": "이코노미스트",
+   "published": "2026-12-05 18:06",
    "keywords": [
     "유출",
     "개인정보"
@@ -2038,363 +2390,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "고객정보 유출"
-  },
-  {
-   "id": "71841749fccb",
-   "title": "'랜섬웨어' 화순전남대병원 전산장애…진료·수술도 정상 - 뉴시스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xelV0WXNvbmYtQU1IN2tWV0ZZbmkzMkdnSjJkYUNGbEtjekJIUnQtMFB4ZGFzTFVKcVZhT0Y3WThSa01HSEJiTkwzem1RSjl2VWl2VkZ1NFV5VFdWQUlaMNIBeEFVX3lxTE9pdmJCSlpocnhWWG1hMWt4LTFEMmQzWWZaWGhFeFg4Y1g2RFY0djdLTHVObzlIaXNpTVRNQUZtWlJSZFR4aXJmOXg2eFBBSmlkV0pqMmdBUG1ScWNsY2xmZy12R0pwYkZ4ZG9XZHhGVzlOaEJ3QWxXVw?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-05 10:03",
-   "keywords": [
-    "랜섬웨어"
-   ],
-   "query": "랜섬웨어 공격 피해"
-  },
-  {
-   "id": "16be07673ddf",
-   "title": "화순전남대병원 랜섬웨어 공격에 전산 장애…\"진료·수술 피해 없어\" - 뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85d2ZRSlM5MUVoVUZUZWxrNUdjMGlHQ1k4WGdHZHhNMGNMa3JVSGRFNjh6aVJ3QnFUT3VhT1FhYVZyRHBTX2pSSVRqM0dwU3NoX29zaXVpem9ldFlucEZv?oc=5",
-   "source": "뉴스1",
-   "published": "2026-12-05 09:04",
-   "keywords": [
-    "랜섬웨어"
-   ],
-   "query": "랜섬웨어 공격 피해"
-  },
-  {
-   "id": "5f2a67621aeb",
-   "title": "“퇴직연금 가입정보 유출 가능성”…국책은행인 산업은행서도 해킹 정황 - 디지털데일리",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3TXlKaFp5SnJabkNwQUZyYnhPUXhSbUx0dVRaRy1xUkdVS2J2bnZhYWp1cEpFb0I0N21udFcxTnpUMHIwYTlLcEdoQUp0QnlzX2M2ODhRLVA3R2ZqWGU3SjR5TE4?oc=5",
-   "source": "디지털데일리",
-   "published": "2026-12-05 09:04",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "침해사고 신고"
-  },
-  {
-   "id": "01c24ec79053",
-   "title": "강남언니 이어 굿닥까지…반복되는 환자정보 유출, 예약서비스 보호체계 도마 - MEDI:GATE NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kTG5SN2V4V0xEeDFqXzNZWmJKUTBUckxBX0hZbHg0QVVVbVYzWGZ5NS1uU3FwaG9NUmZOYzhTOWVhVHVLdWJWVU15VUpheUhWNmVoOXR2TQ?oc=5",
-   "source": "MEDI:GATE NEWS",
-   "published": "2026-12-05 08:31",
-   "keywords": [
-    "유출"
-   ],
-   "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "cf52d4fdd271",
-   "title": "야구팬도 예비부부도 털렸다…일상이 된 개인정보 유출 - 서울경제TV",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52ZllrU0tUZHVPUTVGa3Y0UmJBemVZTDFVd2dHU2dicUkwMkNDNFVubzBfOUtLeGNQZ2xFOFFVbFdGZ3oyMnhuTW9HVkJRX1gxTmRRNmdTTVFjZWNCU3pWa0lGbWw?oc=5",
-   "source": "서울경제TV",
-   "published": "2026-12-05 08:00",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "925e85d95c1d",
-   "title": "산업은행 퇴직연금·뱅킹 시스템 해킹 정황…개인정보 유출 가능성 조사 - 월요신문",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SaWpCdDd1dWRmTDl2MjQ3cDYtbWFvZlVIazQ2SW5uMVloaFdOdjdKeEV2RDRtMjgxaHFuejB6b2RMb3EtZ3ctOTFMczQwNjUxemJqdTYyaExoXzNfazZqN0IxQzBYOXJZSHc?oc=5",
-   "source": "월요신문",
-   "published": "2026-12-05 07:54",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "4122e619cac3",
-   "title": "삼성증권, 개인정보 유출 고객에 최대 1000만원 보상보험 지원 - 라이센스뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwMG5QcG1kR01paWpnenFZQnVHdUhkNEZYdXpldkMwd2o0Wl9NRjZWR2toQVlWUmN2SkpKeWZ2ZjdqbVNBbUQwS09IdFhDdjVzMF9aNzhibUJvcGwtOFItcndDeWFDUnplU1FV?oc=5",
-   "source": "라이센스뉴스",
-   "published": "2026-12-05 06:05",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "c5fe9f11aae6",
-   "title": "'개인정보 유출' 1년도 안 지났는데 ..언더아머 또 털렸다 - SBS Biz",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxODltTUxndlFVaDJOamJVRTFOd2RLcVE3emtzdW4zMEdtN0NBT05nN3VERk1zUVYyaXJtMVBzSDAtdlRqRl9sUzJLb21SR3VYMVBF0gFYQVVfeXFMUHpLaE5LRlZxVjBnd3ZHNWVyLUwySm8xUjZjaVlHMTdVSGl3VURmbzdDQ1p6SE5mUHNGcEJuTGk1WEg3aVdDb3h6WWdBYlRyS2pJd1lVbWR6Mg?oc=5",
-   "source": "SBS Biz",
-   "published": "2026-12-05 06:00",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "190c3b570490",
-   "title": "산업은행 퇴직연금·뱅킹 해킹 정황…금융당국 현장점검 - Dosya Haber",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05UGNaYjZCY3Y1RzFWdDlPTlFIZGtfbzZDYk5kV1dKWGE0VFBiYzBkLThpallLSjAzSGkyam9oY1BCZ1lsWEJjUnd0eTFvdFdLTnEzN1ZfTkJwT3kzeDZGbjVfVHU?oc=5",
-   "source": "Dosya Haber",
-   "published": "2026-12-05 03:56",
-   "keywords": [
-    "해킹",
-    "금융",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "4e90d1a91399",
-   "title": "골프존카운티, 예약정보 유출 위험에 \"정밀 조사 중\" - 내외경제TV",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzUHljWk8xSmNsTV9HQ0RfR1FOeXMwRUh0ajVrZlN5SG1yVk5BeUt1U3k4RlBYN1I2dVRQYVVZc0RYVXJ3b29VUzBnSERWY3hEemZzc1lFbjV6SXdzVmZGYXk0RnRMQ0dsUmVZ?oc=5",
-   "source": "내외경제TV",
-   "published": "2026-12-05 02:01",
-   "keywords": [
-    "유출"
-   ],
-   "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "1310018a4722",
-   "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출 - 데일리시큐",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00NVFDOW1LTkM4eVVNSEp0b2dBY2FuRE9ydlRDNlNZT1FMNEpkOFh4Nkxfc0JRUHdyTGhiWmxMWnZXQXlrYzZDdkd2cS1neVZKdWNKZFhCWkw0VGc1Y2xsVjBJR1E5aWFaUXNSRg?oc=5",
-   "source": "데일리시큐",
-   "published": "2026-12-05 00:32",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "50f26bfc0608",
-   "title": "화순전남대병원 전산망 마비…해킹 공격 정황 포착 - شبكة تواصل الإخبارية",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QVkpMOTY4bF9ERmdYLXFIQlp2UXBwSWdPblJYS05oa0o2YTFadWxmbUotNlVXUkhqSGQyVGFTUFU5Y2ZRc1FPZEprbmpSSkhBRW1N?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "published": "2026-12-05 00:09",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "병원 개인정보 유출"
-  },
-  {
-   "id": "59a0a87be93b",
-   "title": "화순전남대병원, 랜섬웨어 추정 전산장애…진료는 정상 진행 - 연합뉴스TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DeVR6SmZ4MmdfZElDS0g1UWxwSHFYaWFXQ0Vnd3hTSndVWXg4cXhTZWo2aFUxSnd0cF9lNHQ0bkVqSFRKZmJZYTY1S3ZVODRmUE1UOHdjNlIyNVlTM3cwWkdtZkdTNjA?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-05 00:08",
-   "keywords": [
-    "랜섬웨어"
-   ],
-   "query": "병원 개인정보 유출"
-  },
-  {
-   "id": "7b6778702484",
-   "title": "화순전남대병원 랜섬웨어 공격 전산장애 진료 정상 : 대학병원 - 의약일보",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mdU5tTVdOUzFneUVvdEpYVHJUTW9QdGpwQWxkSXAxYXJ1LUdBNUJLXzd2TUtzQ1lBR0JtdC1JMWVHbEtZUnljcWtzbmlMMXB6d3R1Zg?oc=5",
-   "source": "의약일보",
-   "published": "2026-12-05 00:00",
-   "keywords": [
-    "랜섬웨어"
-   ],
-   "query": "랜섬웨어 감염"
-  },
-  {
-   "id": "6acd90713824",
-   "title": "화순전남대병원 전산망 마비…해킹 공격 정황 포착 : 기업·산업 - 재경일보",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ldjd4R3VnYmdoOGtlRzhrVUs1aHNuS2Q2UFQ3Y19mT3BFQXlkd08zRXhEOTVfdEpuRkt4VkZNcktPY1ZNT3lfOXRTOA?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-05 00:00",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "저축은행 해킹"
-  },
-  {
-   "id": "6a0f6e7580e7",
-   "title": "큰사람커넥트, 알뜰폰 '이야기모바일' 회원정보 유출 - 내외경제TV",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wU2ViNzdkMmpkdXczRVg0OXpJVVRNVkQ1SEhRRU04R1laejBLNlBhVXpxWUxOU2xXWHFCWjNxTE84ZGFEeFRkSThXaXhUUGcweHM2WXBqS20wREhNV1pZZ2xyaEJCbS12a29n?oc=5",
-   "source": "내외경제TV",
-   "published": "2026-12-04 23:53",
-   "keywords": [
-    "유출"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "c3b553fc66d2",
-   "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인 - 데일리시큐",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04VlpwYmk1Y0NQZFRhd284VXpOMkxlU01IS28wOS13VExxdlJkanZPak5Cb0lYM2t3WnA4eVVxYmZhbGlGeDZ0aG9PUkY5VE0ydlNUUDM4TFM0azNiQ2hfZUlHa3dCSlVnZ2djTg?oc=5",
-   "source": "데일리시큐",
-   "published": "2026-12-04 23:50",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "18525b15b04c",
-   "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 의심으로 정보 유출 조사 - Traders Union",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUlhSSkdYYl9oWFJqQXFfdDRDT0xkMVFxamhPMmY5TmNSUlBJUjVwcFk1bmhuUG16ZkxWemxIdEFzN0JEbjZkd0ZhNHY3d1dGNkZFcWhoUGFhNjJHMnFWVkVhaEQ5Wkd5VVdrMW80TzVoTV9iQ1dDcGVJbnZlcnJPV1dHN2hpQ0p6SGdPaUwxc0lrNy1VeGREY252dHZRUFhwRUQ2TTdsUQ?oc=5",
-   "source": "Traders Union",
-   "published": "2026-12-04 23:40",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "11d9c01df368",
-   "title": "국책은행 산은도 뚫렸다…퇴직연금 등 정보 유출 - 서울경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOLXdtMkV4TnZGM0o3cUpMMXRaOXlqdVctNzhlc29hTWtTOTNHTVJ6WWIwdjBXWTlYUlM5Z0ZDQV9ZakVYLVljeUVVaGpJaWV2SXfSAVNBVV95cUxPVGNoS2dodEpNQVV6YW1Ja3lUbHIyTHVPMFBRRjZJYWhhSnlubUI5RHMzYzFkeUNtSGpTRERBRXhqcmJPTTZpR0xraDljZXpGTnEwbw?oc=5",
-   "source": "서울경제",
-   "published": "2026-12-04 23:37",
-   "keywords": [
-    "유출",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "69c2435165cd",
-   "title": "[단독] 자동이체 서비스 효성에프엠에스 해킹…개인정보·계좌번호·신용카드 번호 일부 유출 - 데일리시큐",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FWWp0Q29sc3ZDSVNZTnhtRXo4ZkFQUmxmYlA4Y3RnNkVnMzVqRWNPdFhNYW9DTDViYzlvVFFzQ0hoS2NRWHByRWEyX1dwZ0tJUmRxN01zSVRhQmF6M25OR0s3aUNZUWZ2Zk5QaA?oc=5",
-   "source": "데일리시큐",
-   "published": "2026-12-04 23:11",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "b586d1720b17",
-   "title": "화순전남대병원 랜섬웨어 추정 전산장애…국정원 조사 착수 - Dosya Haber",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CWjFlSFdhMVBpaGE5V3VTYTkyc25QTndYMEg1b2hjQkpkTm5rWTY5TkhCUG1NZFZQZFJSMUl5NHpud1FKTXRzbnhzSUdiT3NjR2FrbEJVREtBZHkxV2NxQUtrT3c?oc=5",
-   "source": "Dosya Haber",
-   "published": "2026-12-04 23:10",
-   "keywords": [
-    "랜섬웨어"
-   ],
-   "query": "병원 개인정보 유출"
-  },
-  {
-   "id": "9450c21f54c7",
-   "title": "화순전남대병원, 랜섬웨어 공격···진료는 정상 - 경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0YzNJMk9RYWpwd2lIZEtHMm9SekRpbndhSk1IVVVBOXozRHg0VlNFbkxqV3hIbWNkd3c2LVpWam9tcF9zX1MyMG5uaEJTZEhMdHR5eHcxVUpDd9IBX0FVX3lxTE9xQUFVTVdvN1loRkRoUzZzMkpwb1htVjdtVTBTTWM4aVFnVzBiTUV6c1NSQkpOR2lXTnY4TkdxQ1dxbE1YRWNRdUctM3J4VC1LcGxLbENKenl4WlAwa0ZZ?oc=5",
-   "source": "경향신문",
-   "published": "2026-12-04 22:50",
-   "keywords": [
-    "랜섬웨어"
-   ],
-   "query": "랜섬웨어 감염"
-  },
-  {
-   "id": "bc22897e8628",
-   "title": "호주 최대 유통기업 울워스, 해킹 피해 확인… 고객 정보 최대 1400만 건 노출 우려 - 시큐리티팩트",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qNDdONm9zS3BhRUZEWnpZVWpXQ3ViQ0RBSW56LVYwaV9CaWg5cnJSTllrREFzamh4b0l3MnZpWmI1ZFpTV19EUC1LWmJqTWpwQzBpWGZBM2dqU3BhYUk3ag?oc=5",
-   "source": "시큐리티팩트",
-   "published": "2026-12-04 22:49",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "d3dfadd0de53",
-   "title": "산업은행 \"퇴직연금 시스템 해킹 정황…유출 가능성 조사\" - 보험매일",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jTjRwU3VqeHdSRUdGandGVktaeWVtWllVVXNHUWRfWDlfUkRFZFhkRlAyaWtUOFA3eEJlQ2FzNzkyb0tsbDlYRFJtbnFQd2piQWhYcWVWSS1WU1hfNzRHQ1UtLWxFN2Jm?oc=5",
-   "source": "보험매일",
-   "published": "2026-12-04 22:45",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "손해보험 해킹 유출"
-  },
-  {
-   "id": "66ab9d224ae3",
-   "title": "금융권 해킹에 공공시설도 점검…국정원, 2100여개 기관에 긴급 요청 - JTBC",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObHN6YzRsTjU2RGNkUmV5Qm5paDRCTzVuQlowQzNlRC14aVN4cW83UlFGNXZTSi15VnF6dUZBb1RUOWlfenFQTjlkWTIxSFRnNlpSTVNyWVZUaVpkV3BaTTlLc0tlNFZvRGdvbktDNjltWVppQ1FIa2cxYzNnTWxQZ1h2UUNBaHM?oc=5",
-   "source": "JTBC",
-   "published": "2026-12-04 22:38",
-   "keywords": [
-    "해킹",
-    "금융",
-    "공공"
-   ],
-   "query": "공공기관 해킹 개인정보"
-  },
-  {
-   "id": "320916b6420d",
-   "title": "[단독] 프리텔레콤 뒤늦게 5만 7731명 유출 안내···납부정보도 포함 - 내외경제TV",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMlQ1S01kNEdSVlVhcDVYMWs5eE9Bd2NHcUlqQ0xyNEF3U2w3cjBpNHJ2MWtBMl9LcGNHa0tzWmFYZHJENzJaUE9lZUgwczVoRVY3NGRWZ1RMWjhZUmY0RzBuV3JXT1hqRFRN?oc=5",
-   "source": "내외경제TV",
-   "published": "2026-12-04 22:37",
-   "keywords": [
-    "유출"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "250cb8a32135",
-   "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상 - 연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UR2M0eVFfWFBjc3lfU0VhQjJubTRYbms1M1lzcmZhX1BLbklfODNoR1JhaU9fblNuZV8xcU1aU3MtVUQ4S24yeFh3NXQyZUpjRUxvbGFCckE5ZVozbTBabdIBYEFVX3lxTE5UR2M0eVFfWFBjc3lfU0VhQjJubTRYbms1M1lzcmZhX1BLbklfODNoR1JhaU9fblNuZV8xcU1aU3MtVUQ4S24yeFh3NXQyZUpjRUxvbGFCckE5ZVozbTBabQ?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-04 22:33",
-   "keywords": [
-    "랜섬웨어"
-   ],
-   "query": "병원 개인정보 유출"
-  },
-  {
-   "id": "9e3028d04348",
-   "title": "삼성증권, 개인정보 유출 고객에 3만원 지급 … 보이스피싱 보험도 전액 지원 - 워크투데이",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OaHhiSGhINGVEc0lsVzkxejdpM21sNmMwV05KQWtCcUZlNnR4V1Y0ZzFOMWlWZFVqVldCS0lQS1Z5UHR2WkhrYWVDU3lDUzB3LW9NUnE4RFdKaXdsdDZhNjgxdU8xM0p4T3RZTA?oc=5",
-   "source": "워크투데이",
-   "published": "2026-12-04 22:12",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "e39d82d586ad",
-   "title": "[단독]영유아 전문 출판사도 털렸다...'그레이트북스' 개인정보 유출사고 발생 - 경인매일",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BTmFoX0o2TzhGeHhXYnBUVmN1LTNua1ZObUYtRUVMdTdnRWdVS2NiNHotbjB4cGNYNDFVMFhBbnZvSWhfZW02MEtwZzZOMzBzcEdCbEpLZmxtNFd1UHY0LURHa0hSczVu?oc=5",
-   "source": "경인매일",
-   "published": "2026-12-04 22:04",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "49fa1c7d1409",
-   "title": "산업은행 해킹 정황…“퇴직연금 정보 등 유출 가능성” - KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPZ3VoVG1VWEZwSUp0eVdNZ1hGaXVCS1lFUTFwWWxYbjdOREJmUWI4VHZmM0JfNFctV01ESk16enIwOEVqN1JERUwzNlYwT0N0TDAzMUZHM0o4UmpZYXkyZnl3NkRYZw?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-12-04 21:37",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
   }
  ]
 };
