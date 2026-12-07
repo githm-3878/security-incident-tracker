@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-07T15:18:13+09:00",
+ "generated_at": "2026-12-07T17:48:26+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5922,10 +5922,10 @@ window.SIT_TREND = {
     },
     {
      "org": "에브리존",
-     "date": "2026-11-07",
+     "date": "2026-11-06",
      "type": "ransomware",
      "pii": "none",
-     "title": "에브리존, AIS 2026서 ‘화이트디펜더’ 소개…랜섬웨어 실시간 차단부터 파일 복원까지",
+     "title": "에브리존, 리눅스 서버용 랜섬웨어 대응 솔루션 GS인증 1등급 획득",
      "dup": true
     },
     {
@@ -5990,14 +5990,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "‘코인마켓 1호 신고’ 플라이빗도 개인정보 유출⋯고객 40명 피해",
-     "dup": false
-    },
-    {
-     "org": "포렌식센터",
-     "date": "2026-11-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "개인정보 침해 잇따르자 \"분석 시간 단축한다\"...KISA, 포렌식센터 구축",
      "dup": false
     },
     {
@@ -6108,8 +6100,8 @@ window.SIT_TREND = {
      "org": "강원대",
      "date": "2026-11-16",
      "type": "hacking",
-     "pii": "none",
-     "title": "[단독] 강원대·대구한의대 산학협력단 동시 해킹…오전 6시 22분, 똑같은 침해 시각에 주목",
+     "pii": "confirmed",
+     "title": "강원대 연구통합관리시스템 해킹…27명 개인정보 유출",
      "dup": false
     },
     {
@@ -6321,6 +6313,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "가상자산",
+     "date": "2026-11-23",
+     "type": "hacking",
+     "pii": "none",
+     "title": "가상자산 해킹 피해, 사업자 과실 없어도 배상…금융사 수준 규제 도입",
+     "dup": true
+    },
+    {
      "org": "삼성그룹",
      "date": "2026-11-23",
      "type": "ransomware",
@@ -6361,14 +6361,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "가상자산업자",
-     "date": "2026-11-25",
-     "type": "hacking",
-     "pii": "none",
-     "title": "가상자산업자 '해킹피해' 과실 없어도 배상한다",
-     "dup": false
-    },
-    {
      "org": "한국생산성본부",
      "date": "2026-11-25",
      "type": "hacking",
@@ -6389,7 +6381,7 @@ window.SIT_TREND = {
      "date": "2026-11-25",
      "type": "hacking",
      "pii": "possible",
-     "title": "빗썸, 해킹 피해 추가 확인…보름 동안 해킹 사실 몰랐다",
+     "title": "빗썸, 해킹 피해 추가 확인… 보름 넘게 해킹 사실 몰라",
      "dup": true
     },
     {
@@ -6421,15 +6413,7 @@ window.SIT_TREND = {
      "date": "2026-11-26",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
-     "dup": true
-    },
-    {
-     "org": "국가안보실",
-     "date": "2026-11-27",
-     "type": "hacking",
-     "pii": "none",
-     "title": "국가안보실, 금융당국 긴급 소집‥해킹 2차 피해 대책 점검",
+     "title": "[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함",
      "dup": true
     },
     {
@@ -6455,6 +6439,14 @@ window.SIT_TREND = {
      "pii": "none",
      "title": "인도네시아의 랜섬웨어 공격은 거의 두 배로 증가했으며 정부와 은행이 목표가되었습니다.",
      "dup": false
+    },
+    {
+     "org": "국가안보실",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "none",
+     "title": "국가안보실, 금융 관계기관 소집 ’해킹 2차 피해 방지’ 회의",
+     "dup": true
     },
     {
      "org": "팸텍",
@@ -6489,19 +6481,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "룬스케이프",
-     "date": "2026-11-30",
-     "type": "hacking",
-     "pii": "none",
-     "title": "룬스케이프 사이버 공격 피해 확인, 비밀번호 및 다중인증 재설정 권장",
-     "dup": false
-    },
-    {
      "org": "KT스카이라이프",
      "date": "2026-11-30",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "KT스카이라이프, 고객 7만여명 개인정보 유출",
+     "title": "KT스카이라이프, 고객정보 유출에 접속 차단·개별 안내",
      "dup": false
     },
     {
@@ -6545,7 +6529,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 76,
+   "count": 73,
    "pii": 53
   },
   "2026-12": {
@@ -6591,6 +6575,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "씨큐비스타",
+     "date": "2026-12-02",
+     "type": "privacy_leak",
+     "pii": "possible",
+     "title": "씨큐비스타, NDR '패킷사이버' 고도화…AI 악용 데이터 유출 탐지",
+     "dup": false
+    },
+    {
      "org": "에프앤가이드",
      "date": "2026-12-02",
      "type": "privacy_leak",
@@ -6605,38 +6597,6 @@ window.SIT_TREND = {
      "pii": "none",
      "title": "팔로알토 “연말 시즌 온라인 결제 랜섬웨어·결제정보 탈취 주의”",
      "dup": false
-    },
-    {
-     "org": "NH증권",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "해킹으로 개인정보 유출된 NH증권…\"2차 피해 방지에 총력\"",
-     "dup": false
-    },
-    {
-     "org": "삼성화재",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "삼성화재 위탁업체 해킹으로 고객 18명 '정보유출'",
-     "dup": false
-    },
-    {
-     "org": "주진우",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "주진우 “대학 18곳서 해킹 피해…6만8644개 개인정보 유출”",
-     "dup": false
-    },
-    {
-     "org": "대학교",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "대학교 18곳서 6만8000개 계정 개인정보 유출…주진우 “해킹 근원지 찾아야”",
-     "dup": true
     },
     {
      "org": "제르코닉스",
@@ -6660,14 +6620,6 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "폭스콘 해킹 주장, 랜섬웨어 조직 1,500만 달러 요구",
-     "dup": false
-    },
-    {
-     "org": "레진엔터테인먼트",
-     "date": "2026-12-03",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "레진엔터테인먼트, 개인정보 유출 확인…개인정보위 자진 신고",
      "dup": false
     },
     {
@@ -6711,11 +6663,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "李대통령",
+     "org": "李대통령",
      "date": "2026-12-03",
      "type": "hacking",
      "pii": "none",
-     "title": "李대통령 \"해킹 공격에 철통같은 사이버 보안장성 구축할 때\"",
+     "title": "李대통령 “AI 악용한 해킹피해 확산…범정부 차원 사이버 보안 차르 구성 속도내야”",
      "dup": false
     },
     {
@@ -6791,6 +6743,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "NH투자증권",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독] NH투자증권, 사흘 만에 또 해킹 정황?…한밤중 홈페이지 `먹통`",
+     "dup": false
+    },
+    {
      "org": "트로스트",
      "date": "2026-12-04",
      "type": "hacking",
@@ -6815,11 +6775,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "새빛회계법인",
+     "org": "LF몰",
      "date": "2026-12-04",
-     "type": "privacy_leak",
+     "type": "hacking",
      "pii": "confirmed",
-     "title": "[더존비즈온 사태] 12월4일 현황... 새빛회계법인 개인정보 3건 유출 확인",
+     "title": "LF몰 해킹으로 고객 개인정보 유출…아이디·비밀번호·휴대전화번호 등 7개 항목",
      "dup": false
     },
     {
@@ -6827,15 +6787,15 @@ window.SIT_TREND = {
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "산업은행도 뚫렸나…퇴직연금 고객정보 유출 가능성에 긴급 보안 조치",
+     "title": "국책은행인 산업은행도 털렸다…퇴직연금 가입자 정보 유출",
      "dup": false
     },
     {
-     "org": "국책은행",
+     "org": "새빛회계법인",
      "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "은행권 해킹 도미노···국책은행 산은도 고객정보 유출 가능성",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "[더존비즈온 사태] 12월4일 현황... 새빛회계법인 개인정보 3건 유출 확인",
      "dup": false
     },
     {
@@ -6935,14 +6895,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "보호자",
-     "date": "2026-12-05",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "보호자·자녀 정보까지 뚫렸다…웅진씽크빅, 해킹으로 212건 유출",
-     "dup": false
-    },
-    {
      "org": "옴니커넥트",
      "date": "2026-12-05",
      "type": "hacking",
@@ -6999,17 +6951,17 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "검사",
+     "org": "국책은행",
      "date": "2026-12-06",
      "type": "hacking",
-     "pii": "confirmed",
-     "title": "[속보]검사 정보도 털렸다…공소청 복지사이트 1만3927명 정보 유출",
+     "pii": "possible",
+     "title": "국책은행 산업은행 고객정보 유출 가능성",
      "dup": false
     },
     {
      "org": "LG에너지솔루션",
      "date": "2026-12-06",
-     "type": "hacking",
+     "type": "ransomware",
      "pii": "none",
      "title": "[단독]LG에너지솔루션, 외부 사이버 공격에 국내외 시스템 차단",
      "dup": false
@@ -7034,7 +6986,7 @@ window.SIT_TREND = {
      "org": "NHN클라우드",
      "date": "2026-12-07",
      "type": "hacking",
-     "pii": "none",
+     "pii": "confirmed",
      "title": "NHN클라우드, 해킹 사고 발생…“개인정보 유출 확인 안 돼”",
      "dup": false
     },
@@ -7071,19 +7023,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "LG전자",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "none",
+     "title": "LG 해킹 \"비상 대응\"…LG엔솔 공장 멈추고 LG전자 클라우드 업무 중단",
+     "dup": false
+    },
+    {
      "org": "LG그룹",
      "date": "2026-12-07",
      "type": "hacking",
      "pii": "none",
-     "title": "LG엔솔 사이버 공격에 생산 중단…LG그룹, 긴급 보안점검 '비상'",
-     "dup": false
-    },
-    {
-     "org": "LF몰",
-     "date": "2026-12-07",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 유통업계 개인정보 연쇄 유출…LF몰, 비인가 접근에 당했다",
+     "title": "LG그룹 해킹 비상…LG엔솔 생산 중단, LG CNS 클라우드PC 침해 여파로 LG그룹 주요 계열사 긴급 보안 대응",
      "dup": false
     },
     {
@@ -7109,10 +7061,74 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "LF, 회원 15만명 개인정보 유출...외부 비인가 접근",
      "dup": false
+    },
+    {
+     "org": "송경희",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "송경희 개인정보위원장 \"티빙 유출사고 처분, 내년 초 발표\"",
+     "dup": false
+    },
+    {
+     "org": "LG유플",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "none",
+     "title": "LG유플 해킹 은폐 의혹 수사 '지지부진'…\"기업들에게 나쁜 선례 우려\"",
+     "dup": false
+    },
+    {
+     "org": "연일",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "none",
+     "title": "연일 AI해킹 소식에 보안株 '쑥'…8종목 상한가 마감",
+     "dup": false
+    },
+    {
+     "org": "과기부",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "none",
+     "title": "과기부, LG엔솔·LG CNS 침해사고 조사…원인·피해규모 파악",
+     "dup": false
+    },
+    {
+     "org": "메타엠",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "메타엠 해킹 추가 공지, 임직원 로그인 ID·비밀번호까지 유출…고객사 추가 침해 우려",
+     "dup": true
+    },
+    {
+     "org": "대웅그룹",
+     "date": "2026-12-07",
+     "type": "privacy_leak",
+     "pii": "possible",
+     "title": "대웅그룹, 개인정보 유출 가능성에 당국 신고...\"피해 범위 파악 중\"",
+     "dup": false
+    },
+    {
+     "org": "페이소프트",
+     "date": "2026-12-07",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "청소년 언론 토끼풀, 후원자 정보 유출…페이소프트·효성에프엠에스 경유",
+     "dup": false
+    },
+    {
+     "org": "생산",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "none",
+     "title": "생산·클라우드 인프라까지 사이버 공격",
+     "dup": false
     }
    ],
-   "count": 64,
-   "pii": 43
+   "count": 68,
+   "pii": 42
   }
  }
 };
