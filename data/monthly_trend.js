@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-08T03:09:43+09:00",
+ "generated_at": "2026-12-08T05:35:25+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6121,6 +6121,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "배재대",
+     "date": "2026-11-16",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "배재대 해킹으로 학생·교직원 개인정보 유출…LMS·학사시스템 동시 피해",
+     "dup": false
+    },
+    {
      "org": "독일군",
      "date": "2026-11-16",
      "type": "hacking",
@@ -6149,7 +6157,7 @@ window.SIT_TREND = {
      "date": "2026-11-17",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "메가커피 고객정보 유출 사고…\"위탁업체 서버 해킹이 원인\"",
+     "title": "메타엠 해킹에 ‘메가커피’ 고객 정보도 털려... 휴대전화번호 30건 유출",
      "dup": false
     },
     {
@@ -6158,6 +6166,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "영남대학교 도서관·취업 홈페이지 해킹…학생 개인정보 유출",
+     "dup": false
+    },
+    {
+     "org": "동의대학교",
+     "date": "2026-11-17",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "동의대학교 연구비관리시스템 해킹…개인정보 530명 유출",
      "dup": false
     },
     {
@@ -6209,14 +6225,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "배재대",
-     "date": "2026-11-19",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "배재대, LMS·학사시스템 해킹에 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "스웨즈락코리아",
      "date": "2026-11-19",
      "type": "hacking",
@@ -6229,7 +6237,7 @@ window.SIT_TREND = {
      "date": "2026-11-20",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "컬리서 1만여명 개인정보 유출…“최대 15만원 적립금 보상”",
+     "title": "컬리 개인정보 유출 사고, 큐레이터 1만699명·일반 고객 2명 피해",
      "dup": false
     },
     {
@@ -6461,7 +6469,7 @@ window.SIT_TREND = {
      "date": "2026-11-30",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "KT스카이라이프, 고객 7만여명 개인정보 유출",
+     "title": "KT스카이라이프, 고객정보 유출에 접속 차단·개별 안내",
      "dup": false
     },
     {
@@ -6505,8 +6513,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 71,
-   "pii": 52
+   "count": 72,
+   "pii": 53
   },
   "2026-12": {
    "orgs": [
@@ -6745,7 +6753,7 @@ window.SIT_TREND = {
     {
      "org": "프리텔레콤",
      "date": "2026-12-04",
-     "type": "privacy_leak",
+     "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 프리텔레콤 뒤늦게 5만 7731명 유출 안내···납부정보도 포함",
      "dup": false
@@ -6863,14 +6871,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "공소청",
-     "date": "2026-12-06",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "공소청 \"전·현직 직원 1만3927명 개인정보 유출\"",
-     "dup": false
-    },
-    {
      "org": "국책은행",
      "date": "2026-12-06",
      "type": "hacking",
@@ -6879,19 +6879,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "공소청",
+     "date": "2026-12-06",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야",
+     "dup": false
+    },
+    {
      "org": "LG에너지솔루션",
      "date": "2026-12-06",
      "type": "ransomware",
      "pii": "none",
      "title": "[단독]LG에너지솔루션, 외부 사이버 공격에 국내외 시스템 차단",
-     "dup": false
-    },
-    {
-     "org": "중견",
-     "date": "2026-12-06",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "중견·대규모 기업 랜섬웨어 몸값 요구 200만달러로 '껑충'... 복구 비용도 2배",
      "dup": false
     },
     {
@@ -6923,7 +6923,7 @@ window.SIT_TREND = {
      "date": "2026-12-07",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "국가 AI거점 광주데이터센터 뚫렸다…NHN클라우드 \"개인정보 유출 미확인\"",
+     "title": "[속보]국가 AI거점 광주데이터센터 뚫렸다…NHN클라우드 \"개인정보 유출 미확인\"",
      "dup": false
     },
     {
@@ -6991,6 +6991,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "부산시설공단",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독] 부산시설공단도 뚫렸나…공영주차장 이용자 개인정보 유출 정황",
+     "dup": false
+    },
+    {
      "org": "경실련",
      "date": "2026-12-07",
      "type": "hacking",
@@ -7055,11 +7063,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "부산시설공단",
+     "org": "중견",
      "date": "2026-12-07",
-     "type": "privacy_leak",
-     "pii": "possible",
-     "title": "부산시설공단 2만여명 개인정보 유출 우려",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "중견·대규모 기업 랜섬웨어 몸값 요구 200만달러로 '껑충'... 복구 비용도 2배",
      "dup": false
     },
     {
@@ -7120,7 +7128,7 @@ window.SIT_TREND = {
     }
    ],
    "count": 69,
-   "pii": 40
+   "pii": 41
   }
  }
 };

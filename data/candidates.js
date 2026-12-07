@@ -1,7 +1,19 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-08T03:08:15+09:00",
+ "generated_at": "2026-12-08T05:34:02+09:00",
  "items": [
+  {
+   "id": "b7de8ca476e9",
+   "title": "세종로컬푸드 회원·생산자 개인정보 유출 가능성…관계기관 조사 - 경충일보",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FNFVrUXRrRXcwY3g3R0RrVldZazRfU1BzMURsQlFPbTVSZlB1NFhXbEhzLXQ4SkdlUDE5eHotX01yMUloTEh0a1gxa00yWkJadFQxTWZmWm0?oc=5",
+   "source": "경충일보",
+   "published": "2026-12-08 03:19",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "회원정보 유출"
+  },
   {
    "id": "1e0ad3c1bfd8",
    "title": "‘LG엔솔 이차전지 국가전략기술 유출됐나’…산업부·국정원도 조사 - 한겨레",
@@ -253,6 +265,18 @@ window.SIT_CANDIDATES = {
   {
    "id": "53a9cd2be4d4",
    "title": "세종 싱싱장터 회원·생산자 개인정보 유출 가능성 확인… 전화번호·주소 등 피해 우려 - 대전일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZUzRvUHptVEUxUTlhalp1Y3h1Q0RPLUc5NmN1QVFyTFR6UllTRlJ3TzNBOVQtVlpORURHNHQzbWY2c2c0alRDT1VTVXJSLVBYUi1oaGlBd0FOOUNheHIzaEMxbVlrcU4weFVqS1VlWdIBc0FVX3lxTE1ROTEwckZwVjAzZGQ2YnRtS0F4Qy1jS0JCZUo4Sl9HLUkzS05QXzVheHdZRE9oWTRhWi1VX2FXNE9zOGFMS2ZKeTVka0lBSTFCYXNpbTJ0OGlsSGxQcUxlb01TaHBRZWpkYnZjU3JMOGRFaFU?oc=5",
+   "source": "대전일보",
+   "published": "2026-12-07 21:07",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
+   "id": "2537a0c65b3e",
+   "title": "세종 싱싱장터 회원·생산자 개인정보 유출 가능성 확인 - 대전일보",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZUzRvUHptVEUxUTlhalp1Y3h1Q0RPLUc5NmN1QVFyTFR6UllTRlJ3TzNBOVQtVlpORURHNHQzbWY2c2c0alRDT1VTVXJSLVBYUi1oaGlBd0FOOUNheHIzaEMxbVlrcU4weFVqS1VlWdIBc0FVX3lxTE1ROTEwckZwVjAzZGQ2YnRtS0F4Qy1jS0JCZUo4Sl9HLUkzS05QXzVheHdZRE9oWTRhWi1VX2FXNE9zOGFMS2ZKeTVka0lBSTFCYXNpbTJ0OGlsSGxQcUxlb01TaHBRZWpkYnZjU3JMOGRFaFU?oc=5",
    "source": "대전일보",
    "published": "2026-12-07 21:07",
@@ -2365,32 +2389,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "3b36f8d6f42a",
-   "title": "국책은행 보안망 뚫렸다···산업은행 해킹에 고객 주민번호·계좌 등 유출 - 스마트비즈",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VLS1ZRzBhVmd0UkEzNUQ5SHVXc28tLUJXY3BlMFdHZkhuc3d3bFZ3LU1Ta0VqTnJVcGRCcUd2ZXNMZEVIc0JYX2N6TWRpa2FXQ3ZyZVVZUEdHZVU4T0taMFFodTNJY3F3Zk5DMg?oc=5",
-   "source": "스마트비즈",
-   "published": "2026-12-07 13:30",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "9a8e0f91c266",
-   "title": "윤승현 웅진씽크빅 대표, 해킹으로 개인정보 212건 유출…고객 자녀 이름·생년월일 포함 - CEO저널",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LVTVoaUZxNGtMc0dMdVdmTHd6U2d5SGZzM0NveXFUWVJNN19UZlFULWp1VTBWc0JKdC1Vd0JUVE91NGVBNWhKNjFjajlLaUp4Z3FIZDRDaGdEejVYNzk0MkFEc1NrcG_SAWtBVV95cUxNem4wMlNCekhadjVkTy1KS2hHd1pNaHp1OFpGaEdMUlJHRmNfbjVfVWdhWF9xRVFyUmE3RjFjUjVQTWxHTXp0OXJEc2RKTWItVkdsMmpMRTZMQV80ZE85amxPUEhMTEI1TElYVQ?oc=5",
-   "source": "CEO저널",
-   "published": "2026-12-07 13:28",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
   }
  ]
 };

@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-08T03:08:15+09:00",
+ "generated_at": "2026-12-08T05:34:02+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -492,7 +492,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 102건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 101건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-07"
   },
   {
@@ -1972,7 +1972,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 해킹 피해 확산…7961명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 105건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 103건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 확산…7961명 정보 유출” (팩트인뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-05"
   },
   {
@@ -2464,7 +2464,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료",
-   "description": "구글 뉴스에서 자동 수집한 보도 61건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 60건을 하나의 사고로 묶었습니다. 최신 보도: “[보험업계기상도] 한화생명·삼성화재 정보유출 ‘비’…교보생명 과태료” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
@@ -6915,8 +6915,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08 00:18",
+   "last_seen": "2026-12-08 03:19",
    "sources": [
+    {
+     "title": "세종로컬푸드 회원·생산자 개인정보 유출 가능성…관계기관 조사",
+     "publisher": "경충일보",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FNFVrUXRrRXcwY3g3R0RrVldZazRfU1BzMURsQlFPbTVSZlB1NFhXbEhzLXQ4SkdlUDE5eHotX01yMUloTEh0a1gxa00yWkJadFQxTWZmWm0?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 03:19",
+     "aid": "b7de8ca476e9"
+    },
     {
      "title": "세종로컬푸드, 위탁운영사 서버 침해로 개인정보 유출 정황",
      "publisher": "충청뉴스",
@@ -6989,8 +6997,8 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "세종로컬푸드, 위탁운영사 서버 침해로 개인정보 유출 정황",
-   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “세종로컬푸드, 위탁운영사 서버 침해로 개인정보 유출 정황” (충청뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "세종로컬푸드 회원·생산자 개인정보 유출 가능성…관계기관 조사",
+   "description": "구글 뉴스에서 자동 수집한 보도 8건을 하나의 사고로 묶었습니다. 최신 보도: “세종로컬푸드 회원·생산자 개인정보 유출 가능성…관계기관 조사” (경충일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-08"
   },
   {
@@ -10815,6 +10823,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "에이에프아이, 뒤끝 개인정보 추가 유출···로그인 방식 변경",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “에이에프아이, 뒤끝 개인정보 추가 유출···로그인 방식 변경” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-02"
+  },
+  {
+   "id": "auto-2026-12-02-90b6a9a9",
+   "org_name": "명지대",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02 17:03",
+   "sources": [
+    {
+     "title": "명지대, ‘2026학년도 AI 창의적 아이디어 해커톤 경진대회’ 성료",
+     "publisher": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBocTQ5Y1JiVlphelVCYjU0ZVFuVkZSMzMxdkp2NnRuelNxTmVfNTFrendUYTBfVjhmVE9YSWpyakVlYnhxZzZENmx1YWJGdk1GRGN3WnVLVnRNd3d1N0F6VkVyREo?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 17:03",
+     "aid": "511c4190e6ba"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "명지대, ‘2026학년도 AI 창의적 아이디어 해커톤 경진대회’ 성료",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “명지대, ‘2026학년도 AI 창의적 아이디어 해커톤 경진대회’ 성료” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
