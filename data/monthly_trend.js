@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-07T19:22:33+09:00",
+ "generated_at": "2026-12-07T21:02:33+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6281,14 +6281,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "새마을금고",
-     "date": "2026-11-22",
-     "type": "hacking",
-     "pii": "none",
-     "title": "연체율 껑충·해킹까지…새마을금고 ‘감독권 이관론’ 재점화",
-     "dup": true
-    },
-    {
      "org": "한전",
      "date": "2026-11-22",
      "type": "hacking",
@@ -6409,20 +6401,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "CJ올리브영",
-     "date": "2026-11-26",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
-     "dup": true
-    },
-    {
      "org": "수협은행",
      "date": "2026-11-26",
      "type": "hacking",
      "pii": "confirmed",
      "title": "수협은행도 해킹에 뚫렸다…고객 54명 정보 유출",
      "dup": false
+    },
+    {
+     "org": "CJ올리브영",
+     "date": "2026-11-26",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
+     "dup": true
     },
     {
      "org": "과기공제회",
@@ -7047,6 +7039,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "자사몰",
+     "date": "2026-12-07",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "LF \"자사몰 소비자 15만3376명 개인정보 유출\"",
+     "dup": false
+    },
+    {
      "org": "LF",
      "date": "2026-12-07",
      "type": "privacy_leak",
@@ -7055,11 +7055,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "자사몰",
+     "org": "부산시설공단",
      "date": "2026-12-07",
-     "type": "privacy_leak",
+     "type": "hacking",
      "pii": "confirmed",
-     "title": "LF, 이름·전화번호 등 자사몰 15만명 고객정보 유출",
+     "title": "[단독] 부산시설공단도 뚫렸나…공영주차장 이용자 개인정보 유출 정황",
      "dup": false
     },
     {
@@ -7141,10 +7141,34 @@ window.SIT_TREND = {
      "pii": "none",
      "title": "국가핵심기술 ‘배터리’ 심장, ‘제조업 킬러’ 랜섬웨어 공포에 멈췄다",
      "dup": false
+    },
+    {
+     "org": "국가수사본부",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "none",
+     "title": "국가수사본부, LG에너지솔루션 '사이버 공격' 내사 착수",
+     "dup": false
+    },
+    {
+     "org": "파르나스호텔",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "파르나스호텔 해킹…식음 예약 고객 이름·전화번호 유출",
+     "dup": false
+    },
+    {
+     "org": "세종로컬푸드",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "세종로컬푸드, 시스템 서버 침해 신고…회원·판매자 정보 유출 정황",
+     "dup": false
     }
    ],
-   "count": 69,
-   "pii": 42
+   "count": 73,
+   "pii": 45
   }
  }
 };
