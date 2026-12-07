@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-08T05:35:25+09:00",
+ "generated_at": "2026-12-08T07:03:18+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5969,19 +5969,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "메타엠",
-     "date": "2026-11-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
-     "dup": false
-    },
-    {
      "org": "멀티캠퍼스",
      "date": "2026-11-12",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "[단독]멀티캠퍼스서 개인정보 유출…개보위 \"신고 접수\"",
+     "dup": false
+    },
+    {
+     "org": "메타엠",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
      "dup": false
     },
     {
@@ -6057,14 +6057,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "노란우산",
-     "date": "2026-11-14",
-     "type": "misconfig",
-     "pii": "confirmed",
-     "title": "노란우산도 개인정보 유출 가능성···192만 소상공인 불안감 커진다",
-     "dup": false
-    },
-    {
      "org": "한국조폐공사",
      "date": "2026-11-15",
      "type": "hacking",
@@ -6116,8 +6108,8 @@ window.SIT_TREND = {
      "org": "강원대",
      "date": "2026-11-16",
      "type": "hacking",
-     "pii": "confirmed",
-     "title": "강원대 연구통합관리시스템 해킹…27명 개인정보 유출",
+     "pii": "none",
+     "title": "[단독] 강원대·대구한의대 산학협력단 동시 해킹…오전 6시 22분, 똑같은 침해 시각에 주목",
      "dup": false
     },
     {
@@ -6182,6 +6174,14 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "진스홀딩스, 회원정보 유출…최대 1829만 계정 영향 가능성",
+     "dup": false
+    },
+    {
+     "org": "노란우산",
+     "date": "2026-11-18",
+     "type": "misconfig",
+     "pii": "confirmed",
+     "title": "노란우산 개인정보 유출 의심 36만명으로 확대…소상공인 5명 중 1명꼴",
      "dup": false
     },
     {
@@ -6409,14 +6409,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "국가안보실",
-     "date": "2026-11-27",
-     "type": "hacking",
-     "pii": "none",
-     "title": "국가안보실, 금융당국 긴급 소집‥해킹 2차 피해 대책 점검",
-     "dup": true
-    },
-    {
      "org": "과기공제회",
      "date": "2026-11-27",
      "type": "hacking",
@@ -6433,6 +6425,22 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "인터넷우체국",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "인터넷우체국 개인정보 유출…하루치만 11만명 이상",
+     "dup": false
+    },
+    {
+     "org": "국가안보실",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "none",
+     "title": "국가안보실, 금융 관계기관 소집 ’해킹 2차 피해 방지’ 회의",
+     "dup": true
+    },
+    {
      "org": "팸텍",
      "date": "2026-11-27",
      "type": "ransomware",
@@ -6446,14 +6454,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "전북은행 상대 해킹 공격…고객 등 460여 명 정보 유출",
-     "dup": false
-    },
-    {
-     "org": "인터넷우체국",
-     "date": "2026-11-27",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "인터넷우체국 개인정보 유출…하루치만 11만명 이상",
      "dup": false
     },
     {
@@ -6473,19 +6473,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "한국거래소",
-     "date": "2026-11-30",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "한국거래소도 해킹당했다…138명 개인정보 유출(종합2보)",
-     "dup": false
-    },
-    {
      "org": "금융투자협회",
      "date": "2026-11-30",
      "type": "hacking",
      "pii": "confirmed",
      "title": "금융투자협회에도 해킹 시도 확인…피해 여부 점검중",
+     "dup": false
+    },
+    {
+     "org": "한국거래소",
+     "date": "2026-11-30",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "한국거래소, 상장공시시스템 뚫려 138명 개인정보 유출",
      "dup": false
     },
     {
@@ -6514,7 +6514,7 @@ window.SIT_TREND = {
     }
    ],
    "count": 72,
-   "pii": 53
+   "pii": 52
   },
   "2026-12": {
    "orgs": [
@@ -6847,14 +6847,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "다나와",
-     "date": "2026-12-06",
-     "type": "hacking",
-     "pii": "none",
-     "title": "해킹 사고 열흘 지났는데…다나와, 서비스 완전 정상화는 언제",
-     "dup": true
-    },
-    {
      "org": "이나인페이",
      "date": "2026-12-06",
      "type": "hacking",
@@ -6874,7 +6866,7 @@ window.SIT_TREND = {
      "org": "국책은행",
      "date": "2026-12-06",
      "type": "hacking",
-     "pii": "confirmed",
+     "pii": "possible",
      "title": "국책은행 산업은행 고객정보 유출 가능성",
      "dup": false
     },
@@ -6923,7 +6915,7 @@ window.SIT_TREND = {
      "date": "2026-12-07",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "[속보]국가 AI거점 광주데이터센터 뚫렸다…NHN클라우드 \"개인정보 유출 미확인\"",
+     "title": "국가 AI거점 광주데이터센터 뚫렸다…NHN클라우드 \"개인정보 유출 미확인\"",
      "dup": false
     },
     {
@@ -6991,22 +6983,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "부산시설공단",
-     "date": "2026-12-07",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 부산시설공단도 뚫렸나…공영주차장 이용자 개인정보 유출 정황",
-     "dup": false
-    },
-    {
-     "org": "경실련",
-     "date": "2026-12-07",
-     "type": "hacking",
-     "pii": "none",
-     "title": "경실련 “LGU+ 해킹 은폐 의혹 수사 조속히 마무리해야”",
-     "dup": false
-    },
-    {
      "org": "송경희",
      "date": "2026-12-07",
      "type": "hacking",
@@ -7060,6 +7036,14 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "청소년 언론 토끼풀, 후원자 정보 유출…페이소프트·효성에프엠에스 경유",
+     "dup": false
+    },
+    {
+     "org": "부산시설공단",
+     "date": "2026-12-07",
+     "type": "privacy_leak",
+     "pii": "possible",
+     "title": "부산시설공단 2만여명 개인정보 유출 우려",
      "dup": false
     },
     {
@@ -7125,10 +7109,26 @@ window.SIT_TREND = {
      "pii": "none",
      "title": "과기부, LG엔솔·LG CNS 침해사고 조사 착수",
      "dup": false
+    },
+    {
+     "org": "제조",
+     "date": "2026-12-08",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "제조 랜섬웨어·유통 API, 해킹 3차 대전 현실화",
+     "dup": false
+    },
+    {
+     "org": "애그코",
+     "date": "2026-12-08",
+     "type": "hacking",
+     "pii": "none",
+     "title": "애그코, PTx 사업부 사이버 침해 사고…4분기 실적에 중대한 영향 가능성",
+     "dup": false
     }
    ],
-   "count": 69,
-   "pii": 41
+   "count": 70,
+   "pii": 39
   }
  }
 };
