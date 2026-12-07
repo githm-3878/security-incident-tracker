@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-07T17:48:26+09:00",
+ "generated_at": "2026-12-07T19:22:33+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5993,6 +5993,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "포렌식센터",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "개인정보 침해 잇따르자 \"분석 시간 단축한다\"...KISA, 포렌식센터 구축",
+     "dup": false
+    },
+    {
      "org": "진에어",
      "date": "2026-11-13",
      "type": "hacking",
@@ -6401,20 +6409,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "CJ올리브영",
+     "date": "2026-11-26",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
+     "dup": true
+    },
+    {
      "org": "수협은행",
      "date": "2026-11-26",
      "type": "hacking",
      "pii": "confirmed",
      "title": "수협은행도 해킹에 뚫렸다…고객 54명 정보 유출",
      "dup": false
-    },
-    {
-     "org": "CJ올리브영",
-     "date": "2026-11-26",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함",
-     "dup": true
     },
     {
      "org": "과기공제회",
@@ -6529,8 +6537,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 73,
-   "pii": 53
+   "count": 74,
+   "pii": 54
   },
   "2026-12": {
    "orgs": [
@@ -6548,14 +6556,6 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "한화생명 개인정보 288명 유출... 고객·보험설계사 정보 빠져나가",
-     "dup": false
-    },
-    {
-     "org": "망고페이",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "조성민 엠피솔루션스 대표 \"망고페이 개인정보 유출, 변명의 여지 없는 잘못\"",
      "dup": false
     },
     {
@@ -6639,11 +6639,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "소비자단체협의회",
+     "org": "비대면진료",
      "date": "2026-12-03",
      "type": "privacy_leak",
      "pii": "confirmed",
-     "title": "소비자단체협의회 \"개인정보 유출 피해 복합·장기화 우려\"",
+     "title": "비대면진료 '굿닥'서 환자 9만 명 개인정보 유출",
      "dup": false
     },
     {
@@ -6663,14 +6663,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "李대통령",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "none",
-     "title": "李대통령 “AI 악용한 해킹피해 확산…범정부 차원 사이버 보안 차르 구성 속도내야”",
-     "dup": false
-    },
-    {
      "org": "엔씨다이노스",
      "date": "2026-12-03",
      "type": "privacy_leak",
@@ -6687,11 +6679,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "KT텔레캅",
+     "org": "망고페이",
      "date": "2026-12-03",
-     "type": "misconfig",
+     "type": "hacking",
      "pii": "confirmed",
-     "title": "[단독] KT텔레캅, 내부 시스템 오류로 개인정보 유출…개인정보위 신고",
+     "title": "비대면 모바일 결제 ‘망고페이’ 3차례 해킹에 1400여건 개인정보 유출",
      "dup": false
     },
     {
@@ -6818,7 +6810,7 @@ window.SIT_TREND = {
      "org": "화순전남대병원",
      "date": "2026-12-04",
      "type": "ransomware",
-     "pii": "possible",
+     "pii": "none",
      "title": "화순전남대병원, 랜섬웨어 공격···진료는 정상",
      "dup": false
     },
@@ -6844,14 +6836,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독]해비치호텔앤드리조트, 회원 개인정보 유출",
-     "dup": false
-    },
-    {
-     "org": "람보르기니",
-     "date": "2026-12-05",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보 By FinancialPost",
      "dup": false
     },
     {
@@ -6903,19 +6887,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "다날엔터테인먼트",
-     "date": "2026-12-05",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "다날엔터테인먼트, 오로라 취약점 침해···2,625명 주민번호·계좌 유출",
-     "dup": false
-    },
-    {
      "org": "미네소타",
      "date": "2026-12-06",
      "type": "ransomware",
      "pii": "none",
      "title": "미네소타, 랜섬웨어 두 번 당한 위노나 카운티에 36만 달러 지원…몸값 12만 달러는 뺐다",
+     "dup": false
+    },
+    {
+     "org": "소비자단체협의회",
+     "date": "2026-12-06",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "소비자단체협의회 \"개인정보 유출 피해 복합·장기화 우려\"",
      "dup": false
     },
     {
@@ -6948,6 +6932,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "공소청 \"전·현직 직원 1만3927명 개인정보 유출\"",
+     "dup": false
+    },
+    {
+     "org": "검사",
+     "date": "2026-12-06",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[속보]검사 정보도 털렸다…공소청 복지사이트 1만3927명 정보 유출",
      "dup": false
     },
     {
@@ -6986,7 +6978,7 @@ window.SIT_TREND = {
      "org": "NHN클라우드",
      "date": "2026-12-07",
      "type": "hacking",
-     "pii": "confirmed",
+     "pii": "none",
      "title": "NHN클라우드, 해킹 사고 발생…“개인정보 유출 확인 안 돼”",
      "dup": false
     },
@@ -7023,6 +7015,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "플랫폼",
+     "date": "2026-12-07",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "플랫폼 개인정보 유출에 디지털헬스케어법 향방 '관심'",
+     "dup": false
+    },
+    {
      "org": "LG전자",
      "date": "2026-12-07",
      "type": "hacking",
@@ -7047,19 +7047,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "자사몰",
-     "date": "2026-12-07",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "LF \"자사몰 소비자 15만3376명 개인정보 유출\"",
-     "dup": false
-    },
-    {
      "org": "LF",
      "date": "2026-12-07",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "LF, 회원 15만명 개인정보 유출...외부 비인가 접근",
+     "dup": false
+    },
+    {
+     "org": "자사몰",
+     "date": "2026-12-07",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "LF, 이름·전화번호 등 자사몰 15만명 고객정보 유출",
      "dup": false
     },
     {
@@ -7106,7 +7106,7 @@ window.SIT_TREND = {
      "org": "대웅그룹",
      "date": "2026-12-07",
      "type": "privacy_leak",
-     "pii": "possible",
+     "pii": "confirmed",
      "title": "대웅그룹, 개인정보 유출 가능성에 당국 신고...\"피해 범위 파악 중\"",
      "dup": false
     },
@@ -7125,9 +7125,25 @@ window.SIT_TREND = {
      "pii": "none",
      "title": "생산·클라우드 인프라까지 사이버 공격",
      "dup": false
+    },
+    {
+     "org": "제조업",
+     "date": "2026-12-07",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "제조업 랜섬웨어 공격 급증, 생산망 중단 리스크 부각",
+     "dup": false
+    },
+    {
+     "org": "국가핵심기술",
+     "date": "2026-12-07",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "국가핵심기술 ‘배터리’ 심장, ‘제조업 킬러’ 랜섬웨어 공포에 멈췄다",
+     "dup": false
     }
    ],
-   "count": 68,
+   "count": 69,
    "pii": 42
   }
  }
