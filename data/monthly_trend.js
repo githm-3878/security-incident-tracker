@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-07T21:02:33+09:00",
+ "generated_at": "2026-12-07T22:22:53+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6093,7 +6093,7 @@ window.SIT_TREND = {
      "date": "2026-11-16",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "NHN두레이 해킹에 의료기기 임직원 개인정보 유출",
+     "title": "NHN두레이 개인정보 유출 확인... API 키도 유출",
      "dup": false
     },
     {
@@ -6401,20 +6401,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "수협은행",
-     "date": "2026-11-26",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "수협은행도 해킹에 뚫렸다…고객 54명 정보 유출",
-     "dup": false
-    },
-    {
      "org": "CJ올리브영",
      "date": "2026-11-26",
      "type": "hacking",
      "pii": "confirmed",
      "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
      "dup": true
+    },
+    {
+     "org": "수협은행",
+     "date": "2026-11-26",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "수협은행도 해킹에 뚫렸다…고객 54명 정보 유출",
+     "dup": false
     },
     {
      "org": "과기공제회",
@@ -6791,19 +6791,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "화순전남대병원",
+     "date": "2026-12-04",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
+     "dup": false
+    },
+    {
      "org": "프리텔레콤",
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 프리텔레콤 뒤늦게 5만 7731명 유출 안내···납부정보도 포함",
-     "dup": false
-    },
-    {
-     "org": "화순전남대병원",
-     "date": "2026-12-04",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "화순전남대병원, 랜섬웨어 공격···진료는 정상",
      "dup": false
     },
     {
@@ -6983,14 +6983,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "광주데이터센터",
-     "date": "2026-12-07",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "국가 AI거점 광주데이터센터 뚫렸다…NHN클라우드 \"개인정보 유출 미확인\"",
-     "dup": false
-    },
-    {
      "org": "LG엔솔",
      "date": "2026-12-07",
      "type": "ransomware",
@@ -7055,20 +7047,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "부산시설공단",
-     "date": "2026-12-07",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 부산시설공단도 뚫렸나…공영주차장 이용자 개인정보 유출 정황",
-     "dup": false
-    },
-    {
      "org": "송경희",
      "date": "2026-12-07",
      "type": "hacking",
      "pii": "confirmed",
      "title": "송경희 개인정보위원장 \"티빙 유출사고 처분, 내년 초 발표\"",
      "dup": false
+    },
+    {
+     "org": "KT",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "개인정보위원장 \"KT 해킹 은폐 확인되면 추가 처분 검토\"",
+     "dup": true
     },
     {
      "org": "LG유플",
@@ -7135,14 +7127,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "국가핵심기술",
-     "date": "2026-12-07",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "국가핵심기술 ‘배터리’ 심장, ‘제조업 킬러’ 랜섬웨어 공포에 멈췄다",
-     "dup": false
-    },
-    {
      "org": "국가수사본부",
      "date": "2026-12-07",
      "type": "hacking",
@@ -7162,13 +7146,13 @@ window.SIT_TREND = {
      "org": "세종로컬푸드",
      "date": "2026-12-07",
      "type": "hacking",
-     "pii": "confirmed",
+     "pii": "possible",
      "title": "세종로컬푸드, 시스템 서버 침해 신고…회원·판매자 정보 유출 정황",
      "dup": false
     }
    ],
-   "count": 73,
-   "pii": 45
+   "count": 70,
+   "pii": 42
   }
  }
 };
