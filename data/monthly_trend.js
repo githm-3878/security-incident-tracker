@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-08T07:03:18+09:00",
+ "generated_at": "2026-12-08T08:08:59+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5977,19 +5977,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "메타엠",
-     "date": "2026-11-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
-     "dup": false
-    },
-    {
      "org": "플라이빗",
      "date": "2026-11-12",
      "type": "hacking",
      "pii": "confirmed",
      "title": "‘코인마켓 1호 신고’ 플라이빗도 개인정보 유출⋯고객 40명 피해",
+     "dup": false
+    },
+    {
+     "org": "메타엠",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담 내용 등 개인정보 유출 확인",
      "dup": false
     },
     {
@@ -6108,8 +6108,8 @@ window.SIT_TREND = {
      "org": "강원대",
      "date": "2026-11-16",
      "type": "hacking",
-     "pii": "none",
-     "title": "[단독] 강원대·대구한의대 산학협력단 동시 해킹…오전 6시 22분, 똑같은 침해 시각에 주목",
+     "pii": "confirmed",
+     "title": "강원대 연구통합관리시스템 해킹…27명 개인정보 유출",
      "dup": false
     },
     {
@@ -6158,14 +6158,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "영남대학교 도서관·취업 홈페이지 해킹…학생 개인정보 유출",
-     "dup": false
-    },
-    {
-     "org": "동의대학교",
-     "date": "2026-11-17",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "동의대학교 연구비관리시스템 해킹…개인정보 530명 유출",
      "dup": false
     },
     {
@@ -6341,7 +6333,7 @@ window.SIT_TREND = {
      "date": "2026-11-24",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "하나저축은행도 정보 유출… 고객 552명 개인정보 빠져나가",
+     "title": "하나저축은행도 뚫렸다…고객 552명 개인정보 유출",
      "dup": false
     },
     {
@@ -6465,6 +6457,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "거래소",
+     "date": "2026-11-30",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "거래소 상장공시시스템 해킹 피해…138명 개인정보 유출(종합)",
+     "dup": false
+    },
+    {
      "org": "KT스카이라이프",
      "date": "2026-11-30",
      "type": "hacking",
@@ -6478,14 +6478,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "금융투자협회에도 해킹 시도 확인…피해 여부 점검중",
-     "dup": false
-    },
-    {
-     "org": "한국거래소",
-     "date": "2026-11-30",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "한국거래소, 상장공시시스템 뚫려 138명 개인정보 유출",
      "dup": false
     },
     {
@@ -6513,7 +6505,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 72,
+   "count": 71,
    "pii": 52
   },
   "2026-12": {
@@ -6695,22 +6687,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "삼성증권",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "삼성증권, 해킹 피해 고객 1만3895명…1인당 3만원·보상 보험 지급",
-     "dup": true
-    },
-    {
-     "org": "KCPO",
-     "date": "2026-12-04",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "KCPO, 개인정보 유출 대응 방안 논의",
-     "dup": false
-    },
-    {
      "org": "부산디자인진흥원",
      "date": "2026-12-04",
      "type": "hacking",
@@ -6723,8 +6699,16 @@ window.SIT_TREND = {
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "NH투자증권, 해킹 피해 사흘 만에 확대…이용자 계좌번호도 유출",
+     "title": "NH투자증권, 자체 보안 모니터링 통해 추가 해킹 피해 확인…\"고객보호 '총력'\"",
      "dup": false
+    },
+    {
+     "org": "삼성증권",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "삼성증권, 정보유출 고객에 인당 3만원 지급",
+     "dup": true
     },
     {
      "org": "산업은행",
@@ -6746,7 +6730,7 @@ window.SIT_TREND = {
      "org": "화순전남대병원",
      "date": "2026-12-04",
      "type": "ransomware",
-     "pii": "none",
+     "pii": "possible",
      "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
      "dup": false
     },
@@ -6791,19 +6775,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "웅진씽크빅",
-     "date": "2026-12-05",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "웅진씽크빅 해킹…학부모·자녀 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "오로라",
      "date": "2026-12-05",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "오로라, 회원 2600여 명 개인정보 유출…외부 접근이 원인",
+     "dup": false
+    },
+    {
+     "org": "웅진씽크빅",
+     "date": "2026-12-05",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
      "dup": false
     },
     {
@@ -6845,6 +6829,14 @@ window.SIT_TREND = {
      "pii": "possible",
      "title": "호주 최대 슈퍼마켓 울워스 해킹…1400만명 고객 정보 유출 우려",
      "dup": false
+    },
+    {
+     "org": "다나와",
+     "date": "2026-12-06",
+     "type": "hacking",
+     "pii": "none",
+     "title": "해킹 사고 열흘 지났는데…다나와, 서비스 완전 정상화는 언제",
+     "dup": true
     },
     {
      "org": "이나인페이",
@@ -6980,6 +6972,14 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "LF, 회원 15만명 개인정보 유출...외부 비인가 접근",
+     "dup": false
+    },
+    {
+     "org": "경실련",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "none",
+     "title": "경실련 “LGU+ 해킹 은폐 의혹 수사 조속히 마무리해야”",
      "dup": false
     },
     {
@@ -7128,7 +7128,7 @@ window.SIT_TREND = {
     }
    ],
    "count": 70,
-   "pii": 39
+   "pii": 38
   }
  }
 };
