@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-07T12:02:03+09:00",
+ "generated_at": "2026-12-07T13:15:53+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6049,6 +6049,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "노란우산",
+     "date": "2026-11-14",
+     "type": "misconfig",
+     "pii": "confirmed",
+     "title": "노란우산도 개인정보 유출 가능성···192만 소상공인 불안감 커진다",
+     "dup": false
+    },
+    {
      "org": "한국조폐공사",
      "date": "2026-11-15",
      "type": "hacking",
@@ -6100,8 +6108,8 @@ window.SIT_TREND = {
      "org": "강원대",
      "date": "2026-11-16",
      "type": "hacking",
-     "pii": "confirmed",
-     "title": "강원대 연구통합관리시스템 해킹…27명 개인정보 유출",
+     "pii": "none",
+     "title": "[단독] 강원대·대구한의대 산학협력단 동시 해킹…오전 6시 22분, 똑같은 침해 시각에 주목",
      "dup": false
     },
     {
@@ -6174,14 +6182,6 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "이영남 시의원 \"서울시설공단, 따릉이 개인정보 유출…책임 회피 논란 가중\"",
-     "dup": false
-    },
-    {
-     "org": "노란우산",
-     "date": "2026-11-18",
-     "type": "misconfig",
-     "pii": "confirmed",
-     "title": "노란우산 개인정보 유출 의심 36만명으로 확대…소상공인 5명 중 1명꼴",
      "dup": false
     },
     {
@@ -6313,14 +6313,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "가상자산",
-     "date": "2026-11-23",
-     "type": "hacking",
-     "pii": "none",
-     "title": "가상자산 해킹 피해, 사업자 과실 없어도 배상…금융사 수준 규제 도입",
-     "dup": true
-    },
-    {
      "org": "삼성그룹",
      "date": "2026-11-23",
      "type": "ransomware",
@@ -6361,6 +6353,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "가상자산업자",
+     "date": "2026-11-25",
+     "type": "hacking",
+     "pii": "none",
+     "title": "가상자산업자 '해킹피해' 과실 없어도 배상한다",
+     "dup": false
+    },
+    {
      "org": "한국생산성본부",
      "date": "2026-11-25",
      "type": "hacking",
@@ -6381,7 +6381,7 @@ window.SIT_TREND = {
      "date": "2026-11-25",
      "type": "hacking",
      "pii": "possible",
-     "title": "빗썸, 해킹 피해 추가 확인… 보름 넘게 해킹 사실 몰라",
+     "title": "빗썸, 해킹 피해 추가 확인…보름 동안 해킹 사실 몰랐다",
      "dup": true
     },
     {
@@ -6449,14 +6449,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "이나인페이",
-     "date": "2026-11-27",
-     "type": "hacking",
-     "pii": "none",
-     "title": "이나인페이 해킹 피해 25억…역대 최대 규모",
-     "dup": false
-    },
-    {
      "org": "팸텍",
      "date": "2026-11-27",
      "type": "ransomware",
@@ -6501,7 +6493,7 @@ window.SIT_TREND = {
      "date": "2026-11-30",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "KT스카이라이프, 고객 7만여명 개인정보 유출",
+     "title": "KT스카이라이프, 고객정보 유출에 접속 차단·개별 안내",
      "dup": false
     },
     {
@@ -6546,7 +6538,7 @@ window.SIT_TREND = {
     }
    ],
    "count": 76,
-   "pii": 54
+   "pii": 53
   },
   "2026-12": {
    "orgs": [
@@ -6703,14 +6695,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "소비자단체협의회",
-     "date": "2026-12-03",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "소비자단체협의회 \"개인정보 유출 피해 복합·장기화 우려\"",
-     "dup": false
-    },
-    {
      "org": "바른손카드",
      "date": "2026-12-03",
      "type": "hacking",
@@ -6727,11 +6711,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "李대통령",
+     "org": "李대통령",
      "date": "2026-12-03",
      "type": "hacking",
      "pii": "none",
-     "title": "李대통령 “AI 악용한 해킹피해 확산…범정부 차원 사이버 보안 차르 구성 속도내야”",
+     "title": "李대통령 \"해킹 공격에 철통같은 사이버 보안장성 구축할 때\"",
      "dup": false
     },
     {
@@ -6831,19 +6815,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "산업은행",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "국책은행인 산업은행도 털렸다…퇴직연금 가입자 정보 유출",
-     "dup": false
-    },
-    {
      "org": "새빛회계법인",
      "date": "2026-12-04",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "[더존비즈온 사태] 12월4일 현황... 새빛회계법인 개인정보 3건 유출 확인",
+     "dup": false
+    },
+    {
+     "org": "산업은행",
+     "date": "2026-12-04",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "산업은행도 뚫렸나…퇴직연금 고객정보 유출 가능성에 긴급 보안 조치",
      "dup": false
     },
     {
@@ -6871,6 +6855,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "화순전남대병원",
+     "date": "2026-12-04",
+     "type": "ransomware",
+     "pii": "possible",
+     "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
+     "dup": false
+    },
+    {
      "org": "프리텔레콤",
      "date": "2026-12-04",
      "type": "hacking",
@@ -6879,20 +6871,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "화순전남대병원",
-     "date": "2026-12-04",
-     "type": "ransomware",
-     "pii": "possible",
-     "title": "화순전남대병원, 랜섬웨어 공격···진료는 정상",
-     "dup": false
-    },
-    {
      "org": "이나인페이",
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
      "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
-     "dup": true
+     "dup": false
+    },
+    {
+     "org": "큰사람커넥트",
+     "date": "2026-12-04",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "큰사람커넥트, 알뜰폰 '이야기모바일' 회원정보 유출",
+     "dup": false
     },
     {
      "org": "해비치호텔앤드리조트",
@@ -6991,6 +6983,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "소비자단체협의회",
+     "date": "2026-12-06",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "소비자단체협의회 \"개인정보 유출 피해 복합·장기화 우려\"",
+     "dup": false
+    },
+    {
      "org": "슈퍼마켓",
      "date": "2026-12-06",
      "type": "hacking",
@@ -7042,7 +7042,7 @@ window.SIT_TREND = {
      "org": "LG엔솔",
      "date": "2026-12-06",
      "type": "ransomware",
-     "pii": "none",
+     "pii": "confirmed",
      "title": "LG엔솔, 사이버 공격에 시스템 차단…\"피해 규모 확인 중\"",
      "dup": false
     },
@@ -7095,24 +7095,24 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "폴라리스오피스",
-     "date": "2026-12-07",
-     "type": "hacking",
-     "pii": "none",
-     "title": "폴라리스오피스 \"잇단 해킹에 기업 문서 보안 수요 증가\"",
-     "dup": false
-    },
-    {
      "org": "LG디스플레이",
      "date": "2026-12-07",
-     "type": "hacking",
+     "type": "ransomware",
      "pii": "none",
      "title": "LG엔솔 이어 LG디스플레이도 외부 사이버 공격 정황",
      "dup": false
+    },
+    {
+     "org": "LG그룹",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "none",
+     "title": "LG엔솔 사이버 공격에 생산 중단…LG그룹, 긴급 보안점검 '비상'",
+     "dup": false
     }
    ],
-   "count": 63,
-   "pii": 37
+   "count": 65,
+   "pii": 40
   }
  }
 };
