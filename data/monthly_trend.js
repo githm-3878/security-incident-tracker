@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-07T10:13:53+09:00",
+ "generated_at": "2026-12-07T12:02:03+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6125,7 +6125,7 @@ window.SIT_TREND = {
      "date": "2026-11-17",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "메가커피 고객정보 유출 사고…\"위탁업체 서버 해킹이 원인\"",
+     "title": "메타엠 해킹에 ‘메가커피’ 고객 정보도 털려... 휴대전화번호 30건 유출",
      "dup": false
     },
     {
@@ -6559,19 +6559,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "한화생명",
-     "date": "2026-12-01",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "한화생명도 해킹에 뚫렸다…고객·설계사 288명 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "NH투자증권",
      "date": "2026-12-01",
      "type": "hacking",
      "pii": "confirmed",
      "title": "NH투자증권도 해킹 피해…고객·임직원 등 5000여명 정보 유출",
+     "dup": false
+    },
+    {
+     "org": "한화생명",
+     "date": "2026-12-01",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "한화생명도 해킹당했다… 고객·설계사 288명 개인정보 유출",
      "dup": false
     },
     {
@@ -6655,22 +6655,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "세이퍼존",
-     "date": "2026-12-02",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "세이퍼존, ‘사이버 아이언돔’ 10계층 보안 체계 공개…침투·정보유출 대응",
-     "dup": false
-    },
-    {
-     "org": "대학교",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "대학교 18곳서 6만8000개 계정 개인정보 유출…주진우 “해킹 근원지 찾아야”",
-     "dup": true
-    },
-    {
      "org": "제르코닉스",
      "date": "2026-12-02",
      "type": "hacking",
@@ -6679,35 +6663,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "아만다",
-     "date": "2026-12-02",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "아만다, 회원 개인정보 유출…비공개 글·위치 활동 기록 포함",
-     "dup": false
-    },
-    {
-     "org": "에이에프아이",
-     "date": "2026-12-02",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "에이에프아이, 뒤끝 개인정보 추가 유출···로그인 방식 변경",
-     "dup": false
-    },
-    {
      "org": "티오더",
      "date": "2026-12-02",
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 티오더, 개인정보 유출사고…어디서 언제 밥 먹었는지까지 털렸다",
-     "dup": false
-    },
-    {
-     "org": "컨택센터",
-     "date": "2026-12-02",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "메타엠 AI 컨택센터 해킹, 코인원·번개장터 등 개인정보 유출… AICC 보안망 흔들",
      "dup": false
     },
     {
@@ -6733,14 +6693,6 @@ window.SIT_TREND = {
      "pii": "possible",
      "title": "BRED은행, 사이버 공격에 데이터 유출",
      "dup": false
-    },
-    {
-     "org": "더존비즈온",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "[이슈 진단] 해킹은 더존비즈온이 당했는데…사고 대응과 언론 노출 부담 떠안은 고객사들",
-     "dup": true
     },
     {
      "org": "레진코믹스",
@@ -6804,14 +6756,6 @@ window.SIT_TREND = {
      "type": "misconfig",
      "pii": "confirmed",
      "title": "[단독] KT텔레캅, 내부 시스템 오류로 개인정보 유출…개인정보위 신고",
-     "dup": false
-    },
-    {
-     "org": "그레이트북스",
-     "date": "2026-12-03",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지",
      "dup": false
     },
     {
@@ -6922,24 +6866,8 @@ window.SIT_TREND = {
      "org": "산은",
      "date": "2026-12-04",
      "type": "hacking",
-     "pii": "possible",
+     "pii": "confirmed",
      "title": "산은 해킹 정황…퇴직연금 고객 정보 유출 가능성",
-     "dup": false
-    },
-    {
-     "org": "로슈",
-     "date": "2026-12-04",
-     "type": "hacking",
-     "pii": "none",
-     "title": "로슈, 사이버 공격 의혹에 비상 대응 절차 가동",
-     "dup": false
-    },
-    {
-     "org": "화순전남대병원",
-     "date": "2026-12-04",
-     "type": "ransomware",
-     "pii": "possible",
-     "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
      "dup": false
     },
     {
@@ -6951,20 +6879,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "화순전남대병원",
+     "date": "2026-12-04",
+     "type": "ransomware",
+     "pii": "possible",
+     "title": "화순전남대병원, 랜섬웨어 공격···진료는 정상",
+     "dup": false
+    },
+    {
      "org": "이나인페이",
      "date": "2026-12-04",
      "type": "hacking",
      "pii": "confirmed",
      "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
      "dup": true
-    },
-    {
-     "org": "AI로",
-     "date": "2026-12-05",
-     "type": "hacking",
-     "pii": "none",
-     "title": "AI로 해킹도 일상화…획일적 보안 규제, 오히려 약점 될 수도",
-     "dup": false
     },
     {
      "org": "해비치호텔앤드리조트",
@@ -7111,6 +7039,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "LG엔솔",
+     "date": "2026-12-06",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "LG엔솔, 사이버 공격에 시스템 차단…\"피해 규모 확인 중\"",
+     "dup": false
+    },
+    {
      "org": "중견",
      "date": "2026-12-06",
      "type": "ransomware",
@@ -7143,11 +7079,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "LG엔솔",
+     "org": "광주데이터센터",
      "date": "2026-12-07",
      "type": "hacking",
-     "pii": "none",
-     "title": "LG엔솔, 사이버 공격에 시스템 차단…\"피해 규모 확인 중\"",
+     "pii": "confirmed",
+     "title": "국가 AI거점 광주데이터센터 뚫렸다…NHN클라우드 \"개인정보 유출 미확인\"",
      "dup": false
     },
     {
@@ -7175,8 +7111,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 69,
-   "pii": 40
+   "count": 63,
+   "pii": 37
   }
  }
 };
