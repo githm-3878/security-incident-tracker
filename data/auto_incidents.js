@@ -1,8 +1,704 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-08T10:15:55+09:00",
+ "generated_at": "2026-12-08T11:59:07+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
+  {
+   "id": "auto-2026-12-04-57fdeb54",
+   "org_name": "산업은행",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-08 11:01",
+   "sources": [
+    {
+     "title": "박상진 산업은행 회장, 퇴직연금·뱅킹 해킹에 고객 216명 정보 유출",
+     "publisher": "CEO저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LV0hsQ3NrUkE5bWp3QWY5Q1RHeWRoSllGa09wWmxCNHM2TlVaRDVlLTloVlN0b0tTZHNaSms5ZTlTeU95NUpHMWhjNkFqY0ZPYzNDNzVVTlRjN1lXZmhMdzZzT2xucWPSAWtBVV95cUxNejhFNHkzY2pWaFVNY05zdUFTNVJNWGd5RDQ0S2FKb3VPQTZvUENMYnV3a3ZiS3ltcmp4bVNOd2ZnbjdYVllldlJKNmJGVFhKNERmX1FxVGRQLWtYTk1GNHlxeUl1bmNOa0dlYw?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 11:01",
+     "aid": "0f6d62519cc4"
+    },
+    {
+     "title": "산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함",
+     "publisher": "국제뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JV1c0QXNkcHBybmVpRjNpQnRDWmhpZEwzeU9UQk1QaGJyTjI2cjhrWjBfTldfYTRkY1d6aVRNdnJwMEZMbkJvdnRDS1pCblZOYWdRbTJSblpjLWctT1A4c3lHYjVndnRPc25ITE9R?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 22:03",
+     "aid": "1966e92395b8"
+    },
+    {
+     "title": "산업은행, 해킹으로 고객 216명 정보 유출",
+     "publisher": "팍스경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iVm5WNTl4d3RtQ1ZNSWE5UW1PVG9raVZKU1pLNTA4eV9oc1I2NkpVNVZtMUtTMi1iT1RjS1VsZUNPRE9lTV8td01PcnNaTmk4dkc3UER6ZFlFdkxXNTgwdEo2RDlUWms?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 21:13",
+     "aid": "31686017f28e"
+    },
+    {
+     "title": "산업은행 해킹 사고로 고객 200여명 개인신용정보 유출…주민번호·계좌번호 포함",
+     "publisher": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3XzJXUHBoU1ZTRTBTb0swZVFaajJLbHZXN0J6TUFBNGNRcEo2N3V4UFlBbnVNVVM0c0diUHpqSHlKUWdmdWF0UENXTFZXRjdBMjZ2Y01BSGdCaE0wRDRDU05OR2w?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 21:05",
+     "aid": "02d9e026db48"
+    },
+    {
+     "title": "“주민번호·계좌번호 다 털렸다”…산업은행 해킹에 216명 정보 유출",
+     "publisher": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZSU1ieEh2MUllM0o2LU12XzlBLTlSOGdGM2FlZnMweWlwOXl0WndLT0dDbUlVS1lNSTlYamk2S2ZPaDlFUU50MmhRdC1vV3EtN18yMQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 19:23",
+     "aid": "3df9c9e0c939"
+    },
+    {
+     "title": "[속보] 산업은행 해킹, 216명 정보 유출 잠정 집계",
+     "publisher": "https://www.standingout.kr/",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmWDcwdlFFbWZDM3FLZlM1YjdObDNUR0pJZFVZRElTY2dsRlVIcnItMVg2aFdocnZ6c3hKRmZRZXBfSWF3dmx4VzZvZjVBUTEtTU5MOWwwT21kTW43WUJaUV9YYzZRenVDb0o0?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 19:10",
+     "aid": "e1c2fbf1a1f5"
+    },
+    {
+     "title": "산업은행 해킹에 고객정보 유출…216명 잠정 집계",
+     "publisher": "www.ebn.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40cTNpUXpjUThxZHZpWkRwQ3FFcnVNUHlHdUtDZXVOeFBLcnFsbDhLMENpUlNrRmhZRTNOcTBCT2tSeEhlcHFWTnFWX3ZQb0pnVldnZV9QbnBXRVR2ZXFKWEJDblBBdDYx?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 18:51",
+     "aid": "b708e442e4dc"
+    },
+    {
+     "title": "산업은행 해킹에 주민번호·계좌번호 유출…금융당국 현장점검",
+     "publisher": "더퍼블릭",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5cjFhRXBFcUdYT09NQnZGbTg2cUdmV2JsRWp0WFFvbVdycGR2WFIxcUdkaGh1bmp1QlZESmprWUdSMkZHRjhhaG1KSG9mVjN1VHJCZlJJY2JhSnM2YVU2S3h5bVpGb2taT3Fz0gFvQVVfeXFMTUd5Uk1ybktGZks1Z1RheDRyUXdvNmU4STRhS29qRWgwWkN0SEVtRC1JajM0YUFMSWQ5N2N3UjFCc1RKeTZoLXFUTGY0OWRaRWpxV2gzRzVmU1g4U3YzZk03eXYwYXU2QXRmNzVVRGFJ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 18:26",
+     "aid": "dd473a66658e"
+    },
+    {
+     "title": "산업은행, 퇴직연금·뱅킹 사이트 해킹…주민번호·계좌 등 13개 항목 유출",
+     "publisher": "헬스케어N",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzYkZ3cVVqZVB6d2RTYzNvS29OSVBaUlNESGlnQVJxVmJiV0FFelVsVDV5eHBKQWlCZWR1bVdsVnk3eDBkdTJ4QXNOVVgzeDdscktCZ0FES0g2RTF6c2FVVVpoVnNweHAxQkRKSjlnZ3czWHE1?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 18:23",
+     "aid": "46d14651039a"
+    },
+    {
+     "title": "산업은행 해킹에 주민번호·계좌번호 등 13개 항목 유출",
+     "publisher": "이코노미스트",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQWlVpT0JLVjlvZVhHejFhUFRPWmIwTmJIeDgzanp3QXI4N2ljSmZYWS1TNUFOWlBmX2hEcGw2N3JyV19OaWVGSFlOdjdzU0t6bmRSXzdHX21ENWZsNVNwUWJB?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 17:50",
+     "aid": "e3a856d7f01e"
+    },
+    {
+     "title": "산업은행 퇴직연금·뱅킹 사이트 해킹…고객 216명 정보 유출",
+     "publisher": "인더스트리뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kRDhha2NQbmJLZ1hnRUYyUm5aQjU5MG5Fc25Fa3BiTTd0N1NmcVlDaTBwcTc0dWVWRHZJUTh4Q3pUb1ExM2M2LVJuTVctUlZuekI0c0JVbDZqRTByRDdJWnA3YVRlOUZ3MkdqTU4zVk1oQQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 17:43",
+     "aid": "d9bc3c5b0ea7"
+    },
+    {
+     "title": "산업은행, 퇴직연금·뱅킹 사이트 해킹…불법 접속 경로 차단·시스템 취약점 해소",
+     "publisher": "이코노미사이언스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QUXJMcWVJendKWDlqTHJ0dUdfQUlubHZCbmoyOFNDQ014TG9Kc2ZLTkpROThFc1hnZXJybkQyRDJpcDZTV1Btall0SU1OU21nQWRyQnRXaGdUM2dZWGJhVVR4aVRVYnNNYk5EaDVzWQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 17:37",
+     "aid": "7bfb23929f7d"
+    },
+    {
+     "title": "산업은행 해킹 공격 받아 고객 216명 개인신용정보 유출 잠정 확인",
+     "publisher": "강원도민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sTDRpU1kzWjBPdFE0Rlk4cnZkWjRCc1ZLa0VNQmZIUzNNYU9aQXItQ3hicU42d0VRQTBfWUlYdWlXeDVTcVl5Q1N6Wkh2Z2cwU1d4bEh6TnlqNkd4cTZwRktPQWZ5aW8?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 17:25",
+     "aid": "3082323c2762"
+    },
+    {
+     "title": "산업은행 해킹으로 216명 개인정보 유출…“주민번호·계좌번호 포함”",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvMDI1dy1LWVA1SGEzUzNfRWNlTHlsYnp3TFFUTFVSenplTlpnYktpbGp4LXRQcWJOZGoxRjdvdXpqRTFDU1VMVGJpWlBGZEh5V1dYa2Z6RXBnbFE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 17:21",
+     "aid": "9ee9154dce64"
+    },
+    {
+     "title": "산업은행 해킹에 216명 정보유출...주민번호 등 털려",
+     "publisher": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MMUlxLTB4WE1TQ29KR0FGTi1xd0k3ZFNHaC11RWxLYUtPLWFCS2pDS28xcWFESnhHMG1ycUFJbzZEVHNEWnhOQkVZZlNQMVRtem96NTRjd3piM3ZLb1E?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 17:21",
+     "aid": "1ee07278e567"
+    },
+    {
+     "title": "산업은행, 해킹에 고객 216명 정보유출…주민번호·계좌번호 등",
+     "publisher": "아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XMjQxOEJZYWVkcmtLXzNJcnc1c2JpZHNnSzNzVklCMzN3ZkdrNmpWZUFxMXpDZm8yQVRzSTFaWUdmajRDV1haRHktZ2VyeGh1eUtGX0t0ZlkwRUh5NzIxNA?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 17:09",
+     "aid": "ee66692301fe"
+    },
+    {
+     "title": "산업은행, 해킹에 고객 주민번호·계좌번호 등 정보 유출",
+     "publisher": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BaFR4dnlNMTd6Z18yLTdoSmdaWTdVNWNKV2tGUWJMelNDclhSX0E4cHRuMkVhZVFpWWN2R0ZldHp1aGRHN1cwcHNzbmt3WDhiTjl6MVFNV3JqOWpETWxtSFhLVkdQMGxfSEF3dnZOamzSAXRBVV95cUxPazVyRGI2bmVqX0VESjFaV2l2cmNmU05zbXM2TFhSYVlTTmlvNzFyR3hKQnkzRnZUMWVCX1ZTcDVGeXRSQWc0aUJZdWVrXzVCTk1lcDFtZFZNSzNMdC1uMGZydGI1amtELW5qMVBBSGxCUTdiSA?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 17:07",
+     "aid": "d6fd7e8c0f92"
+    },
+    {
+     "title": "산업은행 해킹으로 고객 216명 정보 유출…주민번호·계좌번호 포함",
+     "publisher": "아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrb2UxaUNvLXc1MFA4LWl0OUxtTFFCb0N3ZXBKNHpEcUhFeWpoZld1R1VQcENrUGhIQVVPZVVCNzNuNVN6MWVFSkFMWE5YVUNoUUJjUjhRaUN1d9IBWEFVX3lxTE9neDVrdjNlMDh4V21IbjI2TDFSOTFIamZ0TkNMcnM2RzdzOHRvRklHTXU4bEpyNUhybW9KaEV0OVVVaV9XRS02aGl5TGxkRkY2eTZnaXhySEs?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 17:06",
+     "aid": "29eb35f8f923"
+    },
+    {
+     "title": "산업은행, 퇴직연금·뱅킹 해킹에 사과…주민번호·계좌번호 유출",
+     "publisher": "데일리한국",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6amJ2WEczOFk5eVRjZmJKMkNqSHFtcUs3ZW93TXlBbkFNX1NhQUtJM1BBSEI3QzY5RldneFNFM2E4dUk2blBfaG1GS1l3LXpHTnNSaHV4ZnhnMU9HWGhUbWJXOWl1WDRmNnVIb0VlTdIBc0FVX3lxTFA4NllmY1ZvTWhJcEFfMEl6RkEwNXlxSmdGdHFQN1VaVkNhZlRfczdvQU9pcXFUWThEQnFmTU1ZOGFKNVlWMHFEMFhMZUhMd3hqZlBJUXBBZnFsLUZHM3lRV2RsZDVhZGZOM3ZKcFNycjBvYUE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 17:04",
+     "aid": "1bd7f0afc6e6"
+    },
+    {
+     "title": "산업은행 고객 216명 정보 유출…주민번호·계좌번호 포함",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmOFhXWlpTbEZLSGY2RnRlZXhtdk4wZEZRUVNIY2RnQXVzZkFqb2JSNDI2Xy1wb1pWSmNQak0tQmQ3NWhPc3VXTk1MR2RKMHNTLU5TVXhpa1Q3b1VxUG0zVHJ4V3FRODA?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:57",
+     "aid": "1bb32689517a"
+    },
+    {
+     "title": "산업은행 해킹으로 고객 216명 정보 유출…금융당국 현장점검",
+     "publisher": "전남일보|진일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fdVZVZk1hY3pweHFNa2ZrS09MV0tISTFPbVdoZk1Xd3c4eDdtNG5pYjRXcldodXZaWHVjYW5fNmZZTnQ3WTBXVTN4ZGxYZG5oTjloSnNRSkt6UDF6TGJTTW1icEFvYl9EUG0zSmZ1WQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:50",
+     "aid": "4f15db80b60e"
+    },
+    {
+     "title": "산업은행 해킹에 216명 정보 유출…주민번호·계좌번호 포함",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tcVVwOW4zT1VpUjlVa20ydkNkWG9Sc0tITndkZHYtVWVRLTdHc3JOcW1Mb2pVUi14Y1hab0RxSXg1SVRjMzFMXzRGSHE5TnFUQXVUMDhjSEh0OEXSAWBBVV95cUxOc1dOXzZfNC1JLU5XWkxyQk9FUkM4LWkzTHRSSks2Tm9VV1liNF9sQmV6aWs2RGJnMUhfeDRVVGNDcGpqdHhiTHJqbWJxMWtQU3c3bnN4di1pV01lMVp5MEM?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:47",
+     "aid": "cedaf9325325"
+    },
+    {
+     "title": "산업은행 해킹…주민번호 등 개인신용정보 13종 유출",
+     "publisher": "시사저널",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MUjZtNGFuMS1ySXNtTTFVUGphSUNxQndyYXRYOG9jdFJreHdOMGh6TUYwUUxNblBrYXc2WF9oUlZydTRkRGZ6clJ4X0QwLW5xUXNtMzBYR1NMclQ4d1oxY3NiUlV3R0dhWm1GSGdHNNIBc0FVX3lxTE9OcElFZEc3QlFyZkJkcjl2eW1ueE03V3RxZElCOFpWU3F6RmVtZFNEdjdnSHRvUzB4TnljcGM1NjlaVEZoY2RteVN4b0tnakZWZzlnNWtYRTlzWWtJOEhsYlhQa0ItSW1zY1VJSWNRempkVzA?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:39",
+     "aid": "6604aa8df1ed"
+    },
+    {
+     "title": "산업은행 주민번호·계좌번호 포함 고객 정보 유출 확인, 유출 고객에 개별 안내",
+     "publisher": "비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XcXduSXdfa19DSUs1Ums3MUhIc01VY3l3OVQtOGhWYXZTNEJGZnFVdGtYaHVGVmllTzhyUVB1MWF5bjdoVzFTallILVdzZEpuVUtLNHFTTXdsbFdULV95cXhRNmdTVmZBT0FxbTlxYlROeUE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:38",
+     "aid": "582cdc9e3ecb"
+    },
+    {
+     "title": "산업은행도 해킹 피해...개인정보 13종 유출",
+     "publisher": "신아일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KTERxQVpiOW56SGp1WU8zQUpYOVE4aWlhR2Y3VVA3VVdmaFJDUG9kR2VMTUJhLWczR1RvLWJ1elNjLWFoRmdNVnJWNFhYMUZZcWtHNGxfT1d0T2V2bXYwRVh3Z1AxQ0k2RGpGN2VQSGI?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:29",
+     "aid": "fb6f4488dcec"
+    },
+    {
+     "title": "이번엔 고객용 사이트…산업은행 해킹에 주민번호·직장정보까지 유출",
+     "publisher": "SR타임스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYMXJfWjhfcmRYTmxlV05pbzQ1aFlZbDZrNE9zbW9mMmgtakJDNE93MTFsMHkwRlRWN0Z0Q0poa2VrSnFpcmpTU1FyMDI0R0EtTVYySEtURmwyemhONHhkc19NeHh6MnplaG5z0gFrQVVfeXFMUFgxcl9aOF9yZFhObGVXTmlvNDVoWVlsNms0T3Ntb2YyaC1qQkM0T3cxMWwweTBGVFY3RnRDSmhrZWtKcWlyalNTUXIwMjRHQS1NVjJIS1RGbDJ6aE40eGRzX014eHoyemVobnM?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:27",
+     "aid": "c75c13a49a16"
+    },
+    {
+     "title": "산업은행 고객 200여명 정보 유출…주민번호·계좌까지 노출",
+     "publisher": "파이낸셜투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02eEhLR1lnUFA0RGxrNmZmNk9qM1A5YXJDMFJNQVQxS2NzUGVZd1hQOXJqVHBnUXRfX0lOeS1DM3Nuam1qWVlSY0drcVBRcENPbjBjeEhjRlAtSmhnWU1FREJLMGgwdU96TVHSAW5BVV95cUxPOHJVNmlBV2NGWjE2VFZCOTl2aG5fbDhubW40Wkg0VFBRTy1OTEx5cWZCM3F6ODNlOG1jM2ZiNFh2RUNNQmtyQV9FNWo3SEZBdjBjUXd6dU85Yl9NRHp0TFdfY0FZT3VVbk5CTXkzZw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:23",
+     "aid": "d24b935686fc"
+    },
+    {
+     "title": "[줌업] 산업은행 해킹 '주민번호부터 직장 연락처까지' 13개 항목 유출",
+     "publisher": "오늘경제",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HRTFSVkE0QW5UQVJ4OW9OM185TlExaTc1bFA3Zkp1YTBfYlpIamZNLVQxWG92S3I5OHZaVG15WUl2cDE0R0haeU10bm1EQ0dmNFl3enNkeE1DbExkZlEzaElaamlUUTF6OUVYUF9DRzZkN1U?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:48",
+     "aid": "ab59d38435d2"
+    },
+    {
+     "title": "산업은행도 ‘고객 주민번호·계좌번호’ 유출…금감원 현장점검",
+     "publisher": "시사1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pVDZrM19RREx1cEx3NDdFYXhnUnFBNzREZG9rYUJtZFAzQ19SYlV1aVo0d0JnSzZtbnBSUEVIOHM5LVZ0ME9JUzdzRUtKYmhIUDlNMDVuSGRKUjNuanZxcQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:46",
+     "aid": "10680189e772"
+    },
+    {
+     "title": "산업은행 해킹 피해 확인…주민번호·계좌번호 등 13개 항목 유출",
+     "publisher": "ER 이코노믹리뷰",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lY01xUVJqTHFFdFpwRjJ0ZHZSN0hudFRhSHNnTWlsSjdSelRMdXdIZEpuclBnOGdXbzMyWTh6QW1fZ2h2OHlCdVotNzRubGZnMHAzZlQ2UmtaUjVRLXduZVhodDc5RTdERnNlVQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:15",
+     "aid": "e481b2ae47e9"
+    },
+    {
+     "title": "산업은행 해킹 피해 200여명 정보유출⋯계좌·주민번호까지 털렸다",
+     "publisher": "아이뉴스24",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zM1p0cVJlNWpJNjJoXzBRRW8tc1B3THlSdGt6UFVOWHdndk9DWVRGeXZ3c0JaVE5iaHFRQjl0S0tXSVdrZ3FIUTYtNA?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:10",
+     "aid": "9c1cbf6dcdd8"
+    },
+    {
+     "title": "산업은행 해킹에 고객 200여명 정보 유출…주민번호·계좌번호 포함",
+     "publisher": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxRC1Gck5xdDZuVjUwTXJ1dWgwSDBXQ1BPbE15X0F3Rm9EdXVFaWwtYVJ5ZHMyaGhfNGVMRnNoSEp2Qm9tYWhHR0ZfbkJhbFlfZWZGaE91dXlXWjFq?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:03",
+     "aid": "9b3fc3cc7ec9"
+    },
+    {
+     "title": "산업은행 해킹으로 주민번호·계좌번호 유출…금감원 현장점검",
+     "publisher": "아시아타임즈",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ad1VxMkJHZ1FkOFVmdk5QbGtSc3UzMEE5cS1BSzh0QUJRTlcxVEdvYmZ5SGhKQkZYMm9Xa1BSRnI4TWh3VmVWZm5aQW9yZE5wc1g2TUVyX0wwU3hDV1E?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 14:59",
+     "aid": "e1eec29b39d0"
+    },
+    {
+     "title": "산업은행 해킹 피해…고객 200명 주민번호·계좌번호 유출",
+     "publisher": "뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hRUxVb212UkNFTTQyd0JoemxtV2NVc3lBWVlGc2ZrRzV1SmlkWEh6X2o3ZmJhSVRQa19LaUg1SFZDY0RmT3NrdElOcllfNXdZclR0VUVONTRwVmJUUUE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 14:55",
+     "aid": "8d1db704df94"
+    },
+    {
+     "title": "산업은행도 해킹에 뚫렸다…주민번호·계좌정보까지 유출",
+     "publisher": "센트럴경제",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RVHdJU2dOOXJTQlYzRjdSelJJOHJ5RTNkU29Ra1A0MzV6R05hWjNzbmV6MTVPS3dWRVZZWHZPVVppZTZHYVhWQmU2VkdyNjE2TmNYbWo2dUNCeW5BbHBhVTFkUXpfLTTSAWpBVV95cUxOdDY2MGRFVlpEc0xVZzhYVDU2VUhxZkxGNmM0bUVNcTYySXZSY0s1ZmJuamZHcDJaekg4NndqWVBjck5aak4yTHU1NUo5SHBndlh4dDBBMWVld3JxdlJXVVI1OG53RzdTa0JR?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 14:52",
+     "aid": "bd284c56b832"
+    },
+    {
+     "title": "산업은행 해킹으로 주민번호·계좌번호 등 고객정보 유출…금감원 현장점검",
+     "publisher": "더팩트",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xU0EzdHlhckc2OTJxdnVOR1ZZWHRQLUhodVhjdzlfMWZWMjVjOG44Z000Y1lEckZaUkx4elBSVGhweU02S1YwYWhmTlFrbXA5Z3JiTkdOaFpSQdIBVEFVX3lxTE03NjIwMFpvXzZWdjBFdW54N0lhS1l3ejBfRDdsZVFreUJqa1ZKWG5odUFsdnhKczlmWHlnOEZTWGFGNUVxOUtBVnJuT09xc3hHNzQ2Zw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 14:40",
+     "aid": "fef2673023e9"
+    },
+    {
+     "title": "산업은행 외부 해킹으로 고객 주민번호·계좌번호 등 13개 항목 유출",
+     "publisher": "아시아투데이",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EMHhsczcyNlRfMWlkQnZjZ0lYalpfa1czOGV0Wk1iODdRbENHVk1rcVFaUWZjQy15Qm5lQ1NTNzF4em9rZlhLZmhpTnZFc0gzb0w0cTN2RlIxRVdEa0dleExoTDZtOVdlNkg4RHFn?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 14:31",
+     "aid": "20f24fa6c9e4"
+    },
+    {
+     "title": "산업은행 해킹에 고객 약 200명 정보 유출…주민번호·계좌번호 포함",
+     "publisher": "파이낸셜포스트",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsQkRaRzRRYmJZQkdMZ2pFTGg0RkhlRWxNUmI5SFFKRk9pTmExOUozTjY1Mk01b2VobmRaaHR2NEZxRkU4UlItMWRGeWNmeTJNb1prb3RrelJHbjNsQW4waGNJTVFna1d4TzY4NVBIbnVoLWR3?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 14:29",
+     "aid": "45c44a8dffb9"
+    },
+    {
+     "title": "산업은행 해킹에 주민번호·계좌번호 유출…퇴직연금 정보까지 13개 항목",
+     "publisher": "소셜밸류",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aSDFvV2xwT2pkdXg1Mjc3QkFNSE52TERISjhqdkt4SDRiYXd2bHl6OTF6LWx5M21lUGpUMDlleHhmUTVtNUxxUDJrMVpqNC1qUFY5Y0lCUFh0X0tYeUp6SEh1Y9IBbEFVX3lxTE5EbjV6LUU3UW9jbnFaQWh6OGUzcjBvLW55ZTVja201XzlnUjNhWlVCN1JBVERjRDJCVHdIZlhvc2VoNkZUYVNrVVNCaGJIS2xEbXNCSVFlTUpFcm1hckI2UUlSUXpiTW9mWWhONQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 14:25",
+     "aid": "897e86c3bb81"
+    },
+    {
+     "title": "한국산업은행, 해킹으로 고객정보 유출…주민번호 등 13개 항목",
+     "publisher": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2MEZvalh2aElOQkZ3RDE3UEF1STBuZVNFRVNZSXlTdi1CUy1lXzNZRWoxSHBrb2JZdHhwN3pHMFlhcVFSb2RjQVJlVWdzNTRrSkZSeFFxSHJycFhJbFI1UEg4LU0?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 14:20",
+     "aid": "8c5afff63c13"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 216,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (CEO저널 2026-12-08). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "박상진 산업은행 회장, 퇴직연금·뱅킹 해킹에 고객 216명 정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 99건을 하나의 사고로 묶었습니다. 최신 보도: “박상진 산업은행 회장, 퇴직연금·뱅킹 해킹에 고객 216명 정보 유출” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-08"
+  },
+  {
+   "id": "auto-2026-12-07-a848a958",
+   "org_name": "LF몰",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-08 09:46",
+   "sources": [
+    {
+     "title": "LF몰서 고객 개인정보 유출 사고···외부인 시스템 무단 접근",
+     "publisher": "서울파이낸스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1RFE5LTA5UFcyLVBCMlA4b1dUOWx6TEx5eUgxZjhBZW5NdGh5LVpBVzdqQkx0U1JxMUhucWJtSHhGb29MSFRKTkJxbTBEbVdfY1JPaG5XS1Fsd2U0Z1VleXFKOG04ek91Z1E?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 09:46",
+     "aid": "dafab7da5205"
+    },
+    {
+     "title": "LF몰 회원 15만3376명 개인정보 유출…아이디·휴대번호 등 털려",
+     "publisher": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VYXVCQk5lMFpwb0ppQ05CdV90Qy1yNTYxMW1kczhELUtYSmtpTE9yMnpvQkI5Wmtwc0ZvVDBMMEk3TFFLN0d4ZDM3SU14QXNSYWVKY01CVTczNmpIZDFyMHZSM0xPMjMwRjZ0SmxyWnPSAXRBVV95cUxNUEdIN2RjTEd3RWNUOW9sZFpzNHZyX05mZHFZU2hnQWxIZzQzZXFuTHlVdUcxWkUySjBBSlVaUk1zUERWYjRoZEV4NUtoaEhLcXpITVZoV3E2dXF2MWphSWVoREtEbmVkakZKTWNBWVdOT09iOA?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 07:39",
+     "aid": "f30380bb3324"
+    },
+    {
+     "title": "LF몰 개인정보 유출 사고…고객 15만여명 피해",
+     "publisher": "포쓰저널",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aeTRLblE3bDZqUEpRWE81djJwdXZHR1ZBRjY5TzZpd3JyOUJFY3NwTGZkcUtFYUNzTFgtVnBGMDExUFFpV3JraTNkNFZqSjlsbFM1YUxPY2VlQm5nUGNuaU94eTc?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 22:00",
+     "aid": "eb14d0d26155"
+    },
+    {
+     "title": "'외부인 무단 접속' LF몰 고객정보 유출",
+     "publisher": "세이프타임즈",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sTHlzZ2ZCN2hyZjYxVklobjNoampwcjV2NjBRMFQ1eWQ1MlZ2eGJSTTNxN2pSNDc4VFd3SkRicnlPMjUxWEhZclNDNUNDM0REVHJNWWxHSk5lUkw3bk8tQ3JwTU9xY0Y4QnNUNzBNWdIBc0FVX3lxTFAwczlHcVpZUGNKNWhnRU85RWJrcWVMWjJSNzhmZFY0MHJwY2xHcGk4Rk82clp4cEU4SXN3c0hGRkdmZnM3YXRQQkJGY1pZbXE3R3UwVmk4c3ozX25CcHBadkNvT2pGMWdDOEhDa0dkUHBiRUE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 19:25",
+     "aid": "b2d8ef8c4d78"
+    },
+    {
+     "title": "LF몰 고객 15만 명 개인정보 유출, 아이디·휴대폰번호 등 7개 항목 피해 🔓",
+     "publisher": "뉴닉",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oM2dkb3M3WmNkWDV2UUZjUGQwSXZhRm1xMGFiV0RTb3RWbTJqUUw3TmRIaFU3Q0VYbFhXemlFS05TaWhpMmxwZjRPLUJKanBWb1JF?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 18:15",
+     "aid": "59d0695ab23f"
+    },
+    {
+     "title": "LF몰, 외부 불법 접근에 고객 개인정보 유출…긴급 보안 조치",
+     "publisher": "스트레이트뉴스",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUMXdEOGZLVGk4WnRHOGRMUVJfRlMyVnNwd3IteGpqd0tOWV91bWlDYWRUTnVzUGk2Yk5oX0o5RmJUb3p5RGR4OGw3OGNVa1lxLVRHTjdpSWh6eU9RLVpyQk5yUTN6UHVUVG5oaWVzX2ZxSHZKb2dv0gF3QVVfeXFMUFQxd0Q4ZktUaThadEc4ZExRUl9GUzJWc3B3ci14amp3S05ZX3VtaUNhZFROdXNQaTZiTmhfSjlGYlRvenlEZHg4bDc4Y1VrWXEtVEdON2lJaHp5T1EtWnJCTnJRM3pQdVRUbmhpZXNfZnFIdkpvZ28?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 18:07",
+     "aid": "0a38c6706a5f"
+    },
+    {
+     "title": "LF몰도 고객 15만여 명 개인정보 유출… 이름·생년월일·연락처 등",
+     "publisher": "한국일보",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yY2VBVTU0TnZ5blZwcm1nTnp6UXFjRGhibzA4dk01d1dWaFpJZVRJQ2psRWgyV0drVmhCeUI5MmF2cDY4eHg3NDYwZF9JbTkzWS1CcHR4Q181QUczVU8xUzFHNHhhY3hTQlpENGFlRXhNQmFmblpz0gFzQVVfeXFMUHhWY2ozVzBBRWFGMkFRTXB1T2JwWFRkaWx1R2ZZTTZseVhqTWRJR3ZIWmdhZWF0U1BhZHlzMEtrYklBWGZKakFlZTcwYkx3bk5TSUpvMWl2QXZJVmwydGZ3enNUSzc2XzRLamlBY01xa0VyYw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 18:05",
+     "aid": "7dd3e97defe6"
+    },
+    {
+     "title": "LF몰도 뚫렸다…‘개인정보 보물창고’ 유통기업 유출 잔혹사 [비즈360]",
+     "publisher": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jZzBsMDY4LWZzRWtKUXpyTldvSldfc1VZaGt5aTVHcV9ocUdDVVNYZ0REWUI3OU1rbnE0SGZVUm5NZko5NXNpR1ROLTZPSjJTMG8wZV9EUQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 18:00",
+     "aid": "e0c5a4559d47"
+    },
+    {
+     "title": "LF몰 개인정보 유출 사고…이름·생년월일·전화번호 등",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rSlEzYm5POGE4clJxb3Ywb3p3ZFdYTkFVYUpQTk5FU241SC1GRGxwOGx5MzNmbFpOX2k0UkNja2hQVEFib29UT0hVOENDV1FTTjI0ZHJVVnNBVTBmT2pWM01hM1RLams?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 17:50",
+     "aid": "f2fe926f454f"
+    },
+    {
+     "title": "LF몰, 외부 비인가 접근으로 개인정보 유출",
+     "publisher": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16MEc2enJmWDFlWFhuSWdFeVlFTkQ4R1A1YVVQTmkySDdBOE9PS1ludlExLThvV1BDNnV2TkpqQzc5bWlxT0tNVWRjclYxQTc2TUt5UGQtUjVWSjZkbEIzQ0poN3QyME9jeXNv?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 17:03",
+     "aid": "f19f7370ca97"
+    },
+    {
+     "title": "LF몰, 해킹으로 고객 15만여명 개인정보 유출",
+     "publisher": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHc0x1YldwdG1RcXBpellVY2ZOZmJFanJQejlGNkIyMDZJOTJlaDh5RlVwM3FWSEtadkExX0swMkgzcEtUdkc3UUJnakNIcW1FZU5fVWlVTGxoQQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 17:03",
+     "aid": "840e47fed5d5"
+    },
+    {
+     "title": "LF몰, 고객 15만명 개인정보 유출…유통업계 보안 사고 잇따라",
+     "publisher": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wcS01d2o5dUh4N0FOakFNN1NaVFRrN2VXT3phNDJ3c0lqN0l4RlYxM0xhSThsbExqbFNrTW9hVlJrRmxINUVkVGtEem9fbkRmelk4bzluamFJMkZ6cFhmQlJlUXM?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:59",
+     "aid": "4736363a95e4"
+    },
+    {
+     "title": "LF몰 고객 15만 3000여명 개인정보 유출… 유통업계 해킹 잇따라",
+     "publisher": "천지일보",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NdkJ3T2hwTzViYmVaQzVPeHduLVlvUUZXRTVzV1FRNTZ0Y3I1SVVXT183alJDbU5naVNCbGhZTkN6RGpCN2Nnd2VPZ0pXYTVlSC1aV0pqcVl4VFY1TjhwblhOUXlvS2JjRWc?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:57",
+     "aid": "a5a5779afe79"
+    },
+    {
+     "title": "LF몰, 고객 15만명 개인정보 유출…이름·전화번호 등 포함",
+     "publisher": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqYkoxYkd4MWl0cUZWYjVKWjNoVWlmOVZlSjdOZlpWQ2ctVVpSUU04UWR0QWZpZkIyVVN6RjdaSTFLaC1mY3NQUGJld1dCMzI1WXZ4cjZ5eGY5UQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:46",
+     "aid": "ff362020ddf9"
+    },
+    {
+     "title": "LF몰, 고객 15만3376명 개인정보 유출…사흘 만에 개별 통지",
+     "publisher": "한국면세뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjcGVpbG5FbzlrU09vSksybFZUMHJwaS1yaEY2TTl3TGxWdnVNM3RyTjdtczdZclpWZG56em9qWTUzZVAyaEtDSFVpQ2R3bTVlcW9sLWJmTWN3SUhFMERheU16aHBrMGVyeVE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:46",
+     "aid": "5027214efc18"
+    },
+    {
+     "title": "LF몰, 고객 15만3376명 개인정보 유출…“IP 차단·관계기관 신고”",
+     "publisher": "헬스케어N",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoSWkzQnZYcU5ma2czaVg3SG1TbXZPSHZYOFlqNUwzTFFwM1I1MUtHRFNUUFU3a09McXNlX2VrTWZmTl92VmtfanUza3pybjFfVmlBTHFjQmxqcnZrc3JtU0lnRE1BdEk1ZnZCWDg5SG1NM0Zw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:38",
+     "aid": "4f64e39d4b7c"
+    },
+    {
+     "title": "LF몰, 고객 개인정보 유출…“2차 피해 없지만 추가 피해 예방에 만전”",
+     "publisher": "뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBR0plMzU2d1JJbzJCZW05RjNDZkQ3WXRLZ1ROd0J1VkFTVURmaWRHdnVKMmJ0WmJ3WXVyQmJsWkVCVklxYXp5WVdyMndsSHRIT2s1STJWTGVtNTJ5a3c?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:26",
+     "aid": "d73ba1eed45f"
+    },
+    {
+     "title": "LF몰 고객정보 15만여 건 유출…유통업계 개인정보 보안 불안 확산",
+     "publisher": "Queen 이코노미퀸",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBESjBNcHpKMFNfeGZzOEgzcWRPLU9kSU9mR216REM2OW14MVRIemtvMU5La1ZUMzJmX1BobFJGNjMxbjNvRGQtQ0xhTkNEcnNJN1BFZlRYZ0gtYkNIcDZDVm1lQ2U0dnls?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:24",
+     "aid": "de24663862df"
+    },
+    {
+     "title": "11번가 이어 LF몰도…온라인몰 개인정보 유출 잇따라",
+     "publisher": "뉴시안",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zb3lqQUdXWkg0ekxLcTg1U2ZCbm1EMTU5a01udlJLZHl5YTMwLXRMNlNPRjBBX3hyZVgwUDJ5WWpsdHB0cmVteGotUWtQWWtVRG1FMjNLZ1R3YWtTQU80Znk3N1p1WVRRZGx4bw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:19",
+     "aid": "85f55ec576cf"
+    },
+    {
+     "title": "LF몰 “개인정보 처리 시스템 해킹…고객 이름·전화번호 등 유출”",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DbHlod3Q5ZjZjNi1tY0dKMktMQnJnS0t3NXBpTWNydWdWSldld19fY3hHUGhlUjhJRXFCX00yZm9ZeWNlWldqVGpQVzR6MVNRQjdEeGhMcGd1TUE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:19",
+     "aid": "9f2ff0853caf"
+    },
+    {
+     "title": "LF몰, 고객 15만3376명 개인정보 유출…아이디부터 휴대전화번호까지",
+     "publisher": "인더스트리뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCcnlkRkJ6RWp1MERaWEp5SWhJQjJIX2VWWGU2R3JndmNQOHBlVjV1ZnViU2NEMlRSUHQxOV9KZ3ozLVNyVGthWXJxU3VKRUJ4ZDNUZlNRdXUyOEIwb2xUNVpZQlFZdFVpc0FhQU9fQUZaUQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:19",
+     "aid": "9b857fcca2d3"
+    },
+    {
+     "title": "LF몰 고객정보 해킹 피해…아이디·연락처 등 개인정보 유출",
+     "publisher": "딜라이트닷넷",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZTHdPODdNcVhEUjVJbDBUekhDM0tnZkQ3MGh2WjlqdFc5eVJtNXUxbmVVdjhrc1hTUUZ5b3kwbGU3T3g4MU5jRm1tekRjUFpRTm16TnMtYmRpR1JGdjBSUi1qVmp3YzN2enlETjlB0gFyQVVfeXFMUHV3b3lIVFhpTVFRQkF1MV9HaWFJQVRFMzh4dDVTWW41aDN1bU9wSEhyVVF0NEQ5UmFWQVNfTDJWNElPT2laamc1Ync3Z2Z3a25fUjJlN0ZUSFpWUm1RejNfOE9jeXV4UjVpZXJ0bEtRWTNR?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:19",
+     "aid": "a0a7ce72e8c7"
+    },
+    {
+     "title": "LF몰 개인정보 유출 사고…고객 15만 3,376명 정보 외부 노출",
+     "publisher": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYXzFNTDMyMmFHYkpkVkI1SE1zR3hMNllTaEVvWF9PMmVLb1NLUWxFVjl3ZWp2VUZxRFd5SVdHOGJPdnJEek43YWtkVXpzbkJYc1gwRktPQTJhVkdiUWdPOEJhM1lfQQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:17",
+     "aid": "c24719d22a5d"
+    },
+    {
+     "title": "LF몰도 털렸다… 휴대폰 번호 등 15만 명 개인정보 유출",
+     "publisher": "대전일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tR3o4ZDFNbTVtU0V4Qk5DRVZrZE9RVFphbWtKUWhzSE05aWY5a1BsRkdRd3lnZzZoVkZBazRLU21qQlhENTF4T3dVU3R1WWl2R1hDTjVwcHJnQl9wN2lSQ2FzN0RVZ0NxRFp6Ynhxd9IBc0FVX3lxTFBlYnhXVW05dnRpQVNxWWF5Ui1BUXBucGNpS1hhUXVJWi14dzlDUk1jS0VvREZFb0xGSFg5VzZSRmV6bkVfa0gtWTRUbHBTMDFZR3Mza2FCUEljZWpxTWJ1NVRaSWNiVDcta1JTV29NY2VNUG8?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:12",
+     "aid": "53d2ded44097"
+    },
+    {
+     "title": "LF몰, 외부 불법 접근으로 고객 개인정보 유출...당국 신고",
+     "publisher": "M이코노미뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40N1MwZFg0NXh5aEd6Y2huRW1VWmZuNGxpbGRoQUo0czJndUpkbXlOQzc5dmotU29aN1dKODlHYVlMSU9rZnplNXdtMXpNM2h4X25uVUl1UzAxcGNKN3lzSTZoWnY3djg?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:09",
+     "aid": "85aa5e9b4828"
+    },
+    {
+     "title": "LF몰 개인정보 유출 사고…아이디·휴대전화번호 등 7개 항목",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81aDBuaW9EdGRvcE5SalFVUmQyQmhmeHVtcEFram5PWDR2b1V0SWNoMGhwVWluTmpjRWhuWmktWnZqRzlLNFc3UV9yRTQxZ2stSWFSRnBvTTllQjTSAWBBVV95cUxOMWhXVFpxaUpOa3FQUFpKdG5QRFZqRXVRUldjdV9sV09laVdmeHRWS3U0QmRyUWEya2hEa2FESjdOM3VrT0VVUXBBa0RMMjlCYld2M3R1TDRFVFFVbjhlcDI?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 16:04",
+     "aid": "87f5f2ebdbc0"
+    },
+    {
+     "title": "LF몰, 개인정보 유출 사고...\"비밀번호 재설정해야\"",
+     "publisher": "디지털투데이",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OV0tZdjlReVBFblZEbjRmaE5meFhvS3JoMS1sQ2lUMmYyUmgwSWF6WGxNRFV0ZjVuekI4Sk1rOEtpZ3lVelFPTV82QTVyb1BiemxvdDZTRzF2XzA4ODRhdEs1OEI0ckZEbm5MbTRmcVU3TEU?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:54",
+     "aid": "61ea66306873"
+    },
+    {
+     "title": "LF몰, 고객 15만명 개인정보 유출",
+     "publisher": "SR타임스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zM3o1aFNScEU1WWlsWHNVcHp6dk1WU3BKQjRsdlBvSzFPRG9nVmE5emdsQTAzUTZuZzdYaHZwdDFwT2lqbUR2MUd6VlBDX2drWkcyVUo1QUJMc2RuMEs0OF9mTlJjNkXSAWtBVV95cUxQVnd6RmZlSzNmaUdySS11V1oxMEt6Z0V3TldCYU5jNzVicDVMQVBkZTM3QklXYk14MjFQV0Zzd244Y204Nm9WLWx3TUY3SkFWLTJoVXBVc3Uxdy1BaWV6RjRodE9oaVZkamFPQQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:53",
+     "aid": "be536fb5a8d5"
+    },
+    {
+     "title": "LF몰, 고객 15만명 개인정보 유출···시스템 전반 긴급 점검",
+     "publisher": "증권경제신문",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80a1N6LWtJMEpjVXVRNU5ac05nVlc0UmItd1R5S3hsY1VWQzhrMHZXTEstUU4xdUVEaFFaaThyZWN3ZGRsRjZmMVlXZnF0UnFFVlNOT2hoMkJPZF9INlo2RDE3TURxVVNYZlFrV0d5bVJDWkxrVXfSAXZBVV95cUxPNGtTei1rSTBKY1V1UTVOWnNOZ1ZXNFJiLXdUeUt4bGNVVkM4azB2V0xLLVFOMXVFRGhRWmk4cmVjd2RkbEY2ZjFZV2ZxdFJxRVZTTk9oaDJCT2RfSDZaNkQxN01EcVVTWGZRa1dHeW1SQ1pMa1V3?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:45",
+     "aid": "bbe7a490f14f"
+    },
+    {
+     "title": "LF몰, 고객 15만명 개인정보 유출…아이디·전화번호 등 포함",
+     "publisher": "주간한국",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JX2FDMnBLSXZEZ001QTltZjZJcjdmSUhDaDA1TnY4TVQ0a3YzZjlVUUNkRmlFSzR3T3NtUlRKaS1yY0xURVJaT3ZrVmFFVGYzOHhlYkpWZDN0ak5Mb3hMVkxMVDM5MEp5QWN4LTVVTWvSAXRBVV95cUxPM0VTMXpOUk1SeDJ5X1VCeHdVUVl5V0xYVnE5bFVRRnlreUN5QTR3OTR4NmIzUU9FT3dySnFHTnQtNDh4d3ZUS1J2cEljX3Y1WTVlZVVVSFE3MWFpY0xPdXRWVTNscTB2d0JjNmtMc1NFeG5VYQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:44",
+     "aid": "a90f222fcd90"
+    },
+    {
+     "title": "LF몰도 털렸다…외부 해킹에 고객 15만명 정보 유출",
+     "publisher": "1코노미뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pNGpoSEpZT1ZhREFNYU9KNkRzOUh1Nm1hTXhyTTVoMG1ldEJGcnc2WjlrR0p4cDZ3V1Jpdm1uMXZySDVGbXB0cGdHS1ZGdG9tYXV4NDVKeWVxdFBRbUZ3SDhhajd2RTRxMXhtclRhcXc?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:39",
+     "aid": "06398562c781"
+    },
+    {
+     "title": "LF몰 고객 15만여명 개인정보 유출…아이디·휴대전화번호 등 포함",
+     "publisher": "디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lNGZFZEJyUWdUV1JiQW1PamQ0dXRoYWpoS3JTT01HQldPZ092TTZjc1EzN1E3a19Kck1xd2lHaDlCNXl6VllBS0NNMFJkQlpmNDhDRlM2SWNRdnV0N0Ixd0E1SVg?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:33",
+     "aid": "b97395c33107"
+    },
+    {
+     "title": "LF몰, 15만명 고객 개인정보 유출…\"진심으로 사과\"",
+     "publisher": "데일리안",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObjk3SGxTUFItMm5MN0lxWmZHU3hkMkM3aUctUW5Yc2dWUWlPWC1zQWd2TjlrWUtLNVQ4S2VBaVhlLTNLenQ0V2hsSTBMLUI5alVqMloyb0dlZzJLdW4tNmJOeHIzU1FNYVNQOUYtZzQxSGFFajBYOTNMWjByVjRHX0QzWG5ha2p2d0s1U0l1bC1EV0ljd0kwNjJnTVFRemNWdHkyNFpheUJmNWVkSG43U1YzZDVuNkVkTlFsMC0yQVNaVmRIbmoxZFhEQ2NfeXVtWkFBWk5yMXdlMnVYd1lxR01EMlBNcGozMmxIbkJ5TU9ZMm5UVzF3Xw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:31",
+     "aid": "4f041f831004"
+    },
+    {
+     "title": "LF몰, 고객 15만여명 개인정보 유출…아이디·연락처 등 포함",
+     "publisher": "MTN 머니투데이방송",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42Z0huRUJIZ0dFbDJRcUFldEs2MW9ZbUFZdXZWRkhBUzhteWlBeXFUMmliaXhFbjc2N092NV9SakJ1YkNxUTJibEk1MlA0QjZlRWFObFBoMUtPZEt0Zmpz?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:27",
+     "aid": "13f8ae177f06"
+    },
+    {
+     "title": "LF몰, 고객 15만여명 개인정보 유출…외부인 비인가 접근",
+     "publisher": "뉴스저널리즘",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDR28wbTVtQnhWSVpWaGJFVjdmaU5fdll1dHZJaVE5SDhmQmRRR0ktYXkxTHJCSy0tZm14S3JubXhkNXNwbU9Fc0Y2TXc5c3lfV2tMczA3T0U3d2ZmdVFwOVpnNUxMQ0YzaXpn?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:22",
+     "aid": "c4bff6734bf7"
+    },
+    {
+     "title": "LF몰, 고객 15만여 명 개인정보 유출…“긴급 보안조치”",
+     "publisher": "채널A",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qcEUtMzBRWUp0NDhyYUFja1p5MTgwcy1BY1FvNXRtR2FpdTM2Rk9KRmN1Z0o4dGJjeU5jNmZsOURpdFNuNUZnMFl2bF81SDFLeklNaGpBZGtIU2pnN2fSAWNBVV95cUxOZVY5ZXQwNTh4eXRjdW9HaF9EZDJHRXRoSnBuZGZwUEYxc0dBLXhmRURGX2dCQXNIZWctdF9wVFVncmp6Tnc1NWdrYkphM1psVkptSXQxdTF0bDlZZ2VxV1BqNHc?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:20",
+     "aid": "a5bdd8797341"
+    },
+    {
+     "title": "LF몰, 고객 15만명 개인정보 유출…전화번호 등 7개 항목",
+     "publisher": "아이뉴스24",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlY25zX2FneWpzaThqcG5TaWc0Wndna25JTUhjTXFMcnB4YzFUM20zVHp3NjV3Qjh3NDhiU3hIMzRWOURHUDUw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:15",
+     "aid": "54734034bef0"
+    },
+    {
+     "title": "LF몰 고객 15만3376명 개인정보 유출…관계기관 신고",
+     "publisher": "아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0NzNEbk0ybjNEb2FTM3dLQ2lKbzJJWFRBZUxJNG1kbTU5eVY0SWdEcWZ0SGNyS0xuVGpvanp0YlN5UmJpQU1uLU80WWtxODZ4NExkblJIc09fd9IBWEFVX3lxTE1uOTBINkRrR3czQmU1NEtjOFVpaVl2c1ZEemVnLWNEd0wxOHZVV2U1d3hMVm1DOHZBUkh1d0dNenAxb1lPUHhzeDR6ejBBQWN0ejdMY1R2WEw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:10",
+     "aid": "689171d64456"
+    },
+    {
+     "title": "LF몰, 고객 15만여명 개인정보 유출",
+     "publisher": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pcnJCb28wNTlZd2UyYThPM2ZlemgyTTRNYnhRbTdWaG4tdHRhZm9ldTJyYXpLQ2YzdjlRTktoU2EyLW1TVEZ5dWlZSkg0cGwwUXfSAVNBVV95cUxQNXh6eDg2alEwTm8yQkZqWnd4QW1saTdJOE92TnZFSE15OVRBeHdtX3o3TmZ4RmZlWDI3Q2xpOVp0dVM2S0dORnhDVzV1YVFNNXlCZw?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:00",
+     "aid": "594a68d876e9"
+    },
+    {
+     "title": "LF몰 고객 15만여명 개인정보 유출…아이디·전화번호 등 포함",
+     "publisher": "아시아투데이",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05Z1o0bkNDMHYzUEtuM3RxcTRXUWttNDNqSGt5V1Njb2UwTVVCcUFZQXdzcXJKQ25oQXVNVmxvS2FzaGp0OGZLV3RQdjEwUlU4Vkg4dFlGc0FpVWZfR3ZaaTVzUEtpd1dNTFRZRjd3?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 14:52",
+     "aid": "5dfe08ab17ca"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 150000,
+   "leak_unit": "명",
+   "leak_estimate": true,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (포쓰저널 2026-12-07). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "LF몰서 고객 개인정보 유출 사고···외부인 시스템 무단 접근",
+   "description": "구글 뉴스에서 자동 수집한 보도 47건을 하나의 사고로 묶었습니다. 최신 보도: “LF몰서 고객 개인정보 유출 사고···외부인 시스템 무단 접근” (서울파이낸스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-08"
+  },
   {
    "id": "auto-2026-12-01-637b7df7",
    "org_name": "NH투자증권",
@@ -348,7 +1044,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 해킹 피해 8000명 육박…고객 계좌번호까지 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 80건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 8000명 육박…고객 계좌번호까지 유출” (https://www.ppss.kr/). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 74건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 8000명 육박…고객 계좌번호까지 유출” (https://www.ppss.kr/). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-08"
   },
   {
@@ -401,354 +1097,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "페이소프트 해킹으로 6,694명 개인정보 유출…후원단체·가맹점으로 피해 확산",
    "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “페이소프트 해킹으로 6,694명 개인정보 유출…후원단체·가맹점으로 피해 확산” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-08"
-  },
-  {
-   "id": "auto-2026-12-07-a848a958",
-   "org_name": "LF몰",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08 07:39",
-   "sources": [
-    {
-     "title": "LF몰 회원 15만3376명 개인정보 유출…아이디·휴대번호 등 털려",
-     "publisher": "IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VYXVCQk5lMFpwb0ppQ05CdV90Qy1yNTYxMW1kczhELUtYSmtpTE9yMnpvQkI5Wmtwc0ZvVDBMMEk3TFFLN0d4ZDM3SU14QXNSYWVKY01CVTczNmpIZDFyMHZSM0xPMjMwRjZ0SmxyWnPSAXRBVV95cUxNUEdIN2RjTEd3RWNUOW9sZFpzNHZyX05mZHFZU2hnQWxIZzQzZXFuTHlVdUcxWkUySjBBSlVaUk1zUERWYjRoZEV4NUtoaEhLcXpITVZoV3E2dXF2MWphSWVoREtEbmVkakZKTWNBWVdOT09iOA?oc=5",
-     "published_date": "2026-12-08",
-     "published_at": "2026-12-08 07:39",
-     "aid": "f30380bb3324"
-    },
-    {
-     "title": "LF몰 개인정보 유출 사고…고객 15만여명 피해",
-     "publisher": "포쓰저널",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aeTRLblE3bDZqUEpRWE81djJwdXZHR1ZBRjY5TzZpd3JyOUJFY3NwTGZkcUtFYUNzTFgtVnBGMDExUFFpV3JraTNkNFZqSjlsbFM1YUxPY2VlQm5nUGNuaU94eTc?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 22:00",
-     "aid": "eb14d0d26155"
-    },
-    {
-     "title": "'외부인 무단 접속' LF몰 고객정보 유출",
-     "publisher": "세이프타임즈",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sTHlzZ2ZCN2hyZjYxVklobjNoampwcjV2NjBRMFQ1eWQ1MlZ2eGJSTTNxN2pSNDc4VFd3SkRicnlPMjUxWEhZclNDNUNDM0REVHJNWWxHSk5lUkw3bk8tQ3JwTU9xY0Y4QnNUNzBNWdIBc0FVX3lxTFAwczlHcVpZUGNKNWhnRU85RWJrcWVMWjJSNzhmZFY0MHJwY2xHcGk4Rk82clp4cEU4SXN3c0hGRkdmZnM3YXRQQkJGY1pZbXE3R3UwVmk4c3ozX25CcHBadkNvT2pGMWdDOEhDa0dkUHBiRUE?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 19:25",
-     "aid": "b2d8ef8c4d78"
-    },
-    {
-     "title": "LF몰 고객 15만 명 개인정보 유출, 아이디·휴대폰번호 등 7개 항목 피해 🔓",
-     "publisher": "뉴닉",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oM2dkb3M3WmNkWDV2UUZjUGQwSXZhRm1xMGFiV0RTb3RWbTJqUUw3TmRIaFU3Q0VYbFhXemlFS05TaWhpMmxwZjRPLUJKanBWb1JF?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 18:15",
-     "aid": "59d0695ab23f"
-    },
-    {
-     "title": "LF몰, 외부 불법 접근에 고객 개인정보 유출…긴급 보안 조치",
-     "publisher": "스트레이트뉴스",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUMXdEOGZLVGk4WnRHOGRMUVJfRlMyVnNwd3IteGpqd0tOWV91bWlDYWRUTnVzUGk2Yk5oX0o5RmJUb3p5RGR4OGw3OGNVa1lxLVRHTjdpSWh6eU9RLVpyQk5yUTN6UHVUVG5oaWVzX2ZxSHZKb2dv0gF3QVVfeXFMUFQxd0Q4ZktUaThadEc4ZExRUl9GUzJWc3B3ci14amp3S05ZX3VtaUNhZFROdXNQaTZiTmhfSjlGYlRvenlEZHg4bDc4Y1VrWXEtVEdON2lJaHp5T1EtWnJCTnJRM3pQdVRUbmhpZXNfZnFIdkpvZ28?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 18:07",
-     "aid": "0a38c6706a5f"
-    },
-    {
-     "title": "LF몰도 고객 15만여 명 개인정보 유출… 이름·생년월일·연락처 등",
-     "publisher": "한국일보",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yY2VBVTU0TnZ5blZwcm1nTnp6UXFjRGhibzA4dk01d1dWaFpJZVRJQ2psRWgyV0drVmhCeUI5MmF2cDY4eHg3NDYwZF9JbTkzWS1CcHR4Q181QUczVU8xUzFHNHhhY3hTQlpENGFlRXhNQmFmblpz0gFzQVVfeXFMUHhWY2ozVzBBRWFGMkFRTXB1T2JwWFRkaWx1R2ZZTTZseVhqTWRJR3ZIWmdhZWF0U1BhZHlzMEtrYklBWGZKakFlZTcwYkx3bk5TSUpvMWl2QXZJVmwydGZ3enNUSzc2XzRLamlBY01xa0VyYw?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 18:05",
-     "aid": "7dd3e97defe6"
-    },
-    {
-     "title": "LF몰도 뚫렸다…‘개인정보 보물창고’ 유통기업 유출 잔혹사 [비즈360]",
-     "publisher": "헤럴드경제",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jZzBsMDY4LWZzRWtKUXpyTldvSldfc1VZaGt5aTVHcV9ocUdDVVNYZ0REWUI3OU1rbnE0SGZVUm5NZko5NXNpR1ROLTZPSjJTMG8wZV9EUQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 18:00",
-     "aid": "e0c5a4559d47"
-    },
-    {
-     "title": "LF몰 개인정보 유출 사고…이름·생년월일·전화번호 등",
-     "publisher": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rSlEzYm5POGE4clJxb3Ywb3p3ZFdYTkFVYUpQTk5FU241SC1GRGxwOGx5MzNmbFpOX2k0UkNja2hQVEFib29UT0hVOENDV1FTTjI0ZHJVVnNBVTBmT2pWM01hM1RLams?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 17:50",
-     "aid": "f2fe926f454f"
-    },
-    {
-     "title": "LF몰, 외부 비인가 접근으로 개인정보 유출",
-     "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16MEc2enJmWDFlWFhuSWdFeVlFTkQ4R1A1YVVQTmkySDdBOE9PS1ludlExLThvV1BDNnV2TkpqQzc5bWlxT0tNVWRjclYxQTc2TUt5UGQtUjVWSjZkbEIzQ0poN3QyME9jeXNv?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 17:03",
-     "aid": "f19f7370ca97"
-    },
-    {
-     "title": "LF몰, 해킹으로 고객 15만여명 개인정보 유출",
-     "publisher": "파이낸셜뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHc0x1YldwdG1RcXBpellVY2ZOZmJFanJQejlGNkIyMDZJOTJlaDh5RlVwM3FWSEtadkExX0swMkgzcEtUdkc3UUJnakNIcW1FZU5fVWlVTGxoQQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 17:03",
-     "aid": "840e47fed5d5"
-    },
-    {
-     "title": "LF몰, 고객 15만명 개인정보 유출…유통업계 보안 사고 잇따라",
-     "publisher": "매일일보",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wcS01d2o5dUh4N0FOakFNN1NaVFRrN2VXT3phNDJ3c0lqN0l4RlYxM0xhSThsbExqbFNrTW9hVlJrRmxINUVkVGtEem9fbkRmelk4bzluamFJMkZ6cFhmQlJlUXM?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:59",
-     "aid": "4736363a95e4"
-    },
-    {
-     "title": "LF몰 고객 15만 3000여명 개인정보 유출… 유통업계 해킹 잇따라",
-     "publisher": "천지일보",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NdkJ3T2hwTzViYmVaQzVPeHduLVlvUUZXRTVzV1FRNTZ0Y3I1SVVXT183alJDbU5naVNCbGhZTkN6RGpCN2Nnd2VPZ0pXYTVlSC1aV0pqcVl4VFY1TjhwblhOUXlvS2JjRWc?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:57",
-     "aid": "a5a5779afe79"
-    },
-    {
-     "title": "LF몰, 고객 15만명 개인정보 유출…이름·전화번호 등 포함",
-     "publisher": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqYkoxYkd4MWl0cUZWYjVKWjNoVWlmOVZlSjdOZlpWQ2ctVVpSUU04UWR0QWZpZkIyVVN6RjdaSTFLaC1mY3NQUGJld1dCMzI1WXZ4cjZ5eGY5UQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:46",
-     "aid": "ff362020ddf9"
-    },
-    {
-     "title": "LF몰, 고객 15만3376명 개인정보 유출…사흘 만에 개별 통지",
-     "publisher": "한국면세뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjcGVpbG5FbzlrU09vSksybFZUMHJwaS1yaEY2TTl3TGxWdnVNM3RyTjdtczdZclpWZG56em9qWTUzZVAyaEtDSFVpQ2R3bTVlcW9sLWJmTWN3SUhFMERheU16aHBrMGVyeVE?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:46",
-     "aid": "5027214efc18"
-    },
-    {
-     "title": "LF몰, 고객 15만3376명 개인정보 유출…“IP 차단·관계기관 신고”",
-     "publisher": "헬스케어N",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoSWkzQnZYcU5ma2czaVg3SG1TbXZPSHZYOFlqNUwzTFFwM1I1MUtHRFNUUFU3a09McXNlX2VrTWZmTl92VmtfanUza3pybjFfVmlBTHFjQmxqcnZrc3JtU0lnRE1BdEk1ZnZCWDg5SG1NM0Zw?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:38",
-     "aid": "4f64e39d4b7c"
-    },
-    {
-     "title": "LF몰, 고객 개인정보 유출…“2차 피해 없지만 추가 피해 예방에 만전”",
-     "publisher": "뉴스투데이",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBR0plMzU2d1JJbzJCZW05RjNDZkQ3WXRLZ1ROd0J1VkFTVURmaWRHdnVKMmJ0WmJ3WXVyQmJsWkVCVklxYXp5WVdyMndsSHRIT2s1STJWTGVtNTJ5a3c?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:26",
-     "aid": "d73ba1eed45f"
-    },
-    {
-     "title": "LF몰 고객정보 15만여 건 유출…유통업계 개인정보 보안 불안 확산",
-     "publisher": "Queen 이코노미퀸",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBESjBNcHpKMFNfeGZzOEgzcWRPLU9kSU9mR216REM2OW14MVRIemtvMU5La1ZUMzJmX1BobFJGNjMxbjNvRGQtQ0xhTkNEcnNJN1BFZlRYZ0gtYkNIcDZDVm1lQ2U0dnls?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:24",
-     "aid": "de24663862df"
-    },
-    {
-     "title": "11번가 이어 LF몰도…온라인몰 개인정보 유출 잇따라",
-     "publisher": "뉴시안",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zb3lqQUdXWkg0ekxLcTg1U2ZCbm1EMTU5a01udlJLZHl5YTMwLXRMNlNPRjBBX3hyZVgwUDJ5WWpsdHB0cmVteGotUWtQWWtVRG1FMjNLZ1R3YWtTQU80Znk3N1p1WVRRZGx4bw?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:19",
-     "aid": "85f55ec576cf"
-    },
-    {
-     "title": "LF몰 “개인정보 처리 시스템 해킹…고객 이름·전화번호 등 유출”",
-     "publisher": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DbHlod3Q5ZjZjNi1tY0dKMktMQnJnS0t3NXBpTWNydWdWSldld19fY3hHUGhlUjhJRXFCX00yZm9ZeWNlWldqVGpQVzR6MVNRQjdEeGhMcGd1TUE?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:19",
-     "aid": "9f2ff0853caf"
-    },
-    {
-     "title": "LF몰, 고객 15만3376명 개인정보 유출…아이디부터 휴대전화번호까지",
-     "publisher": "인더스트리뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCcnlkRkJ6RWp1MERaWEp5SWhJQjJIX2VWWGU2R3JndmNQOHBlVjV1ZnViU2NEMlRSUHQxOV9KZ3ozLVNyVGthWXJxU3VKRUJ4ZDNUZlNRdXUyOEIwb2xUNVpZQlFZdFVpc0FhQU9fQUZaUQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:19",
-     "aid": "9b857fcca2d3"
-    },
-    {
-     "title": "LF몰 개인정보 유출 사고…고객 15만 3,376명 정보 외부 노출",
-     "publisher": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYXzFNTDMyMmFHYkpkVkI1SE1zR3hMNllTaEVvWF9PMmVLb1NLUWxFVjl3ZWp2VUZxRFd5SVdHOGJPdnJEek43YWtkVXpzbkJYc1gwRktPQTJhVkdiUWdPOEJhM1lfQQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:17",
-     "aid": "c24719d22a5d"
-    },
-    {
-     "title": "LF몰도 털렸다… 휴대폰 번호 등 15만 명 개인정보 유출",
-     "publisher": "대전일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tR3o4ZDFNbTVtU0V4Qk5DRVZrZE9RVFphbWtKUWhzSE05aWY5a1BsRkdRd3lnZzZoVkZBazRLU21qQlhENTF4T3dVU3R1WWl2R1hDTjVwcHJnQl9wN2lSQ2FzN0RVZ0NxRFp6Ynhxd9IBc0FVX3lxTFBlYnhXVW05dnRpQVNxWWF5Ui1BUXBucGNpS1hhUXVJWi14dzlDUk1jS0VvREZFb0xGSFg5VzZSRmV6bkVfa0gtWTRUbHBTMDFZR3Mza2FCUEljZWpxTWJ1NVRaSWNiVDcta1JTV29NY2VNUG8?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:12",
-     "aid": "53d2ded44097"
-    },
-    {
-     "title": "LF몰, 외부 불법 접근으로 고객 개인정보 유출...당국 신고",
-     "publisher": "M이코노미뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40N1MwZFg0NXh5aEd6Y2huRW1VWmZuNGxpbGRoQUo0czJndUpkbXlOQzc5dmotU29aN1dKODlHYVlMSU9rZnplNXdtMXpNM2h4X25uVUl1UzAxcGNKN3lzSTZoWnY3djg?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:09",
-     "aid": "85aa5e9b4828"
-    },
-    {
-     "title": "LF몰 개인정보 유출 사고…아이디·휴대전화번호 등 7개 항목",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81aDBuaW9EdGRvcE5SalFVUmQyQmhmeHVtcEFram5PWDR2b1V0SWNoMGhwVWluTmpjRWhuWmktWnZqRzlLNFc3UV9yRTQxZ2stSWFSRnBvTTllQjTSAWBBVV95cUxOMWhXVFpxaUpOa3FQUFpKdG5QRFZqRXVRUldjdV9sV09laVdmeHRWS3U0QmRyUWEya2hEa2FESjdOM3VrT0VVUXBBa0RMMjlCYld2M3R1TDRFVFFVbjhlcDI?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:04",
-     "aid": "87f5f2ebdbc0"
-    },
-    {
-     "title": "LF몰, 개인정보 유출 사고...\"비밀번호 재설정해야\"",
-     "publisher": "디지털투데이",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OV0tZdjlReVBFblZEbjRmaE5meFhvS3JoMS1sQ2lUMmYyUmgwSWF6WGxNRFV0ZjVuekI4Sk1rOEtpZ3lVelFPTV82QTVyb1BiemxvdDZTRzF2XzA4ODRhdEs1OEI0ckZEbm5MbTRmcVU3TEU?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:54",
-     "aid": "61ea66306873"
-    },
-    {
-     "title": "LF몰, 고객 15만명 개인정보 유출",
-     "publisher": "SR타임스",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zM3o1aFNScEU1WWlsWHNVcHp6dk1WU3BKQjRsdlBvSzFPRG9nVmE5emdsQTAzUTZuZzdYaHZwdDFwT2lqbUR2MUd6VlBDX2drWkcyVUo1QUJMc2RuMEs0OF9mTlJjNkXSAWtBVV95cUxQVnd6RmZlSzNmaUdySS11V1oxMEt6Z0V3TldCYU5jNzVicDVMQVBkZTM3QklXYk14MjFQV0Zzd244Y204Nm9WLWx3TUY3SkFWLTJoVXBVc3Uxdy1BaWV6RjRodE9oaVZkamFPQQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:53",
-     "aid": "be536fb5a8d5"
-    },
-    {
-     "title": "LF몰, 고객 15만명 개인정보 유출···시스템 전반 긴급 점검",
-     "publisher": "증권경제신문",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80a1N6LWtJMEpjVXVRNU5ac05nVlc0UmItd1R5S3hsY1VWQzhrMHZXTEstUU4xdUVEaFFaaThyZWN3ZGRsRjZmMVlXZnF0UnFFVlNOT2hoMkJPZF9INlo2RDE3TURxVVNYZlFrV0d5bVJDWkxrVXfSAXZBVV95cUxPNGtTei1rSTBKY1V1UTVOWnNOZ1ZXNFJiLXdUeUt4bGNVVkM4azB2V0xLLVFOMXVFRGhRWmk4cmVjd2RkbEY2ZjFZV2ZxdFJxRVZTTk9oaDJCT2RfSDZaNkQxN01EcVVTWGZRa1dHeW1SQ1pMa1V3?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:45",
-     "aid": "bbe7a490f14f"
-    },
-    {
-     "title": "LF몰, 고객 15만명 개인정보 유출…아이디·전화번호 등 포함",
-     "publisher": "주간한국",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JX2FDMnBLSXZEZ001QTltZjZJcjdmSUhDaDA1TnY4TVQ0a3YzZjlVUUNkRmlFSzR3T3NtUlRKaS1yY0xURVJaT3ZrVmFFVGYzOHhlYkpWZDN0ak5Mb3hMVkxMVDM5MEp5QWN4LTVVTWvSAXRBVV95cUxPM0VTMXpOUk1SeDJ5X1VCeHdVUVl5V0xYVnE5bFVRRnlreUN5QTR3OTR4NmIzUU9FT3dySnFHTnQtNDh4d3ZUS1J2cEljX3Y1WTVlZVVVSFE3MWFpY0xPdXRWVTNscTB2d0JjNmtMc1NFeG5VYQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:44",
-     "aid": "a90f222fcd90"
-    },
-    {
-     "title": "LF몰도 털렸다…외부 해킹에 고객 15만명 정보 유출",
-     "publisher": "1코노미뉴스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pNGpoSEpZT1ZhREFNYU9KNkRzOUh1Nm1hTXhyTTVoMG1ldEJGcnc2WjlrR0p4cDZ3V1Jpdm1uMXZySDVGbXB0cGdHS1ZGdG9tYXV4NDVKeWVxdFBRbUZ3SDhhajd2RTRxMXhtclRhcXc?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:39",
-     "aid": "06398562c781"
-    },
-    {
-     "title": "LF몰 고객 15만여명 개인정보 유출…아이디·휴대전화번호 등 포함",
-     "publisher": "디지털데일리",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lNGZFZEJyUWdUV1JiQW1PamQ0dXRoYWpoS3JTT01HQldPZ092TTZjc1EzN1E3a19Kck1xd2lHaDlCNXl6VllBS0NNMFJkQlpmNDhDRlM2SWNRdnV0N0Ixd0E1SVg?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:33",
-     "aid": "b97395c33107"
-    },
-    {
-     "title": "LF몰, 15만명 고객 개인정보 유출…\"진심으로 사과\"",
-     "publisher": "데일리안",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObjk3SGxTUFItMm5MN0lxWmZHU3hkMkM3aUctUW5Yc2dWUWlPWC1zQWd2TjlrWUtLNVQ4S2VBaVhlLTNLenQ0V2hsSTBMLUI5alVqMloyb0dlZzJLdW4tNmJOeHIzU1FNYVNQOUYtZzQxSGFFajBYOTNMWjByVjRHX0QzWG5ha2p2d0s1U0l1bC1EV0ljd0kwNjJnTVFRemNWdHkyNFpheUJmNWVkSG43U1YzZDVuNkVkTlFsMC0yQVNaVmRIbmoxZFhEQ2NfeXVtWkFBWk5yMXdlMnVYd1lxR01EMlBNcGozMmxIbkJ5TU9ZMm5UVzF3Xw?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:31",
-     "aid": "4f041f831004"
-    },
-    {
-     "title": "LF몰, 고객 15만여명 개인정보 유출…아이디·연락처 등 포함",
-     "publisher": "MTN 머니투데이방송",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42Z0huRUJIZ0dFbDJRcUFldEs2MW9ZbUFZdXZWRkhBUzhteWlBeXFUMmliaXhFbjc2N092NV9SakJ1YkNxUTJibEk1MlA0QjZlRWFObFBoMUtPZEt0Zmpz?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:27",
-     "aid": "13f8ae177f06"
-    },
-    {
-     "title": "LF몰, 고객 15만여명 개인정보 유출…외부인 비인가 접근",
-     "publisher": "뉴스저널리즘",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDR28wbTVtQnhWSVpWaGJFVjdmaU5fdll1dHZJaVE5SDhmQmRRR0ktYXkxTHJCSy0tZm14S3JubXhkNXNwbU9Fc0Y2TXc5c3lfV2tMczA3T0U3d2ZmdVFwOVpnNUxMQ0YzaXpn?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:22",
-     "aid": "c4bff6734bf7"
-    },
-    {
-     "title": "LF몰, 고객 15만여 명 개인정보 유출…“긴급 보안조치”",
-     "publisher": "채널A",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qcEUtMzBRWUp0NDhyYUFja1p5MTgwcy1BY1FvNXRtR2FpdTM2Rk9KRmN1Z0o4dGJjeU5jNmZsOURpdFNuNUZnMFl2bF81SDFLeklNaGpBZGtIU2pnN2fSAWNBVV95cUxOZVY5ZXQwNTh4eXRjdW9HaF9EZDJHRXRoSnBuZGZwUEYxc0dBLXhmRURGX2dCQXNIZWctdF9wVFVncmp6Tnc1NWdrYkphM1psVkptSXQxdTF0bDlZZ2VxV1BqNHc?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:20",
-     "aid": "a5bdd8797341"
-    },
-    {
-     "title": "LF몰, 고객 15만명 개인정보 유출…전화번호 등 7개 항목",
-     "publisher": "아이뉴스24",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBlY25zX2FneWpzaThqcG5TaWc0Wndna25JTUhjTXFMcnB4YzFUM20zVHp3NjV3Qjh3NDhiU3hIMzRWOURHUDUw?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:15",
-     "aid": "54734034bef0"
-    },
-    {
-     "title": "LF몰 고객 15만3376명 개인정보 유출…관계기관 신고",
-     "publisher": "아주경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0NzNEbk0ybjNEb2FTM3dLQ2lKbzJJWFRBZUxJNG1kbTU5eVY0SWdEcWZ0SGNyS0xuVGpvanp0YlN5UmJpQU1uLU80WWtxODZ4NExkblJIc09fd9IBWEFVX3lxTE1uOTBINkRrR3czQmU1NEtjOFVpaVl2c1ZEemVnLWNEd0wxOHZVV2U1d3hMVm1DOHZBUkh1d0dNenAxb1lPUHhzeDR6ejBBQWN0ejdMY1R2WEw?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:10",
-     "aid": "689171d64456"
-    },
-    {
-     "title": "LF몰, 고객 15만여명 개인정보 유출",
-     "publisher": "서울경제",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pcnJCb28wNTlZd2UyYThPM2ZlemgyTTRNYnhRbTdWaG4tdHRhZm9ldTJyYXpLQ2YzdjlRTktoU2EyLW1TVEZ5dWlZSkg0cGwwUXfSAVNBVV95cUxQNXh6eDg2alEwTm8yQkZqWnd4QW1saTdJOE92TnZFSE15OVRBeHdtX3o3TmZ4RmZlWDI3Q2xpOVp0dVM2S0dORnhDVzV1YVFNNXlCZw?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:00",
-     "aid": "594a68d876e9"
-    },
-    {
-     "title": "LF몰 고객 15만여명 개인정보 유출…아이디·전화번호 등 포함",
-     "publisher": "아시아투데이",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05Z1o0bkNDMHYzUEtuM3RxcTRXUWttNDNqSGt5V1Njb2UwTVVCcUFZQXdzcXJKQ25oQXVNVmxvS2FzaGp0OGZLV3RQdjEwUlU4Vkg4dFlGc0FpVWZfR3ZaaTVzUEtpd1dNTFRZRjd3?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:52",
-     "aid": "5dfe08ab17ca"
-    },
-    {
-     "title": "LF몰, 고객 15만3376명 개인정보 유출…외부인 무단 접근",
-     "publisher": "아시아타임즈",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLSm9WenhGQzJXRnRZbUsxSzlOU2Z2NDBJMzY5RkJEMFAxLVB3ZEVadVJvWEFnLWlISWdBTm5LN2E2VHViMnhyQ20tdDRUZ1dsdEl1blJIQ3c3VHE5Q0E?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:47",
-     "aid": "3a5e1c5a7729"
-    },
-    {
-     "title": "LF몰 고객 15만명 개인정보 유출…외부인 무단 접근 확인",
-     "publisher": "이투데이",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OZkRsOFpkaHNtcElqVmIyRHdLLXJlVURoSElpTHN6Yks4LUxNb0U3WkdxdklNX2VrX2huclRCYXo3V2FRcmw4dXdseDk2SVRuUFpXaGtRRF9xam53blJGNlZzYXRTeG9qQ25GSEtQMkRzSEUy?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:42",
-     "aid": "22027912e331"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-04",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-04",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 150000,
-   "leak_unit": "명",
-   "leak_estimate": true,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (포쓰저널 2026-12-07). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "LF몰 회원 15만3376명 개인정보 유출…아이디·휴대번호 등 털려",
-   "description": "구글 뉴스에서 자동 수집한 보도 45건을 하나의 사고로 묶었습니다. 최신 보도: “LF몰 회원 15만3376명 개인정보 유출…아이디·휴대번호 등 털려” (IT조선). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-08"
   },
   {
@@ -1009,354 +1357,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "산은 해킹에 216명 정보 유출…주민번호 등 포함",
    "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “산은 해킹에 216명 정보 유출…주민번호 등 포함” (연합뉴스TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-07"
-  },
-  {
-   "id": "auto-2026-12-04-57fdeb54",
-   "org_name": "산업은행",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07 22:03",
-   "sources": [
-    {
-     "title": "산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함",
-     "publisher": "국제뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JV1c0QXNkcHBybmVpRjNpQnRDWmhpZEwzeU9UQk1QaGJyTjI2cjhrWjBfTldfYTRkY1d6aVRNdnJwMEZMbkJvdnRDS1pCblZOYWdRbTJSblpjLWctT1A4c3lHYjVndnRPc25ITE9R?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 22:03",
-     "aid": "1966e92395b8"
-    },
-    {
-     "title": "산업은행, 해킹으로 고객 216명 정보 유출",
-     "publisher": "팍스경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iVm5WNTl4d3RtQ1ZNSWE5UW1PVG9raVZKU1pLNTA4eV9oc1I2NkpVNVZtMUtTMi1iT1RjS1VsZUNPRE9lTV8td01PcnNaTmk4dkc3UER6ZFlFdkxXNTgwdEo2RDlUWms?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 21:13",
-     "aid": "31686017f28e"
-    },
-    {
-     "title": "산업은행 해킹 사고로 고객 200여명 개인신용정보 유출…주민번호·계좌번호 포함",
-     "publisher": "매일일보",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3XzJXUHBoU1ZTRTBTb0swZVFaajJLbHZXN0J6TUFBNGNRcEo2N3V4UFlBbnVNVVM0c0diUHpqSHlKUWdmdWF0UENXTFZXRjdBMjZ2Y01BSGdCaE0wRDRDU05OR2w?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 21:05",
-     "aid": "02d9e026db48"
-    },
-    {
-     "title": "“주민번호·계좌번호 다 털렸다”…산업은행 해킹에 216명 정보 유출",
-     "publisher": "매일경제",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZSU1ieEh2MUllM0o2LU12XzlBLTlSOGdGM2FlZnMweWlwOXl0WndLT0dDbUlVS1lNSTlYamk2S2ZPaDlFUU50MmhRdC1vV3EtN18yMQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 19:23",
-     "aid": "3df9c9e0c939"
-    },
-    {
-     "title": "[속보] 산업은행 해킹, 216명 정보 유출 잠정 집계",
-     "publisher": "https://www.standingout.kr/",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmWDcwdlFFbWZDM3FLZlM1YjdObDNUR0pJZFVZRElTY2dsRlVIcnItMVg2aFdocnZ6c3hKRmZRZXBfSWF3dmx4VzZvZjVBUTEtTU5MOWwwT21kTW43WUJaUV9YYzZRenVDb0o0?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 19:10",
-     "aid": "e1c2fbf1a1f5"
-    },
-    {
-     "title": "산업은행 해킹에 고객정보 유출…216명 잠정 집계",
-     "publisher": "www.ebn.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40cTNpUXpjUThxZHZpWkRwQ3FFcnVNUHlHdUtDZXVOeFBLcnFsbDhLMENpUlNrRmhZRTNOcTBCT2tSeEhlcHFWTnFWX3ZQb0pnVldnZV9QbnBXRVR2ZXFKWEJDblBBdDYx?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 18:51",
-     "aid": "b708e442e4dc"
-    },
-    {
-     "title": "산업은행 해킹에 주민번호·계좌번호 유출…금융당국 현장점검",
-     "publisher": "더퍼블릭",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5cjFhRXBFcUdYT09NQnZGbTg2cUdmV2JsRWp0WFFvbVdycGR2WFIxcUdkaGh1bmp1QlZESmprWUdSMkZHRjhhaG1KSG9mVjN1VHJCZlJJY2JhSnM2YVU2S3h5bVpGb2taT3Fz0gFvQVVfeXFMTUd5Uk1ybktGZks1Z1RheDRyUXdvNmU4STRhS29qRWgwWkN0SEVtRC1JajM0YUFMSWQ5N2N3UjFCc1RKeTZoLXFUTGY0OWRaRWpxV2gzRzVmU1g4U3YzZk03eXYwYXU2QXRmNzVVRGFJ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 18:26",
-     "aid": "dd473a66658e"
-    },
-    {
-     "title": "산업은행, 퇴직연금·뱅킹 사이트 해킹…주민번호·계좌 등 13개 항목 유출",
-     "publisher": "헬스케어N",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzYkZ3cVVqZVB6d2RTYzNvS29OSVBaUlNESGlnQVJxVmJiV0FFelVsVDV5eHBKQWlCZWR1bVdsVnk3eDBkdTJ4QXNOVVgzeDdscktCZ0FES0g2RTF6c2FVVVpoVnNweHAxQkRKSjlnZ3czWHE1?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 18:23",
-     "aid": "46d14651039a"
-    },
-    {
-     "title": "산업은행 해킹에 주민번호·계좌번호 등 13개 항목 유출",
-     "publisher": "이코노미스트",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQWlVpT0JLVjlvZVhHejFhUFRPWmIwTmJIeDgzanp3QXI4N2ljSmZYWS1TNUFOWlBmX2hEcGw2N3JyV19OaWVGSFlOdjdzU0t6bmRSXzdHX21ENWZsNVNwUWJB?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 17:50",
-     "aid": "e3a856d7f01e"
-    },
-    {
-     "title": "산업은행 퇴직연금·뱅킹 사이트 해킹…고객 216명 정보 유출",
-     "publisher": "인더스트리뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kRDhha2NQbmJLZ1hnRUYyUm5aQjU5MG5Fc25Fa3BiTTd0N1NmcVlDaTBwcTc0dWVWRHZJUTh4Q3pUb1ExM2M2LVJuTVctUlZuekI0c0JVbDZqRTByRDdJWnA3YVRlOUZ3MkdqTU4zVk1oQQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 17:43",
-     "aid": "d9bc3c5b0ea7"
-    },
-    {
-     "title": "산업은행, 퇴직연금·뱅킹 사이트 해킹…불법 접속 경로 차단·시스템 취약점 해소",
-     "publisher": "이코노미사이언스",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QUXJMcWVJendKWDlqTHJ0dUdfQUlubHZCbmoyOFNDQ014TG9Kc2ZLTkpROThFc1hnZXJybkQyRDJpcDZTV1Btall0SU1OU21nQWRyQnRXaGdUM2dZWGJhVVR4aVRVYnNNYk5EaDVzWQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 17:37",
-     "aid": "7bfb23929f7d"
-    },
-    {
-     "title": "산업은행 해킹 공격 받아 고객 216명 개인신용정보 유출 잠정 확인",
-     "publisher": "강원도민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sTDRpU1kzWjBPdFE0Rlk4cnZkWjRCc1ZLa0VNQmZIUzNNYU9aQXItQ3hicU42d0VRQTBfWUlYdWlXeDVTcVl5Q1N6Wkh2Z2cwU1d4bEh6TnlqNkd4cTZwRktPQWZ5aW8?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 17:25",
-     "aid": "3082323c2762"
-    },
-    {
-     "title": "산업은행 해킹으로 216명 개인정보 유출…“주민번호·계좌번호 포함”",
-     "publisher": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvMDI1dy1LWVA1SGEzUzNfRWNlTHlsYnp3TFFUTFVSenplTlpnYktpbGp4LXRQcWJOZGoxRjdvdXpqRTFDU1VMVGJpWlBGZEh5V1dYa2Z6RXBnbFE?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 17:21",
-     "aid": "9ee9154dce64"
-    },
-    {
-     "title": "산업은행 해킹에 216명 정보유출...주민번호 등 털려",
-     "publisher": "YTN",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MMUlxLTB4WE1TQ29KR0FGTi1xd0k3ZFNHaC11RWxLYUtPLWFCS2pDS28xcWFESnhHMG1ycUFJbzZEVHNEWnhOQkVZZlNQMVRtem96NTRjd3piM3ZLb1E?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 17:21",
-     "aid": "1ee07278e567"
-    },
-    {
-     "title": "산업은행, 해킹에 고객 216명 정보유출…주민번호·계좌번호 등",
-     "publisher": "아시아경제",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XMjQxOEJZYWVkcmtLXzNJcnc1c2JpZHNnSzNzVklCMzN3ZkdrNmpWZUFxMXpDZm8yQVRzSTFaWUdmajRDV1haRHktZ2VyeGh1eUtGX0t0ZlkwRUh5NzIxNA?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 17:09",
-     "aid": "ee66692301fe"
-    },
-    {
-     "title": "산업은행, 해킹에 고객 주민번호·계좌번호 등 정보 유출",
-     "publisher": "IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BaFR4dnlNMTd6Z18yLTdoSmdaWTdVNWNKV2tGUWJMelNDclhSX0E4cHRuMkVhZVFpWWN2R0ZldHp1aGRHN1cwcHNzbmt3WDhiTjl6MVFNV3JqOWpETWxtSFhLVkdQMGxfSEF3dnZOamzSAXRBVV95cUxPazVyRGI2bmVqX0VESjFaV2l2cmNmU05zbXM2TFhSYVlTTmlvNzFyR3hKQnkzRnZUMWVCX1ZTcDVGeXRSQWc0aUJZdWVrXzVCTk1lcDFtZFZNSzNMdC1uMGZydGI1amtELW5qMVBBSGxCUTdiSA?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 17:07",
-     "aid": "d6fd7e8c0f92"
-    },
-    {
-     "title": "산업은행 해킹으로 고객 216명 정보 유출…주민번호·계좌번호 포함",
-     "publisher": "아주경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrb2UxaUNvLXc1MFA4LWl0OUxtTFFCb0N3ZXBKNHpEcUhFeWpoZld1R1VQcENrUGhIQVVPZVVCNzNuNVN6MWVFSkFMWE5YVUNoUUJjUjhRaUN1d9IBWEFVX3lxTE9neDVrdjNlMDh4V21IbjI2TDFSOTFIamZ0TkNMcnM2RzdzOHRvRklHTXU4bEpyNUhybW9KaEV0OVVVaV9XRS02aGl5TGxkRkY2eTZnaXhySEs?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 17:06",
-     "aid": "29eb35f8f923"
-    },
-    {
-     "title": "산업은행, 퇴직연금·뱅킹 해킹에 사과…주민번호·계좌번호 유출",
-     "publisher": "데일리한국",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6amJ2WEczOFk5eVRjZmJKMkNqSHFtcUs3ZW93TXlBbkFNX1NhQUtJM1BBSEI3QzY5RldneFNFM2E4dUk2blBfaG1GS1l3LXpHTnNSaHV4ZnhnMU9HWGhUbWJXOWl1WDRmNnVIb0VlTdIBc0FVX3lxTFA4NllmY1ZvTWhJcEFfMEl6RkEwNXlxSmdGdHFQN1VaVkNhZlRfczdvQU9pcXFUWThEQnFmTU1ZOGFKNVlWMHFEMFhMZUhMd3hqZlBJUXBBZnFsLUZHM3lRV2RsZDVhZGZOM3ZKcFNycjBvYUE?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 17:04",
-     "aid": "1bd7f0afc6e6"
-    },
-    {
-     "title": "산업은행 고객 216명 정보 유출…주민번호·계좌번호 포함",
-     "publisher": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmOFhXWlpTbEZLSGY2RnRlZXhtdk4wZEZRUVNIY2RnQXVzZkFqb2JSNDI2Xy1wb1pWSmNQak0tQmQ3NWhPc3VXTk1MR2RKMHNTLU5TVXhpa1Q3b1VxUG0zVHJ4V3FRODA?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:57",
-     "aid": "1bb32689517a"
-    },
-    {
-     "title": "산업은행 해킹으로 고객 216명 정보 유출…금융당국 현장점검",
-     "publisher": "전남일보|진일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fdVZVZk1hY3pweHFNa2ZrS09MV0tISTFPbVdoZk1Xd3c4eDdtNG5pYjRXcldodXZaWHVjYW5fNmZZTnQ3WTBXVTN4ZGxYZG5oTjloSnNRSkt6UDF6TGJTTW1icEFvYl9EUG0zSmZ1WQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:50",
-     "aid": "4f15db80b60e"
-    },
-    {
-     "title": "산업은행 해킹에 216명 정보 유출…주민번호·계좌번호 포함",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tcVVwOW4zT1VpUjlVa20ydkNkWG9Sc0tITndkZHYtVWVRLTdHc3JOcW1Mb2pVUi14Y1hab0RxSXg1SVRjMzFMXzRGSHE5TnFUQXVUMDhjSEh0OEXSAWBBVV95cUxOc1dOXzZfNC1JLU5XWkxyQk9FUkM4LWkzTHRSSks2Tm9VV1liNF9sQmV6aWs2RGJnMUhfeDRVVGNDcGpqdHhiTHJqbWJxMWtQU3c3bnN4di1pV01lMVp5MEM?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:47",
-     "aid": "cedaf9325325"
-    },
-    {
-     "title": "산업은행 해킹…주민번호 등 개인신용정보 13종 유출",
-     "publisher": "시사저널",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MUjZtNGFuMS1ySXNtTTFVUGphSUNxQndyYXRYOG9jdFJreHdOMGh6TUYwUUxNblBrYXc2WF9oUlZydTRkRGZ6clJ4X0QwLW5xUXNtMzBYR1NMclQ4d1oxY3NiUlV3R0dhWm1GSGdHNNIBc0FVX3lxTE9OcElFZEc3QlFyZkJkcjl2eW1ueE03V3RxZElCOFpWU3F6RmVtZFNEdjdnSHRvUzB4TnljcGM1NjlaVEZoY2RteVN4b0tnakZWZzlnNWtYRTlzWWtJOEhsYlhQa0ItSW1zY1VJSWNRempkVzA?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:39",
-     "aid": "6604aa8df1ed"
-    },
-    {
-     "title": "산업은행 주민번호·계좌번호 포함 고객 정보 유출 확인, 유출 고객에 개별 안내",
-     "publisher": "비즈니스포스트",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XcXduSXdfa19DSUs1Ums3MUhIc01VY3l3OVQtOGhWYXZTNEJGZnFVdGtYaHVGVmllTzhyUVB1MWF5bjdoVzFTallILVdzZEpuVUtLNHFTTXdsbFdULV95cXhRNmdTVmZBT0FxbTlxYlROeUE?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:38",
-     "aid": "582cdc9e3ecb"
-    },
-    {
-     "title": "산업은행도 해킹 피해...개인정보 13종 유출",
-     "publisher": "신아일보",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KTERxQVpiOW56SGp1WU8zQUpYOVE4aWlhR2Y3VVA3VVdmaFJDUG9kR2VMTUJhLWczR1RvLWJ1elNjLWFoRmdNVnJWNFhYMUZZcWtHNGxfT1d0T2V2bXYwRVh3Z1AxQ0k2RGpGN2VQSGI?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:29",
-     "aid": "fb6f4488dcec"
-    },
-    {
-     "title": "이번엔 고객용 사이트…산업은행 해킹에 주민번호·직장정보까지 유출",
-     "publisher": "SR타임스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYMXJfWjhfcmRYTmxlV05pbzQ1aFlZbDZrNE9zbW9mMmgtakJDNE93MTFsMHkwRlRWN0Z0Q0poa2VrSnFpcmpTU1FyMDI0R0EtTVYySEtURmwyemhONHhkc19NeHh6MnplaG5z0gFrQVVfeXFMUFgxcl9aOF9yZFhObGVXTmlvNDVoWVlsNms0T3Ntb2YyaC1qQkM0T3cxMWwweTBGVFY3RnRDSmhrZWtKcWlyalNTUXIwMjRHQS1NVjJIS1RGbDJ6aE40eGRzX014eHoyemVobnM?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:27",
-     "aid": "c75c13a49a16"
-    },
-    {
-     "title": "산업은행 고객 200여명 정보 유출…주민번호·계좌까지 노출",
-     "publisher": "파이낸셜투데이",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02eEhLR1lnUFA0RGxrNmZmNk9qM1A5YXJDMFJNQVQxS2NzUGVZd1hQOXJqVHBnUXRfX0lOeS1DM3Nuam1qWVlSY0drcVBRcENPbjBjeEhjRlAtSmhnWU1FREJLMGgwdU96TVHSAW5BVV95cUxPOHJVNmlBV2NGWjE2VFZCOTl2aG5fbDhubW40Wkg0VFBRTy1OTEx5cWZCM3F6ODNlOG1jM2ZiNFh2RUNNQmtyQV9FNWo3SEZBdjBjUXd6dU85Yl9NRHp0TFdfY0FZT3VVbk5CTXkzZw?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 16:23",
-     "aid": "d24b935686fc"
-    },
-    {
-     "title": "[줌업] 산업은행 해킹 '주민번호부터 직장 연락처까지' 13개 항목 유출",
-     "publisher": "오늘경제",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HRTFSVkE0QW5UQVJ4OW9OM185TlExaTc1bFA3Zkp1YTBfYlpIamZNLVQxWG92S3I5OHZaVG15WUl2cDE0R0haeU10bm1EQ0dmNFl3enNkeE1DbExkZlEzaElaamlUUTF6OUVYUF9DRzZkN1U?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:48",
-     "aid": "ab59d38435d2"
-    },
-    {
-     "title": "산업은행도 ‘고객 주민번호·계좌번호’ 유출…금감원 현장점검",
-     "publisher": "시사1",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pVDZrM19RREx1cEx3NDdFYXhnUnFBNzREZG9rYUJtZFAzQ19SYlV1aVo0d0JnSzZtbnBSUEVIOHM5LVZ0ME9JUzdzRUtKYmhIUDlNMDVuSGRKUjNuanZxcQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:46",
-     "aid": "10680189e772"
-    },
-    {
-     "title": "산업은행 해킹 피해 확인…주민번호·계좌번호 등 13개 항목 유출",
-     "publisher": "ER 이코노믹리뷰",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lY01xUVJqTHFFdFpwRjJ0ZHZSN0hudFRhSHNnTWlsSjdSelRMdXdIZEpuclBnOGdXbzMyWTh6QW1fZ2h2OHlCdVotNzRubGZnMHAzZlQ2UmtaUjVRLXduZVhodDc5RTdERnNlVQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:15",
-     "aid": "e481b2ae47e9"
-    },
-    {
-     "title": "산업은행 해킹 피해 200여명 정보유출⋯계좌·주민번호까지 털렸다",
-     "publisher": "아이뉴스24",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zM1p0cVJlNWpJNjJoXzBRRW8tc1B3THlSdGt6UFVOWHdndk9DWVRGeXZ3c0JaVE5iaHFRQjl0S0tXSVdrZ3FIUTYtNA?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:10",
-     "aid": "9c1cbf6dcdd8"
-    },
-    {
-     "title": "산업은행 해킹에 고객 200여명 정보 유출…주민번호·계좌번호 포함",
-     "publisher": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxRC1Gck5xdDZuVjUwTXJ1dWgwSDBXQ1BPbE15X0F3Rm9EdXVFaWwtYVJ5ZHMyaGhfNGVMRnNoSEp2Qm9tYWhHR0ZfbkJhbFlfZWZGaE91dXlXWjFq?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 15:03",
-     "aid": "9b3fc3cc7ec9"
-    },
-    {
-     "title": "산업은행 해킹으로 주민번호·계좌번호 유출…금감원 현장점검",
-     "publisher": "아시아타임즈",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ad1VxMkJHZ1FkOFVmdk5QbGtSc3UzMEE5cS1BSzh0QUJRTlcxVEdvYmZ5SGhKQkZYMm9Xa1BSRnI4TWh3VmVWZm5aQW9yZE5wc1g2TUVyX0wwU3hDV1E?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:59",
-     "aid": "e1eec29b39d0"
-    },
-    {
-     "title": "산업은행 해킹 피해…고객 200명 주민번호·계좌번호 유출",
-     "publisher": "뉴스투데이",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hRUxVb212UkNFTTQyd0JoemxtV2NVc3lBWVlGc2ZrRzV1SmlkWEh6X2o3ZmJhSVRQa19LaUg1SFZDY0RmT3NrdElOcllfNXdZclR0VUVONTRwVmJUUUE?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:55",
-     "aid": "8d1db704df94"
-    },
-    {
-     "title": "산업은행도 해킹에 뚫렸다…주민번호·계좌정보까지 유출",
-     "publisher": "센트럴경제",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RVHdJU2dOOXJTQlYzRjdSelJJOHJ5RTNkU29Ra1A0MzV6R05hWjNzbmV6MTVPS3dWRVZZWHZPVVppZTZHYVhWQmU2VkdyNjE2TmNYbWo2dUNCeW5BbHBhVTFkUXpfLTTSAWpBVV95cUxOdDY2MGRFVlpEc0xVZzhYVDU2VUhxZkxGNmM0bUVNcTYySXZSY0s1ZmJuamZHcDJaekg4NndqWVBjck5aak4yTHU1NUo5SHBndlh4dDBBMWVld3JxdlJXVVI1OG53RzdTa0JR?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:52",
-     "aid": "bd284c56b832"
-    },
-    {
-     "title": "산업은행 해킹으로 주민번호·계좌번호 등 고객정보 유출…금감원 현장점검",
-     "publisher": "더팩트",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xU0EzdHlhckc2OTJxdnVOR1ZZWHRQLUhodVhjdzlfMWZWMjVjOG44Z000Y1lEckZaUkx4elBSVGhweU02S1YwYWhmTlFrbXA5Z3JiTkdOaFpSQdIBVEFVX3lxTE03NjIwMFpvXzZWdjBFdW54N0lhS1l3ejBfRDdsZVFreUJqa1ZKWG5odUFsdnhKczlmWHlnOEZTWGFGNUVxOUtBVnJuT09xc3hHNzQ2Zw?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:40",
-     "aid": "fef2673023e9"
-    },
-    {
-     "title": "산업은행 외부 해킹으로 고객 주민번호·계좌번호 등 13개 항목 유출",
-     "publisher": "아시아투데이",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EMHhsczcyNlRfMWlkQnZjZ0lYalpfa1czOGV0Wk1iODdRbENHVk1rcVFaUWZjQy15Qm5lQ1NTNzF4em9rZlhLZmhpTnZFc0gzb0w0cTN2RlIxRVdEa0dleExoTDZtOVdlNkg4RHFn?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:31",
-     "aid": "20f24fa6c9e4"
-    },
-    {
-     "title": "산업은행 해킹에 고객 약 200명 정보 유출…주민번호·계좌번호 포함",
-     "publisher": "파이낸셜포스트",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsQkRaRzRRYmJZQkdMZ2pFTGg0RkhlRWxNUmI5SFFKRk9pTmExOUozTjY1Mk01b2VobmRaaHR2NEZxRkU4UlItMWRGeWNmeTJNb1prb3RrelJHbjNsQW4waGNJTVFna1d4TzY4NVBIbnVoLWR3?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:29",
-     "aid": "45c44a8dffb9"
-    },
-    {
-     "title": "산업은행 해킹에 주민번호·계좌번호 유출…퇴직연금 정보까지 13개 항목",
-     "publisher": "소셜밸류",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aSDFvV2xwT2pkdXg1Mjc3QkFNSE52TERISjhqdkt4SDRiYXd2bHl6OTF6LWx5M21lUGpUMDlleHhmUTVtNUxxUDJrMVpqNC1qUFY5Y0lCUFh0X0tYeUp6SEh1Y9IBbEFVX3lxTE5EbjV6LUU3UW9jbnFaQWh6OGUzcjBvLW55ZTVja201XzlnUjNhWlVCN1JBVERjRDJCVHdIZlhvc2VoNkZUYVNrVVNCaGJIS2xEbXNCSVFlTUpFcm1hckI2UUlSUXpiTW9mWWhONQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:25",
-     "aid": "897e86c3bb81"
-    },
-    {
-     "title": "한국산업은행, 해킹으로 고객정보 유출…주민번호 등 13개 항목",
-     "publisher": "서울경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2MEZvalh2aElOQkZ3RDE3UEF1STBuZVNFRVNZSXlTdi1CUy1lXzNZRWoxSHBrb2JZdHhwN3pHMFlhcVFSb2RjQVJlVWdzNTRrSkZSeFFxSHJycFhJbFI1UEg4LU0?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:20",
-     "aid": "8c5afff63c13"
-    },
-    {
-     "title": "산업은행, 해킹에 주민번호·계좌번호 포함 … 13개 항목 피해 확인",
-     "publisher": "뉴데일리 경제",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03TlB0ZVNmTzFaNjZPYTdoU1BoOHZLSEtqY0FZVUVtZFctRkROM0RkQU91akl6RHU2Wnl0MHVTdFhNM3FoS3JvUERpeTloX2c1S3pKTHZrVV9mOVUwVG9FNnlkYWdFUko4cE5NU2piV1RDLVJ1Sm1oR21UWdIBgAFBVV95cUxNb0pxNmFoQlVrVFlQbVp4RTVGOF9IZkUzT3VkRHFvcUJXNXA4OHRDeFo4OVVvbllRMDJNZUVaZUtwblhEdjd3ZlliR0ZacmRPTmduN1ZqWGFMU1dqS1Jpa0JMYjhQNElZbmNVMmI3QU4tYThVUDVwTnRXZ1NQNTlfVQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 14:18",
-     "aid": "a9c754fc4546"
-    }
-   ],
-   "org_sector": "finance",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-04",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-04",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 216,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (국제뉴스 2026-12-07). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 97건을 하나의 사고로 묶었습니다. 최신 보도: “산업은행 해킹에 고객 216명 정보 유출…주민번호·계좌번호 포함” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-07"
   },
   {
@@ -2944,7 +2944,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 52건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 46건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -6934,137 +6934,77 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
-   "id": "auto-2026-12-07-4a844e03",
-   "org_name": "세종로컬푸드",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08 09:51",
-   "sources": [
-    {
-     "title": "세종로컬푸드, 개인정보 유출 확인…긴급 대응 나서",
-     "publisher": "세종포스트",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFVWNpUkpNbmxqT09aNnBUQjRnOHFMLV9BVi1TOWhGbGZNOUdLdUpBOUpjT29OWDNEZFFZaktsaG5CMTFFMHhuMVRLcmRHRFpyWVZRYVlmZXVaeVNvX01xTm1ENWRnSnJJ?oc=5",
-     "published_date": "2026-12-08",
-     "published_at": "2026-12-08 09:51",
-     "aid": "b0c6a5959a2c"
-    },
-    {
-     "title": "세종로컬푸드 개인정보 유출 정황…대표 “2차 피해 발생 시 배상 청구”",
-     "publisher": "대전인터넷신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8ydDAwZkdQUWRUU3N1ZVA1TlZ2OWYwdlMzWFJiVHdscFBsbDNxZHJqd1h5cjhraklVRnVONVJZa18tOVNTdXl4MXY0eUdnZw?oc=5",
-     "published_date": "2026-12-08",
-     "published_at": "2026-12-08 09:46",
-     "aid": "663cd184554b"
-    },
-    {
-     "title": "세종로컬푸드 회원·생산자 개인정보 유출 가능성…긴급 대응",
-     "publisher": "세종시민일보",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OMjlqdWRlSjZpcFQ5SURBUEZMc3FsNnRjMkhrRzdxSVFIZFR4NHlaQUlWdmJmQ29Kcmp2ZzhFUEgxdDBuRW1kR3BoTkFTVHNlaUtIMWhJZHhzczFzS3FMOTh0T19Kc2hsWHFpZHRudG1vZVE?oc=5",
-     "published_date": "2026-12-08",
-     "published_at": "2026-12-08 08:29",
-     "aid": "88f8565c46a5"
-    },
-    {
-     "title": "세종로컬푸드 회원·생산자 개인정보 유출 가능성…관계기관 조사",
-     "publisher": "경충일보",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FNFVrUXRrRXcwY3g3R0RrVldZazRfU1BzMURsQlFPbTVSZlB1NFhXbEhzLXQ4SkdlUDE5eHotX01yMUloTEh0a1gxa00yWkJadFQxTWZmWm0?oc=5",
-     "published_date": "2026-12-08",
-     "published_at": "2026-12-08 03:19",
-     "aid": "b7de8ca476e9"
-    },
-    {
-     "title": "세종로컬푸드, 위탁운영사 서버 침해로 개인정보 유출 정황",
-     "publisher": "충청뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1abnBXSVpSbW1LYnpyMUJXakE0Z252RTdqZFBSNzkxU052bU5od2wwQ0ctMU9DWkVjNVpwU011cWV5QmkxLUNoMXpyb2tyU3RRd3J4TjFfcXotaGlmUVVpb3FqdVJfT1lXRXNN?oc=5",
-     "published_date": "2026-12-08",
-     "published_at": "2026-12-08 00:18",
-     "aid": "1d94d1e0753a"
-    },
-    {
-     "title": "세종로컬푸드, 행복ICT DB 침해···회원·생산자 정보 유출 우려",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlVHRFTk9oc0tYcUpvbG1MZ2NLWER5QXFqNEZNUlU4YmZkWmkzRzFoWVZ4MmxfbzdyNXk3NG9LYmJiWk9TQ3RScHppVlo4U1pRbC1OTWk4c1dmYjc2Q3R6U0FSeURjbS0xUWI0?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 23:23",
-     "aid": "0ae838da61a1"
-    },
-    {
-     "title": "세종로컬푸드 서버 해킹 정황…회원·판매자 개인정보 유출 우려",
-     "publisher": "Dosya Haber",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zeXhGRXg2WjlYSUtqdm9aMmJmQld4bGhCYXJnSWtMNnBsSFZzOGg2MXV4SGVXcE9CYXBJckcxSHhjM3I1Qi1fb1ZkcEJXaHhGWllINmkwUmhTOHhtSUZ4bldidGE?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 22:06",
-     "aid": "f87cfadaa3cc"
-    },
-    {
-     "title": "세종로컬푸드 회원·생산자 정보 유출 가능성…해킹 정황",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sZERVUlZyRnRoZllkN0xaS2w2MmIyb0FTMmRxNllESlBmUy05Um8zQUtVRm1RWEEzZnd1bWFucDVuazBETEZTUU1MdXJURVZVVTZjSGNNdGxCQjB5ZC1NONIBeEFVX3lxTFA5NVplTVljTV96eTlEb3hTYzZpT1M5TEtuY2ZWLTNTV3RrY2VBMVF3eWc1MGZJN3hsRmJNY05qRDJ4TDg1OG9fcXVlLWU2b01RZ1g1ZDM3N2FJRkNOMGZSV2Z5NUMtSWtYa2g1X1dXQnBoeG82UVdkTA?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 21:46",
-     "aid": "b31118f0df8a"
-    },
-    {
-     "title": "세종로컬푸드㈜, 위탁업체 서버 침해로 개인정보 유출 가능성 확인…“긴급 대응 착수”",
-     "publisher": "중부매일",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pSkRza3hPNzBEN3g1OTh6U2dDNEtLNFZkWGhxU3kzVlNiY3MyMmVFQnl5a2d6X2V3Vk9RZ3NjQ2FHeUZCcG1HbHViM0N4MnhqRzFXZFFaZnliaVFORV8wYUphclJlU3F4YXRQRDRn0gFuQVVfeXFMTWlKRHNreE83MEQ3eDU5OHpTZ0M0S0s0VmRYaHFTeTNWU2JjczIyZUVCeXlrZ3pfZXdWT1Fnc2NDYUd5RkJwbUdsdWIzQ3gyeGpHMVdkUVpmeWJpUU5FXzBhSmFyUmVTcXhhdFBENGc?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 21:43",
-     "aid": "85545f5d5228"
-    },
-    {
-     "title": "세종로컬푸드 개인정보 유출 우려…위탁업체 서버 뚫려",
-     "publisher": "뉴데일리 충청세종",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvYWtIZFRiQVpuQzVqNld6Mk05T2NuWE1QdFVsdktHcW8tUnRNY3k2M2dVLURPOGdKVktqZzZBOFVYdWtBZVNwNUVCRzJ0UmdudHlEV21kZllraWNLNWx5RkNnX0xwR0c4YzFCWjkwSzJMTVpHZEYxZExB0gF_QVVfeXFMTmt5ejUzbnNmc0VnOHpDbndNT0Y0VHhEMDR0aFZrbktWcGJ5bW9ENUNuSFJORzJkbGYyV3d3Y2ZGNUFiS3g1cjJkZmVfajJrbXJKZUVWZVhTSmhsQ3IxTGVGMGszYXhNV0xDeVNuRzlJeXF1bTdMWEpHVS0tWW52UQ?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 21:33",
-     "aid": "9638417d010d"
-    },
-    {
-     "title": "세종로컬푸드 회원 이름·주소 등 유출 정황…관계기관 신고",
-     "publisher": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZVi10aVktMnNYTEJQR0h3WXJ5WTFvdWxuTDlGWnJHdUc3YTVJZWZ4S2ZySk9KY3JfRXY5SEcxRkFUdTl2WE9VVUpjMA?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 20:19",
-     "aid": "e828832fb656"
-    },
-    {
-     "title": "세종로컬푸드, 시스템 서버 침해 신고…회원·판매자 정보 유출 정황",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vYmV4QzFKbDB5cE10YlBDckJSWDZWalBJYUFhZ09OLWY5bGZYenNQVVp3S3FtMHNmOVp6SzhxWmhiVS0tS3B0emtOWnloQlo2bFlQcmpMeFp0UTDSAWBBVV95cUxOb1R0RDNCYVpJTFp1cFhyOHEtSGtYOHk3bktXa2J4VHVnSmZIYzNwbUh6ckFQbFlPVEZZV01LajNFRjlZOGY3NHFBTTFXOXllcHBNWkFxY0llckRJYnRRbXo?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 20:02",
-     "aid": "2cf2d9a75f29"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "possible",
-   "occurred_date": "2026-12-07",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-07",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "세종로컬푸드, 개인정보 유출 확인…긴급 대응 나서",
-   "description": "구글 뉴스에서 자동 수집한 보도 12건을 하나의 사고로 묶었습니다. 최신 보도: “세종로컬푸드, 개인정보 유출 확인…긴급 대응 나서” (세종포스트). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-08"
-  },
-  {
    "id": "auto-2026-12-07-71ab7340",
    "org_name": "파르나스호텔",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08 09:32",
+   "last_seen": "2026-12-08 11:46",
    "sources": [
+    {
+     "title": "파르나스호텔, 해킹으로 고객 개인정보 유출",
+     "publisher": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2ajFkZjdjbGI5ZXRkX2U1b3dIcVo3a1dQOEoxRG9pamxsNDdMWGcxdjRNZHp3N3lNaGNwN0VueVBDSnh4TUZaQ2RVUC1Mdw?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 11:46",
+     "aid": "47631cbbc463"
+    },
+    {
+     "title": "파르나스호텔, 해킹으로 예약정보 등 고객정보 유출",
+     "publisher": "금융소비자뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DQ0FzUkRqMjV4clBDeHY0dHJOVjdfUHhEVW51M2dtSW5pOU5xWFhTOVhERHUwcGNmUTY3NW13LV9JbV9QVERkLWJqNTc1S04xdHdGM0ZObnBzRUtCbmw2Yi13S2E5V2lhRXc?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 11:25",
+     "aid": "7900ee5dbc4a"
+    },
+    {
+     "title": "9월엔 회원정보, 이번엔 예약정보…파르나스호텔 또 뚫렸다",
+     "publisher": "더팩트",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03NDh5NWhhbGcyQmZkS0MwVUM5aVc1M3NmYVdYbjlqLWdmekNnSTA4QTlyUzBUdlpsZDZ6RXBXcHAzb04xRGdraW5JUl91Wkh2TlhCSNIBVEFVX3lxTE03NDh5NWhhbGcyQmZkS0MwVUM5aVc1M3NmYVdYbjlqLWdmekNnSTA4QTlyUzBUdlpsZDZ6RXBXcHAzb04xRGdraW5JUl91Wkh2TlhCSA?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 11:19",
+     "aid": "91ee1a5d5fa6"
+    },
+    {
+     "title": "파르나스호텔, 또 개인정보 유출…9월 해킹 이어 석 달 만에 또 구멍",
+     "publisher": "디지틀조선일보",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSk0zTHZoaXBiUW5LM2w2cFlabUtOVU9JLU84ZTYzVHEzSzUxV0I4M3ZMcTFJQnN0RzZTN3E2VzB5Z25fZEZjeTAwanN0dmdJRDhMSzRuSk92Tlp6RG1UU2tqWG8tdjJ1TzUwS0xNZlAwREwwUk9jTWRTdDZ0SUl4UzJaU3h2OE3SAXtBVV95cUxOckFKV2lTaXNCSXZYWUNBcGd3OHdOTi00bnQzc2h4cm13bE1aVGx4UlNLWGQ2MTVkTk1jQmR6TzFqVVRpc0JfeE1CLW1lbTZpV0ZycDNjM1VvQWdFUnpzbU81RklLaTVhNjM4ZGdrZFluclJUTlRYeFVGUHc?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 10:36",
+     "aid": "e703c8bc73eb"
+    },
+    {
+     "title": "파르나스호텔 해킹…연락처·룸서비스 이용정보까지 유출",
+     "publisher": "시사저널",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mVjBlN3RHZlctQ09ISFZGdWk2azNVZkVwMVE2ZjFCa1RWNjdTWDVqSUdlZk9uempmd1JrcVZwazdFX0JtV0ZWMXNhNjhkYXRXc05ySEQ5QkxteHpha2RkSEdWbllIbVg2YzhEQ2VsNNIBc0FVX3lxTE1BUEFiNmFydWZaZkJfampFc25SbkxIbHhJLWl5ZWthVV9mcUc2RkZDcnh4Q3luTi1WQUI0X0d0ZFR5WWZSenlOcWRvUkhjWkNMM3VnR05EX1pieHJWUFRfX2ZiMkk3MHQwQXc5Y1hEZE9QRmc?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 10:34",
+     "aid": "174607183f49"
+    },
+    {
+     "title": "파르나스호텔앤리조트, 해킹으로 고객 개인정보 유출…“예약금·추가 결제 요청 주의”",
+     "publisher": "헬스케어N",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UbXBURVM0c2haMmF2eU51MkNUV0VRMG8tX21FOXNRLTlrUElPQ0VhWGdlYzhFcVozaDg0R3U0UU9ybEwycllMR2tEZ3VzdGVyZUJ6SlBpX05zRVQ4NThkVzJIdTE0Q3djaFR1ZlMyWlg5T01B?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 10:33",
+     "aid": "d12cc0987fc0"
+    },
+    {
+     "title": "파르나스호텔앤리조트 해킹…고객 개인정보·예약정보 유출",
+     "publisher": "아시아타임즈",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Dc1ZiN1k5QUY0WF9BUVhPRkltakhxTXN2RW1oV19EbF9wN1E3TnFfVTFzRDd3MkQxdnZ4TmE3eW11aWJKUV8ydTU3OVcwcGJWd3BpZnFRTTc1cy1BM0E?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 09:50",
+     "aid": "4065fc0f9d07"
+    },
+    {
+     "title": "파르나스 고객 정보 유출…식음업장 예약·연락처 포함됐다",
+     "publisher": "디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xcDdxRVRIV0JnVlVUREhiZ2hac2JBYUpVSU5VUnA2aTFhZ1RvOTk1UThESlZyZUNhb3dCVDNPRGpTNnp4Qmp1UWo2aUJZcHdCd1ZlakJJV1MyRFRYeU42eVQwOHo?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 09:46",
+     "aid": "77adff1941e7"
+    },
     {
      "title": "파르나스호텔 또 해킹당했다…9월 멤버십 이어 12월 식음 예약정보 유출",
      "publisher": "데일리시큐",
@@ -7120,6 +7060,22 @@ window.SIT_AUTO = {
      "published_date": "2026-12-08",
      "published_at": "2026-12-08 08:25",
      "aid": "383b2b0de9e2"
+    },
+    {
+     "title": "파르나스호텔 해킹 사고…고객 이름·연락처·예약정보 유출",
+     "publisher": "한국NGO신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55UnlaOEt0cjNhSDdhcmVTZDY4bVhPc0dyM3RxYzZoT0lCcjZxa1gxTDNOUDE0bng4OXlxc3VlcDlaUEQySHFIVEUtdFdLaEgzRDZWY2pRTWZMbFJiVE1VanM2LUlTYmxX?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 08:24",
+     "aid": "7def759a29ba"
+    },
+    {
+     "title": "파르나스호텔 고객 정보 유출…이름·연락처·예약정보 포함",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WX2gtd2VVVG5WajUtVGlrdmwzM29nMU4yQjJMVTZCM0lYUGhhYXJXODEwczZHNGozNUtXNGk2TUVSUm1pNWkySlNEendhTWFuX1R4b2ZPZHRCUVZZaEJhT2Jmd2hfbWs?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 08:23",
+     "aid": "1d7eccd55213"
     },
     {
      "title": "파르나스호텔, 해킹으로 정보 유출…고객 이름·연락처·예약정보 유출",
@@ -7241,8 +7197,212 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "파르나스호텔 또 해킹당했다…9월 멤버십 이어 12월 식음 예약정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 20건을 하나의 사고로 묶었습니다. 최신 보도: “파르나스호텔 또 해킹당했다…9월 멤버십 이어 12월 식음 예약정보 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "파르나스호텔, 해킹으로 고객 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 30건을 하나의 사고로 묶었습니다. 최신 보도: “파르나스호텔, 해킹으로 고객 개인정보 유출” (전자신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-08"
+  },
+  {
+   "id": "auto-2026-12-08-d47cc57b",
+   "org_name": "대웅제약",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08 11:03",
+   "sources": [
+    {
+     "title": "이창재 대웅제약 대표, 그룹 전산망 무단 접속…임직원·협력사 정보 유출 가능성 통지",
+     "publisher": "CEO저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0RTk5WWVMS0RYdkZLWFNSWjNDQjVtcHBJZ2JCRUhQQ3RpMXhMaXJaNjdxQWlxaFlMNEp2OHRXdDZkREFaQ2g3RExLcXJmbWl0cVp4dldfZURqRTJjNFV4TVdvZ012bDTSAWtBVV95cUxPakc1SzhhZWREWUU3eHJsZlc2b2ZoSzB0ZktJcE9rVFpuS0VacUlzNnY0akRNUk44d29FOW40QzYzNTE1bUNmWmk2M1pRWGFDT0ZCdnJTZXk3Z3VPQUk1WnJaR1dsQk96SzVMMA?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 11:03",
+     "aid": "a7b2965c76a5"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "possible",
+   "occurred_date": "2026-12-08",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-08",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "이창재 대웅제약 대표, 그룹 전산망 무단 접속…임직원·협력사 정보 유출 가능성 통지",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “이창재 대웅제약 대표, 그룹 전산망 무단 접속…임직원·협력사 정보 유출 가능성 통지” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-08"
+  },
+  {
+   "id": "auto-2026-12-02-0637e000",
+   "org_name": "KB국민은행",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-08 10:50",
+   "sources": [
+    {
+     "title": "\"우리만 뚫렸나\"… 대규모 정보유출 사태에 국민은행 '면피성 발언' 논란",
+     "publisher": "경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiYUVwQVpTRGdsejZhNHFjNG9BZGM5blA4NmZzamtMeTMzMVpDVnNZN2M5QVJyRUtDZ1hPSklVMnM2djd2SXNGUk94LVR3cVBXaUlpU3hJS3dtZW1XSGJ6WGZn?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 10:50",
+     "aid": "d946d59bcd54"
+    },
+    {
+     "title": "KB국민은행·OK금융 인니, 해킹 방지 위해 IT 투자 강화",
+     "publisher": "더구루",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wQUM4LUZaelNscjEzSVlPUF9fX0p4aDN2emIwWEMwRzRQYllXdGNudW93YmpRNTJrbkRCVTFOU1JpR2NnT1FLR055TC1lR0tsLU10QXJSWk1lQlo4Unc?oc=5",
+     "published_date": "2026-12-02",
+     "published_at": "2026-12-02 08:57",
+     "aid": "c719a47d2c33"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "\"우리만 뚫렸나\"… 대규모 정보유출 사태에 국민은행 '면피성 발언' 논란",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “\"우리만 뚫렸나\"… 대규모 정보유출 사태에 국민은행 '면피성 발언' 논란” (경기신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-08"
+  },
+  {
+   "id": "auto-2026-12-07-4a844e03",
+   "org_name": "세종로컬푸드",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-08 09:51",
+   "sources": [
+    {
+     "title": "세종로컬푸드, 개인정보 유출 확인…긴급 대응 나서",
+     "publisher": "세종포스트",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFVWNpUkpNbmxqT09aNnBUQjRnOHFMLV9BVi1TOWhGbGZNOUdLdUpBOUpjT29OWDNEZFFZaktsaG5CMTFFMHhuMVRLcmRHRFpyWVZRYVlmZXVaeVNvX01xTm1ENWRnSnJJ?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 09:51",
+     "aid": "b0c6a5959a2c"
+    },
+    {
+     "title": "세종로컬푸드 개인정보 유출 정황…대표 “2차 피해 발생 시 배상 청구”",
+     "publisher": "대전인터넷신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8ydDAwZkdQUWRUU3N1ZVA1TlZ2OWYwdlMzWFJiVHdscFBsbDNxZHJqd1h5cjhraklVRnVONVJZa18tOVNTdXl4MXY0eUdnZw?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 09:46",
+     "aid": "663cd184554b"
+    },
+    {
+     "title": "세종로컬푸드 회원·생산자 개인정보 유출 가능성…긴급 대응",
+     "publisher": "세종시민일보",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OMjlqdWRlSjZpcFQ5SURBUEZMc3FsNnRjMkhrRzdxSVFIZFR4NHlaQUlWdmJmQ29Kcmp2ZzhFUEgxdDBuRW1kR3BoTkFTVHNlaUtIMWhJZHhzczFzS3FMOTh0T19Kc2hsWHFpZHRudG1vZVE?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 08:29",
+     "aid": "88f8565c46a5"
+    },
+    {
+     "title": "세종로컬푸드 회원·생산자 개인정보 유출 가능성…관계기관 조사",
+     "publisher": "경충일보",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FNFVrUXRrRXcwY3g3R0RrVldZazRfU1BzMURsQlFPbTVSZlB1NFhXbEhzLXQ4SkdlUDE5eHotX01yMUloTEh0a1gxa00yWkJadFQxTWZmWm0?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 03:19",
+     "aid": "b7de8ca476e9"
+    },
+    {
+     "title": "세종로컬푸드, 위탁운영사 서버 침해로 개인정보 유출 정황",
+     "publisher": "충청뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1abnBXSVpSbW1LYnpyMUJXakE0Z252RTdqZFBSNzkxU052bU5od2wwQ0ctMU9DWkVjNVpwU011cWV5QmkxLUNoMXpyb2tyU3RRd3J4TjFfcXotaGlmUVVpb3FqdVJfT1lXRXNN?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 00:18",
+     "aid": "1d94d1e0753a"
+    },
+    {
+     "title": "세종로컬푸드, 행복ICT DB 침해···회원·생산자 정보 유출 우려",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlVHRFTk9oc0tYcUpvbG1MZ2NLWER5QXFqNEZNUlU4YmZkWmkzRzFoWVZ4MmxfbzdyNXk3NG9LYmJiWk9TQ3RScHppVlo4U1pRbC1OTWk4c1dmYjc2Q3R6U0FSeURjbS0xUWI0?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 23:23",
+     "aid": "0ae838da61a1"
+    },
+    {
+     "title": "세종로컬푸드 서버 해킹 정황…회원·판매자 개인정보 유출 우려",
+     "publisher": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zeXhGRXg2WjlYSUtqdm9aMmJmQld4bGhCYXJnSWtMNnBsSFZzOGg2MXV4SGVXcE9CYXBJckcxSHhjM3I1Qi1fb1ZkcEJXaHhGWllINmkwUmhTOHhtSUZ4bldidGE?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 22:06",
+     "aid": "f87cfadaa3cc"
+    },
+    {
+     "title": "세종로컬푸드 회원·생산자 정보 유출 가능성…해킹 정황",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sZERVUlZyRnRoZllkN0xaS2w2MmIyb0FTMmRxNllESlBmUy05Um8zQUtVRm1RWEEzZnd1bWFucDVuazBETEZTUU1MdXJURVZVVTZjSGNNdGxCQjB5ZC1NONIBeEFVX3lxTFA5NVplTVljTV96eTlEb3hTYzZpT1M5TEtuY2ZWLTNTV3RrY2VBMVF3eWc1MGZJN3hsRmJNY05qRDJ4TDg1OG9fcXVlLWU2b01RZ1g1ZDM3N2FJRkNOMGZSV2Z5NUMtSWtYa2g1X1dXQnBoeG82UVdkTA?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 21:46",
+     "aid": "b31118f0df8a"
+    },
+    {
+     "title": "세종로컬푸드㈜, 위탁업체 서버 침해로 개인정보 유출 가능성 확인…“긴급 대응 착수”",
+     "publisher": "중부매일",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pSkRza3hPNzBEN3g1OTh6U2dDNEtLNFZkWGhxU3kzVlNiY3MyMmVFQnl5a2d6X2V3Vk9RZ3NjQ2FHeUZCcG1HbHViM0N4MnhqRzFXZFFaZnliaVFORV8wYUphclJlU3F4YXRQRDRn0gFuQVVfeXFMTWlKRHNreE83MEQ3eDU5OHpTZ0M0S0s0VmRYaHFTeTNWU2JjczIyZUVCeXlrZ3pfZXdWT1Fnc2NDYUd5RkJwbUdsdWIzQ3gyeGpHMVdkUVpmeWJpUU5FXzBhSmFyUmVTcXhhdFBENGc?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 21:43",
+     "aid": "85545f5d5228"
+    },
+    {
+     "title": "세종로컬푸드 개인정보 유출 우려…위탁업체 서버 뚫려",
+     "publisher": "뉴데일리 충청세종",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvYWtIZFRiQVpuQzVqNld6Mk05T2NuWE1QdFVsdktHcW8tUnRNY3k2M2dVLURPOGdKVktqZzZBOFVYdWtBZVNwNUVCRzJ0UmdudHlEV21kZllraWNLNWx5RkNnX0xwR0c4YzFCWjkwSzJMTVpHZEYxZExB0gF_QVVfeXFMTmt5ejUzbnNmc0VnOHpDbndNT0Y0VHhEMDR0aFZrbktWcGJ5bW9ENUNuSFJORzJkbGYyV3d3Y2ZGNUFiS3g1cjJkZmVfajJrbXJKZUVWZVhTSmhsQ3IxTGVGMGszYXhNV0xDeVNuRzlJeXF1bTdMWEpHVS0tWW52UQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 21:33",
+     "aid": "9638417d010d"
+    },
+    {
+     "title": "세종로컬푸드 회원 이름·주소 등 유출 정황…관계기관 신고",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZVi10aVktMnNYTEJQR0h3WXJ5WTFvdWxuTDlGWnJHdUc3YTVJZWZ4S2ZySk9KY3JfRXY5SEcxRkFUdTl2WE9VVUpjMA?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 20:19",
+     "aid": "e828832fb656"
+    },
+    {
+     "title": "세종로컬푸드, 시스템 서버 침해 신고…회원·판매자 정보 유출 정황",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vYmV4QzFKbDB5cE10YlBDckJSWDZWalBJYUFhZ09OLWY5bGZYenNQVVp3S3FtMHNmOVp6SzhxWmhiVS0tS3B0emtOWnloQlo2bFlQcmpMeFp0UTDSAWBBVV95cUxOb1R0RDNCYVpJTFp1cFhyOHEtSGtYOHk3bktXa2J4VHVnSmZIYzNwbUh6ckFQbFlPVEZZV01LajNFRjlZOGY3NHFBTTFXOXllcHBNWkFxY0llckRJYnRRbXo?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 20:02",
+     "aid": "2cf2d9a75f29"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-07",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-07",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "세종로컬푸드, 개인정보 유출 확인…긴급 대응 나서",
+   "description": "구글 뉴스에서 자동 수집한 보도 12건을 하나의 사고로 묶었습니다. 최신 보도: “세종로컬푸드, 개인정보 유출 확인…긴급 대응 나서” (세종포스트). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-08"
   },
   {
@@ -8842,6 +9002,14 @@ window.SIT_AUTO = {
      "aid": "97b638f43a74"
     },
     {
+     "title": "NHN클라우드, 광주 데이터센터 해킹 발생…개인정보 유출·추가 피해 확인 중",
+     "publisher": "금융경제신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSMV8zNGJKdVBCNFYwd0JyaTBNb1FVdEJEdTVXZUY0VjQzUWp1Nk9rUXJUVkhJaklwYUlHQkhyZ19pSXlTTGFxQ0ZMVVFObmNqbFN4NHBSS2IwNUxNazhrS1h2YlAta3ZsTXlqVNIBb0FVX3lxTE9aWUNVWHdXMjRCUzdyVHQ0MXlRT09PRk9FSktzdEZfaFNNeFk4N1JHU2lhTHZJVE9NdzQ3ZmI1V2J6TGlHZ09ZNlFQUG1SamxaN2lsNXQ1Zk9wdVlCWVMtVExyLWt3bnV0VEdiaGNaVQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 09:44",
+     "aid": "86c4e7c76abe"
+    },
+    {
      "title": "NHN클라우드, 국가 AIDC 첫 해킹 사고 … “현재까지 개인정보 유출 無”",
      "publisher": "뉴데일리 경제",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GbmJfcHlrSXZuanlsS0VHa2pjNHRyR3o1QkpDU3RYV2MwM3kzRUxXZXBpYTdwOHRRRnF4YWJ2VTluUm9acjNiSG5XMTZVQUNBbzFkWUdfZmJSem9rWTMySW05YlhYcVRZeFRBZlNkUVhFeDdFS3ZER2lpRdIBgAFBVV95cUxNTmdvc1U4STNLUWFYenhGa0xmODlMcjRqSVdJX09jaUpwOUEzbXBrZVlwVk9pU0Y1TWhmaDZHblRJd2JfZTdpZXEwdU1waVB4R3BVUU5PY20xbFpnXzNhT0lVUWI0OHZuVDd5cDV6YmpMckVDQXZackhiWng5NkctWQ?oc=5",
@@ -8898,7 +9066,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NHN두레이 이어 NHN클라우드 해킹... 엔비디아 GPU 드라이버 취약점 때문",
-   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “NHN두레이 이어 NHN클라우드 해킹... 엔비디아 GPU 드라이버 취약점 때문” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 11건을 하나의 사고로 묶었습니다. 최신 보도: “NHN두레이 이어 NHN클라우드 해킹... 엔비디아 GPU 드라이버 취약점 때문” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-07"
   },
   {
@@ -11619,42 +11787,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "에프앤가이드, 고객 휴대전화번호 유출…\"이용·문의 과정서 제공받아\"",
    "description": "구글 뉴스에서 자동 수집한 보도 18건을 하나의 사고로 묶었습니다. 최신 보도: “에프앤가이드, 고객 휴대전화번호 유출…\"이용·문의 과정서 제공받아\"” (지디넷코리아). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-02"
-  },
-  {
-   "id": "auto-2026-12-02-0637e000",
-   "org_name": "KB국민은행",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02 08:57",
-   "sources": [
-    {
-     "title": "KB국민은행·OK금융 인니, 해킹 방지 위해 IT 투자 강화",
-     "publisher": "더구루",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wQUM4LUZaelNscjEzSVlPUF9fX0p4aDN2emIwWEMwRzRQYllXdGNudW93YmpRNTJrbkRCVTFOU1JpR2NnT1FLR055TC1lR0tsLU10QXJSWk1lQlo4Unc?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 08:57",
-     "aid": "c719a47d2c33"
-    }
-   ],
-   "org_sector": "finance",
-   "incident_type": "hacking",
-   "pii": "none",
-   "occurred_date": "2026-12-02",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-02",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "KB국민은행·OK금융 인니, 해킹 방지 위해 IT 투자 강화",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “KB국민은행·OK금융 인니, 해킹 방지 위해 IT 투자 강화” (더구루). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-02"
   },
   {
@@ -17471,6 +17603,14 @@ window.SIT_AUTO = {
   ],
   "2026-11-samsung-securities": [
    {
+    "title": "[단독] 금감원, 삼성증권·제주은행 현장점검 중…해킹대응TF 본격화",
+    "publisher": "노컷뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56RWs2VWpZUU1UY2dYUlhUNjhENlJHYl9UelQ2WnJNeERSd2p2MHFWLXRDcmVaQkppbjVtRlUwaHhLOXM1Qm8xWXBjQ2lGZ1JSLWc?oc=5",
+    "published_date": "2026-12-08",
+    "published_at": "2026-12-08 10:30",
+    "aid": "a1810809e842"
+   },
+   {
     "title": "삼성증권, 정보유출 관련 고객보호 강화 방안 마련",
     "publisher": "센머니",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZTXRXUm1hM3VGX1JiLWJZNWFIODRpRzJ0eEhEWGVJWThQcGhGcTI3UU42VE5Hc0hDV0ZaeTBibTRmTVBDQXJtc2t3MWVxS3Yyem9IUlYwT3Q3T3YtM2NkRWtRU044X2hMVFNRNg?oc=5",
@@ -17581,6 +17721,14 @@ window.SIT_AUTO = {
     "published_date": "2026-12-04",
     "published_at": "2026-12-04 17:43",
     "aid": "37b7979d3ddf"
+   },
+   {
+    "title": "삼성증권, 정보 유출 고객 전원에 3만원씩 보상…이달 내로 지급",
+    "publisher": "아주경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aSnRtQ0dDR0MwcnljM2d4X0J3dFpNTmpwQ3k4ZjZSWl8xU2Vrb05ZVXgtLWpsdFBLVWo4U2VjVzVGRFBobElpYmlNZHZLa0VScUwzTFFKNk16d9IBWEFVX3lxTE10NnI1d24zQ182OFRYVHQwNi1peE53VDdwWFprRVVQU3B1RmgtZmlxY3NtcmFiZjRadkxhdjB5elN3QmxtQjNCa1FJSERCd3V1eTNlMmQ5c3A?oc=5",
+    "published_date": "2026-12-04",
+    "published_at": "2026-12-04 17:36",
+    "aid": "4f3efeb2f190"
    },
    {
     "title": "삼성증권, 개인정보 유출 고객에 3만원 지원",
@@ -17773,22 +17921,6 @@ window.SIT_AUTO = {
     "published_date": "2026-12-04",
     "published_at": "2026-12-04 15:54",
     "aid": "3db4aa377df8"
-   },
-   {
-    "title": "삼성증권, 정보유출 고객에 3만원·보상보험…2차 피해 전액 보상",
-    "publisher": "뉴시안",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vRHhwSUtPMDh4OUc0eDZGdEsxd2dtWnhTaUdaclAtUWhONm9ETmhhb0NTM05KWWlMSTQ1eUpRNllodWNUY3l0RXBPcEtDNXIzeHdSQUxQTkhHWGh3X080aXdIQkpZQ08weG5qYw?oc=5",
-    "published_date": "2026-12-04",
-    "published_at": "2026-12-04 15:53",
-    "aid": "3fca24103500"
-   },
-   {
-    "title": "삼성증권, 개인정보 유출 사고 관련 고객 보호·지원 방안 발표",
-    "publisher": "메가경제",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00OTNEZTIxNGI1RUN3bjBRb1UzeUZZTGNBa3BuYkNHaWhFbmgwOWQ3d0ZVWjByTXV3cUt0M19DRDg2c3A2UlRvOXpNQUdQQmlxSGhZSVVVNVhEeHdJWDVEdWFPUm9KTHlmZ1lYZU40OWFBQlAx0gFyQVVfeXFMTkYzSWNFdUJnWEFUbGoyR3lGLTdUcjJ0dnZTTFFMa091TGFpbTVNN2RWb3pwejlGbEVvWmZ2SnE5VjViX3FRMWFXQ21PcWRBVEg4VFcxc1BpMlpweXEzSzBVcE9id3QyRHV5NTBQQV80LVZ3?oc=5",
-    "published_date": "2026-12-04",
-    "published_at": "2026-12-04 15:46",
-    "aid": "fe15096828d0"
    }
   ],
   "2026-11-hana-savings": [
