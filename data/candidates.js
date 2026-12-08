@@ -1,7 +1,253 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-08T08:07:36+09:00",
+ "generated_at": "2026-12-08T10:15:55+09:00",
  "items": [
+  {
+   "id": "b0c6a5959a2c",
+   "title": "세종로컬푸드, 개인정보 유출 확인…긴급 대응 나서 - 세종포스트",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFVWNpUkpNbmxqT09aNnBUQjRnOHFMLV9BVi1TOWhGbGZNOUdLdUpBOUpjT29OWDNEZFFZaktsaG5CMTFFMHhuMVRLcmRHRFpyWVZRYVlmZXVaeVNvX01xTm1ENWRnSnJJ?oc=5",
+   "source": "세종포스트",
+   "published": "2026-12-08 09:51",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
+   "id": "663cd184554b",
+   "title": "세종로컬푸드 개인정보 유출 정황…대표 “2차 피해 발생 시 배상 청구” - 대전인터넷신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8ydDAwZkdQUWRUU3N1ZVA1TlZ2OWYwdlMzWFJiVHdscFBsbDNxZHJqd1h5cjhraklVRnVONVJZa18tOVNTdXl4MXY0eUdnZw?oc=5",
+   "source": "대전인터넷신문",
+   "published": "2026-12-08 09:46",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
+   "id": "87d405f7c98b",
+   "title": "파르나스호텔 또 해킹당했다…9월 멤버십 이어 12월 식음 예약정보 유출 - 데일리시큐",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QWjFmNFhPVjU1WHFWYmRtYmRhRXAtT2o3NTBnRkV3bC16dnRYY0ZKSlE4MEl3dDhsMVJnX3NmbVVDVzFKVVZNS1dZSjc1R19JcUVacGZDYUU3czdwMGpUXzRVcHR2S2lCTmE4dQ?oc=5",
+   "source": "데일리시큐",
+   "published": "2026-12-08 09:32",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
+   "id": "5d2114510193",
+   "title": "파르나스호텔, 또 개인정보 유출 … 식음 예약 시스템 해킹 - 뉴데일리 경제",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fZjBtWjV1VVhLUXRjeVd4ZldlSVFZeEkzNk5WRm45emVkRjJsV2lVVG5rTU5zQWRGYnU5YWxlYzNuVnMzaE9RbEVmRjJjR0lhN2NWT3ZVZmRCRVFYYXhzMmdhT0NOTW1oekZEbTZ4aVh3Rlh5TURsUGtmSdIBgAFBVV95cUxQbWFLMXlMSmszODVPSEdNXzV1MGNEVW52dXZSdkZhbTFfYXNDN1MzcjZsTGNDcF80azFfbTNGNUJNZzVUaDhCUm14LXJQYWpsSXZrTE1QTjB6cFZmQ1pubEVXMkV5WmJ3VEhkMU1WbnJVZjJaZ09WRlZVaHFRWjlIQg?oc=5",
+   "source": "뉴데일리 경제",
+   "published": "2026-12-08 09:15",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "bb064ae6eb74",
+   "title": "“이름·연락처 싹 탈렸다”…파르나스호텔, 개인정보 유출 ‘비상’ - 문화일보",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvTDczeWd1MjE2V3N1M3l2SENTSnJ2c1llem1ueDlyVTFYcE4wVnFtVlA5NVFpSW9FdGhCZi1NVl9GN0pPSHRwbzNuV2k1Yl9W?oc=5",
+   "source": "문화일보",
+   "published": "2026-12-08 09:09",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "810b48954de0",
+   "title": "파르나스호텔, 두 달여 만에 또 해킹…보안 점검에도 고객 개인정보 유출 - 지이코노미",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSMUlOQmpoRHhhYUljSGJmTTlvamM5RWtFeTZhdFg4NTdYdWhDMlZMcmg1U0pHaTRBVUUxemZvR3R0Z0NmTFAzSGRKMjFJS3RrVXFNSUNFakNxaDRhR0w5aS1Jbm9BRkE?oc=5",
+   "source": "지이코노미",
+   "published": "2026-12-08 09:09",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
+   "id": "1e901ebd311f",
+   "title": "영재학교 학생이 기말고사 앞두고 서버 해킹…내부 정보 유출 - 강원도민일보",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mby1ISVM5VkZWYnhDT2dmVFVxYllOaWhGUjQ0OG9xWVdaZUdnUjlJZ2dUR09lS1p3elNuX3N3VmR3SXFfbHhFZmY0UmpfNVdaRThJY0pZbjF3ajF2OG5pLVg0NEZ5SUk?oc=5",
+   "source": "강원도민일보",
+   "published": "2026-12-08 09:06",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "해킹 정보 유출"
+  },
+  {
+   "id": "9094eaef585c",
+   "title": "NH투자증권 해킹 피해 8000명 육박…고객 계좌번호까지 유출 - https://www.ppss.kr/",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pS0lLaHRZV2QxX0J3eXdZTEs5VXBrNlFqNmo5REM4dS1jRmFjeWRPZUI1ZW1HOE9uTW1CVGpMVGlVQlJpSy1RcGtUUlEyWTJvQlFuS2IzdlVFN1pwUV9WdEQxZnc?oc=5",
+   "source": "https://www.ppss.kr/",
+   "published": "2026-12-08 09:00",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "해킹 피해 고객"
+  },
+  {
+   "id": "552ff34c93dc",
+   "title": "랜섬웨어 해킹, 제조현장까지 덮쳤다 - 전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qXzcxVy1zRV9mYjJ3WGwwWHg0SVJ6TktuTWF5cFpWSDhhTFhDWmRYaF9wOGsyMEZjRDZ5akhnYVdzMGhWRVlKWWVrbXZ0UQ?oc=5",
+   "source": "전자신문",
+   "published": "2026-12-08 08:40",
+   "keywords": [
+    "해킹",
+    "랜섬웨어"
+   ],
+   "query": "랜섬웨어 공격 피해"
+  },
+  {
+   "id": "43fb407c591f",
+   "title": "파르나스호텔 해킹 피해…고객 예약정보 유출 : 사회 - 재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuUHE1eEVVcmpxLVpTSDVOSTdrbzdWQXA2SHJtMGdMcE12S0w2ZWlUcS11S2Fva0FjRkh3V3dSaGhhV01oN1V0bVJ1VQ?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-08 08:35",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "해킹 피해 고객"
+  },
+  {
+   "id": "206d4db7b3c7",
+   "title": "LG엔솔 15곳 중 13곳 공장 정상화…\"기술·정보 탈취 없어\" - 코리아리포트",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMWUw5Q0FGTW1kWk9hV3dfM3FTcDRGY05EU1E4VHNtdHNqN2JYcElVbkVPSE9SNllfZDByLXhJZ2duR1RnenFGbWY3TDd6Sm5iUGFWWFg0a19NWkhoTlBna3VMTW5MR25HNFNOeFlKdkE?oc=5",
+   "source": "코리아리포트",
+   "published": "2026-12-08 08:32",
+   "keywords": [],
+   "query": "랜섬웨어 공격 피해"
+  },
+  {
+   "id": "88f8565c46a5",
+   "title": "세종로컬푸드 회원·생산자 개인정보 유출 가능성…긴급 대응 - 세종시민일보",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OMjlqdWRlSjZpcFQ5SURBUEZMc3FsNnRjMkhrRzdxSVFIZFR4NHlaQUlWdmJmQ29Kcmp2ZzhFUEgxdDBuRW1kR3BoTkFTVHNlaUtIMWhJZHhzczFzS3FMOTh0T19Kc2hsWHFpZHRudG1vZVE?oc=5",
+   "source": "세종시민일보",
+   "published": "2026-12-08 08:29",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
+   "id": "530af50d7a71",
+   "title": "파르나스호텔앤리조트, 해킹으로 예약정보 등 고객 개인정보 유출 - 매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1icXpiOXlFdkdmdC1PY1NnOVZVSFBybjRnTTd6emIwaXM2RGh6TXM3TG53ZGtXU1dYclpaNi0wQWtxMVYtWHc?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-08 08:29",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "2f54f3ee2910",
+   "title": "산업부·KISA, 사이버공격 피해 LG엔솔 현장 방문 조사 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CNUpIUi1DRTZOOVd5LU90MV9hQ3B2eGZGdnlFWE1aUW5CZHQzQmFkbmhoT092LWdOTUhGTHZUUE5VRVJRMjYtVjZ0azNwSEtTT0JhTHRNdmlnMFXSAWBBVV95cUxOTDg3QzcyOTE3azZVaWdwNFB1cW9vOGFBWmxVcGtUem1CTVVPR1QwYXVRZTVLZ2p1WVdGNU81YW1hV0VWVkdqX0pmcEs0V1pyeW0tTHMtYjllOE1tQ21aZTM?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-08 08:25",
+   "keywords": [],
+   "query": "랜섬웨어 공격 피해"
+  },
+  {
+   "id": "383b2b0de9e2",
+   "title": "파르나스호텔 식음 예약 고객 개인정보 유출…이름·연락처 등 포함 - 뉴시안",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nWi1NTW96RUM3NnBzYXFHOFRqNElQZ3M2WWV2a281TnhWVXA3Q1V1SDdnMm9OY05rWFEtMGJ0emtrcWU2akZUek4yWnJjbDdjNFoxcktYYVBmaGpZV2VoVHo5V0wxZU45Q09WRA?oc=5",
+   "source": "뉴시안",
+   "published": "2026-12-08 08:25",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "생명 해킹 개인정보 유출"
+  },
+  {
+   "id": "90ad3afb376c",
+   "title": "페이소프트 해킹으로 6,694명 개인정보 유출…후원단체·가맹점으로 피해 확산 - 데일리시큐",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGN0d6T21kLXV0ZnQ1eUxKNVZsN2RrMTkzOWdjY2Q2LXB2LUtQWXpPSklQdHl2aDNWbHBWZHk1Y21aYXlCc2JLZ3BVSTRuY2lneE1DdFZqbkFGbkszVTFvMHpKenMtbU4zdEJXdw?oc=5",
+   "source": "데일리시큐",
+   "published": "2026-12-08 08:23",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "bae375fa26bd",
+   "title": "[미디어분석] 12월 8일 경제지 1면…LG엔솔 해킹에 제조업 비상, 자본시장 불공정 논란도 - 미디어인뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yM19YQ3VZLTFGNFZBQW5obzBWNUtudFpidGp3Wk9NNnlIbXlwQkYtdDI4THpOam16ak5zaERham1rTzh0ZDNEanU3cW12d3NpYzVHSmtwVGFMS2xjNE9QSTZZZXhCWldXRk1sdXhn?oc=5",
+   "source": "미디어인뉴스",
+   "published": "2026-12-08 08:23",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "사이버 공격 서비스 장애 해킹"
+  },
+  {
+   "id": "e8cd7754c455",
+   "title": "파르나스호텔, 해킹으로 정보 유출…고객 이름·연락처·예약정보 유출 - 강원도민일보",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XOTJZWjdHMWtzZmN2SGthcDI2UkRtenFZTUJvdnBWNU1hTk84MWdWV0wxT1J6UEdXcXVpcXlwcEIxM1l3SDJvSWFySF9PMlF1eVVXUDlodEpjVk5oNXRpeTZzWE9Helk?oc=5",
+   "source": "강원도민일보",
+   "published": "2026-12-08 08:18",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "해킹 정보 유출"
+  },
+  {
+   "id": "593f4731b752",
+   "title": "파르나스호텔 해킹 피해 확인…유출 고객 규모는 공개 안 돼 : 기업·산업 - 재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40dF8wanVzUjhMdHRrYnlVM1Rnb19CbXByMUNwT3ZuYjc5bFVEUWp2UXpaU3pNNU1aUktGZU5yYjg0a2JGOHlMbElhVQ?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-08 08:08",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "해킹 피해 고객"
+  },
+  {
+   "id": "b88e7c1812af",
+   "title": "파르나스호텔, 해킹으로 고객 정보 유출…연락처·예약정보 포함 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ERlJwTGUta2ZNWHBnbDkwZmFjX2x0c09ENE4tVVE0dmQwa2JnNDRBV2c0ZkFNb3VIZ1RBeTNfTzJDN2ljX1hLdElJUjFiUGl4RWVUR1lyckxqVVXSAWBBVV95cUxQbEhVQklqNVl5RGhjekZXOXZDOVQzZjlGTUNvNnFVTGYzcnZFSmI3QklZM1Fhd3ZjT2hzWVl3X3pZZVJvVHcxNVk0TGdBWGY1bG1vY3BIYkEtR2JsaGRMUFY?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-08 08:03",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "44980e58b044",
+   "title": "사이버 공격에 15곳 생산 중단…LG엔솔 피해 규모 파악 중 - JTBC",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nclZ4Q1lPUXpBQkJLRmtUTnVRWTYzZWlmNnRRajhJdjBKV3hLUDE3V2FWSFFhenZiWWVJcVVZTlEyWGFBYXF0Rm9pdUhMQ202UFNVWQ?oc=5",
+   "source": "JTBC",
+   "published": "2026-12-08 07:56",
+   "keywords": [],
+   "query": "랜섬웨어 공격 피해"
+  },
   {
    "id": "f30380bb3324",
    "title": "LF몰 회원 15만3376명 개인정보 유출…아이디·휴대번호 등 털려 - IT조선",
@@ -172,6 +418,18 @@ window.SIT_CANDIDATES = {
    "query": "병원 개인정보 유출"
   },
   {
+   "id": "40c7113c8180",
+   "title": "[단독]해킹당한 공소청 복지사이트, 5년 전에도 ‘개인정보관리 미흡’ 진단 받았다 - 경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwS3NUd1lDOFBaMVlBZzZhVjhfb3pWYWVYWEVaZEl0LURsbEZsQUNIYUdHSU44R1BmUGxsM1pyQ1pKSk5kdnpFUm1KeTRKbGo5R2NRckNlZnFjQdIBX0FVX3lxTE5SVFFqcG0zMmVCS2E1SmJVWDEySU9xcDdGekYxeFQ5Zk95TTZlR0x4LVVzNzZ1bWRYcWxBMFl6M1NIU3F0dDQxMlNQcXJlOW84bFcyOGRqUXNiQU0yNFpn?oc=5",
+   "source": "경향신문",
+   "published": "2026-12-08 06:00",
+   "keywords": [
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
    "id": "b7de8ca476e9",
    "title": "세종로컬푸드 회원·생산자 개인정보 유출 가능성…관계기관 조사 - 경충일보",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FNFVrUXRrRXcwY3g3R0RrVldZazRfU1BzMURsQlFPbTVSZlB1NFhXbEhzLXQ4SkdlUDE5eHotX01yMUloTEh0a1gxa00yWkJadFQxTWZmWm0?oc=5",
@@ -182,6 +440,17 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "회원정보 유출"
+  },
+  {
+   "id": "de17f9d202ff",
+   "title": "랜섬웨어 공포에 멈춘 LG엔솔…39시간 만에 라인 10곳 재가동 - 한겨레",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qNDFPNm0tUXFrWDlnTzNQNzJzZ1VxOVNJYXZoSU5BNWtSTkVvclA2eVhIQ3MwdVJCeERqSHJocHJiSE9wRnlDelZpb2pFcE9fUTlpa1hxSkE4aWN3MjV3cGJXbE01VGNES1E?oc=5",
+   "source": "한겨레",
+   "published": "2026-12-08 01:15",
+   "keywords": [
+    "랜섬웨어"
+   ],
+   "query": "랜섬웨어 공격 피해"
   },
   {
    "id": "1e0ad3c1bfd8",
@@ -407,6 +676,18 @@ window.SIT_CANDIDATES = {
    "query": "개인정보 유출"
   },
   {
+   "id": "9638417d010d",
+   "title": "세종로컬푸드 개인정보 유출 우려…위탁업체 서버 뚫려 - 뉴데일리 충청세종",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvYWtIZFRiQVpuQzVqNld6Mk05T2NuWE1QdFVsdktHcW8tUnRNY3k2M2dVLURPOGdKVktqZzZBOFVYdWtBZVNwNUVCRzJ0UmdudHlEV21kZllraWNLNWx5RkNnX0xwR0c4YzFCWjkwSzJMTVpHZEYxZExB0gF_QVVfeXFMTmt5ejUzbnNmc0VnOHpDbndNT0Y0VHhEMDR0aFZrbktWcGJ5bW9ENUNuSFJORzJkbGYyV3d3Y2ZGNUFiS3g1cjJkZmVfajJrbXJKZUVWZVhTSmhsQ3IxTGVGMGszYXhNV0xDeVNuRzlJeXF1bTdMWEpHVS0tWW52UQ?oc=5",
+   "source": "뉴데일리 충청세종",
+   "published": "2026-12-07 21:33",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
    "id": "31686017f28e",
    "title": "산업은행, 해킹으로 고객 216명 정보 유출 - 팍스경제TV",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iVm5WNTl4d3RtQ1ZNSWE5UW1PVG9raVZKU1pLNTA4eV9oc1I2NkpVNVZtMUtTMi1iT1RjS1VsZUNPRE9lTV8td01PcnNaTmk4dkc3UER6ZFlFdkxXNTgwdEo2RDlUWms?oc=5",
@@ -563,6 +844,18 @@ window.SIT_CANDIDATES = {
    "query": "회원정보 유출"
   },
   {
+   "id": "510246ec1508",
+   "title": "파르나스호텔 고객 개인정보 유출…이름·연락처·예약정보까지 - 쿠키뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83Sm15MVFyendtUklaenppWHdKNEZVZGFFRTZrUl9LbWUwYjZmZmJUU0J6VzcxUkpFTU94cmNncHJYeEpmeG8zN2pacE55QkFfQzU4TTVMQ1lPVXlkQmRkWUh2MA?oc=5",
+   "source": "쿠키뉴스",
+   "published": "2026-12-07 20:18",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
    "id": "9c19c665055b",
    "title": "광주 국가AI데이터센터 해킹 논란…통합특별시 “공공서비스 피해 확인 안 돼” - 일등방송",
    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5pWDdHRHVSNXNfVjBDZktjSGNfMHVYR0FFOUl5WmxGb2pOVjlFWWM2cF9vTnZRZGFBeG90OVhVYWZ5LVAw?oc=5",
@@ -616,6 +909,17 @@ window.SIT_CANDIDATES = {
     "유출"
    ],
    "query": "카드사 개인정보 유출"
+  },
+  {
+   "id": "b1ec7c04c9db",
+   "title": "파르나스호텔, 레스토랑 예약고객 정보 유출 - 매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaSHZmVDJMYVNPVHR3Yk5MbnlIcEFBQklhemdWaGtBZGg0RDg4d0wydzNleHAyeWFiMldRX1pldTEtdlc5aHppQzhjRDBjaThydjB0NWVn?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-07 19:51",
+   "keywords": [
+    "유출"
+   ],
+   "query": "고객정보 유출"
   },
   {
    "id": "62e22f201136",
@@ -1445,6 +1749,18 @@ window.SIT_CANDIDATES = {
    "query": "고객정보 유출"
   },
   {
+   "id": "0e2967dec9a9",
+   "title": "대기업에 국책 은행까지...\"30% 뛰었다\" 해킹 공포에 보안주 '쑥' - 머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKNUwxdUpVOVBRTTB5OXZ5WGFJT2MzTF9sSzdFdldRc0M0Z2FlWHM0MUJramx1ZUVTT2ZfWWhuTzI0YVBxSHE2ZUwtTnVnSGpta2FMa3RWeGVtNzZBazY0UGNaTE5HSFUx0gFuQVVfeXFMT3dHdlFkUnVJMG5HZTVfemxnVTExVHlPSzFsVHYtLWdyYnoyM0JrSmtkU2ZDcTRDbWR5ZGR0azlGa2d5WlYxVnhrbHM3a0tLRUlILXRrNERyN3l3UVB4bFZfUDdWWmNVaHpabEx2R0E?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-07 16:39",
+   "keywords": [
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
    "id": "582cdc9e3ecb",
    "title": "산업은행 주민번호·계좌번호 포함 고객 정보 유출 확인, 유출 고객에 개별 안내 - 비즈니스포스트",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XcXduSXdfa19DSUs1Ums3MUhIc01VY3l3OVQtOGhWYXZTNEJGZnFVdGtYaHVGVmllTzhyUVB1MWF5bjdoVzFTallILVdzZEpuVUtLNHFTTXdsbFdULV95cXhRNmdTVmZBT0FxbTlxYlROeUE?oc=5",
@@ -2056,330 +2372,6 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "해킹 피해 고객"
-  },
-  {
-   "id": "9c1cbf6dcdd8",
-   "title": "산업은행 해킹 피해 200여명 정보유출⋯계좌·주민번호까지 털렸다 - 아이뉴스24",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zM1p0cVJlNWpJNjJoXzBRRW8tc1B3THlSdGt6UFVOWHdndk9DWVRGeXZ3c0JaVE5iaHFRQjl0S0tXSVdrZ3FIUTYtNA?oc=5",
-   "source": "아이뉴스24",
-   "published": "2026-12-07 15:10",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출 금융감독원 보고"
-  },
-  {
-   "id": "689171d64456",
-   "title": "LF몰 고객 15만3376명 개인정보 유출…관계기관 신고 - 아주경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0NzNEbk0ybjNEb2FTM3dLQ2lKbzJJWFRBZUxJNG1kbTU5eVY0SWdEcWZ0SGNyS0xuVGpvanp0YlN5UmJpQU1uLU80WWtxODZ4NExkblJIc09fd9IBWEFVX3lxTE1uOTBINkRrR3czQmU1NEtjOFVpaVl2c1ZEemVnLWNEd0wxOHZVV2U1d3hMVm1DOHZBUkh1d0dNenAxb1lPUHhzeDR6ejBBQWN0ejdMY1R2WEw?oc=5",
-   "source": "아주경제",
-   "published": "2026-12-07 15:10",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "쇼핑몰 회원 정보 유출"
-  },
-  {
-   "id": "9b3fc3cc7ec9",
-   "title": "산업은행 해킹에 고객 200여명 정보 유출…주민번호·계좌번호 포함 - 뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxRC1Gck5xdDZuVjUwTXJ1dWgwSDBXQ1BPbE15X0F3Rm9EdXVFaWwtYVJ5ZHMyaGhfNGVMRnNoSEp2Qm9tYWhHR0ZfbkJhbFlfZWZGaE91dXlXWjFq?oc=5",
-   "source": "뉴스핌",
-   "published": "2026-12-07 15:03",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "594a68d876e9",
-   "title": "LF몰, 고객 15만여명 개인정보 유출 - 서울경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pcnJCb28wNTlZd2UyYThPM2ZlemgyTTRNYnhRbTdWaG4tdHRhZm9ldTJyYXpLQ2YzdjlRTktoU2EyLW1TVEZ5dWlZSkg0cGwwUXfSAVNBVV95cUxQNXh6eDg2alEwTm8yQkZqWnd4QW1saTdJOE92TnZFSE15OVRBeHdtX3o3TmZ4RmZlWDI3Q2xpOVp0dVM2S0dORnhDVzV1YVFNNXlCZw?oc=5",
-   "source": "서울경제",
-   "published": "2026-12-07 15:00",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "쇼핑몰 회원 정보 유출"
-  },
-  {
-   "id": "e1eec29b39d0",
-   "title": "산업은행 해킹으로 주민번호·계좌번호 유출…금감원 현장점검 - 아시아타임즈",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ad1VxMkJHZ1FkOFVmdk5QbGtSc3UzMEE5cS1BSzh0QUJRTlcxVEdvYmZ5SGhKQkZYMm9Xa1BSRnI4TWh3VmVWZm5aQW9yZE5wc1g2TUVyX0wwU3hDV1E?oc=5",
-   "source": "아시아타임즈",
-   "published": "2026-12-07 14:59",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "8d1db704df94",
-   "title": "산업은행 해킹 피해…고객 200명 주민번호·계좌번호 유출 - 뉴스투데이",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hRUxVb212UkNFTTQyd0JoemxtV2NVc3lBWVlGc2ZrRzV1SmlkWEh6X2o3ZmJhSVRQa19LaUg1SFZDY0RmT3NrdElOcllfNXdZclR0VUVONTRwVmJUUUE?oc=5",
-   "source": "뉴스투데이",
-   "published": "2026-12-07 14:55",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "5dfe08ab17ca",
-   "title": "LF몰 고객 15만여명 개인정보 유출…아이디·전화번호 등 포함 - 아시아투데이",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05Z1o0bkNDMHYzUEtuM3RxcTRXUWttNDNqSGt5V1Njb2UwTVVCcUFZQXdzcXJKQ25oQXVNVmxvS2FzaGp0OGZLV3RQdjEwUlU4Vkg4dFlGc0FpVWZfR3ZaaTVzUEtpd1dNTFRZRjd3?oc=5",
-   "source": "아시아투데이",
-   "published": "2026-12-07 14:52",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "230968af810d",
-   "title": "LG엔솔 시스템 차단·NHN클라우드 침해···기업 덮친 사이버 공격 - 서울파이낸스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nbElUaE1kZzA5cC03UThINHV6TzB2aGp3UHJOU2hsbDRCeWEtSElDNEVBR1lZaldDTHFvTzZESk5VdW5TSVo3dWdaSjNzM29XalFxZDY2ODM0ZThZWTVFcjZMUFViY3lBV0E?oc=5",
-   "source": "서울파이낸스",
-   "published": "2026-12-07 14:52",
-   "keywords": [
-    "침해"
-   ],
-   "query": "저축은행 해킹"
-  },
-  {
-   "id": "bd284c56b832",
-   "title": "산업은행도 해킹에 뚫렸다…주민번호·계좌정보까지 유출 - 센트럴경제",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RVHdJU2dOOXJTQlYzRjdSelJJOHJ5RTNkU29Ra1A0MzV6R05hWjNzbmV6MTVPS3dWRVZZWHZPVVppZTZHYVhWQmU2VkdyNjE2TmNYbWo2dUNCeW5BbHBhVTFkUXpfLTTSAWpBVV95cUxOdDY2MGRFVlpEc0xVZzhYVDU2VUhxZkxGNmM0bUVNcTYySXZSY0s1ZmJuamZHcDJaekg4NndqWVBjck5aak4yTHU1NUo5SHBndlh4dDBBMWVld3JxdlJXVVI1OG53RzdTa0JR?oc=5",
-   "source": "센트럴경제",
-   "published": "2026-12-07 14:52",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "3a5e1c5a7729",
-   "title": "LF몰, 고객 15만3376명 개인정보 유출…외부인 무단 접근 - 아시아타임즈",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLSm9WenhGQzJXRnRZbUsxSzlOU2Z2NDBJMzY5RkJEMFAxLVB3ZEVadVJvWEFnLWlISWdBTm5LN2E2VHViMnhyQ20tdDRUZ1dsdEl1blJIQ3c3VHE5Q0E?oc=5",
-   "source": "아시아타임즈",
-   "published": "2026-12-07 14:47",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "쇼핑몰 회원 정보 유출"
-  },
-  {
-   "id": "a51af31934db",
-   "title": "출범 두 달 만에 ‘구멍’…공소청, 검사·수사관 1만3927명 신상 털렸다 - 시사저널",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RWk01N2owcFh1UjNqNS1LSWhSaTZjNUZnek1UQ2pvazY3cmtKM2VTcTR3Ml84bWFLam02dzBZTk9GdzRnOFd2Vm83bnl3WWk2Z2trU1dIWm1UTE5HcVBvdkE1VVBlUUtCQnVXVlV5Z9IBc0FVX3lxTE1DRWdScTM2b1g1emtHbHJudHoxX2xUdUpfUG9xOWh5aHpfR2pFazc1Q0xtXzJJMzV4TlR4SnJvS3JUWW5BV3ZYTVR2QldCaHNMclBsRlhGOElNRklXQkM3QXk3dkFlSm9sOEFybVRJTW1teHc?oc=5",
-   "source": "시사저널",
-   "published": "2026-12-07 14:44",
-   "keywords": [],
-   "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "42ffadfd9b00",
-   "title": "LF, 이름·전화번호 등 자사몰 15만명 고객정보 유출 - 더팩트",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFRnJ2V2pFdkNzejE0aHBIV0VEQWNtVE1KQ2VyOUFsVWVQTHdQdEpkWVRKVm5SblFhdVBuV0dXMDE0blplNG45aC1rNGVxeWNfUmc5THJYQk1tQdIBVEFVX3lxTE92TnVJUS12dGc2bGZCdWYxcnlFeFFwdjVqdG8ta0lDRFUyM2h0QXZSMnBJSkZjMmNaUjNSNEZfckhKS0hXeGZZUkVQeHh4QzExZXViVw?oc=5",
-   "source": "더팩트",
-   "published": "2026-12-07 14:42",
-   "keywords": [
-    "유출"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "22027912e331",
-   "title": "LF몰 고객 15만명 개인정보 유출…외부인 무단 접근 확인 - 이투데이",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OZkRsOFpkaHNtcElqVmIyRHdLLXJlVURoSElpTHN6Yks4LUxNb0U3WkdxdklNX2VrX2huclRCYXo3V2FRcmw4dXdseDk2SVRuUFpXaGtRRF9xam53blJGNlZzYXRTeG9qQ25GSEtQMkRzSEUy?oc=5",
-   "source": "이투데이",
-   "published": "2026-12-07 14:42",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "쇼핑몰 회원 정보 유출"
-  },
-  {
-   "id": "fef2673023e9",
-   "title": "산업은행 해킹으로 주민번호·계좌번호 등 고객정보 유출…금감원 현장점검 - 더팩트",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xU0EzdHlhckc2OTJxdnVOR1ZZWHRQLUhodVhjdzlfMWZWMjVjOG44Z000Y1lEckZaUkx4elBSVGhweU02S1YwYWhmTlFrbXA5Z3JiTkdOaFpSQdIBVEFVX3lxTE03NjIwMFpvXzZWdjBFdW54N0lhS1l3ejBfRDdsZVFreUJqa1ZKWG5odUFsdnhKczlmWHlnOEZTWGFGNUVxOUtBVnJuT09xc3hHNzQ2Zw?oc=5",
-   "source": "더팩트",
-   "published": "2026-12-07 14:40",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "509cde3f32e4",
-   "title": "검사 신원까지 털렸다…공공기관 보안의 사각지대 - https://www.seoulilbo.co.kr/",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXemlhUnJ0Y01wd25XTmcyd3dFWXM4OWlmaW9nYTBhNnB2ZFVJNzdvYU90ZmtlRzhlVEd6cFZhY3MxbkxLM2YwdUw3VFhPcTJncTI5b2d1Yms0RFkyMWUxNlVBNjkwNG5NSjNOc3Vn?oc=5",
-   "source": "https://www.seoulilbo.co.kr/",
-   "published": "2026-12-07 14:35",
-   "keywords": [
-    "공공"
-   ],
-   "query": "공공기관 해킹 개인정보"
-  },
-  {
-   "id": "20f24fa6c9e4",
-   "title": "산업은행 외부 해킹으로 고객 주민번호·계좌번호 등 13개 항목 유출 - 아시아투데이",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EMHhsczcyNlRfMWlkQnZjZ0lYalpfa1czOGV0Wk1iODdRbENHVk1rcVFaUWZjQy15Qm5lQ1NTNzF4em9rZlhLZmhpTnZFc0gzb0w0cTN2RlIxRVdEa0dleExoTDZtOVdlNkg4RHFn?oc=5",
-   "source": "아시아투데이",
-   "published": "2026-12-07 14:31",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "45c44a8dffb9",
-   "title": "산업은행 해킹에 고객 약 200명 정보 유출…주민번호·계좌번호 포함 - 파이낸셜포스트",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsQkRaRzRRYmJZQkdMZ2pFTGg0RkhlRWxNUmI5SFFKRk9pTmExOUozTjY1Mk01b2VobmRaaHR2NEZxRkU4UlItMWRGeWNmeTJNb1prb3RrelJHbjNsQW4waGNJTVFna1d4TzY4NVBIbnVoLWR3?oc=5",
-   "source": "파이낸셜포스트",
-   "published": "2026-12-07 14:29",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "39e132c4a4ac",
-   "title": "NHN클라우드 광주 데이터센터 해킹 피해…엔비디아 GPU 드라이버 취약점 악용 - 와이드경제",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QdEFzZGlEaVVmQU5Lb1ZjRDlXYWNoanNwQUYtQzZRZ3JxaERBeU1UTGNQYjBBT1RFblpSdTNMaW11NUFfX1VhS1JHTXVYbEhPWG9uUHQwTU51OFl4akNQMEZ3TElSQ0FXZnp5eg?oc=5",
-   "source": "와이드경제",
-   "published": "2026-12-07 14:29",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "침해사고 신고"
-  },
-  {
-   "id": "c91333cda8f9",
-   "title": "LF몰 고객 15만여명 개인정보 유출…\"2차 피해, 아직 확인 안돼\" - 뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yMDNPMktDSDBldTNXalFRTGpCa0k1b1U1NF84bDU0M014VlNtcW1qZnVsM2JxTnQ2d2R2eVk5a0U0S3NzV3EzWTFpaEdPQlJmbGhrREFQMWtmLVBt?oc=5",
-   "source": "뉴스핌",
-   "published": "2026-12-07 14:25",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "897e86c3bb81",
-   "title": "산업은행 해킹에 주민번호·계좌번호 유출…퇴직연금 정보까지 13개 항목 - 소셜밸류",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aSDFvV2xwT2pkdXg1Mjc3QkFNSE52TERISjhqdkt4SDRiYXd2bHl6OTF6LWx5M21lUGpUMDlleHhmUTVtNUxxUDJrMVpqNC1qUFY5Y0lCUFh0X0tYeUp6SEh1Y9IBbEFVX3lxTE5EbjV6LUU3UW9jbnFaQWh6OGUzcjBvLW55ZTVja201XzlnUjNhWlVCN1JBVERjRDJCVHdIZlhvc2VoNkZUYVNrVVNCaGJIS2xEbXNCSVFlTUpFcm1hckI2UUlSUXpiTW9mWWhONQ?oc=5",
-   "source": "소셜밸류",
-   "published": "2026-12-07 14:25",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "1dd635ed54a3",
-   "title": "LG엔솔 ‘사이버 공격’ 국가핵심기술 노렸나?…랜섬웨어 가능성도 거론 - 한겨레",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KOHBLRGJaNF9kLWJ2MXdBRzk0ZXpFWUp5cjNGZE5MaFY0SmNHc1h4Qjl6OHpFZmFrS0hJbU0wcHk5QVVWQnhyTnQ2Q1Q0Tkx2cGM4ZEw1dXRmdzZ0X2pJOXgyakpmbnZ4MkE?oc=5",
-   "source": "한겨레",
-   "published": "2026-12-07 14:23",
-   "keywords": [
-    "랜섬웨어"
-   ],
-   "query": "랜섬웨어 감염"
-  },
-  {
-   "id": "8c5afff63c13",
-   "title": "한국산업은행, 해킹으로 고객정보 유출…주민번호 등 13개 항목 - 서울경제TV",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2MEZvalh2aElOQkZ3RDE3UEF1STBuZVNFRVNZSXlTdi1CUy1lXzNZRWoxSHBrb2JZdHhwN3pHMFlhcVFSb2RjQVJlVWdzNTRrSkZSeFFxSHJycFhJbFI1UEg4LU0?oc=5",
-   "source": "서울경제TV",
-   "published": "2026-12-07 14:20",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "a9c754fc4546",
-   "title": "산업은행, 해킹에 주민번호·계좌번호 포함 … 13개 항목 피해 확인 - 뉴데일리 경제",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03TlB0ZVNmTzFaNjZPYTdoU1BoOHZLSEtqY0FZVUVtZFctRkROM0RkQU91akl6RHU2Wnl0MHVTdFhNM3FoS3JvUERpeTloX2c1S3pKTHZrVV9mOVUwVG9FNnlkYWdFUko4cE5NU2piV1RDLVJ1Sm1oR21UWdIBgAFBVV95cUxNb0pxNmFoQlVrVFlQbVp4RTVGOF9IZkUzT3VkRHFvcUJXNXA4OHRDeFo4OVVvbllRMDJNZUVaZUtwblhEdjd3ZlliR0ZacmRPTmduN1ZqWGFMU1dqS1Jpa0JMYjhQNElZbmNVMmI3QU4tYThVUDVwTnRXZ1NQNTlfVQ?oc=5",
-   "source": "뉴데일리 경제",
-   "published": "2026-12-07 14:18",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "eedae3ed2fbd",
-   "title": "LF, 회원 15만명 개인정보 유출...외부 비인가 접근 - 데일리한국",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KbHN5VjVsd1Z1Z0c0UTdYTVlNZ2JhNGhyYnI3Z3BWdUZGMFpEUHdVeW5hREd0WERiYzFZRTlyeWpUTDVoRlNyQ0diZ0JzTDh6UHpBVXdhWXgwSG05Y2FCYmZrQ05UUHNnOFB3Wm9mb9IBc0FVX3lxTFAwUkxvUWpCWmxQWkw0c0h6aFdRRzd2R3JPYTlXemo0b1Y3eEFodEwwWVJobGR2QjRKSW8ta1hUbmItdlQwV2t3UVZ0c1ZmeG9ReFp1dHB3OGpsbk1xM1ZpbE1qOWNMTUxvYm5QZlFvRmZRcWs?oc=5",
-   "source": "데일리한국",
-   "published": "2026-12-07 14:15",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "f2ba9b4f8fbd",
-   "title": "[이슈플러스] 정보 유출 넘어 공장 셧다운…기업 신뢰까지 위협하는 해킹 - 전자신문",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UZXZQM1RaRXpqbnBWWWhQSzBzYVdvZTBMbkZIejUzeTQ2WG96dFRLTHVfVmZWVkpXaFFLUHlmdzBoMF90Y0NHZEJ3QWZMUQ?oc=5",
-   "source": "전자신문",
-   "published": "2026-12-07 14:15",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "랜섬웨어 공격 피해"
-  },
-  {
-   "id": "e2218c123645",
-   "title": "한국산업은행, 퇴직연금·뱅킹 해킹 확인... 고객 정보 13종 유출 - 보안뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4a1FCczVBSldFQXVjdkNFVDlCSGRMd1pMeEFub0l5X21IYXk5TVFyUVR2WnZFaFIxc1BEeW9FZ2V2YVBYZGh3dHV1ZmNPdTdqVTZMTmRoWTV0WDdCSy14X25aVTBocFRCdGlJ?oc=5",
-   "source": "보안뉴스",
-   "published": "2026-12-07 14:06",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "47ba52698f32",
-   "title": "'사이버 공격' 받은 LG엔솔, 전 세계 생산라인 '일시 중단' - 프라임경제",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YWFBsb1BLQzE2WV9YU1hXS0RobUVDaURVVE5lS2pjbC04RHloaVU5X0N0STdNbFZqMjIzLUgzZUtSenNKUEtaWEJ2X2x6djZnSlYzS2c0Unk3QURtaDUyZ0w4NWtFR3U5X0cyNVRYWGw3Zw?oc=5",
-   "source": "프라임경제",
-   "published": "2026-12-07 14:05",
-   "keywords": [],
-   "query": "랜섬웨어 공격 피해"
   }
  ]
 };
