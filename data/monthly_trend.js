@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-08T13:08:46+09:00",
+ "generated_at": "2026-12-08T15:05:08+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6225,6 +6225,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "포항공대",
+     "date": "2026-11-20",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "포항공대, 개인정보 유출... 대학 통합 계정·대학 소속 정보 등 2만여건 유출",
+     "dup": false
+    },
+    {
      "org": "JP모건",
      "date": "2026-11-20",
      "type": "hacking",
@@ -6238,14 +6246,6 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "보이스루 ‘자메이크’, 비인가 접근으로 일부 회원정보 유출… 경로 차단·개별 통지",
-     "dup": false
-    },
-    {
-     "org": "포항공대",
-     "date": "2026-11-20",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "포항공대, 개인정보 유출... 대학 통합 계정·대학 소속 정보 등 2만여건 유출",
      "dup": false
     },
     {
@@ -6291,9 +6291,9 @@ window.SIT_TREND = {
     {
      "org": "HD현대로보틱스",
      "date": "2026-11-23",
-     "type": "hacking",
+     "type": "privacy_leak",
      "pii": "confirmed",
-     "title": "HD현대로보틱스도 해킹…고객 이름·연락처·회사 정보 유출",
+     "title": "HD현대로보틱스 정보 유출, 부서·직책도 유출됐다",
      "dup": false
     },
     {
@@ -6333,7 +6333,7 @@ window.SIT_TREND = {
      "date": "2026-11-24",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "하나저축은행도 정보 유출… 고객 552명 개인정보 빠져나가",
+     "title": "하나저축은행도 ‘해킹’…고객 552명 개인정보 유출",
      "dup": false
     },
     {
@@ -6389,7 +6389,7 @@ window.SIT_TREND = {
      "date": "2026-11-26",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "[단독] CJ올리브영, 고객 개인정보 유출…회원번호 등 포함",
+     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
      "dup": true
     },
     {
@@ -6469,7 +6469,7 @@ window.SIT_TREND = {
      "date": "2026-11-30",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "KT스카이라이프, 고객 7만여명 개인정보 유출",
+     "title": "KT스카이라이프, 고객정보 유출에 접속 차단·개별 안내",
      "dup": false
     },
     {
@@ -6543,14 +6543,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "에이에프아이",
-     "date": "2026-12-02",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "에이에프아이, 뒤끝 개인정보 추가 유출···로그인 방식 변경",
-     "dup": false
-    },
-    {
      "org": "티오더",
      "date": "2026-12-02",
      "type": "hacking",
@@ -6615,14 +6607,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "나노기술연구협의회",
-     "date": "2026-12-04",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "나노기술연구협의회, 회원정보·관리자 메모 등 19종 유출",
-     "dup": false
-    },
-    {
      "org": "AWS",
      "date": "2026-12-04",
      "type": "hacking",
@@ -6657,7 +6641,7 @@ window.SIT_TREND = {
     {
      "org": "삼성증권",
      "date": "2026-12-04",
-     "type": "privacy_leak",
+     "type": "hacking",
      "pii": "confirmed",
      "title": "삼성증권, 정보유출 고객에 인당 3만원 지급",
      "dup": true
@@ -6679,14 +6663,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "화순전남대병원",
-     "date": "2026-12-04",
-     "type": "ransomware",
-     "pii": "possible",
-     "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
-     "dup": false
-    },
-    {
      "org": "프리텔레콤",
      "date": "2026-12-04",
      "type": "hacking",
@@ -6700,6 +6676,14 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "큰사람커넥트, 알뜰폰 '이야기모바일' 회원정보 유출",
+     "dup": false
+    },
+    {
+     "org": "화순전남대병원",
+     "date": "2026-12-05",
+     "type": "ransomware",
+     "pii": "possible",
+     "title": "화순전남대병원 랜섬웨어 공격 전산장애 진료 정상",
      "dup": false
     },
     {
@@ -6759,14 +6743,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "미네소타",
-     "date": "2026-12-06",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "미네소타, 랜섬웨어 두 번 당한 위노나 카운티에 36만 달러 지원…몸값 12만 달러는 뺐다",
-     "dup": false
-    },
-    {
      "org": "소비자단체협의회",
      "date": "2026-12-06",
      "type": "privacy_leak",
@@ -6781,14 +6757,6 @@ window.SIT_TREND = {
      "pii": "possible",
      "title": "호주 최대 슈퍼마켓 울워스 해킹…1400만명 고객 정보 유출 우려",
      "dup": false
-    },
-    {
-     "org": "다나와",
-     "date": "2026-12-06",
-     "type": "hacking",
-     "pii": "none",
-     "title": "해킹 사고 열흘 지났는데…다나와, 서비스 완전 정상화는 언제",
-     "dup": true
     },
     {
      "org": "옴니커넥트",
@@ -6916,14 +6884,6 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "LF \"자사몰 소비자 15만3376명 개인정보 유출\"",
-     "dup": false
-    },
-    {
-     "org": "LF",
-     "date": "2026-12-07",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "LF, 회원 15만명 개인정보 유출...외부 비인가 접근",
      "dup": false
     },
     {
@@ -7061,10 +7021,34 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "영재학교 학생이 기말고사 앞두고 서버 해킹…내부 정보 유출",
      "dup": false
+    },
+    {
+     "org": "동네병원",
+     "date": "2026-12-08",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "“연 매출 10% 내놔라”…동네병원 노린 ‘랜섬웨어 확산’",
+     "dup": false
+    },
+    {
+     "org": "NHN페이코",
+     "date": "2026-12-08",
+     "type": "hacking",
+     "pii": "none",
+     "title": "[속보] NHN페이코 해킹으로 개인정보 570만건 유출…\"결제정보 미포함\"",
+     "dup": false
+    },
+    {
+     "org": "안랩",
+     "date": "2026-12-08",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "안랩 “AI 해킹 시대 본격화”…랜섬웨어 피해만 1만건 육박",
+     "dup": false
     }
    ],
-   "count": 63,
-   "pii": 38
+   "count": 62,
+   "pii": 35
   }
  }
 };
