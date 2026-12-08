@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-08T12:00:34+09:00",
+ "generated_at": "2026-12-08T13:08:46+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6225,14 +6225,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "포항공대",
-     "date": "2026-11-20",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "포항공대, 개인정보 유출... 대학 통합 계정·대학 소속 정보 등 2만여건 유출",
-     "dup": false
-    },
-    {
      "org": "JP모건",
      "date": "2026-11-20",
      "type": "hacking",
@@ -6246,6 +6238,14 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "보이스루 ‘자메이크’, 비인가 접근으로 일부 회원정보 유출… 경로 차단·개별 통지",
+     "dup": false
+    },
+    {
+     "org": "포항공대",
+     "date": "2026-11-20",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "포항공대, 개인정보 유출... 대학 통합 계정·대학 소속 정보 등 2만여건 유출",
      "dup": false
     },
     {
@@ -6297,6 +6297,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "가상자산",
+     "date": "2026-11-23",
+     "type": "hacking",
+     "pii": "none",
+     "title": "가상자산 해킹 피해, 사업자 과실 없어도 배상…금융사 수준 규제 도입",
+     "dup": true
+    },
+    {
      "org": "삼성그룹",
      "date": "2026-11-23",
      "type": "ransomware",
@@ -6325,15 +6333,7 @@ window.SIT_TREND = {
      "date": "2026-11-24",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "하나저축은행도 ‘해킹’…고객 552명 개인정보 유출",
-     "dup": false
-    },
-    {
-     "org": "가상자산업자",
-     "date": "2026-11-25",
-     "type": "hacking",
-     "pii": "none",
-     "title": "가상자산업자 '해킹피해' 과실 없어도 배상한다",
+     "title": "하나저축은행도 정보 유출… 고객 552명 개인정보 빠져나가",
      "dup": false
     },
     {
@@ -6349,7 +6349,7 @@ window.SIT_TREND = {
      "date": "2026-11-25",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "업계서 최대규모 해킹…8.6만 고객 정보 유출된 한국투자저축은행",
+     "title": "한국투자저축은행 해킹… 고객 8만6000여명 개인정보 유출",
      "dup": false
     },
     {
@@ -6393,6 +6393,14 @@ window.SIT_TREND = {
      "dup": true
     },
     {
+     "org": "국가안보실",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "none",
+     "title": "국가안보실, 금융당국 긴급 소집‥해킹 2차 피해 대책 점검",
+     "dup": true
+    },
+    {
      "org": "과학기술인공제회",
      "date": "2026-11-27",
      "type": "hacking",
@@ -6417,19 +6425,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "국가안보실",
-     "date": "2026-11-27",
-     "type": "hacking",
-     "pii": "none",
-     "title": "국가안보실, 금융 관계기관 소집 ’해킹 2차 피해 방지’ 회의",
-     "dup": true
-    },
-    {
      "org": "팸텍",
      "date": "2026-11-27",
      "type": "ransomware",
      "pii": "none",
      "title": "랜섬웨어, 고영테크놀러지·팸텍 공격...반도체·전자업계도 '해킹 비상'",
+     "dup": false
+    },
+    {
+     "org": "LG엔솔",
+     "date": "2026-11-27",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "LG엔솔, 지난달 개인정보 유출 10일만에 사이버 공격당해 생산 전면중단…보안의식↓",
      "dup": false
     },
     {
@@ -6443,7 +6451,7 @@ window.SIT_TREND = {
     {
      "org": "순창군립도서관",
      "date": "2026-11-28",
-     "type": "hacking",
+     "type": "privacy_leak",
      "pii": "confirmed",
      "title": "순창군립도서관 개인정보 유출 사고 대응 총력",
      "dup": false
@@ -6498,7 +6506,7 @@ window.SIT_TREND = {
     }
    ],
    "count": 71,
-   "pii": 52
+   "pii": 53
   },
   "2026-12": {
    "orgs": [
@@ -6527,19 +6535,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "에프앤가이드",
-     "date": "2026-12-02",
-     "type": "privacy_leak",
-     "pii": "possible",
-     "title": "에프앤가이드, 고객 휴대전화번호 유출…\"이용·문의 과정서 제공받아\"",
-     "dup": true
-    },
-    {
      "org": "제르코닉스",
      "date": "2026-12-02",
      "type": "hacking",
      "pii": "none",
      "title": "제르코닉스, KISA 침해사고 예방 점검 결과 공개",
+     "dup": false
+    },
+    {
+     "org": "에이에프아이",
+     "date": "2026-12-02",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "에이에프아이, 뒤끝 개인정보 추가 유출···로그인 방식 변경",
      "dup": false
     },
     {
@@ -6607,17 +6615,9 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "NC",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "NC, 홈페이지 해킹…회원 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "나노기술연구협의회",
      "date": "2026-12-04",
-     "type": "hacking",
+     "type": "privacy_leak",
      "pii": "confirmed",
      "title": "나노기술연구협의회, 회원정보·관리자 메모 등 19종 유출",
      "dup": false
@@ -6647,14 +6647,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "삼성증권",
-     "date": "2026-12-04",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "삼성증권, 정보 유출 고객에 3만원 지급·보상보험 무료 가입",
-     "dup": true
-    },
-    {
      "org": "부산디자인진흥원",
      "date": "2026-12-04",
      "type": "hacking",
@@ -6663,11 +6655,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "삼성증권",
+     "date": "2026-12-04",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "삼성증권, 정보유출 고객에 인당 3만원 지급",
+     "dup": true
+    },
+    {
      "org": "NH투자증권",
      "date": "2026-12-04",
      "type": "privacy_leak",
      "pii": "confirmed",
-     "title": "NH투자증권서 7961명 고객정보 유출",
+     "title": "NH투자증권, 고객 정보 2859명 추가 유출…피해 고객 2919명으로 늘어",
      "dup": false
     },
     {
@@ -6743,19 +6743,27 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "웅진씽크빅",
-     "date": "2026-12-05",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "웅진씽크빅 해킹…학부모·자녀 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "오로라",
      "date": "2026-12-05",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "오로라, 회원 2600여 명 개인정보 유출…외부 접근이 원인",
+     "dup": false
+    },
+    {
+     "org": "웅진씽크빅",
+     "date": "2026-12-05",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
+     "dup": false
+    },
+    {
+     "org": "미네소타",
+     "date": "2026-12-06",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "미네소타, 랜섬웨어 두 번 당한 위노나 카운티에 36만 달러 지원…몸값 12만 달러는 뺐다",
      "dup": false
     },
     {
@@ -6788,14 +6796,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "possible",
      "title": "옴니커넥트 해킹, 마인드게이즈 회원 비밀번호·성격검사 결과·시선추적 기록 유출",
-     "dup": false
-    },
-    {
-     "org": "이나인페이",
-     "date": "2026-12-06",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "보안주 엔키화이트햇 이번주 코스닥 입성…이나인페이는 해킹에 공모 차질 |",
      "dup": false
     },
     {
@@ -6860,7 +6860,7 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "confirmed",
      "title": "[속보] LG엔솔, 사이버공격에 국내외 전산망 차단",
-     "dup": false
+     "dup": true
     },
     {
      "org": "AI데이터센터",
@@ -6903,6 +6903,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "이나인페이",
+     "date": "2026-12-07",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "전혁구 이나인페이 대표, 25억 탈취 이어 고객정보 407건 유출 확인…상장 일정 보류",
+     "dup": false
+    },
+    {
      "org": "자사몰",
      "date": "2026-12-07",
      "type": "privacy_leak",
@@ -6929,7 +6937,7 @@ window.SIT_TREND = {
     {
      "org": "송경희",
      "date": "2026-12-07",
-     "type": "hacking",
+     "type": "privacy_leak",
      "pii": "confirmed",
      "title": "송경희 개인정보위원장 \"티빙 유출사고 처분, 내년 초 발표\"",
      "dup": false
@@ -6991,14 +6999,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "제조업",
-     "date": "2026-12-07",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "제조업 랜섬웨어 공격 급증, 생산망 중단 리스크 부각",
-     "dup": false
-    },
-    {
      "org": "국가수사본부",
      "date": "2026-12-07",
      "type": "hacking",
@@ -7047,14 +7047,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "제조",
-     "date": "2026-12-08",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "제조 랜섬웨어·유통 API, 해킹 3차 대전 현실화",
-     "dup": false
-    },
-    {
      "org": "애그코",
      "date": "2026-12-08",
      "type": "hacking",
@@ -7069,18 +7061,10 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "영재학교 학생이 기말고사 앞두고 서버 해킹…내부 정보 유출",
      "dup": false
-    },
-    {
-     "org": "산업부",
-     "date": "2026-12-08",
-     "type": "hacking",
-     "pii": "none",
-     "title": "산업부·KISA, 사이버공격 피해 LG엔솔 현장 조사",
-     "dup": false
     }
    ],
-   "count": 66,
-   "pii": 39
+   "count": 63,
+   "pii": 38
   }
  }
 };

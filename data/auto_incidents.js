@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-08T11:59:07+09:00",
+ "generated_at": "2026-12-08T13:07:22+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -796,6 +796,14 @@ window.SIT_AUTO = {
      "aid": "c902d1125bda"
     },
     {
+     "title": "NH투자증권, 고객 2859명 계좌번호 추가 유출… 누적 7961명",
+     "publisher": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rMTlRdDRyV0N0RDlLbzB0VEJpQWxOSTdsMWhmYzFQWkVGTjNGakxwZ3hkN1NaQmR6VUdENnpWcGZkd3huZUJVV1RJOVJWVXR3cV9Nc1Vkcmo5OVJUWmJGTzVXX1BqMHM5X1V1NDBNUFLSAXRBVV95cUxPcEkyenduR1ZTY092aVBBSHRoODJUMkxkY3JGMmtVOGZQNnpHY2xjcFlVdnVNa3V3OHdpejRwQzM2QXNUSXdiSHZlTnoyZHJkRFcweHc0d1lmemtOeHFEVHNQTG8zaFBIYmV0d0ZJUDB6Z3ExOQ?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 17:57",
+     "aid": "f9dd4a5c12c1"
+    },
+    {
      "title": "NH투자증권·삼성증권 해킹 피해 확대…각각 2859명·1727명 개인정보 유출 추가 확인",
      "publisher": "데일리시큐",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpNFVnM2hfbmJXMjFaOFpOb3NWam01ajE2VkpJbm9odlZsU3ZEbGlFUDZSU0xqaWJWa0ZtZjViNVlHV09Bcm5STUoxMGs4SnJfUURlSEZkQzhFTVY1RHBFYk4tNDNDZ09fc0JuUQ?oc=5",
@@ -1018,14 +1026,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 15:12",
      "aid": "4c378bdc4abc"
-    },
-    {
-     "title": "NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어”",
-     "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4VWQwOHlOeEhrb2Fqb2RjZm5wMkV0N1l0cjNyLVpGOE9fZ2VDQ3o2dDlnV1JtUnhTZmtMNXF2alRzVlNnUHR3VFNtaUE5b2FLWW81cUIxcmo0cnBYS2RJSUZCaEN0dzdSTGJj?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 14:12",
-     "aid": "dd5cd6c601fa"
     }
    ],
    "org_sector": "finance",
@@ -1044,7 +1044,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "NH투자증권 해킹 피해 8000명 육박…고객 계좌번호까지 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 74건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 8000명 육박…고객 계좌번호까지 유출” (https://www.ppss.kr/). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 73건을 하나의 사고로 묶었습니다. 최신 보도: “NH투자증권 해킹 피해 8000명 육박…고객 계좌번호까지 유출” (https://www.ppss.kr/). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-08"
   },
   {
@@ -1114,6 +1114,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-08",
      "published_at": "2026-12-08 06:01",
      "aid": "53332e90c9aa"
+    },
+    {
+     "title": "굿닥 개인정보 유출에 약준모 \"비대면 초진 전면 금지해야\"",
+     "publisher": "메디파나뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BSERVaW1PdzZPd3dGX3diUExDLWZPZTNIbklBdmg3V25iSVNuaEdOak9BQUp2MEtVVlM3MVE1RjZXZzJ1elRaZWFQSWpwUTlHaHg1dTM0MUtUc0FYRkROdlg2dVNaX0Y0end3?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 15:50",
+     "aid": "2f051c4a9ea4"
     },
     {
      "title": "강남언니 이어 굿닥까지…반복되는 환자정보 유출, 예약서비스 보호체계 도마",
@@ -1212,7 +1220,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "굿닥 개인정보 유출에 약사회 \"플랫폼 인증 강화·공적 인프라 구축 시급\"",
-   "description": "구글 뉴스에서 자동 수집한 보도 11건을 하나의 사고로 묶었습니다. 최신 보도: “굿닥 개인정보 유출에 약사회 \"플랫폼 인증 강화·공적 인프라 구축 시급\"” (약업닷컴). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 12건을 하나의 사고로 묶었습니다. 최신 보도: “굿닥 개인정보 유출에 약사회 \"플랫폼 인증 강화·공적 인프라 구축 시급\"” (약업닷컴). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-08"
   },
   {
@@ -2944,7 +2952,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패",
-   "description": "구글 뉴스에서 자동 수집한 보도 46건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 45건을 하나의 사고로 묶었습니다. 최신 보도: “[위기관리리스크:보안·시스템]삼성화재, 고객정보 유출에 초기 피해 파악도 실패” (NSP통신). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-03"
   },
   {
@@ -6939,8 +6947,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08 11:46",
+   "last_seen": "2026-12-08 11:58",
    "sources": [
+    {
+     "title": "파르나스호텔 해킹… 고객정보 대량 유출",
+     "publisher": "문화일보",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyZnYzbkdpV2VxWkZqT1dwS0FhdG1OZERFWWo4aVBBV2RDRFVUZElOV2FfSVNtcmstdXRnMjM4cm5GS0k3SDY4TmtJUldLZ2pa?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 11:58",
+     "aid": "41c14029d730"
+    },
     {
      "title": "파르나스호텔, 해킹으로 고객 개인정보 유출",
      "publisher": "전자신문",
@@ -7197,8 +7213,8 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "파르나스호텔, 해킹으로 고객 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 30건을 하나의 사고로 묶었습니다. 최신 보도: “파르나스호텔, 해킹으로 고객 개인정보 유출” (전자신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "파르나스호텔 해킹… 고객정보 대량 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 31건을 하나의 사고로 묶었습니다. 최신 보도: “파르나스호텔 해킹… 고객정보 대량 유출” (문화일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-08"
   },
   {
@@ -8226,6 +8242,14 @@ window.SIT_AUTO = {
      "aid": "69e316701b64"
     },
     {
+     "title": "LG엔솔, 랜섬웨어 공격에 전세계 생산라인 일시 중단",
+     "publisher": "전남일보|진일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yTDdJekxZLXltZzdBSHowTEdKNjlQb1lTRm9VV3ozM1BUVS14UmhOZzdCQVVGMy0xUlItd2k1Q1p4T3pmSUo3LUxSRUw3cW1fNG0xYWV1d2dCVXZ4YmJPei1CX0pPZDRWakZ4UDhXWQ?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 11:23",
+     "aid": "47f11715ff63"
+    },
+    {
      "title": "LG엔솔, 외부 사이버 공격에 일부 업무망 장애…\"대응 솔루션 순차 적용\"",
      "publisher": "뉴시스",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBENVNCNnlyei14WTVSMUZCcWFGeGlNeEZqQ05TSS1vYkxhc0o1YTJtQ0ZnZ1RpZTR5a08tMFRRb1RPMGV3bkdtSDRRZ0hvbzFuSXhCalBDWXhQbVQ2OEcxWdIBeEFVX3lxTFBHQ3VHbjVQTHRJdVFTRW9aaXFLelZJWGRscVdtV3lWQ3RQb3dqSW5jZ1JpSDlvOXA0SzhmLWU1V012amNQYUF3UksxVmw4UHV4YjhWQWZDSzdFQTFTczM3NHkxQ3dyLURjRHBJYWtDLWotdVVtMEwwUA?oc=5",
@@ -8290,7 +8314,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "LG엔솔·LG CNS 공격 정황에⋯정부, 침해사고 조사 착수",
-   "description": "구글 뉴스에서 자동 수집한 보도 20건을 하나의 사고로 묶었습니다. 최신 보도: “LG엔솔·LG CNS 공격 정황에⋯정부, 침해사고 조사 착수” (아이뉴스24). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 21건을 하나의 사고로 묶었습니다. 최신 보도: “LG엔솔·LG CNS 공격 정황에⋯정부, 침해사고 조사 착수” (아이뉴스24). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-07"
   },
   {
@@ -19125,6 +19149,14 @@ window.SIT_AUTO = {
   ],
   "2026-11-koreapost-delivery-change": [
    {
+    "title": "[AI해킹 확산⑯] 한전에 이어 우체국에서도 정보 유출…공공 정보보호체계 허술",
+    "publisher": "자투리경제",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JYkZFdEd0ZEZNb1BXc3I3bGdGalA5TWJ5N1ZkWl8tRjdFLUZtSWpCNlF1OHJzdXpUckdyUVFod3Z3dmFRc1dwWDFvejJOUjUza3J3eDF6V1ZxSUtnb081TkNuMVY5dw?oc=5",
+    "published_date": "2026-12-02",
+    "published_at": "2026-12-02 18:58",
+    "aid": "ecc105cb9475"
+   },
+   {
     "title": "이름·주소·연락처까지 털렸다…인터넷우체국 73만명 정보 유출",
     "publisher": "데일리팝",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Tb0NXT2JUdjlUN25lSDl3NXF3ZmJKeEZtWkFsNWFBc2dpX0ticTNvLUxQZzZHTW1iOUN2cTRhQnBUekNsMUtDMFlnQXJINEZLNGpyaUpoZW9SYk83WjR3VUx6WWQ5d00y?oc=5",
@@ -19435,14 +19467,6 @@ window.SIT_AUTO = {
     "published_date": "2026-11-30",
     "published_at": "2026-11-30 21:08",
     "aid": "2f98273e1b32"
-   },
-   {
-    "title": "우체국, 해킹으로 등기 개인정보 73만여건 유출",
-    "publisher": "한스경제",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Zd09WXzkzcVJxakdTV2cxQzZzVVFzblgtU1NBSEwwNzB3elp5SllJaWtuWVZSTUhoMGVJRlVNRHBzXzZ3aElzbHdnR3dRM0pVNE5EamhqYWp4NUpEUlFRZElZbFdBamxQUHNZ0gFvQVVfeXFMTi03Z0pLWjItb2FRVUhTUTVwenZVbkVUXzhkN1FnMzZFM2hyRkZkNzdFRUxONVgzSjc2Ym5qRDVtR0htZDhwVFNSeThsRXdYc0NlNld4SnhyWUJOOTVCUklwblVzTTRyN1VUVm9JMkdR?oc=5",
-    "published_date": "2026-11-30",
-    "published_at": "2026-11-30 21:00",
-    "aid": "9cd495842660"
    }
   ]
  }
