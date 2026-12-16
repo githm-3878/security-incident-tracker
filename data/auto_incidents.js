@@ -1,8 +1,320 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-16T21:16:34+09:00",
+ "generated_at": "2026-12-17T06:39:41+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
+  {
+   "id": "auto-2026-12-13-2bb2f4ff",
+   "org_name": "식약처",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-17 05:53",
+   "sources": [
+    {
+     "title": "식약처, 개인정보 유출 공식 인정…AI 학습용 데이터 관리체계 재검토",
+     "publisher": "약사공론",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtaTB1ckZYbjBQWDhibS1fZnA5SmhvVVREcHhYUENFQmRHWDFTMzA1ang0REpDOGpjckNUOFFPWXltU19YN21Ka0lqZWFDUHZ2V0d5eGxBcFVCWHZuaWxzRDZpMTVSMHBHa094WA?oc=5",
+     "published_date": "2026-12-17",
+     "published_at": "2026-12-17 05:53",
+     "aid": "24b97ddaeee6"
+    },
+    {
+     "title": "식약처, 공공데이터 개방 과정서 개인정보 118건 노출",
+     "publisher": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96NkpOTGRoTEtGWUkxWFhtZ2hDZW1INTlrV05iYUQ4cFRjSjdmcktsU29rcUZncjBwNTB6Rk80TVVDallRUXhGdzJia2NPXzdpX1VMTFNsV282bVR0R1NOcDZJTDluTExpN0g4?oc=5",
+     "published_date": "2026-12-13",
+     "published_at": "2026-12-13 15:15",
+     "aid": "4ad08cd5075c"
+    },
+    {
+     "title": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkdkZ6NEdTSlI0c3VOUmFuZk5jRHY2anREOXh4NXVsajh2R09wYmdneDdHMkU0aGw0V3JQeEowR1dybEVxNktFVmxEamxMUk52RldrazZwZTRRMFY1Nmdka2tjQnRTcDJCWGNIbw?oc=5",
+     "published_date": "2026-12-13",
+     "published_at": "2026-12-13 10:44",
+     "aid": "44ac996baf78"
+    },
+    {
+     "title": "식약처, 의료인 개인정보 유출 5년 넘게 몰랐다…API 관리 도마",
+     "publisher": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbTR0djJfMGtTZlc0T0NsaW5LdWQ5ajhpWXcxc0g4NTVhSTZfS1lrUHE2LW1qMFBJZlhHa0JVUUNvQ0VHVUpHVjVsRkU2dDBYTEFsTXJ0aXVsN2Z2VWpzRHdQbzZZN1NQX2d4QWctV1VtNzhxUlhaeW8wSFg4TzIzdk5IRWNmTVlaVXF3aW0ySnlOSVEzOFhJ0gGrAUFVX3lxTE1yYTlodlpFY1B6MXNKdTR5ZnRaNXhBaVItRkdFYkd6TUVBbE9nVlZkbXM3eHdGa3FiUTNEUXYweUNLM2JMRVpNX3NHRGpZUHBla25yZ3JfZVZBa0FKYkRMTG9wOGltZ0g5dHk0RlV1MHhSMmU5QmgyNzM5bUNXWGdnSkt4aFBqMUo3NHNxTjJVbmVXQlRXc29YVXNFaHVXaEE3UFZ1QVB0QUl3QQ?oc=5",
+     "published_date": "2026-12-13",
+     "published_at": "2026-12-13 09:05",
+     "aid": "7d66557ab8bc"
+    }
+   ],
+   "org_sector": "public",
+   "incident_type": "misconfig",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-13",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-13",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 118,
+   "leak_unit": "건",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (보안뉴스 2026-12-13). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "식약처, 개인정보 유출 공식 인정…AI 학습용 데이터 관리체계 재검토",
+   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “식약처, 개인정보 유출 공식 인정…AI 학습용 데이터 관리체계 재검토” (약사공론). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-17"
+  },
+  {
+   "id": "auto-2026-12-16-16640dec",
+   "org_name": "OK저축은행",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16 23:46",
+   "sources": [
+    {
+     "title": "OK저축은행, 개인정보 유출 고객에 명의보호 1년 지원",
+     "publisher": "코리아리포트",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oazV1SE1RZGN6ZlJBSUhQOHVhc3BiVzN5ZTFJcGtTU1M1dk1FNXR0MTRlcWE5SHRRUjF5MHFFcGxEY1M0VVJOR3pfT1pGQXlDMkw0XzZNTVY1RkdKOHNjQllPN3V3N3Y4TGl3aS1xTjY?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 23:46",
+     "aid": "775a314cdbdd"
+    },
+    {
+     "title": "OK저축은행, 개인정보 유출 고객 518명에 명의보호 서비스 제공… 2차 피해 예방",
+     "publisher": "비즈트리뷴",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DY051bkJibjRsTVYzd0R4NzdGX0RYbWNYMEhBeXpJQUFzVUg0QUxlVmtFaUg1XzZtMEN1cEt1Qmtla0JtS0VWcm9RNmdwOHRhc3pDVTFSSGMxdHpDWXI0SWdYcDRiMTZlWFVmRzVCd2w?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 16:57",
+     "aid": "21cea6b00e6c"
+    },
+    {
+     "title": "OK저축은행, 개인정보유출 고객에 1년간 명의보호",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1abXFwVzF1aEtKbUY3NkFFN0Z0VklrUkZPcEVKTzRld2VSTTctY0ZFaG1DV3BoWFBRdGd2cDBLTWZrSlIta1poZVpUb19aa1lsc09TTzhuY3RHbkpURFczRWNmWC02Q1U?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 16:10",
+     "aid": "1db39ab60dee"
+    },
+    {
+     "title": "OK저축은행, 개인정보 유출 고객에 명의보호 서비스…최대 1000만원 보상",
+     "publisher": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EbXZ6LTJMRnMycXlrWGpVRkkwdkZ3UzBjRHBBUDNkbGZYaW1KMU5nTTN1bzh4OFY3eVlFQTNRZTV4V3ZOSHREcWtub3BzQXZzX3E4bGpuTWhQS1Zx?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 16:07",
+     "aid": "5ae87c982873"
+    },
+    {
+     "title": "OK저축은행, 개인정보 유출 고객에 명의보호 서비스 제공",
+     "publisher": "데일리바이트",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYWxab0J1M2cxNzlfcWx2UzNwWFljT2RYQXpCMWc5UHBhNUFmbV80SGloNHBBWWhaNDFERmEtLTBabmZzVkY2WF9zWUhqZGNDRnpaMjRWWVBaeUpqVUE2TVlTTFpNbVF4LTZObGdfOTQzdUQyVlB2Vk54RVk1bUt1Y2ctSi1fa3FuZ00xNy1aR2FJb1FRNFE?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 16:07",
+     "aid": "90c45a71708b"
+    },
+    {
+     "title": "OK저축은행, 정보 유출 고객 전원에 1년간 명의보호 서비스",
+     "publisher": "뉴시안",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSTndGdFdhZDYtZXBWZHFkVnJWam15OVhQTERnYUhrMXdOWEpzQ0VTaVdZOW9ITDRFOHlfVmpJTTk2WHdZdk44MWlycF9WZWF0RmFmLTUxQTBxaDhhSktHYjZENEtVZkFvMi10bQ?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 15:04",
+     "aid": "db9e70f6d330"
+    },
+    {
+     "title": "OK저축은행, 개인정보 유출 보상안···명의보호 서비스 1년 지원",
+     "publisher": "증권경제신문",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzdUhLZEZhZEtmb09VNGkwUWdRTEdyWkx2SmlYM29hakRVaUF4dkhuLU1oRWRBaDhkZjRRSDNCR2QyRjU0V3ExOE11S0w2VDJmRGlScE1BSDh4X2p4Nk5YTjFncExURmNueVRrVWo4RXAwOTDSAXZBVV95cUxNaU1tY0dDZktMd3FwQWxMRU1MWlNPTk9sd0VocmVlUkc1cVh0N0RrVkdRWHJOYm9GZ216NzZvNVU1NmFZdnZoeWVBQlN0b19OV0NQNHN0ODdFTmRfOEcwMnd0T2wtQXRGdWNIVEpPXzltdlhvU25n?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 14:51",
+     "aid": "1243c525ee91"
+    },
+    {
+     "title": "OK저축은행, 개인정보 유출 고객 518명에 금융사기 피해 보상보험 제공",
+     "publisher": "소셜밸류",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40eGxfclBacV94Y3ZlYmpwM3BFTG1vX0prRmFCMjkyR2ZEaGpPYnFrRzRTdGZzYW9SVEk2ZGk2Wk1MNmk3b0tYNFVPVU8ydUt2UDUyQTVlTUNXY3d2S0ZHN25mSdIBbEFVX3lxTE9aN0hFdVNDYm5WeDhFei05RmtIY18wWlBLcmVhRkdSXzVjSXdIZUJLMDBFZTdtQ0Q5aDFJNWRoYzNLTlpubHNEdnZGcjBPV0pVLW9IZkxManpDYTgtUlpBaVFha1RJMDZWRDF5ZA?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 14:38",
+     "aid": "bd16dedafe6e"
+    },
+    {
+     "title": "OK저축은행, 정보유출 고객에 최대 1000만원 보상",
+     "publisher": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mSlhFamQyVFlZYTBmLVpENE1SeldXU0dZVUNhekxpeGctMWVpTUFLSHR5cTYyeEQxLVB1LW9KQ3J1b19TbTZ2R3AxT3F6NjBQNFVR0gFTQVVfeXFMT2ZKWEVqZDJUWVlhMGYtWkQ0TVJ6V1dTR1lVQ2F6TGl4Zy0xZWlNQUtIdHlxNjJ4RDEtUHUtb0pDcnVvX1NtNnZHcDFPcXo2MFA0VVE?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 14:26",
+     "aid": "393de0aee93b"
+    },
+    {
+     "title": "OK저축은행, 유출 고객 전원에 금융명의보호 서비스 제공",
+     "publisher": "포인트데일리",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aUndTemRCeG5kXzlCZVowelhRbnVCR29GLU5DQXZiMUdURE4xVXQ2bVBfUnN1T3ppSDRIQWxnQ3kyMWdaM2VkN2xRdV9Lb2dEVFVrT2NpWEpNNV9UTE9ROWJuR2R6OFRTRUNESDN6TFPSAXRBVV95cUxNcDJmMHptT2VoQnJxUkpxTlN5eFU2bzVlSGRzVkYwNDgybEtMWFl5RmRtdXo4RlhhNGsydkhIQ1VsYjZNSXNrOUNROEpYX2xrSEs5MWJvRmNqcVU4S19QV0hMNjFjWW1xUUgxckwxWkdVU2tUZQ?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 14:00",
+     "aid": "0ea5a117b973"
+    },
+    {
+     "title": "OK저축은행, 개인정보 유출 2차 피해 막는다…명의도용 방지부터 금융사기 보상까지",
+     "publisher": "이코노미사이언스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jb3djUi13dk00OUpGT1VYYk1xSTI2c0Q0ak1LWjk3TEw0RHIyejB0VFhFUGJ5d1lUS2RkbVFjQ2tUZW1uN1lfUlowYTlIdGFHUndhb091Y1ZyZS1WWmxpS2cyVzlWb3FKanhBZWhHNA?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 13:50",
+     "aid": "e9d3f210d58b"
+    },
+    {
+     "title": "OK저축은행, 해킹 고객 2차 피해 막는다…최대 1000만원 보상 보험",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42eE5Ga3l6bl9PTzdSbWxNNU1QVnl6TnhuN0h0amJVYVFKZ2tXUlJKRmdwUWpHZHktU0FUUmFnOGFMMjVfcEVLT1E0dVZMZHp6emNSbHlzcE5Pa3VGcjRXSNIBeEFVX3lxTE5pTVRYQ3puU3NOSW9YNUFIUUFwdENNNWZQaTdId1ZUVXYwM3Rwa2lBVmJtMENnRFpMWFRHcnN5RVZ2M3FlVGJxXzg2WlNXcVhHWHhhVnJBYmhBd0hVUmJiNFZvUjNoOXlnNTZhRjlrYjVSNFh5d0ZTNA?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 11:38",
+     "aid": "e11ccd575e07"
+    },
+    {
+     "title": "OK저축은행, 개인정보 유출 2차 피해 막는다…최대 1000만원 보상",
+     "publisher": "에너지경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jcTVscFlab2Q0eDRNQnpSWFFSQ3YzWXRWSTFyWHh4VFJSNWF4ZXpIRHpScWp6WFFMMzg5dHdITnZpVkFJVWRtMmNOVDFNekNsZ3d0elZIQlF6VVJWbFJlNVdPQQ?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 11:29",
+     "aid": "f4d85ef5015b"
+    },
+    {
+     "title": "OK저축은행, 개인정보 유출 고객에 1년 금융보호권",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12a2pBZkg1dmozbFl3Q2JkUHE0ZFFZODUzbW16dTNTdGU2UmRzYzhMQ2FaTUJFNHA1WlR0SFk5Znh3azh4cHE3MXlFRQ?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 11:26",
+     "aid": "f0fc8cb8cd7e"
+    },
+    {
+     "title": "OK저축은행, 정보유출 피해 518명 전원 명의보호 서비스",
+     "publisher": "아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpaDR6TG5aQV9EMW1KNi1iLXNwUXBYb19FSXdjZnNnTjBza1pnQ0lBazFmTnVnZnJmRno4NDVVUWtiU05MTkR1VVR2ZENTekVCaUpFVHdyMjJ4Z1FUQUZqUA?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 11:22",
+     "aid": "f6c7a3400fcf"
+    },
+    {
+     "title": "OK저축은행, 해킹 피해 고객 500여명 전원에 금융명의보호 서비스 제공",
+     "publisher": "알파경제",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TY2d5Qk5BdVJmQXhSNzVURC1aalRpb3dQdXZINVdzZU95WGxmVlhYNjRwdjNkYkluQjVBTnBIcC1YTHdEMzBxTW9tNTBGTFprTmJ6QkNJZnAtMFVIS3RtdmlhelVXeVg4TWU0SHVR?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 11:15",
+     "aid": "e0dba374be0c"
+    },
+    {
+     "title": "OK저축은행, 개인정보 유출 고객에 최대 1000만원 보상 보험 제공",
+     "publisher": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTQzRKOGVoelNMRUE1cnB5OEVKOW1wTUNaeDA3M3BfN2w4aFM2NkxTaHZjTmFZSXE0S0VLTElJOVRoYWo1QWM2STE0OG9YRHcwM0IwVEZR?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 11:11",
+     "aid": "afe7fbcd653d"
+    },
+    {
+     "title": "OK저축은행, 정보 유출 후속 대책 마련⋯고객 전원에 명의보호 서비스",
+     "publisher": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1waWYtdnJKSHhsTmI0SFN4NEwzdl9wOVZ0OXJFSTBMRUUyWUtFWWtOWHBqVzk3SlJ2NTBKWXBGWlB1Wk1MNmJCdWFhNjUtcEhtNzM3SA?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 11:10",
+     "aid": "fdfad9ec6024"
+    },
+    {
+     "title": "OK저축은행, 해킹 피해 고객 518명에 명의보호 1년 이용권 제공",
+     "publisher": "화이트페이퍼",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByTllSX3Y5WTRGRkd0M2ZUQ0J5UG9jZWdHaFVyemNPTy1GSXdrVnpnZzNDaFJXalJLV1pUTVE2SkhZUGg3bkx4OXdaXzNTT0NUYm9IRzFxVnVrUlFyMUYwUUZIYjVBZzZGTFhENVFQa9IBc0FVX3lxTE4yczFQa19UdWJGVHR3em1oOGZSZ2lTWDJidlVZd0RzMHo5QXZtY1RNOHJpWEZkQXpuS1Z4ZkJWMHdWRUhEYm1OWldkUTE2bDMtRUdxZDVZZjVCZ3RQZE1ETlBGdXFvNkJTSDBkSTZWUlliWkk?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 10:59",
+     "aid": "cedf1647d179"
+    },
+    {
+     "title": "OK저축은행, 정보 유출 고객에 개인정보 보호 서비스 제공",
+     "publisher": "스마트비즈",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNenN6SEg0R2dqQTJEN0hOc0RSbVRjamtyUTVZMjZvZGNyUFVCbk1iVTFtSU0xQmdtcjVHWUljeUFsT3o0NzNraEVfc2sxUUZhcE15NTlZb3c0d24ySGlaN3ZBcjdCZDVRZkE3ZQ?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 10:41",
+     "aid": "327474bf62f3"
+    },
+    {
+     "title": "OK저축은행, 정보유출 고객에 '명의보호 방패'…최대 1000만원 보상",
+     "publisher": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ESU5Xc1prLUZWcmktMFhEMWFQLW8zbjFfaG1FYlhIb0xRS0k3NVhRSWlfQkxNX29rUHpUNTdWOVQ3Znh3Rk95VUJSVzRueFNsWE1SQ2ZZQzJBN0dCRi1HWjBqZ00?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 10:41",
+     "aid": "f8ba6ee32137"
+    },
+    {
+     "title": "OK저축, 해킹 피해 고객 518명에 명의보호 서비스 제공",
+     "publisher": "SR타임스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjWWY4X280NGZUU0lldElSTVc5bWprY3lmbTZ3TjRQN3JQZ0tFU29XNkU3TjJLaExXZnhIdWE4RUlXaXV2clAzUC1BOC1SN05HMTUxR3IwcWRHMWtnWGlvd1RFc2Z3T2vSAWtBVV95cUxQVjl4YndWcEJuenBQaUVVa2tHMWY0OW5uXzZXQTlMSFNGQ3ZNYWVxSUVmcTVwbXB4SFQ4TFZxRDU0blhPQkx1V0l0QXBXdDkxR0JENjJOblY4aXFVMWlnek1sdUtiR1lCTF9yMA?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 10:32",
+     "aid": "1f8f078e2e20"
+    },
+    {
+     "title": "OK저축은행, 정보유출고객에 금융명의보호 1년 이용권 제공",
+     "publisher": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uMXBuNTJkdHg4V0dkM3hSYXlHTHNaa1VYeFRoVGVrUDNhbHpobWg5Q0VvY19kdTRBbkpSRVJ5U0VkZ2xFRmUwaEMtRDB4Z2VzX0E?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 10:18",
+     "aid": "6aecd0c5fab8"
+    },
+    {
+     "title": "OK저축은행, 정보유출 고객에 1년 명의보호 서비스···최대 1000만원 보상",
+     "publisher": "뉴스웨이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zZVprcTIzVEhEeVdpa25LVDN0bUVpelpGY3NpTlFGVlhEMUlqWkVLRi16MTczSVhDOTJhQjR2Rld3cjktSzVQYk1VazViMkxObUI4TWdHUlAzUEtLTTd3V0hHejFqQkpWQ2c?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 10:07",
+     "aid": "151a2a8f7bf9"
+    },
+    {
+     "title": "OK저축은행, 해킹 피해 500여명 전원 보상보험 제공",
+     "publisher": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10aFZIdzRqWW1MUWM4QkN3bUNnb0VDa1E4djlrZkNFbWpLeTNMXzNZV3FBZmdrSjBsak5VQlhKX2V0WV9pSllpTDVkY28tcEZldnR3UHpTY2Njdw?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 09:51",
+     "aid": "42608ea3c176"
+    },
+    {
+     "title": "OK저축銀, 개인정보 유출 고객에 최대 1000만원 피해보상 보험…업권 최초",
+     "publisher": "아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yb3hQTnB1SXJDTC0tck5yUDQyVUZuRWZ5S2czeFpGUFVYX1loTllJcVVPajFtOWhFUkdDNk96MDA1VzhoX1hxSndPMlRwQV80RHlWaFdWanIwQdIBWEFVX3lxTFBRNFpNRm4taVVUQlFQZUx5Y3BFU0gxblpZWjBwbksyM29Jbk1GbE5nS3hJZXlsOEJRRm5NeDdJaDZoYWNHcHFkM24tRGszek9wWFJpa0k1ZzY?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 09:34",
+     "aid": "a4d9da1799aa"
+    },
+    {
+     "title": "OK저축은행, 개인정보 유출 고객에 명의도용 방지 지원..최대 1000만원 보상",
+     "publisher": "한국정경신문",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iT25NQ2xwWUpRLUU4aFNOOEFGcExnR1FrTzVEaEkzZmI0Z0RvMlNITC1BRXZ1WDFsZ1dvYkpEUW5RdnFOZkFpTE5oYVY1MExPQ2c?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 09:23",
+     "aid": "edbc3d5cc0b2"
+    },
+    {
+     "title": "OK저축은행, 정보유출 2차 피해 막는다…최대 1000만원 피해보상 보험 제공",
+     "publisher": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43WTlGUVRRb2FqZk1MUDRfbnBVZGw4NFJLUUU5MjdjeGcxanB6XzZHdHVfRmZmNl9VZFE2TnNmNFVlR0pPbHQ5eTBlMkY4QQ?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 09:22",
+     "aid": "4baecc5b5e10"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-16",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-16",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 518,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (비즈트리뷴 2026-12-16). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "OK저축은행, 개인정보 유출 고객에 명의보호 1년 지원",
+   "description": "구글 뉴스에서 자동 수집한 보도 28건을 하나의 사고로 묶었습니다. 최신 보도: “OK저축은행, 개인정보 유출 고객에 명의보호 1년 지원” (코리아리포트). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-16"
+  },
   {
    "id": "auto-2026-12-04-57fdeb54",
    "org_name": "산업은행",
@@ -696,7 +1008,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "롯데 이어 현대카드도 뚫렸다...카드업계 '보안 사각지대' 재점검 시급",
-   "description": "구글 뉴스에서 자동 수집한 보도 41건을 하나의 사고로 묶었습니다. 최신 보도: “롯데 이어 현대카드도 뚫렸다...카드업계 '보안 사각지대' 재점검 시급” (위키리크스한국). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “롯데 이어 현대카드도 뚫렸다...카드업계 '보안 사각지대' 재점검 시급” (위키리크스한국). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-16"
   },
   {
@@ -840,241 +1152,21 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-16"
   },
   {
-   "id": "auto-2026-12-16-16640dec",
-   "org_name": "OK저축은행",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16 16:57",
-   "sources": [
-    {
-     "title": "OK저축은행, 개인정보 유출 고객 518명에 명의보호 서비스 제공… 2차 피해 예방",
-     "publisher": "비즈트리뷴",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DY051bkJibjRsTVYzd0R4NzdGX0RYbWNYMEhBeXpJQUFzVUg0QUxlVmtFaUg1XzZtMEN1cEt1Qmtla0JtS0VWcm9RNmdwOHRhc3pDVTFSSGMxdHpDWXI0SWdYcDRiMTZlWFVmRzVCd2w?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 16:57",
-     "aid": "21cea6b00e6c"
-    },
-    {
-     "title": "OK저축은행, 개인정보유출 고객에 1년간 명의보호",
-     "publisher": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1abXFwVzF1aEtKbUY3NkFFN0Z0VklrUkZPcEVKTzRld2VSTTctY0ZFaG1DV3BoWFBRdGd2cDBLTWZrSlIta1poZVpUb19aa1lsc09TTzhuY3RHbkpURFczRWNmWC02Q1U?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 16:10",
-     "aid": "1db39ab60dee"
-    },
-    {
-     "title": "OK저축은행, 개인정보 유출 고객에 명의보호 서비스…최대 1000만원 보상",
-     "publisher": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EbXZ6LTJMRnMycXlrWGpVRkkwdkZ3UzBjRHBBUDNkbGZYaW1KMU5nTTN1bzh4OFY3eVlFQTNRZTV4V3ZOSHREcWtub3BzQXZzX3E4bGpuTWhQS1Zx?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 16:07",
-     "aid": "5ae87c982873"
-    },
-    {
-     "title": "OK저축은행, 개인정보 유출 고객에 명의보호 서비스 제공",
-     "publisher": "데일리바이트",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYWxab0J1M2cxNzlfcWx2UzNwWFljT2RYQXpCMWc5UHBhNUFmbV80SGloNHBBWWhaNDFERmEtLTBabmZzVkY2WF9zWUhqZGNDRnpaMjRWWVBaeUpqVUE2TVlTTFpNbVF4LTZObGdfOTQzdUQyVlB2Vk54RVk1bUt1Y2ctSi1fa3FuZ00xNy1aR2FJb1FRNFE?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 16:07",
-     "aid": "90c45a71708b"
-    },
-    {
-     "title": "OK저축은행, 정보 유출 고객 전원에 1년간 명의보호 서비스",
-     "publisher": "뉴시안",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSTndGdFdhZDYtZXBWZHFkVnJWam15OVhQTERnYUhrMXdOWEpzQ0VTaVdZOW9ITDRFOHlfVmpJTTk2WHdZdk44MWlycF9WZWF0RmFmLTUxQTBxaDhhSktHYjZENEtVZkFvMi10bQ?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 15:04",
-     "aid": "db9e70f6d330"
-    },
-    {
-     "title": "OK저축은행, 개인정보 유출 보상안···명의보호 서비스 1년 지원",
-     "publisher": "증권경제신문",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzdUhLZEZhZEtmb09VNGkwUWdRTEdyWkx2SmlYM29hakRVaUF4dkhuLU1oRWRBaDhkZjRRSDNCR2QyRjU0V3ExOE11S0w2VDJmRGlScE1BSDh4X2p4Nk5YTjFncExURmNueVRrVWo4RXAwOTDSAXZBVV95cUxNaU1tY0dDZktMd3FwQWxMRU1MWlNPTk9sd0VocmVlUkc1cVh0N0RrVkdRWHJOYm9GZ216NzZvNVU1NmFZdnZoeWVBQlN0b19OV0NQNHN0ODdFTmRfOEcwMnd0T2wtQXRGdWNIVEpPXzltdlhvU25n?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 14:51",
-     "aid": "1243c525ee91"
-    },
-    {
-     "title": "OK저축은행, 개인정보 유출 고객 518명에 금융사기 피해 보상보험 제공",
-     "publisher": "소셜밸류",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40eGxfclBacV94Y3ZlYmpwM3BFTG1vX0prRmFCMjkyR2ZEaGpPYnFrRzRTdGZzYW9SVEk2ZGk2Wk1MNmk3b0tYNFVPVU8ydUt2UDUyQTVlTUNXY3d2S0ZHN25mSdIBbEFVX3lxTE9aN0hFdVNDYm5WeDhFei05RmtIY18wWlBLcmVhRkdSXzVjSXdIZUJLMDBFZTdtQ0Q5aDFJNWRoYzNLTlpubHNEdnZGcjBPV0pVLW9IZkxManpDYTgtUlpBaVFha1RJMDZWRDF5ZA?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 14:38",
-     "aid": "bd16dedafe6e"
-    },
-    {
-     "title": "OK저축은행, 정보유출 고객에 최대 1000만원 보상",
-     "publisher": "서울경제",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mSlhFamQyVFlZYTBmLVpENE1SeldXU0dZVUNhekxpeGctMWVpTUFLSHR5cTYyeEQxLVB1LW9KQ3J1b19TbTZ2R3AxT3F6NjBQNFVR0gFTQVVfeXFMT2ZKWEVqZDJUWVlhMGYtWkQ0TVJ6V1dTR1lVQ2F6TGl4Zy0xZWlNQUtIdHlxNjJ4RDEtUHUtb0pDcnVvX1NtNnZHcDFPcXo2MFA0VVE?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 14:26",
-     "aid": "393de0aee93b"
-    },
-    {
-     "title": "OK저축은행, 유출 고객 전원에 금융명의보호 서비스 제공",
-     "publisher": "포인트데일리",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aUndTemRCeG5kXzlCZVowelhRbnVCR29GLU5DQXZiMUdURE4xVXQ2bVBfUnN1T3ppSDRIQWxnQ3kyMWdaM2VkN2xRdV9Lb2dEVFVrT2NpWEpNNV9UTE9ROWJuR2R6OFRTRUNESDN6TFPSAXRBVV95cUxNcDJmMHptT2VoQnJxUkpxTlN5eFU2bzVlSGRzVkYwNDgybEtMWFl5RmRtdXo4RlhhNGsydkhIQ1VsYjZNSXNrOUNROEpYX2xrSEs5MWJvRmNqcVU4S19QV0hMNjFjWW1xUUgxckwxWkdVU2tUZQ?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 14:00",
-     "aid": "0ea5a117b973"
-    },
-    {
-     "title": "OK저축은행, 개인정보 유출 2차 피해 막는다…명의도용 방지부터 금융사기 보상까지",
-     "publisher": "이코노미사이언스",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jb3djUi13dk00OUpGT1VYYk1xSTI2c0Q0ak1LWjk3TEw0RHIyejB0VFhFUGJ5d1lUS2RkbVFjQ2tUZW1uN1lfUlowYTlIdGFHUndhb091Y1ZyZS1WWmxpS2cyVzlWb3FKanhBZWhHNA?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 13:50",
-     "aid": "e9d3f210d58b"
-    },
-    {
-     "title": "OK저축은행, 해킹 고객 2차 피해 막는다…최대 1000만원 보상 보험",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42eE5Ga3l6bl9PTzdSbWxNNU1QVnl6TnhuN0h0amJVYVFKZ2tXUlJKRmdwUWpHZHktU0FUUmFnOGFMMjVfcEVLT1E0dVZMZHp6emNSbHlzcE5Pa3VGcjRXSNIBeEFVX3lxTE5pTVRYQ3puU3NOSW9YNUFIUUFwdENNNWZQaTdId1ZUVXYwM3Rwa2lBVmJtMENnRFpMWFRHcnN5RVZ2M3FlVGJxXzg2WlNXcVhHWHhhVnJBYmhBd0hVUmJiNFZvUjNoOXlnNTZhRjlrYjVSNFh5d0ZTNA?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 11:38",
-     "aid": "e11ccd575e07"
-    },
-    {
-     "title": "OK저축은행, 개인정보 유출 2차 피해 막는다…최대 1000만원 보상",
-     "publisher": "에너지경제신문",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jcTVscFlab2Q0eDRNQnpSWFFSQ3YzWXRWSTFyWHh4VFJSNWF4ZXpIRHpScWp6WFFMMzg5dHdITnZpVkFJVWRtMmNOVDFNekNsZ3d0elZIQlF6VVJWbFJlNVdPQQ?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 11:29",
-     "aid": "f4d85ef5015b"
-    },
-    {
-     "title": "OK저축은행, 해킹 피해 고객 500여명 전원에 금융명의보호 서비스 제공",
-     "publisher": "알파경제",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TY2d5Qk5BdVJmQXhSNzVURC1aalRpb3dQdXZINVdzZU95WGxmVlhYNjRwdjNkYkluQjVBTnBIcC1YTHdEMzBxTW9tNTBGTFprTmJ6QkNJZnAtMFVIS3RtdmlhelVXeVg4TWU0SHVR?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 11:15",
-     "aid": "e0dba374be0c"
-    },
-    {
-     "title": "OK저축은행, 개인정보 유출 고객에 최대 1000만원 보상 보험 제공",
-     "publisher": "헤럴드경제",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTQzRKOGVoelNMRUE1cnB5OEVKOW1wTUNaeDA3M3BfN2w4aFM2NkxTaHZjTmFZSXE0S0VLTElJOVRoYWo1QWM2STE0OG9YRHcwM0IwVEZR?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 11:11",
-     "aid": "afe7fbcd653d"
-    },
-    {
-     "title": "OK저축은행, 정보 유출 후속 대책 마련⋯고객 전원에 명의보호 서비스",
-     "publisher": "이투데이",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1waWYtdnJKSHhsTmI0SFN4NEwzdl9wOVZ0OXJFSTBMRUUyWUtFWWtOWHBqVzk3SlJ2NTBKWXBGWlB1Wk1MNmJCdWFhNjUtcEhtNzM3SA?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 11:10",
-     "aid": "fdfad9ec6024"
-    },
-    {
-     "title": "OK저축은행, 해킹 피해 고객 518명에 명의보호 1년 이용권 제공",
-     "publisher": "화이트페이퍼",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByTllSX3Y5WTRGRkd0M2ZUQ0J5UG9jZWdHaFVyemNPTy1GSXdrVnpnZzNDaFJXalJLV1pUTVE2SkhZUGg3bkx4OXdaXzNTT0NUYm9IRzFxVnVrUlFyMUYwUUZIYjVBZzZGTFhENVFQa9IBc0FVX3lxTE4yczFQa19UdWJGVHR3em1oOGZSZ2lTWDJidlVZd0RzMHo5QXZtY1RNOHJpWEZkQXpuS1Z4ZkJWMHdWRUhEYm1OWldkUTE2bDMtRUdxZDVZZjVCZ3RQZE1ETlBGdXFvNkJTSDBkSTZWUlliWkk?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 10:59",
-     "aid": "cedf1647d179"
-    },
-    {
-     "title": "OK저축은행, 정보 유출 고객에 개인정보 보호 서비스 제공",
-     "publisher": "스마트비즈",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNenN6SEg0R2dqQTJEN0hOc0RSbVRjamtyUTVZMjZvZGNyUFVCbk1iVTFtSU0xQmdtcjVHWUljeUFsT3o0NzNraEVfc2sxUUZhcE15NTlZb3c0d24ySGlaN3ZBcjdCZDVRZkE3ZQ?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 10:41",
-     "aid": "327474bf62f3"
-    },
-    {
-     "title": "OK저축은행, 정보유출 고객에 '명의보호 방패'…최대 1000만원 보상",
-     "publisher": "매일일보",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ESU5Xc1prLUZWcmktMFhEMWFQLW8zbjFfaG1FYlhIb0xRS0k3NVhRSWlfQkxNX29rUHpUNTdWOVQ3Znh3Rk95VUJSVzRueFNsWE1SQ2ZZQzJBN0dCRi1HWjBqZ00?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 10:41",
-     "aid": "f8ba6ee32137"
-    },
-    {
-     "title": "OK저축, 해킹 피해 고객 518명에 명의보호 서비스 제공",
-     "publisher": "SR타임스",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjWWY4X280NGZUU0lldElSTVc5bWprY3lmbTZ3TjRQN3JQZ0tFU29XNkU3TjJLaExXZnhIdWE4RUlXaXV2clAzUC1BOC1SN05HMTUxR3IwcWRHMWtnWGlvd1RFc2Z3T2vSAWtBVV95cUxQVjl4YndWcEJuenBQaUVVa2tHMWY0OW5uXzZXQTlMSFNGQ3ZNYWVxSUVmcTVwbXB4SFQ4TFZxRDU0blhPQkx1V0l0QXBXdDkxR0JENjJOblY4aXFVMWlnek1sdUtiR1lCTF9yMA?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 10:32",
-     "aid": "1f8f078e2e20"
-    },
-    {
-     "title": "OK저축은행, 정보유출고객에 금융명의보호 1년 이용권 제공",
-     "publisher": "매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uMXBuNTJkdHg4V0dkM3hSYXlHTHNaa1VYeFRoVGVrUDNhbHpobWg5Q0VvY19kdTRBbkpSRVJ5U0VkZ2xFRmUwaEMtRDB4Z2VzX0E?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 10:18",
-     "aid": "6aecd0c5fab8"
-    },
-    {
-     "title": "OK저축은행, 정보유출 고객에 1년 명의보호 서비스···최대 1000만원 보상",
-     "publisher": "뉴스웨이",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zZVprcTIzVEhEeVdpa25LVDN0bUVpelpGY3NpTlFGVlhEMUlqWkVLRi16MTczSVhDOTJhQjR2Rld3cjktSzVQYk1VazViMkxObUI4TWdHUlAzUEtLTTd3V0hHejFqQkpWQ2c?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 10:07",
-     "aid": "151a2a8f7bf9"
-    },
-    {
-     "title": "OK저축은행, 해킹 피해 500여명 전원 보상보험 제공",
-     "publisher": "파이낸셜뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10aFZIdzRqWW1MUWM4QkN3bUNnb0VDa1E4djlrZkNFbWpLeTNMXzNZV3FBZmdrSjBsak5VQlhKX2V0WV9pSllpTDVkY28tcEZldnR3UHpTY2Njdw?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 09:51",
-     "aid": "42608ea3c176"
-    },
-    {
-     "title": "OK저축銀, 개인정보 유출 고객에 최대 1000만원 피해보상 보험…업권 최초",
-     "publisher": "아주경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yb3hQTnB1SXJDTC0tck5yUDQyVUZuRWZ5S2czeFpGUFVYX1loTllJcVVPajFtOWhFUkdDNk96MDA1VzhoX1hxSndPMlRwQV80RHlWaFdWanIwQdIBWEFVX3lxTFBRNFpNRm4taVVUQlFQZUx5Y3BFU0gxblpZWjBwbksyM29Jbk1GbE5nS3hJZXlsOEJRRm5NeDdJaDZoYWNHcHFkM24tRGszek9wWFJpa0k1ZzY?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 09:34",
-     "aid": "a4d9da1799aa"
-    },
-    {
-     "title": "OK저축은행, 개인정보 유출 고객에 명의도용 방지 지원..최대 1000만원 보상",
-     "publisher": "한국정경신문",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iT25NQ2xwWUpRLUU4aFNOOEFGcExnR1FrTzVEaEkzZmI0Z0RvMlNITC1BRXZ1WDFsZ1dvYkpEUW5RdnFOZkFpTE5oYVY1MExPQ2c?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 09:23",
-     "aid": "edbc3d5cc0b2"
-    },
-    {
-     "title": "OK저축은행, 정보유출 2차 피해 막는다…최대 1000만원 피해보상 보험 제공",
-     "publisher": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43WTlGUVRRb2FqZk1MUDRfbnBVZGw4NFJLUUU5MjdjeGcxanB6XzZHdHVfRmZmNl9VZFE2TnNmNFVlR0pPbHQ5eTBlMkY4QQ?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 09:22",
-     "aid": "4baecc5b5e10"
-    }
-   ],
-   "org_sector": "finance",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-16",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-16",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 518,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (비즈트리뷴 2026-12-16). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "OK저축은행, 개인정보 유출 고객 518명에 명의보호 서비스 제공… 2차 피해 예방",
-   "description": "구글 뉴스에서 자동 수집한 보도 25건을 하나의 사고로 묶었습니다. 최신 보도: “OK저축은행, 개인정보 유출 고객 518명에 명의보호 서비스 제공… 2차 피해 예방” (비즈트리뷴). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-16"
-  },
-  {
    "id": "auto-2026-12-16-367f2903",
    "org_name": "온통대전",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16 16:10",
+   "last_seen": "2026-12-16 16:52",
    "sources": [
+    {
+     "title": "온통대전 개인정보 1만 2259건 유출 가능성… 대전시 긴급 대응",
+     "publisher": "중도일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tOFpwRGZNSVhHYkhvNG5Ka0g0OHdIbFJLbFdPMjJNS1pKZEFaV0Zkdlh6eFNyT2lySE4ycEVOUkpJbjIzQ190MzZrNjRrUzdNNHZuV2xaazRISm1JMV9YR3FVUVI?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 16:52",
+     "aid": "ff1546228412"
+    },
     {
      "title": "온통대전 카드정보 1만 2259건 유출 의심... 대전시 사과",
      "publisher": "OhmyNews",
@@ -1128,11 +1220,11 @@ window.SIT_AUTO = {
    "leak_count": 12259,
    "leak_unit": "건",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (OhmyNews 2026-12-16). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (중도일보 2026-12-16). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "온통대전 카드정보 1만 2259건 유출 의심... 대전시 사과",
-   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “온통대전 카드정보 1만 2259건 유출 의심... 대전시 사과” (OhmyNews). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "온통대전 개인정보 1만 2259건 유출 가능성… 대전시 긴급 대응",
+   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “온통대전 개인정보 1만 2259건 유출 가능성… 대전시 긴급 대응” (중도일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-16"
   },
   {
@@ -1169,6 +1261,66 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "대전시, '온통대전 카드정보 유출 가능성'... 328명 카드 재발급 권고",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “대전시, '온통대전 카드정보 유출 가능성'... 328명 카드 재발급 권고” (뉴스워커). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-16"
+  },
+  {
+   "id": "auto-2026-12-15-254e9369",
+   "org_name": "아트박스",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-16 13:54",
+   "sources": [
+    {
+     "title": "아트박스, 해킹 사고 발생…회원 4만6000명 개인정보 유출",
+     "publisher": "SR타임스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yTHpFRTVrb1VEUXZBNXFrOE1vT1FnMjFSRHpFUDJRc0h4WGI3NHFxREs1UWozNlBzS1hRLXUwZENodWVzZWxDWFR1ZzBOYkVzSWdOV0dMbDJmYlBnbmVKalZoVjZKZ1HSAWtBVV95cUxPaGZDRHRHdkVIVmdlSkJINEtkWjhNbkxGa05BMGg5cjI1bmxnY0ZtS0VhN1FHeE1fblpyMi1tUzl0QWMxdUdDdnJOYVhocFNSNzRzOXBGX0ZWclQ3SW15c21vUTI1aWxpX3paUQ?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 13:54",
+     "aid": "832ff803ae4e"
+    },
+    {
+     "title": "아트박스, 회원 4만6천여 명 개인정보 유출",
+     "publisher": "YTN 사이언스",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsWFpJaEwxOXE5Q3YtbEF3STlYWGtPWUZXa3dhZEp1MEJ1ZXBWWFo0Zm1rR3FFaXdjUjJTcWFjYndRWE0wYktoNHZzZzRPRGlVQWI1OVBLV0tfSERVcW53ckxtOGRJNlRsWll6R2J4QjRrQUl6YmZQWEJQaFVIT1U?oc=5",
+     "published_date": "2026-12-15",
+     "published_at": "2026-12-15 16:03",
+     "aid": "f52503c598e3"
+    },
+    {
+     "title": "[단독] 아트박스에서도 '탈탈'…4만6천명 개인정보 털렸다",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91UFRQRWVPTy02WkVBM0cxOFV4dWw5bTJwMnpseWlDcWFKcVgzcEJHQWRKUnJ0TGE4bUZISWFtejB0WVBFT3JLS2t5WUQ2RE16dFJpYUhSdmk0YXPSAWBBVV95cUxNTkxCdTNNWjc4eUZfYU4zWVhVUWdtM1pLWjVzMTlqQ2dQeUNFMENjb1BNY1psOENCQ29uYVJGbXNPWjc0MFZrRlRLcmdweXNmako5VW41dmlScjJQUWROLUI?oc=5",
+     "published_date": "2026-12-15",
+     "published_at": "2026-12-15 12:34",
+     "aid": "2787f7ce5365"
+    },
+    {
+     "title": "[단독] 아트박스에서도 개인정보 ’탈탈’…4만 6천명 정보 유출",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yMEFjQTNNeFNqZHo0ZkRnNmVPTUhTX3REUkhhSk1ONVJTRFRwUTREYTMxVl9WeFFneVVpWUtFYm1DM1JvZ3VYTmRrSUxRTEpLa0RkZWlIOWFmUl9FMF9EdVJ6eDVDTlE?oc=5",
+     "published_date": "2026-12-15",
+     "published_at": "2026-12-15 09:23",
+     "aid": "85253f674ce2"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-15",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-15",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 46000,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (SR타임스 2026-12-16). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "아트박스, 해킹 사고 발생…회원 4만6000명 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “아트박스, 해킹 사고 발생…회원 4만6000명 개인정보 유출” (SR타임스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-16"
   },
   {
@@ -1345,6 +1497,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "부산디자인진흥원 플랫폼도 털렸다…1만 5000명 개인정보 유출",
    "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “부산디자인진흥원 플랫폼도 털렸다…1만 5000명 개인정보 유출” (하이테크정보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-16"
+  },
+  {
+   "id": "auto-2026-12-16-936f1f9e",
+   "org_name": "신한은행장",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16 01:59",
+   "sources": [
+    {
+     "title": "신한은행장 \"2만5000명 고객정보 유출…손해 전액 보상\"",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnbEpEekdweFNBQjMySllOZmFfRmdzZjJiZ29OZ3lqOTlGQm9TeWhBUVNIZ0VNaVE3aHRKblZnSDRjek1VZ21uQnNYZE54eldPeXlVazNvYmRfaW9qZlRzc2k0VjFxOUNT?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 01:59",
+     "aid": "ab592cbe50e5"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-16",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-16",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 25000,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (TradingView 2026-12-16). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "신한은행장 \"2만5000명 고객정보 유출…손해 전액 보상\"",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “신한은행장 \"2만5000명 고객정보 유출…손해 전액 보상\"” (TradingView). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-16"
   },
   {
@@ -1693,58 +1881,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "코웨이, 과거 내부 직원이 고객정보 빼돌리고…서장원 체제선 해커가 7만8000명 정보 털고",
    "description": "구글 뉴스에서 자동 수집한 보도 45건을 하나의 사고로 묶었습니다. 최신 보도: “코웨이, 과거 내부 직원이 고객정보 빼돌리고…서장원 체제선 해커가 7만8000명 정보 털고” (뉴스필드). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-15"
-  },
-  {
-   "id": "auto-2026-12-15-254e9369",
-   "org_name": "아트박스",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15 16:03",
-   "sources": [
-    {
-     "title": "아트박스, 회원 4만6천여 명 개인정보 유출",
-     "publisher": "YTN 사이언스",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsWFpJaEwxOXE5Q3YtbEF3STlYWGtPWUZXa3dhZEp1MEJ1ZXBWWFo0Zm1rR3FFaXdjUjJTcWFjYndRWE0wYktoNHZzZzRPRGlVQWI1OVBLV0tfSERVcW53ckxtOGRJNlRsWll6R2J4QjRrQUl6YmZQWEJQaFVIT1U?oc=5",
-     "published_date": "2026-12-15",
-     "published_at": "2026-12-15 16:03",
-     "aid": "f52503c598e3"
-    },
-    {
-     "title": "[단독] 아트박스에서도 '탈탈'…4만6천명 개인정보 털렸다",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91UFRQRWVPTy02WkVBM0cxOFV4dWw5bTJwMnpseWlDcWFKcVgzcEJHQWRKUnJ0TGE4bUZISWFtejB0WVBFT3JLS2t5WUQ2RE16dFJpYUhSdmk0YXPSAWBBVV95cUxNTkxCdTNNWjc4eUZfYU4zWVhVUWdtM1pLWjVzMTlqQ2dQeUNFMENjb1BNY1psOENCQ29uYVJGbXNPWjc0MFZrRlRLcmdweXNmako5VW41dmlScjJQUWROLUI?oc=5",
-     "published_date": "2026-12-15",
-     "published_at": "2026-12-15 12:34",
-     "aid": "2787f7ce5365"
-    },
-    {
-     "title": "[단독] 아트박스에서도 개인정보 ’탈탈’…4만 6천명 정보 유출",
-     "publisher": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yMEFjQTNNeFNqZHo0ZkRnNmVPTUhTX3REUkhhSk1ONVJTRFRwUTREYTMxVl9WeFFneVVpWUtFYm1DM1JvZ3VYTmRrSUxRTEpLa0RkZWlIOWFmUl9FMF9EdVJ6eDVDTlE?oc=5",
-     "published_date": "2026-12-15",
-     "published_at": "2026-12-15 09:23",
-     "aid": "85253f674ce2"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-15",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-15",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 46000,
-   "leak_unit": "명",
-   "leak_estimate": true,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (YTN 사이언스 2026-12-15). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "아트박스, 회원 4만6천여 명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “아트박스, 회원 4만6천여 명 개인정보 유출” (YTN 사이언스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-15"
   },
   {
@@ -2804,7 +2940,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "롯데온 개인정보 714만 명 유출, 공동소송 참여자 모집 시작 🔐",
-   "description": "구글 뉴스에서 자동 수집한 보도 51건을 하나의 사고로 묶었습니다. 최신 보도: “롯데온 개인정보 714만 명 유출, 공동소송 참여자 모집 시작 🔐” (뉴닉). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 50건을 하나의 사고로 묶었습니다. 최신 보도: “롯데온 개인정보 714만 명 유출, 공동소송 참여자 모집 시작 🔐” (뉴닉). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-14"
   },
   {
@@ -3418,58 +3554,6 @@ window.SIT_AUTO = {
    "summary": "풀무원 공식몰 ‘샵풀무원’ 고객 57만 명 개인정보 유출…공동현관 비밀번호까지 노출",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “풀무원 공식몰 ‘샵풀무원’ 고객 57만 명 개인정보 유출…공동현관 비밀번호까지 노출” (데일리시사닷컴). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-14"
-  },
-  {
-   "id": "auto-2026-12-13-2bb2f4ff",
-   "org_name": "식약처",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13 15:15",
-   "sources": [
-    {
-     "title": "식약처, 공공데이터 개방 과정서 개인정보 118건 노출",
-     "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96NkpOTGRoTEtGWUkxWFhtZ2hDZW1INTlrV05iYUQ4cFRjSjdmcktsU29rcUZncjBwNTB6Rk80TVVDallRUXhGdzJia2NPXzdpX1VMTFNsV282bVR0R1NOcDZJTDluTExpN0g4?oc=5",
-     "published_date": "2026-12-13",
-     "published_at": "2026-12-13 15:15",
-     "aid": "4ad08cd5075c"
-    },
-    {
-     "title": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkdkZ6NEdTSlI0c3VOUmFuZk5jRHY2anREOXh4NXVsajh2R09wYmdneDdHMkU0aGw0V3JQeEowR1dybEVxNktFVmxEamxMUk52RldrazZwZTRRMFY1Nmdka2tjQnRTcDJCWGNIbw?oc=5",
-     "published_date": "2026-12-13",
-     "published_at": "2026-12-13 10:44",
-     "aid": "44ac996baf78"
-    },
-    {
-     "title": "식약처, 의료인 개인정보 유출 5년 넘게 몰랐다…API 관리 도마",
-     "publisher": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbTR0djJfMGtTZlc0T0NsaW5LdWQ5ajhpWXcxc0g4NTVhSTZfS1lrUHE2LW1qMFBJZlhHa0JVUUNvQ0VHVUpHVjVsRkU2dDBYTEFsTXJ0aXVsN2Z2VWpzRHdQbzZZN1NQX2d4QWctV1VtNzhxUlhaeW8wSFg4TzIzdk5IRWNmTVlaVXF3aW0ySnlOSVEzOFhJ0gGrAUFVX3lxTE1yYTlodlpFY1B6MXNKdTR5ZnRaNXhBaVItRkdFYkd6TUVBbE9nVlZkbXM3eHdGa3FiUTNEUXYweUNLM2JMRVpNX3NHRGpZUHBla25yZ3JfZVZBa0FKYkRMTG9wOGltZ0g5dHk0RlV1MHhSMmU5QmgyNzM5bUNXWGdnSkt4aFBqMUo3NHNxTjJVbmVXQlRXc29YVXNFaHVXaEE3UFZ1QVB0QUl3QQ?oc=5",
-     "published_date": "2026-12-13",
-     "published_at": "2026-12-13 09:05",
-     "aid": "7d66557ab8bc"
-    }
-   ],
-   "org_sector": "public",
-   "incident_type": "misconfig",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-13",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-13",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 118,
-   "leak_unit": "건",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (보안뉴스 2026-12-13). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "식약처, 공공데이터 개방 과정서 개인정보 118건 노출",
-   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “식약처, 공공데이터 개방 과정서 개인정보 118건 노출” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-13"
   },
   {
    "id": "auto-2026-12-04-98b034e3",
@@ -10934,6 +11018,238 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-17-d6efd01a",
+   "org_name": "올스테이트",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17 03:11",
+   "sources": [
+    {
+     "title": "올스테이트, AI 연계 사이버공격에 시스템 중단…미 보험사 공격 물결 합류",
+     "publisher": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWE5GeXR3enc5eUtEUFB4d2Q3T1Z6NzlUQTAybXZVRmtOQW1Wb3lIUjJwb0p4LXdJcC1OLWZsUERUc1BaQmV4bkkxUXdHb1JMSXpmbmYyd3BzVllWR3Q2cXJhdi1jWEN5alQ0VDhPbm1KekxUWTNXQmw2d2ppaUlxUlF3M19CNmRGUzZnVnpuTmNxcXlZSzRYa09JRUY5eEFvNEhkaTVHaEtWTC1NaFBN?oc=5",
+     "published_date": "2026-12-17",
+     "published_at": "2026-12-17 03:11",
+     "aid": "0e5e1a786647"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-17",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-17",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "올스테이트, AI 연계 사이버공격에 시스템 중단…미 보험사 공격 물결 합류",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “올스테이트, AI 연계 사이버공격에 시스템 중단…미 보험사 공격 물결 합류” (CEO Economy). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-17"
+  },
+  {
+   "id": "auto-2026-12-11-a48d7b40",
+   "org_name": "원주시",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-17 00:34",
+   "sources": [
+    {
+     "title": "원주시장애인종합복지관, 랜섬웨어 피해 복구 총력",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6UlNYdGpTaHU3UUg2ZUx3VHNCWXNPVi04TXpuNEhoemhLUzFjX1doVGp0bTNQb3hRZ18tQ1poQS1qaTBZbzhxNnFtM2NvR3RYV1hpSmJ1MUZHTVh6T3c4SmlpakFVNEZpZVhj?oc=5",
+     "published_date": "2026-12-17",
+     "published_at": "2026-12-17 00:34",
+     "aid": "4775611eefcf"
+    },
+    {
+     "title": "원주시, 개인정보 유출 재발 방지…전 직원 특별교육",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kRXpuSmRjX01abkJVZ05IQkRhVkNDQXJEbzV5WkVUdTh3Y0Z2blZhSE0yWjJDMWJvcTB3bE9CWGYxbkN1bzlTTnZ5NHR4azQwUUxDNTZQV25IZlHSAWBBVV95cUxPcHlTanY1S1QydFJwd0c2UE5xVDdxZWpuMzdRdURNb1NDa1ozZ3FLSlRDNDh6Mkh0NEJmT3lCMnV1Wk5JdmVlQ3Q5QTUxMFBBOGRRbVF0b2xTYlVzS3o3SGk?oc=5",
+     "published_date": "2026-12-11",
+     "published_at": "2026-12-11 10:10",
+     "aid": "87f618179d85"
+    }
+   ],
+   "org_sector": "public",
+   "incident_type": "ransomware",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-11",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-11",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "원주시장애인종합복지관, 랜섬웨어 피해 복구 총력",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “원주시장애인종합복지관, 랜섬웨어 피해 복구 총력” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-17"
+  },
+  {
+   "id": "auto-2026-12-17-d461d903",
+   "org_name": "메이크샵",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17 00:14",
+   "sources": [
+    {
+     "title": "커넥트웨이브, 다나와 이어 메이크샵도 고객사 정보 유출",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UcDd6a28yWmctNFFxX2pQQXNtcVZzZHVLUkdhb0ktZV9CZEl2MTRiX2hOdmFKUnlpS0VnaElzcVBNdlQyaG1NOHFmMUkzN2g3dHY0UldzUElPTXRZeDhZZ2llRjBHa1kzQW5J?oc=5",
+     "published_date": "2026-12-17",
+     "published_at": "2026-12-17 00:14",
+     "aid": "6072ce928b88"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-17",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-17",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "커넥트웨이브, 다나와 이어 메이크샵도 고객사 정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “커넥트웨이브, 다나와 이어 메이크샵도 고객사 정보 유출” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-17"
+  },
+  {
+   "id": "auto-2026-12-16-38cc49cb",
+   "org_name": "뉴질랜드",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16 23:56",
+   "sources": [
+    {
+     "title": "뉴질랜드, 사이버 공격 대비 비상물자 비축 권고…“최소 3일분 식량·식수 준비”",
+     "publisher": "프리진경제",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53T3Z5ZWdGdllTQlJDRGlhWHV6REdVaU00WGZDb005WFc3SnlMQTZKa3VVazVucmJDZGtrSmNVT3lFczNCMnhKaDd3dnQ1el9xSmh2ZE5PR2xPWTMtbWtLdFVRWF9ITS14SDVhRA?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 23:56",
+     "aid": "156c4e9dda75"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-16",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-16",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "뉴질랜드, 사이버 공격 대비 비상물자 비축 권고…“최소 3일분 식량·식수 준비”",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “뉴질랜드, 사이버 공격 대비 비상물자 비축 권고…“최소 3일분 식량·식수 준비”” (프리진경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-16"
+  },
+  {
+   "id": "auto-2026-12-15-a376a9d9",
+   "org_name": "웰컴저축은행",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-16 23:45",
+   "sources": [
+    {
+     "title": "해킹 당한 OK·웰컴저축은행…피해 고객에게 보상안 내놔",
+     "publisher": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KaUgzemdGN0FJbG1HeEdiRjgxd1oyQUUxcVZmaWk2N2JNN0VWTGYyamYydkNjOUhEUnRNdW9WT2NfSlpHcFRzcGtON1pDeDNEWlRoWmU1b1ktZw?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 23:45",
+     "aid": "56dcba406151"
+    },
+    {
+     "title": "웰컴저축은행, 해킹 보상안 공개⋯금융범죄 피해 보험 지원",
+     "publisher": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBVFZsYm1hXzBDTXJXMVBIalpjM2VqdVZhb2R4RHRnQzFKdWlaY0FVQXBTa3d1bTJqOFh1QXJNaFI5R003d2xuV0Fab1YxMUNfMWlTbg?oc=5",
+     "published_date": "2026-12-15",
+     "published_at": "2026-12-15 15:40",
+     "aid": "aa72117e3742"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-15",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-15",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "해킹 당한 OK·웰컴저축은행…피해 고객에게 보상안 내놔",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “해킹 당한 OK·웰컴저축은행…피해 고객에게 보상안 내놔” (한국경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-16"
+  },
+  {
+   "id": "auto-2026-12-16-ab9f4dbc",
+   "org_name": "서울과학기술대학교",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16 23:36",
+   "sources": [
+    {
+     "title": "서울과학기술대학교, 해킹 일주일 만에 또 개인정보 유출",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tUlVmVUkzakxPNGdoQUQ5VnFGcWF2aFp3MDdlR092WTFzSzFzd2VoY09lWloyRFVhMHlkaU9CRDRZdkNjWGI2eFdqM2dZbE9DdnBIMVdLMWlGY2hDZnZDYUZxaGt0dTZmYkpn?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 23:36",
+     "aid": "a598c7cf86f9"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-16",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-16",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "서울과학기술대학교, 해킹 일주일 만에 또 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “서울과학기술대학교, 해킹 일주일 만에 또 개인정보 유출” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-16"
+  },
+  {
    "id": "auto-2026-12-16-f249e9b3",
    "org_name": "불법사금융",
    "org_subsector": null,
@@ -10967,6 +11283,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "이찬진 2기 조직개편...해킹에 보안국, 불법사금융 특사경 전진 배치",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “이찬진 2기 조직개편...해킹에 보안국, 불법사금융 특사경 전진 배치” (비즈워치). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-16"
+  },
+  {
+   "id": "auto-2026-12-16-391b9094",
+   "org_name": "업비트",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16 15:33",
+   "sources": [
+    {
+     "title": "업비트 '현 기술로 비트코인 해킹 사실상 불가능'…양자 위협 선제 대응",
+     "publisher": "데일리한국",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mLXQ4ZFQ2WkN3clRzZmpEOXJSTUNVNEVjdFo2MHYyeWdrV2c4enRNZlJ6Q2praVpyTkZETEo3ZnpFcUQ3MGpQNnRHbmdZNm5ldU43eGwyYUQyb1A4N2RKSWhCLUJadmFYbndiLXJlUdIBc0FVX3lxTE8xVXlDUXE5LVJ4dHY5azI4Q1B6emtFMWhkbTdfTUQtODViOUloZGJQallUR01TdnQ4bkFpckQ4QmVDN1dPZjFqclFIeFN0R0NwU2IxTWNKUDNldDB2OUlOTnZNbGZTekMwcEk2ZE1COU9tRjQ?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 15:33",
+     "aid": "5eee5dbfe04e"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-16",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-16",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "업비트 '현 기술로 비트코인 해킹 사실상 불가능'…양자 위협 선제 대응",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “업비트 '현 기술로 비트코인 해킹 사실상 불가능'…양자 위협 선제 대응” (데일리한국). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-16"
   },
   {
@@ -11043,6 +11395,78 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "인천국제공항보안, ERP 서버 랜섬웨어 감염…“공항 운영·여객 정보와 무관”",
    "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “인천국제공항보안, ERP 서버 랜섬웨어 감염…“공항 운영·여객 정보와 무관”” (인천신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-16"
+  },
+  {
+   "id": "auto-2026-12-16-04362e3f",
+   "org_name": "한양대",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16 15:15",
+   "sources": [
+    {
+     "title": "한양대, 개인정보 노출 없는 AI 기술로 ‘인공지능 챔피언’ 대상",
+     "publisher": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTVhFTEcwVkZkYWU4NDdsMDFTc3JQTVhyUFIyVmxEc2RzSmMzeDlkX3RUbUFUR3M3Z2dVNHdHU2QzVzAycDg4TUxVbV9FLWNPQXNUaHdYc1UtMTJ5T3p4WE5IYnJUOWpiZXA1b0ZwdS1QYjByMS01eDlkZmx6Vl90cw?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 15:15",
+     "aid": "f32afeb2c8ea"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "misconfig",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-16",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-16",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "한양대, 개인정보 노출 없는 AI 기술로 ‘인공지능 챔피언’ 대상",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “한양대, 개인정보 노출 없는 AI 기술로 ‘인공지능 챔피언’ 대상” (이데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-16"
+  },
+  {
+   "id": "auto-2026-12-16-7ec85bbe",
+   "org_name": "오늘의주장",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16 15:07",
+   "sources": [
+    {
+     "title": "오늘의주장/ AI시대 정보유출, 국민은 불안하다",
+     "publisher": "동양일보",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92aW5DWC02YjU0bmNkNG94UnBsWVY1ZFVQNU8xLUE5X2xxRzBRV1RfWmtYVV9sZDNhOGlhM3NuNFFKOVpsT3prQm5CWXkwZW0td1N4WGhJeDBzRnI0SGNlM25XRFRzWGZoYWdB?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 15:07",
+     "aid": "9f0d05100fc0"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-16",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-16",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "오늘의주장/ AI시대 정보유출, 국민은 불안하다",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “오늘의주장/ AI시대 정보유출, 국민은 불안하다” (동양일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-16"
   },
   {
@@ -11132,6 +11556,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-16",
      "published_at": "2026-12-16 14:46",
      "aid": "47710dceff5e"
+    },
+    {
+     "title": "본그룹 \"랜섬웨어 공격…개인정보 유출 가능성\"",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JbEJBdEgxaWhwZDdpTjNsbnJJdkhWaExSMmVTdzZMbGVLZ05ZU000MUxFd01rWm9aMkxZa3lNSFBzcERKSWxMQ1JfRlllWXEtWFhFb3RVVmd4eXR4clh6NDhiVG0wTmc?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 14:31",
+     "aid": "ecc31891a4a1"
     },
     {
      "title": "본그룹 “랜섬웨어 공격으로 고객·임직원 개인정보 유출 가능성”",
@@ -11318,7 +11750,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "본그룹 랜섬웨어 공격받아…고객 개인정보 유출 가능성",
-   "description": "구글 뉴스에서 자동 수집한 보도 22건을 하나의 사고로 묶었습니다. 최신 보도: “본그룹 랜섬웨어 공격받아…고객 개인정보 유출 가능성” (재경일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 23건을 하나의 사고로 묶었습니다. 최신 보도: “본그룹 랜섬웨어 공격받아…고객 개인정보 유출 가능성” (재경일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-16"
   },
   {
@@ -12047,42 +12479,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "[단독] 해킹조직 나이트스파이어, CGN코리아홀딩스 해킹 주장…발전소 계약·입찰정보 등 353GB 탈취 주장, 관계기관 조사 필요",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] 해킹조직 나이트스파이어, CGN코리아홀딩스 해킹 주장…발전소 계약·입찰정보 등 353GB 탈취 주장, 관계기관 조사 필요” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-15"
-  },
-  {
-   "id": "auto-2026-12-15-a376a9d9",
-   "org_name": "웰컴저축은행",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15 15:40",
-   "sources": [
-    {
-     "title": "웰컴저축은행, 해킹 보상안 공개⋯금융범죄 피해 보험 지원",
-     "publisher": "이투데이",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBVFZsYm1hXzBDTXJXMVBIalpjM2VqdVZhb2R4RHRnQzFKdWlaY0FVQXBTa3d1bTJqOFh1QXJNaFI5R003d2xuV0Fab1YxMUNfMWlTbg?oc=5",
-     "published_date": "2026-12-15",
-     "published_at": "2026-12-15 15:40",
-     "aid": "aa72117e3742"
-    }
-   ],
-   "org_sector": "finance",
-   "incident_type": "hacking",
-   "pii": "none",
-   "occurred_date": "2026-12-15",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-15",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "웰컴저축은행, 해킹 보상안 공개⋯금융범죄 피해 보험 지원",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “웰컴저축은행, 해킹 보상안 공개⋯금융범죄 피해 보험 지원” (이투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-15"
   },
   {
@@ -13075,6 +13471,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "언론중재위마저 해킹…언론 피해구제 신청자 신분증·가족관계증명서 유출 가능성",
    "description": "구글 뉴스에서 자동 수집한 보도 11건을 하나의 사고로 묶었습니다. 최신 보도: “언론중재위마저 해킹…언론 피해구제 신청자 신분증·가족관계증명서 유출 가능성” (https://www.ppss.kr/). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "id": "auto-2026-12-14-a9e00b54",
+   "org_name": "보이저엑스",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14 17:00",
+   "sources": [
+    {
+     "title": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HSVppTmVDRnpBYWtiLXNaSzBabkRpSXdrR1FDVGs3LTJ5clFrcWl3ZjVXbmdieWRwdGE5eDkzWWhVak04dEhXS3VqN2ZpWEx1VWdmR2o4MUdqcWhCOVdjVlhXUFY1RlZYQmZZUg?oc=5",
+     "published_date": "2026-12-14",
+     "published_at": "2026-12-14 17:00",
+     "aid": "aa1eca3e333f"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-14",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-14",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-14"
   },
   {
@@ -14862,6 +15294,14 @@ window.SIT_AUTO = {
      "aid": "8307f015ee22"
     },
     {
+     "title": "삼성화재, 임직원 업무용 시스템 외부 침해 정황…\"개인정보 유출 없어\"",
+     "publisher": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yYkVaV0RWWklkME9TY2M0V2tscnJaaXNOQWplR3Bqc1puVTVwVDNTMFVhNXJ5YjhaUVV6OGNGOGVGX25hWnpkMXJuNGJXN1hoM2RUcm8xV3hMTFFq?oc=5",
+     "published_date": "2026-12-10",
+     "published_at": "2026-12-10 11:22",
+     "aid": "d8742dd07f20"
+    },
+    {
      "title": "삼성화재, 업무용 시스템 외부 침해 정황…\"개인정보 유출 없어\"",
      "publisher": "프라임경제",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PMThYTTZSRlNCa2RXc3ZXaUJZTzM0dGJfaXpXVUVxWHNKVkxwTWtPZXE4U3BJSFJoZVhCd3dObmctUjFBNmp4LXJNNmtRNi0zaU9oNnE1SFlOdFdXOVh2RkRrTWZsNTRrZHNlT3V4dktOdw?oc=5",
@@ -15124,14 +15564,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-02",
      "published_at": "2026-12-02 17:25",
      "aid": "7fb7b69b8ff6"
-    },
-    {
-     "title": "삼성화재 개인정보 유출…보험업계 해킹 피해 이어져",
-     "publisher": "라이센스뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRczJ3VWlhUlBnSEU3X2E4VVJhbE9CVlNHNUpXckdxLUw1eG1ZNFdxYzJTMG4yUkI2T3lYdG10RW16Z0tfNTBpdWFJdjFaWHI0RkZZd29Wb1Jqd1A2ZDg1Q1UxWmdiVmtMa01R?oc=5",
-     "published_date": "2026-12-02",
-     "published_at": "2026-12-02 17:20",
-     "aid": "4ceba4fca491"
     }
    ],
    "org_sector": "finance",
@@ -15150,7 +15582,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "(단독)'수탁사 정보유출' 삼성화재, 업체 선정시 정보보호 역량 평가한다",
-   "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “(단독)'수탁사 정보유출' 삼성화재, 업체 선정시 정보보호 역량 평가한다” (뉴스토마토). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 41건을 하나의 사고로 묶었습니다. 최신 보도: “(단독)'수탁사 정보유출' 삼성화재, 업체 선정시 정보보호 역량 평가한다” (뉴스토마토). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-11"
   },
   {
@@ -15335,42 +15767,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "NHN클라우드 해킹 여파 인크로스도 피해…SK텔레콤 ‘티딜’ 고객 개인정보 유출",
    "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “NHN클라우드 해킹 여파 인크로스도 피해…SK텔레콤 ‘티딜’ 고객 개인정보 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-11"
-  },
-  {
-   "id": "auto-2026-12-11-a48d7b40",
-   "org_name": "원주시",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11 10:10",
-   "sources": [
-    {
-     "title": "원주시, 개인정보 유출 재발 방지…전 직원 특별교육",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kRXpuSmRjX01abkJVZ05IQkRhVkNDQXJEbzV5WkVUdTh3Y0Z2blZhSE0yWjJDMWJvcTB3bE9CWGYxbkN1bzlTTnZ5NHR4azQwUUxDNTZQV25IZlHSAWBBVV95cUxPcHlTanY1S1QydFJwd0c2UE5xVDdxZWpuMzdRdURNb1NDa1ozZ3FLSlRDNDh6Mkh0NEJmT3lCMnV1Wk5JdmVlQ3Q5QTUxMFBBOGRRbVF0b2xTYlVzS3o3SGk?oc=5",
-     "published_date": "2026-12-11",
-     "published_at": "2026-12-11 10:10",
-     "aid": "87f618179d85"
-    }
-   ],
-   "org_sector": "public",
-   "incident_type": "insider",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-11",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-11",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "원주시, 개인정보 유출 재발 방지…전 직원 특별교육",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “원주시, 개인정보 유출 재발 방지…전 직원 특별교육” (연합뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-11"
   },
   {
