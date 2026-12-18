@@ -1,7 +1,1238 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-18T10:25:46+09:00",
+ "generated_at": "2026-12-18T17:02:56+09:00",
  "items": [
+  {
+   "id": "bc8c198b3725",
+   "title": "상상인플러스저축은행, 한 달만에 또 해킹…이번엔 비밀번호 유출 우려 - 머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlcGtYY2tud2JhempUWkQxODZraW1DcjJKTm9vTE5ud3lfZ3A0QTNkX2JjZklTUy1mT0REaWtWRUZCeTZBNzUxYTctV1JNNk05R243b1FsRlhMNG43NWZiajlQQ2J4NHV0aU530gFwQVVfeXFMTWp1cTFnSUx1T3l0bFBEX0ZaX2pueHdkRE9ZblRmNEZWWWJ3cy12QUd2NGtPWnI5Zk4welZsM0FxRDlFREJseVhrNzZfOEZYOXlaMVpnSnljU0hMSHNOREowZ0ZfWnFaMkZOZ25fbV9TMw?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-18 16:49",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "해킹 피해 고객"
+  },
+  {
+   "id": "6f2ccecb56e9",
+   "title": "메이크샵 이어 마이소호도···커넥트웨이브 고객사 정보 유출 - 내외경제TV",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FUHFYRllDaXFSZG03UlpfVkNvZDc0bl9USUlKbGdod1ZhajVaMlRtWENKajNfcWJiNE1KbUkzLTQtTzMxeGJQeXF1SFhReHl4RHo4TDYzR2xYU0t6akNqNm9CeF92Q2FZMmI0?oc=5",
+   "source": "내외경제TV",
+   "published": "2026-12-18 16:40",
+   "keywords": [
+    "유출"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
+   "id": "6e90b1bcc090",
+   "title": "[금융사 해킹 쇼크] 보험사, 밖에서 뚫린 고객정보…'제3자 보안' 비상 - 블로터",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5QXVWeXdTbjh1M1BsbVVZY096c1htS1dweFdPYW1pYWJCWXE1dUhvOVZUY09YTC1JdUFiRUxUM2pmRm83TWt0d1pwaXhfamp0YVF4clVQQ3NCZk4yaXhNalFyOWFyTE9f0gFsQVVfeXFMTVBUR3l2d2xMdTNTSzZmM0xiOTB4OVk5TVpfMHI5bV9qYVRzM0x5dDlqQkdrLWV4Rl9MeE5JU04xWXNkWlJENXdIREg3dWJBWGtNeDFyeVJKUlhyRjFleUNGQ0xrdGlTWElDbU5W?oc=5",
+   "source": "블로터",
+   "published": "2026-12-18 16:39",
+   "keywords": [
+    "해킹",
+    "금융"
+   ],
+   "query": "보험사 해킹 유출"
+  },
+  {
+   "id": "90e62d47a86b",
+   "title": "LF, 고객 개인정보 추가 유출 확인…이름·연락처 등 7개 항목 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yN19TcVd1TGE4U3VGYlc0V1lKcUgtc1dXTXVFNEYwYngtQ3FxSW5JX1VLX1dCNnpOQWRaYnpyVU95ZmFxcUI5N3NqM3FQaUU2bmlEeHh3SG9WU1XSAWBBVV95cUxPMm9vZ3ZHcHBjVTkzTzNpNWkzZU1jdDItNFJwdzQxX0hueVRaQ0cwSlZ5YXkxbEhBUXlVMGhybDBKTk43V3I3TjVMN2ZsVHg1RWdZbV9pRmxmcml5eDl5cW8?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-18 16:31",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "d61a336c1ad6",
+   "title": "상상인플러스저축은행 해킹 피해 확대…통장 비밀번호까지 유출 - 알파경제",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KeDhOZC1JVEJuMlVfcFFLd1RWZXI2MTlEdXpCNG9IT3ptU3BGTHVtdnp5azNRcGJoeE9JMUpoYTdIdnN5S181VVZBTDEwOEVsSGNIdzFkem9BQnh2eC1XeDh6RVpiRXZiMEhScGJn?oc=5",
+   "source": "알파경제",
+   "published": "2026-12-18 16:19",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "해킹 피해 고객"
+  },
+  {
+   "id": "e4f31efe919f",
+   "title": "상상인플러스저축은행 또 해킹…계좌 비밀번호까지 유출 - 시사저널",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qWUlOZWtpOXBmT3BTckRZbU5SandzZFhOZnlvWEcxQUltcHljR3R1TGJNZXFRbFptSENuVV9vNUxhTTNBWHE2dlI0N2xZTnpHOXZ2SVpaOU9JdzYwRHNOZUlFU1o3VVp5ZlVFVHp4b9IBc0FVX3lxTE52Rlg4RnFiVHJwT2FHWnNTXy1HbjFpdEpZZWFrLVYxRzY3bWhiaXd3YVB0YUcyVkxmWkI0TVVUSGM5ZzNUX3pGSWw4ZGtYaEMyVDNNUmZoQkZTakxCUkxBR1NIcEZqNjFiTHBkbVVaVWJTazQ?oc=5",
+   "source": "시사저널",
+   "published": "2026-12-18 16:10",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "f766ab97a57d",
+   "title": "상상인플러스저축은행 해킹으로 개인정보 유출‥계좌번호·비밀번호 등 포함 - MBC 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yU09sMUJxdU9tZ1ZOOHczMkVVekdKRGN4eUt5SXRGOVhwaFl6VHFXd0ttMm1nYlR3WmY5TVFVd1Zkb2ZJSXNiMW8tTVNJNTRTaXVSNXFjN1NmQzZ2Y3llLXc3aGdRUEdNZm9yMjZWdVVSNnVHbGfSAXZBVV95cUxOMzZFc3RtZm84VWNEZjVsVzFhX0ZzQVpCeHhXazdNc3I3cDFaY2xaQldZTVlYUUl1Yi1uWTlReHRzRXhFbGZXY2NIbnp6bjJoTzhDMC03VW1yYmpYMVUtdGhOQkl4MnZfem9uc0EzeWF5Q3k3V2FR?oc=5",
+   "source": "MBC 뉴스",
+   "published": "2026-12-18 16:08",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "ad9b3e0723b6",
+   "title": "계좌번호에 통장 비밀번호까지..상상인플러스저축은행도 해킹 피해 - 한국정경신문",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DTS1SdXpiTmFNYTRzTmhYeGtTY0JYRThLaEE0bzlyVzJ4aVU4RThnS3E1YWQ2Mm02SE1iR3d3QW5kY2RNOEtNYWs4QjRtLUE4ZFE?oc=5",
+   "source": "한국정경신문",
+   "published": "2026-12-18 16:04",
+   "keywords": [
+    "해킹",
+    "은행"
+   ],
+   "query": "저축은행 해킹"
+  },
+  {
+   "id": "4b62139b5374",
+   "title": "상상인플러스저축은행, 해킹 금보원 검증 중 ‘통장 비번’ 유출 뒤늦게 파악 - 지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2M3ZtTWEtaldaNC1MSWhCT2lVaGl6bkI2U2p5c1p4MzRzX3dCS1VBTlN0c0Y1YXVpSXVtWUNiRG9GeTB2SXFncFFfX01jdWdmZUs4S0p3?oc=5",
+   "source": "지디넷코리아",
+   "published": "2026-12-18 16:02",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
+   "id": "5277df530e62",
+   "title": "개인정보 유출 뒤 CI 재발급 추진…2차 피해 차단 강화 - 매일일보",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EbkltZVg3dGxQX2J5ZHVzSTJ4dEx5YnlnSkVjR0FIRGlOdVBNYVN0TzNLMDVMS2RDT0xHOUpVTW1aZGs5c3lDTzF4WVlpM1BnOGhGa01QcHRHa1Q2S2JTQkFYRFg?oc=5",
+   "source": "매일일보",
+   "published": "2026-12-18 15:53",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "57e6ed5ddbd1",
+   "title": "상상인플러스저축은행, 계좌번호 유출…통장 비밀번호까지 - 금융소비자뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wUjZKbXpuMkI0eEd3OHVUclgxa2p5MXVvbVFUMFpSVzB1OTVtZXNvdmkxNFZCVmdnZ0x3c0xwVGdmcHFVWll4LVhMM1JyTG9JdjVFQVQza2NEdWN6UEVPem93dVMzWnZnR3c?oc=5",
+   "source": "금융소비자뉴스",
+   "published": "2026-12-18 15:49",
+   "keywords": [
+    "유출",
+    "금융",
+    "은행"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "ac4fb43efc34",
+   "title": "포스코이앤씨 ‘더샵’ 개인정보 유출…“외부 해킹 의심” - m.edaily.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWVpucTlIcHlyZ0xXMWZUMVViWjNmSVFTZnJLdGlHYmdZd2JVUEhEbWhpa1NmMHRoWU9IcTJQQkNvVXFVV2JzRmZLV2J4bWRRcm8xSEdRT1RId3l1MEdzT1hPbF9YamlyUGNYRWdhQVZWZ2k0SzA1M3hld2R0V2V4bg?oc=5",
+   "source": "m.edaily.co.kr",
+   "published": "2026-12-18 15:43",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "공공기관 해킹 개인정보"
+  },
+  {
+   "id": "c62911546374",
+   "title": "전수점검한다더니···금융당국, 우리은행 해킹에 보안대책 도마 - 서울파이낸스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHbDEwaHozcll6Z1ZudE9ZMVltNl9QbWZ1MFJKODlLWjhEbkR5aUNQNDc0VURkaWhqVnhtTnVwRVpBT3RnR2RZM016NDJ2ZW1MelNwRXBLUkN6eFhaZ0c5eVpKaHdFaUVndnc?oc=5",
+   "source": "서울파이낸스",
+   "published": "2026-12-18 15:42",
+   "keywords": [
+    "해킹",
+    "금융",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
+   "id": "287dd5ae84ff",
+   "title": "상상인플러스저축은행서 또 해킹…계좌번호·통장 비밀번호 유출 - 컨슈머타임스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DTzFHTTM4RjJuRmhVUUpqRnFPQjNVNGFrZzFaY19YcGZVcFFaWV9hN1hzcTRPd0ktb01qcFBKTGJCRVhnS2xoblA3MV8xNkdSZnlDMHZQNktNOGNEemM5RHlRaVpudUhjWkE?oc=5",
+   "source": "컨슈머타임스",
+   "published": "2026-12-18 15:36",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "저축은행 해킹"
+  },
+  {
+   "id": "a6bc196fbe58",
+   "title": "범정부 ‘해킹’ 조사·수사 공조 강화…특사경 권한 부여 추진 - 아시아투데이",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wX2FBbWZNOGFkMHZHZHFkMGNURTBtVDBCUDlINUQ3akVETnZ3VjZOWnN5d0F4TVRDU0pBOTh5Q2NPeGVwZ19UYW1DOU1tYjNhSGs0T3I3ZFRjRVhtZFUwLVJPQkh1Y3g3VHhzcg?oc=5",
+   "source": "아시아투데이",
+   "published": "2026-12-18 15:34",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "016306698bf4",
+   "title": "상상인플러스저축은행, 고객정보 유출 확인…통장 비밀번호 포함 - 매일일보",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yZEZaWnZYV21acXNkNnlhUDliNkdoWDVkSk5tR1ZjUFVxSzVqTDJOUThFLWxLY2FSRnBvZmx4eEFyNDlNWjJWNmozUzhiQ0xqRHNJTUEtVnZEbXpIc3BrYktDVEM?oc=5",
+   "source": "매일일보",
+   "published": "2026-12-18 15:33",
+   "keywords": [
+    "유출",
+    "은행"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "a14cbc3ab7ec",
+   "title": "LG전자, 작년 중대이슈 맨 앞 ‘정보보안’ 올해는 평가 대상서 뺐다…5개월 뒤 랜섬웨어 - 네이버 프리미엄콘텐츠",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjBwMlRuQlg4V1J4MXloZGg1c2g2b29pYXBuMFB5UGMtUWYtMnlHSXZwcGtZTkJwRnVza2FXei1odUlHQkM0MG5VRUR4OHJGejc2SnJMYkpqSEE3d014RHVwS3ZyU1lRbFlYR3JOZ1VwcHFBVGRnZUFsUElITWVQVlRGM3pGLUVfZFliWmt1V3J0UQ?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "published": "2026-12-18 15:29",
+   "keywords": [
+    "랜섬웨어"
+   ],
+   "query": "랜섬웨어 감염"
+  },
+  {
+   "id": "0578afba471f",
+   "title": "상상인플러스저축은행 또 해킹… 고객 통장 비밀번호까지 유출 - 부산일보",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kVFJ2Y0c2anVjVEJBNl9kbm1Eb19BQkltVmVDQ1VFZWxnVGxwaXVoNWNQdkFSaDk1LXNyQnNkX1ZkbGRtUmc4ZUNfNXVuSUk3TGpMaEluZkhaMG5NdDdjNV9qTjZtSjdGaXJVdHdRSURFUzZG?oc=5",
+   "source": "부산일보",
+   "published": "2026-12-18 15:28",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "저축은행 해킹"
+  },
+  {
+   "id": "cd22c11aeb5b",
+   "title": "상상인플러스저축銀, 해킹사고 발생…계좌번호·통장 비밀번호 유출 - 소비자가 만드는 신문",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uTlBiemF6OEZqNHlvQ1RoNWUwcHcyTjVMVExja3lTelJjbmFDSkpQbEU1ZVVJS2IycW5HYVBjTGJhNFg5U3RoSGg5Y1dEd2tqcVEwMFFJcmppR1hiTXhRcXFESjlaYjlrRVZXbGtMVElGTXM?oc=5",
+   "source": "소비자가 만드는 신문",
+   "published": "2026-12-18 15:28",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "저축은행 해킹"
+  },
+  {
+   "id": "1bc0385e4b3a",
+   "title": "[단독] 포스코이앤씨 개인정보 유출... ‘더샵’ 홈페이지 접속 불가 - 보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84VWdpUUxBTlBNalV5dkdmYzdBM1dKM3hnV2lkM1dvSXlTQWNaUVF3SW95LVEyQUxBWWhzYUV3UjBZTVVlY3dvTW5yN3RuTktnYTI2RTc3TG4wWl9hU1lrUWNFeG9lNnlORGJJ?oc=5",
+   "source": "보안뉴스",
+   "published": "2026-12-18 15:25",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "2c9aa4f9da7d",
+   "title": "해킹 위험 미리 포착한다…정부, 보안 특파모 내년 1월 현장 투입 - 아이티데일리",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Xd0cxRnFYdkpzOW9yaDFCSjdwXzJJU2NYYTFjdGxXRzVEeHVMQmVIUXhIVzRzZ0VYajZ2TWZ1NkRRWlpQM2NkM3V2UFF3OS1YenFyVHFSM1UzU0pvMlhzYWEyMEVTemJy?oc=5",
+   "source": "아이티데일리",
+   "published": "2026-12-18 15:23",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "공공기관 해킹 개인정보"
+  },
+  {
+   "id": "bd6eabc265f3",
+   "title": "우리은행 1만4175명 정보 유출⋯해커가 노린 곳은 '제휴서비스 신청란' - 포커스온경제",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRzZwM2tsWGZkdk95amVSM1JfMTREaXhtRUZsQ0FZQjQ4Z2hQUVp4LWluQk5ZQWh1TWtyNEtYWWY4RUpEWFJkV3ZxMUpvOC00WnpRT0J5alF3UFJ2c3lN?oc=5",
+   "source": "포커스온경제",
+   "published": "2026-12-18 15:20",
+   "keywords": [
+    "유출",
+    "은행"
+   ],
+   "query": "해킹 정보 유출"
+  },
+  {
+   "id": "b8538021320e",
+   "title": "정부 ‘해커 무력화 협의체’ 띄운다… 해킹 범죄 법정형 2배로 - 조선일보",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjdnR3ljbS1XN1lBejFkY2FLYkljY2Q5MjE4R01YdGgtdTNnSTZiYnRobW9DOFRsVkhKakxIZmt2Z0o3MmhCZzRzSmlBWmdzMGNpMlVZMXIzNE4zbnJ5c1hxRzNfdDRidnVLSlJLb1RORUd5MlRQTGVPcWVSYmxEZEJkUQ?oc=5",
+   "source": "조선일보",
+   "published": "2026-12-18 15:18",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "4eff392f55c7",
+   "title": "행안부 'AI 정부 실험실' 해킹…공무원 개발과제 69개 외부 유출 - 파이낸셜포스트",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLeFUwUlh5SXFmb0lMcTRkTDU1ZUFtN1pzd3huUTMySDhUZndwRG5CbXNrZDZHRU5xSl81Z0xWUnJnZ0tSeDk1OGhoWk5OWXloUWdraHdrQWYxM3VSSmpCZElCM19MRUtaZGNjZlJRamhKZFFD?oc=5",
+   "source": "파이낸셜포스트",
+   "published": "2026-12-18 15:17",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "공공기관 해킹 개인정보"
+  },
+  {
+   "id": "3bf1ad5521ff",
+   "title": "상상인플러스저축은행 또 해킹…통장 비밀번호까지 유출 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZX3VmVHI0b0RiU25iVk9aSkxtczJRTnBnV3h4eXNfRHNwSV9sRXI1RVh6SC1yeEI4LVdyUjN5TTFGV2tkd0VVa2NuVDcwaDJXSVRaVzIxSkF5RWfSAWBBVV95cUxPZDdsQWhUVVBtakVERVpLZEwtdE5ybEZZTE1GY0V2ZDVVVEZ6djR0cHNKMVdoZFlKQUxYaFNYXzRaQWtTeWNRLTRhanBQdjB6LXpIdktfdUtTYkdZejdBQ3U?oc=5",
+   "source": "연합뉴스",
+   "published": "2026-12-18 15:15",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "ee729c787ca9",
+   "title": "해킹에 뚫린 상상인플러스저축은행…통장 비밀번호까지 유출 우려 - 신아일보",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCVlY3aVhxeVV5OTkwRGFfcXBiTUoxM3RrZzJTbmZRV1c5NnNSZXlZYXhmMDV3eEdyQURDLV9haHhIUHJFOUd6SEpFd056bmRwTmNISml2M1hsSUFROEVUd0JldzVJOXNiTXNYYUhRZ0I?oc=5",
+   "source": "신아일보",
+   "published": "2026-12-18 15:14",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "저축은행 해킹"
+  },
+  {
+   "id": "d52f0e712a96",
+   "title": "정부, 개인정보 유출 종합대책 발표…기업 ‘자율 책임’은 보완 필요 - 데일리안",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWTZoc0VTR19vT1YyZGw3YWVyRHk0bUZZcWlVcjZwbmJCX1l6NDF2SlM5X3ZaQktnbmlqa1JzUUkzd1hETmlKZndGcTF3NVltc0JsOHNwdG5uNXY0STdFMHZJM2JJc3VjZ2hYRVpQVWdlYkhBZ0ZwRTFJaDhsUmx3cm5pX3RsdUI1cUtsUV9DM25lU3hvQy1JbDVEVnZhczJCRGFrb2poZnRhVC1LMzlIaElJRUVpU3VGTUl6Y2loUkU0bzh6bzg5SFZ4eFBKaFVVdXRuTGQwZndEMU9zdVRLajBrTEsyVVJVeUNDRHYyNGdkbVlfQnRibE9CYTVIRGlEMWZBMnNXRFRCdG55?oc=5",
+   "source": "데일리안",
+   "published": "2026-12-18 15:13",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "a7f2d16b6d6d",
+   "title": "상상인플러스저축은행, 고객 개인정보 유출…침입 경로 차단·보안체계 강화 - 이코노미사이언스",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EV2h2RG4yRXpXTUVmalJZdWdsUlNkQXhLeWxzSGJmRzRqSlNKdTZfZGVZQ2JGNkwwMlNobWpGSVZGaWNRYWVUbFZrMnBjUV8xN1pnckdRY05NeFhYUDMyQTl6Q3R1OUtrRW9VNzVXRQ?oc=5",
+   "source": "이코노미사이언스",
+   "published": "2026-12-18 15:12",
+   "keywords": [
+    "유출",
+    "은행",
+    "개인정보"
+   ],
+   "query": "대학 개인정보 유출"
+  },
+  {
+   "id": "d3078bd2716a",
+   "title": "상상인플러스저축은행, 또 개인정보 유출…통장 비밀번호까지 - 뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qWWd1R3hfdEJ0QWJzNVhNMXZzNUs0RWw5MTZIR1NIRklJeGdzQm83RmRiTTNpZEZwUldiMUN6djdxVmJ0bjRWdjBTdW5RdEdXRGYzazh6bE5VSXoy?oc=5",
+   "source": "뉴스핌",
+   "published": "2026-12-18 15:10",
+   "keywords": [
+    "유출",
+    "은행",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "600b98d726e2",
+   "title": "정부, AI 해킹 맞서 ‘상시 예방’ 체계 전환 - 산업일보",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ENWxmUjNPSjdrWlhzQXk5WVpKMDc4bUhRaVlEWkRXekNiVW9ZQkY5dFVSRlVKU1dUaUlPeWl5V0JGczdo?oc=5",
+   "source": "산업일보",
+   "published": "2026-12-18 15:09",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "8b59355314bd",
+   "title": "AI 해킹에 AI로 맞선다…국가 사이버보안 패러다임 전환 - 포쓰저널",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ReEVXZ1BWYzR4Mm9HWnNldmRiVE9KdHdDZWp3VlN3cXFxRjZIUThRUEZ3Z3ExRi1SLW1oVGFyZ2JvMlp0eUUtMElBUjJoRlNMMjZKSGg0ajJNYzRRd19yRnZYMFg?oc=5",
+   "source": "포쓰저널",
+   "published": "2026-12-18 15:06",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "사이버 공격 서비스 장애 해킹"
+  },
+  {
+   "id": "84cfca7f4bec",
+   "title": "[단독] 다우기술 ‘사방넷’서 개인정보 유출… API 인증키 탈취당해 - Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRk1VbXM1MFdJQ1hwU1ljNFRIVU1NWTNnODg0WExSRVM3VDdObEd1aG5nYjRadFBNY3RBNnU3RDhNRFVGV3NVeFBKcUNvMUhQRmVaT21lTG1Uc21taTg0VzEycXFuaVhEbFNteGU2MHBfZTA5R055eHBLcGFjRmppX1JR?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-18 15:04",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "5675cc154d34",
+   "title": "골프존클라우드 개인정보 유출 의심... 서버 노린 해킹 공격 - 보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43bkVaTXNEcXRBWWQ5Y3pRVnNVRmluM2IxYTZCTzNrODRqc3c1dkxtRUVDcXZ6SmMxMlFUUlB6VlA3RnJUU0tlMzFaelBqcDFQTk16ZVlIbkRzM0pWWFRjRkRacUFKYV9CNUJr?oc=5",
+   "source": "보안뉴스",
+   "published": "2026-12-18 14:59",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "679eb17d95ce",
+   "title": "티머니모빌리티 PG 서비스 개인정보 유출... 암호화된 데이터 - 보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZS3ltellPVjl3WHlHSEotdXg4bzlLWEtBTER6dF96YUxwa1BqMkVHOFNQSHd5WWM0djNtamMxaktBM0hSVTdtZXVRSkxwMnBWa0pzcGQwdlVEdE95RjNLTVBRUVlGMWlfMy1V?oc=5",
+   "source": "보안뉴스",
+   "published": "2026-12-18 14:55",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "53c32157bd92",
+   "title": "행사장비 렌탈 플랫폼 ‘한칸’ 해킹…고객정보·입점업체 정산계좌까지 유출 - 데일리시큐",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nQVFDUFppVjZzRHdZSF85UWpHQ2dKYTNBN3JucVh5WFRNbVI5RVNZTTdKU3RDLWEtYjdVWWxNamUyOHBYc0g5ZlBEWkRSb1JRRWl0bmkzSWFHTk9BMHlpdlJXYlE2V3p3MWYyZg?oc=5",
+   "source": "데일리시큐",
+   "published": "2026-12-18 14:54",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "1a4445ef9387",
+   "title": "개인정보 유출 신고 3배…정부, 국산 보안 AI 조기 투입 등 총력 대응 - 아주경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NbkNHakNxQWtpSFd6M0tsVGVKcWR2NzdoMDRTakpWSlpod05zY3d6ZUIwVzVYOW1jc3pkdjFXQ2NwSnE3NjREZFFOQmRTWlBRQUpQV1Y1NVRFQdIBWEFVX3lxTE9hQVRIXzBlRTFiOGV0Wnk3TjhTTDFROEZwYmRUcVhGSGdST3NLVk82ZGZ4X0VXZVFrRGJxVElHQXIydXVlQkY4TTdBRXhzMHpDcHVaRmhVMUs?oc=5",
+   "source": "아주경제",
+   "published": "2026-12-18 14:50",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "b9da0f3cac0a",
+   "title": "정부, AI 해킹에 'AI 방패'로 맞선다…'상시 예방' 체계로 전환 - AI타임스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CaC1VRDdOYUh2UThzWDJrVGF5d0MzY2xpdkhqQ3Y5bU1qbUpJM1pZUjBSdzZHeF93VlIzU1RUXzU2Z01NVW1ieWRla1phMk1DZTF5bmwzVVJjalBWZlBBeHlzWURLVHpENmc?oc=5",
+   "source": "AI타임스",
+   "published": "2026-12-18 14:49",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "863a2b16f398",
+   "title": "상상인플러스저축은행, 한 달 새 두 번 털려…계좌비밀번호 유출 - 디지털데일리",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QZjBIVjJBOEkxQ3NWMHZiV3NJeUNDeEE3T0JHcmtHTzZ2UzN6SU9NazAwcXdsVHZudjNYRENyemJIS3ppWGxucU9wdVVOa1NPQXFCeUtPNTF2V3pjdzVRR2VrdWY?oc=5",
+   "source": "디지털데일리",
+   "published": "2026-12-18 14:47",
+   "keywords": [
+    "유출",
+    "은행"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "58b7b27888da",
+   "title": "상상인플러스저축은행도 해킹 피해…계좌번호·통장 비밀번호 유출 - 디지털투데이",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiTVppWjFvbHlxU3BuQi03RVl5QUF5dkFRZUNKRmVkTHJENWJIVHk5bjR4Yk9SUG9vYXl6TjNpTmZCNEwtMWppaFRNRUJYMFljczVXbUliWF9uZkQtTXFKSHFrOHFvMEw3SGJFT1lSaXNNRE0?oc=5",
+   "source": "디지털투데이",
+   "published": "2026-12-18 14:44",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "해킹 피해 고객"
+  },
+  {
+   "id": "0b4fd43b8317",
+   "title": "골프존카운티·골프존클라우드 잇따라 해킹…고객 연락처·라운드 일정·동반자 정보 유출 우려 - 데일리시큐",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4VlJWYU1QODhjQm9oYV83WGI1eTBnWGdXWnBLby15M0FxVmw5RmE5dEF0RzJSNVpNMzlPN0pmUzUtbU8yMU81bmJ0TEoyXzlRZUs5WTQya0tQOVBvaEpOU1RRRDE0RzVZcU5uaA?oc=5",
+   "source": "데일리시큐",
+   "published": "2026-12-18 14:43",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "f1c67155fc92",
+   "title": "해킹·개인정보 유출 신고 한 번에…정부, 사이버보안 종합대책 발표 - 컨슈머타임스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TNm1HbVoyOVN4eEFFQUkzcm1nMkNzdElBbWU5ejBWT2IzSmxORTM5Ymh4NFV3aTY3NE50bWY3S3BuZ3dDcVZra2NNR2M4Znp4WjNjc1FpX1ByNmZKdEhJUkhpYUItSVhlcXc?oc=5",
+   "source": "컨슈머타임스",
+   "published": "2026-12-18 14:43",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "a1f96f937b0c",
+   "title": "4대 은행 모두 해킹 피해...금융위, 5대 금융지주·은행 불러 보안 점검 - 녹색경제신문",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyTXJqUVBGNzJwOURqM1N5NFUxX2d3a09IcHI5NmFGRGZ3OVNKekgyZmZ0NUNKYnJZVklWNTU2a2VQcFdDVGEyTVREM1VsRTFibjFvWUY1aFlvMkNLLTJ4bkZPUlBsbU1L?oc=5",
+   "source": "녹색경제신문",
+   "published": "2026-12-18 14:41",
+   "keywords": [
+    "해킹",
+    "금융",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
+   "id": "95dac3e1ad08",
+   "title": "상상인플러스저축은행, 해킹 피해…계좌·비밀번호 등 개인정보 유출 - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BS3ZZYzJYNHVqdGJsOGJieEM4RG1RcVhiV0xKdlo0Rm9sQTFHSWh6SzB6Tk1OTFZrVEtXc0NocmsxOEpRbjBJcHJyWWZWWENKdkhvQnZEWDNzTGRKdkZSeNIBeEFVX3lxTFBPQldwTzdSMkFEaV9kRU9qclZBakpXcXpucUdJcGhNSFMtN01CMWNnN0dkcm9JSXV0QXJINURlRkNSNzBiTVVXbl91ck9pZ0RzcTlTOFM3dlJBVF9LQTFCbGM0NTJJMEdFOUdRUXBRNEV4VHJpVml2SA?oc=5",
+   "source": "뉴시스",
+   "published": "2026-12-18 14:38",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "9db76013edda",
+   "title": "주민등록번호 이어 계좌번호까지…상상인플러스저축은행 또 정보유출 - 파이낸셜포스트",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5USzZfSjhGTExXblNVV0FvX3B3UEJPMDNyelBtQUxHM3Y0ZXV3bHJiYzBNZDRna2UyMmhaNWxhOHJsM093TmFnaURPTW5mN195ZUVyOFBLd000SmRHaEVnakpYc3BrZmVLS1JzREZUNkptUWhN?oc=5",
+   "source": "파이낸셜포스트",
+   "published": "2026-12-18 14:38",
+   "keywords": [
+    "유출",
+    "은행"
+   ],
+   "query": "저축은행 해킹"
+  },
+  {
+   "id": "67cd3df43972",
+   "title": "상상인플러스저축은행, 18일 만에 또 정보 유출⋯통장 비밀번호까지 - 이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TY3RiM3prZXIxOFRMQ1R5VUtQS2h5SGRjZDZ6Sk9YZmh0c2U3OW9tQzJGSElsYTFsY2dXZTQwTmhpdE12VndPakVjT2hlSi1ZSHRQMg?oc=5",
+   "source": "이투데이",
+   "published": "2026-12-18 14:32",
+   "keywords": [
+    "유출",
+    "은행"
+   ],
+   "query": "저축은행 해킹"
+  },
+  {
+   "id": "f4286264a658",
+   "title": "\"AI 해킹, 더 강력한 AI로 막겠다\" 내년 1월 보안 특화 AI모델 조기 투입 - JTBC",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TbnVndFVlVC1EUkRrckdvS3lPNHhHVzlDNU9MbnR0a21mV3lxU0lmQl9QMFBOZmNNMUdSZ1FRMmVvVkRTcl96bHBaaHZWR3o2OC02dw?oc=5",
+   "source": "JTBC",
+   "published": "2026-12-18 14:29",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "f9626173988f",
+   "title": "AI 일상화에 보안체계 대수술…기업 책임 강화·해킹 처벌 두 배로 - 한스경제",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42d0xRMVI2ZWg5NExfV05EZW1vNnFyMkw0YVEzVUNrdTItN0p6XzNONjdIN3R3VGFNOTBnM1JOMF9qalNueTd4d3VxcVNHZWZXZnhxaXFCYVlpQmIyOFgyUnhDY0RYTVVrVE1N0gFvQVVfeXFMTTJxM29pd1JPUjJ6R0M2c21IWHJTTF92YzVkeFZLUjFwaWVTY3pzOEVUSDJRblBUdlR0THZWUnhGU2JxZ0dEcGNKSVB1cWNTcHUxb0dYblJRM21peFZVRWNIOGNITmhxQktGdEJkWTNZ?oc=5",
+   "source": "한스경제",
+   "published": "2026-12-18 14:27",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "공공기관 해킹 개인정보"
+  },
+  {
+   "id": "c8b7952a8153",
+   "title": "AI 비서가 해킹되면 내 정보는 어디까지 노출될까...큐빅이 제시한 '에이전트 보안' 해법 - 전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GbHNmWWI0bExKU1owSVlkdnh4b3JzOV8xcU9UN0w1aVZFSGNvSFdJWXpoQXRNVVppUjBTVVBINE1IcmRzZlU3OVJadDBqdw?oc=5",
+   "source": "전자신문",
+   "published": "2026-12-18 14:23",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "8e41bd76e8ec",
+   "title": "상상인플러스저축銀, 통장 비밀번호까지 털렸다 - IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvTXJYWFBjVjJiRG1FWkVhcmQxTTFhaVFrbHNnVVJPYnF6QmlQWDIwNjJIN1ZtbmZnVGF4akxNVzZybWRXR0YteFFyTWFtcEJfSTlrNmZMUURlcmxQYkxGSVMzREhHRXcwcWVGMzhuZWbSAXRBVV95cUxPUDF5RFhHVU4zczVHUjRFWGEyNFN4NVhvejJYdVZoMzRnS2h1VnVTUnVtWVAyYnRiRm5jSnBRS2hEbnkwVV93Mi1XUVJOd0ZGZElNV3dGcHByZ0hrYjhtZW9PVjBRWGZkTTdfbjV6RGp1Y1RGdQ?oc=5",
+   "source": "IT조선",
+   "published": "2026-12-18 14:16",
+   "keywords": [],
+   "query": "저축은행 해킹"
+  },
+  {
+   "id": "4a2bd83e0f62",
+   "title": "상상인플러스저축은행 해킹 피해 확대…고객 통장 비밀번호까지 유출 - 데일리시큐",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHRy1uSS1May1GQVpGMFMtYzVqelhPX2xGa2VEQXJDWG9Kak1FTU9uWDFqbjBBbjBoV2FGSzRUbThaT3VDbldKVXQzVVhnbmJKcEMxbkViMnNOeTdsNk55bkJJTTR3UklsY0NLQw?oc=5",
+   "source": "데일리시큐",
+   "published": "2026-12-18 14:13",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "해킹 피해 고객"
+  },
+  {
+   "id": "79ab876f015a",
+   "title": "정부가 키운다던 AI 저장소까지 해킹…개발과제 69개·개인정보 14건 유출 - 채널A",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tRmZScG1Ld1NQVVh0OWZxTzdGVXMzUXUwMC1pT2diLVp3bTRHNXRTbkcyTW9CdU4ta2EwcG9scld0Z3IxS3U2RWZEQWJlWElTdFZhTy1iTjNqTXB6U1HSAWNBVV95cUxPaDdValVyUzFlT29ZeGlZczNiNG9GdWktM0puZC1ENENTbTZzRjVHQjFGUktidENKUmJyeFhWYVRJUHVCRmw0NmVsOHN0bkNpb21JXzF6S2loR0VJRHRuWnhYMjg?oc=5",
+   "source": "채널A",
+   "published": "2026-12-18 14:11",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "공공기관 해킹 개인정보"
+  },
+  {
+   "id": "2757e27da875",
+   "title": "상상인플러스저축은행, 외부 해킹에 고객 계좌·비밀번호 유출 - 뉴스투데이",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhOW9lYk9DU1NOMVk4RTlNU1dRdTBUa3Z4SUFNS2llVXpoekUzemMyeEZZa0dkUWk1YmJLbzhoTnItOVJ5Q1BGNzAzT2pkNEtDLXNlYmtremhMeVJMdUE?oc=5",
+   "source": "뉴스투데이",
+   "published": "2026-12-18 14:09",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "f9ea3c8353da",
+   "title": "개인정보 유출 피해, 2차 피해 없어도 위자료 받을까? - 로톡",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBScXJKMkw0NGFnSUdTcWhYcW1OSTRXVEhWWGlUOHFwSUt5VjZoQlJDOU50MXhmNDBCRXI4S2E3Vk1pLXU1bENBdEg2dVJPZ0U?oc=5",
+   "source": "로톡",
+   "published": "2026-12-18 14:02",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "손해보험 해킹 유출"
+  },
+  {
+   "id": "2eb39daa5ae4",
+   "title": "상상인플러스저축은행, 해킹으로 계좌·비밀번호 유출 - 뉴스토마토",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nSmF4SjNuT1FJNUxvczU5ck5LTzROUTY5ZHVzVUMzQkZfczhwZEN6QVZTRmVGZk9rdlJoQVBQdWdleGI5dVJyZDZkV3RSZDZjNFh1TWxCcW1IZVZpYktteQ?oc=5",
+   "source": "뉴스토마토",
+   "published": "2026-12-18 14:00",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
+   "id": "98cc0be56d53",
+   "title": "상상인플러스저축은행서 또 개인정보 유출…통장 비번까지 털렸다 - 뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKaVFleGk5aHdoUXQ2TFRMc2V5YlVDb09pbWdFUTFaMmtVRVVsbVpwOFNuYzNQODdjRlhVdXZUQXpmdXJuQUpqU3I2ZThqQzRQamtDSU02MnBzUFVrelFjWEFn?oc=5",
+   "source": "뉴스1",
+   "published": "2026-12-18 13:55",
+   "keywords": [
+    "유출",
+    "은행",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "3f8a103d4637",
+   "title": "“분기별 점검으로 AI 해킹 못 막는다”…정부, 사이버보안 체계 전면 개편 - 데이터넷",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95R1FRR1h1eFRSOEFrelpmZWhLVlZURk44Yk9fV1kzQUhqWGdyTmQzb0FIYzdDNDZFSDZhSGhNOUY1MWRmUzJOWk5jaGhwUzdWcURmRE1KX01ldkJ5Q3c5MWVINTY0MjFjZkZsUQ?oc=5",
+   "source": "데이터넷",
+   "published": "2026-12-18 13:53",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "f851549cfbd6",
+   "title": "상상인플러스저축은행, 해킹으로 고객 계좌·비밀번호 등 유출 - 딜사이트",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TU2ZhTDBwWGowMWV5WHlCcERqVTJEZ3IxV1JfaUNPZnFlNTM0WVF2V3N6SjRWQWRxdVpleVlabExtRjRxVmFENkhQNXpLbDQ?oc=5",
+   "source": "딜사이트",
+   "published": "2026-12-18 13:53",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
+   "id": "f1b0c823abbd",
+   "title": "정진완 우리은행장, 개인정보 유출에 정보보호 체계 전면 재점검…AI 악용 해킹 대응 강화 - 폴리뉴스 Polinews",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2R0YwVkZCaEtHbjhhNXN5aU9Iamo3bm1YLXg0aWdWVlA4SHpUandjMlM1cWNiUm04QW5haFZuaElrS2xudUxnRy1OckpybWkwLVFEeFdBX1E1T3doM0xHUkNFTXduXzBoTC10ZE1n?oc=5",
+   "source": "폴리뉴스 Polinews",
+   "published": "2026-12-18 13:53",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행",
+    "개인정보"
+   ],
+   "query": "지자체 개인정보 유출"
+  },
+  {
+   "id": "8a19da103dfa",
+   "title": "[속보] 상상인플러스저축은행, 해킹으로 고객 개인정보 유출 - SBS Biz",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxMEtNb05xYm04Ym0yRlpaNUxfLUNWR1NyM3VhVGFGZUljT0czTXhNVnZmS3dRSXc1dmpDYmhXblJMS3YzTklJUTl0enJUR0Qwc2huUlhWblHSAVhBVV95cUxQcTBLTW9OcWJtOGJtMkZaWjVMXy1DVkdTcjN1YVRhRmVJY09HM014TVZ2Zkt3UUl3NXZqQ2JoV25STEt2M05JSVE5dHpyVEdEMHNoblJYVm5R?oc=5",
+   "source": "SBS Biz",
+   "published": "2026-12-18 13:51",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "4a9ca1a2a01e",
+   "title": "상상인플러스저축銀, 해킹으로 고객 개인정보 유출 - 연합인포맥스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vVUJ5bUd3Z2xkZzlLU0xfMXVBUVZoeS1UNUFBamhHS1FYdFdXSWdMOW5lS3IxTUM1eUFuczdlVjhJMFZnSTVkTDhLWGxpT2Rkc3FvWjVZdU1RbHNUOWJkWXNGVHR4R3BjR1lFeWcxYkI?oc=5",
+   "source": "연합인포맥스",
+   "published": "2026-12-18 13:49",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "3610974bf8c4",
+   "title": "\"AI로 AI 해킹 예방\"…정부, 보안 특화 AI 투입 - 비즈워치",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MT0pkaEpybVdaaUVqZWs3NE5VYUR4azlyYVQ1VDFrVnozeWdoWXhCX3VNanBiQXUyU19fRDlRV1Z4SDEtUDhKcjAtR01EdnZLZk9OMVRyeUNvdVZNdl9UWjNWNjBqZXBXdHc?oc=5",
+   "source": "비즈워치",
+   "published": "2026-12-18 13:44",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "증권사 해킹 유출"
+  },
+  {
+   "id": "565af4f3c494",
+   "title": "상상인플러스저축은행 개인정보 유출...통장 비밀번호 변경 당부 - 파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lOGVHb3ZobEE2Qi1WTWREQTZCVXktWVA2VTNzaENSYTJBN1BldHNYSzVjUkVWaDhlZDFxek4yZXUxY09POHVPNkpkU0thMl9BZFUyZFZsMUladw?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-18 13:37",
+   "keywords": [
+    "유출",
+    "은행",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "2c6060f32373",
+   "title": "[더테크 픽] 정부, 해킹 범죄 처벌 2배 강화…AI 기반 사이버 방어체계 구축 - 더테크",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BeVQ4eVlaX0pWU3FieTFZbjJGT21CNjZzUVgtNHlEdXVxTTY4OUV3UDVFY2Faa05kSVctc3p0VHd6aWdidHlYNXlNT0RheXFoVjBhSHNFSmVSMnlaOUJwWXpUVQ?oc=5",
+   "source": "더테크",
+   "published": "2026-12-18 13:25",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "a1ce8f6d22b7",
+   "title": "사이버 침해 약국 뚫리면 조제·청구 마비…보안 수칙은? - 데일리팜",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ERC12WnJrZk1RWDRJRkRpMzFnWGlhYkQzZ0dpNkl5bkVNOEdObjZPTklzOWhPT3RuQk5pbWs2czVYWTF0eG1KYUYxOEI4ZTc5VWJFa0Jn?oc=5",
+   "source": "데일리팜",
+   "published": "2026-12-18 13:10",
+   "keywords": [
+    "침해"
+   ],
+   "query": "랜섬웨어 감염"
+  },
+  {
+   "id": "38640c204ce2",
+   "title": "(발제) \"AI 해킹은 AI로 막는다\"…정부, 사이버보안 '상시 예방' 체계로 전환 - 디지털투데이",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42TVVUQUl1QXlzZXNYNl9Yb0NxYURLU0lGcFhWSVI2OXU4Y19vVVZGV3k4NnRaMF9KUm42MTIyNWNoYmJaMF9UUzVZR2hmeXp1MkhLWmpsY2QwYXNzQlhxOEIxNW8yZG1uQzZNQjVQMmVabEU?oc=5",
+   "source": "디지털투데이",
+   "published": "2026-12-18 13:08",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "공공기관 해킹 개인정보"
+  },
+  {
+   "id": "682ac8653fb6",
+   "title": "상상인플러스저축은행, 고객 개인정보 유출… 계좌 비밀번호까지 - Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN1BMQ2g4bTF6OGFiTS1aN2tfYWVfQmsyYUY3OUhyeG96eXo5SXBHbHR3eldoYkhpZVhaRUYxNVJiVnYzcExiSHpyWGNhcEZXeEphTnZ6UHlvZzVURW5JeHBzY19wQ2hhMUJpTkt4ZDI5VlJVaEtXa29LeUhVTjVredIBlAFBVV95cUxNdzNyby1VQW1EcHhERjJDRy12TzhlQzJJc05PRWpsbkQzWUZnM3lmb21lampEVVFCdlZydkt6TUNoX0RRYWU4QXVONHJ1S1VLWGVMcW1UQU1CSExOdDRwbS1tbU9WNG44STdWZHJuZHlVZ0x5SjlDdmhqNG1CeVBUUDVYMThfY2xTVXo4RTQyazZQMU1N?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-18 13:04",
+   "keywords": [
+    "유출",
+    "은행",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "faa99b7680a2",
+   "title": "치과 환자 잇단 사망에 시술정보 유출까지···의료 안전관리 사각지대 - 리얼뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmZ2tuSEhDSDJfTWZZemhlaGVubGdpMUtSZEJpZkZWZnlqSkZVeE1wTXVwcWFPNWxhdGJVRUpiSFJrSFZXbDVsYUE5OFhjcE13b1RuM2xOWkJud0x1NUs3YnpqckM1aDQ1NDRMWA?oc=5",
+   "source": "리얼뉴스",
+   "published": "2026-12-18 13:01",
+   "keywords": [
+    "유출"
+   ],
+   "query": "지자체 개인정보 유출"
+  },
+  {
+   "id": "ed1ce9353fef",
+   "title": "[임종룡 2기 우리금융①] 정보보호 예산 21.7% 줄인 우리은행, 올해만 개인정보 두 차례 유출 - 더트래커",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UVERhZWU3SG9xdXd6YXp4S3RBd2hyaE1wYUk3TDdQUko1Z0c4MmdNcmQtZzM0clJuT2JPME92RHdLMEtpTkg2MENIbXMtQXJTazlTVUE0WDU?oc=5",
+   "source": "더트래커",
+   "published": "2026-12-18 13:00",
+   "keywords": [
+    "유출",
+    "금융",
+    "은행",
+    "개인정보"
+   ],
+   "query": "고객정보 유출 금융감독원 보고"
+  },
+  {
+   "id": "b0ca26278960",
+   "title": "개인정보 유출 신고 1년 새 3배… 국산 보안 AI 조기 투입 등 총력전 - 중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByMzdTekJ5cHVtWWY2QlE5bEVwUmlaM1JYRVl3dUxXTEYzYUZuTnpKekVJRGlNWkx1WTk0dVE1WHF2ZlN1cDd5WUsya1JLUXF3UXBTT29B?oc=5",
+   "source": "중앙일보",
+   "published": "2026-12-18 12:59",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "81926be7a89c",
+   "title": "잇따르는 클라우드 해킹 사고… 정부 전산망 민간 이전 보안 비상 - 한국안전뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBocEoxRVluaEdMcUJwd240ZzdPZ0N2NzBNdFAwcXJqdkhXenJ0bG4xN2xGLThKcTl0UVlqMHVHS0tqb1Nsc2lWdVR0eEx4V0tjdjBib3RDYmc4Y0Fu?oc=5",
+   "source": "한국안전뉴스",
+   "published": "2026-12-18 12:57",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "사이버 공격 서비스 장애 해킹"
+  },
+  {
+   "id": "9b0a6ae30c94",
+   "title": "해킹범죄 최대 징역 20년…정부, AI 방어부터 해커 추적까지 '국가 보호체계' 전면 강화 - MTN 머니투데이방송",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KUnhOSDFUWWRYZF9UV2FLTnRXS1ZYT090NHI1cTlkYlNDTERkQlB5VXh0bzdtTjM4UElwUFFaSmVvVy1pZ0l3dkdoaVUtVk83aS1VZVBwVFRBTlk5VnBn?oc=5",
+   "source": "MTN 머니투데이방송",
+   "published": "2026-12-18 12:52",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "공공기관 해킹 개인정보"
+  },
+  {
+   "id": "3f7ed9c474c8",
+   "title": "[금융사 해킹 쇼크] 우리은행, 25개 부서 머리 맞댔는데…왜 뚫렸나 - 블로터",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCZEdIUV92LXdUZEYya1d2VjNweDBtZElIX0lleVg3NjVzY2pRYVpudFJBT1YxV0JpckFOMExyblpBU0E3VW52QlpFWkJTalhrWkZlc3JmTUJuMWx0NTI5dU1qeDlqLTRj0gFsQVVfeXFMUDRwX05oanhTbS03WnlMUWw2ckRjYVFzcXR4Vk5wb2s1akpfM3QtbGFLMVFSdk5CUkVLRUt3eWpaaHZjbTdweTlqREJhbV9JRXRoel9pRFg4NG4zdGRDc1hNTTVvazhGU2hmamI1?oc=5",
+   "source": "블로터",
+   "published": "2026-12-18 12:51",
+   "keywords": [
+    "해킹",
+    "금융",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
+   "id": "e328a267343c",
+   "title": "[단독] 상상인플러스저축은행, 고객 개인신용정보 유출... 통장 비밀번호까지 털렸다 - 보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10YmRZaFZCTEhkNTRMeGZyQ2U4THJUek9aeXdyVy1yeVZXZ3g4Vm03YWU2NEJDaGdyT1dMTERpbi0tSXhqUUlLX2lUbjdlWHdQVXJEdHdPek01QjJkN2VOcmpsU2ZadTdDQ0U0?oc=5",
+   "source": "보안뉴스",
+   "published": "2026-12-18 12:45",
+   "keywords": [
+    "유출",
+    "은행"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "bbded5967ba5",
+   "title": "4대 은행 덮친 해킹 공포…금융보안 새 화두 '사이버 복원력' - 미래경제",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41dWNiMUFIai14VmRrVHJWMXJlNGRVanlWazJQX3VabGNXRHZvYkY3ZnBFVFVDZ0I0QUh0VVRYMm5SVS15b0dmN3hOY2RjbHRteUUxdmdXQzVSZXhqaWdrQnhOVHlpdEtCaW9XbA?oc=5",
+   "source": "미래경제",
+   "published": "2026-12-18 12:45",
+   "keywords": [
+    "해킹",
+    "금융",
+    "은행"
+   ],
+   "query": "사이버 공격 서비스 장애 해킹"
+  },
+  {
+   "id": "d907ab5d210b",
+   "title": "“내부 직원이 권한 넘어 개인정보 열람”... 국립항공박물관 개인정보 유출 - 보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1waEl3UkNnV0Q5LWdjenBUejZEeVFaa24wTWtCTDZ1UGFLZlN0TEk2WUlpY2FsSnFOZVZfdWEwNm9waU1qT3o3cVU0RUNtWERVQzBXczREWkF2dlo2ekFPUnF1NGI0UWN2bktv?oc=5",
+   "source": "보안뉴스",
+   "published": "2026-12-18 12:35",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "ee31303ee576",
+   "title": "전수 점검 끝냈다던 강남언니, 7월 172만명 유출은 몰랐다 - www.seoulilbo.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NWHlocUZHekhPc2N5eHgzMVN6Z2JZY1ZuWWhrRVJQWWVoZDRUb2JsR1pyMlRJMldpZjVBc3RycWxVcE1SekgxMmtZVjA2ZjNkNzhNU3lCTV9lTlpGVFlCemVhY0RJcTNYRnZzQ0l3?oc=5",
+   "source": "www.seoulilbo.co.kr",
+   "published": "2026-12-18 12:30",
+   "keywords": [
+    "유출"
+   ],
+   "query": "병원 개인정보 유출"
+  },
+  {
+   "id": "224189329f41",
+   "title": "[현장영상] 교육청까지 AI 보안관제 확대…교사정보 45만 건 유출 뒤 나온 정부 대책 - 전북미래교육신문",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85dWE1azg3bDJTUlhCcnc2X3FXVVJoRGJxNUxid2hVdzVfcFlsaEhQYVNDUjRuYWdkWG5zWXhnQkIyMVYxTWJ0bGh3b0xMZ1MyUldzVnkzWjk1cGJCX0VXaQ?oc=5",
+   "source": "전북미래교육신문",
+   "published": "2026-12-18 12:17",
+   "keywords": [
+    "유출"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "c571326c1f2d",
+   "title": "올해 개인정보 유출 신고 1508건…11월까지 작년 전체의 3.37배 - 동아일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1dDJPbU5fNVJ6NlRoOWpZNkxsN01fOG9GaEhSY1Zqb0JOV1h5V0EtTWIxWUZvS1J5bWRvWHpCOUNEVHp1N1VCMkRwVW5oWXRFbWwtMHloZ3hwa0lrWXNpYUQ3VnhfV1BVdEFiS2JJWdIBZkFVX3lxTE5hSjQ3VzJvMGM1MENKaWhaN0N4ajN6YnZYQWNJeHgzMldra2swcWpQWTFmUGJpNkp3aE43ZW1UUktBZ0xFc2lvRXdyUmFXLWNreDRxOV8wMzR3UDFveHc0aUd0Qm91Zw?oc=5",
+   "source": "동아일보",
+   "published": "2026-12-18 12:08",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "31be1682fd27",
+   "title": "약국도 사이버 침해사고 '주의보'…개인정보·전산 보안 강화 당부 - 약사공론",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZS1VEQ1lQVExsTnNvVXF4M3pMa2dFUVAzcFdfRkxyT25DaUpfY0pjOXBraF9zWE92dEU3Y1FXNEFxYjgxbUFETzNyOS1RX2JkbmVKeklhWFc4WVdCS25FSUNIUFdPUXdfajhVZw?oc=5",
+   "source": "약사공론",
+   "published": "2026-12-18 12:04",
+   "keywords": [
+    "침해",
+    "개인정보"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "446d3791f6b1",
+   "title": "4대 은행 덮친 해킹…2차 피해 보상 어디까지 - PRESS9",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TcUExSU5JQ0FwTVhnaURaN3pzR2lubkQycnFDMlJScXpDRVdLTGRaRHduUU80dFFwdUpRYkZqM1ZaNV9pSGpaYkhMTFEwb1piR1F5X3ZESURxT1J0VjZVcTlyYS1rQQ?oc=5",
+   "source": "PRESS9",
+   "published": "2026-12-18 12:00",
+   "keywords": [
+    "해킹",
+    "은행"
+   ],
+   "query": "해킹 피해 고객"
+  },
+  {
+   "id": "6e219d133b2f",
+   "title": "[진에어 리스크] 이행강제금 106억6000만원… 조종실 충돌·개인정보 유출 - 뉴스클레임",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vTF9ZeFJ6d1U0dnlNLWN4cTR0NGpoMWtqNXVTdkV0dlc3aTIyYW9mdzdLazF2LWdnVzZpdGctXzB3ZFhrNGJfR1ZYWThkY21XS2RsVlZmbm55WGNfTUhrc05leWJJSVViZUN1dG1JNmLSAXRBVV95cUxOaWtkWm1RdVl0R21JRVRGbXZoekFvYzR0SnNuTjg4LVNjZ3JsUHBWUXU3REF0bmE0d0FIYUNNTGRDc1dWQUdJS0NYNkZTMlFJNEJpS1pkeGpDdC1UWlRKbUlYd1FEN1RpdGVpTXBibGh3WUQzdw?oc=5",
+   "source": "뉴스클레임",
+   "published": "2026-12-18 11:58",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "대학 개인정보 유출"
+  },
+  {
+   "id": "a189ef8f1fd5",
+   "title": "정부, AI 해킹 확산에 범정부 사이버보안 종합대책 발표…해커 무력화·처벌 강화·상시 능동 방어 추진 - 데일리시큐",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmVDU3WW5kTkI1UlhPT2gwRFNKa0ZRUHk4TzRUOVZKYVZhZkRBczRkcDc1RFVvNUltem9CYUlHaUlxX3AtRmFycF8tTmxpaHNCeGJDektZaUpuUzNHRGc3ZmlmdGhtRWZHNG5qNA?oc=5",
+   "source": "데일리시큐",
+   "published": "2026-12-18 11:56",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "ac0238c700fb",
+   "title": "해킹범 최대 징역 20년 추진…정부, ‘해커 무력화 협의체’ 만든다[종합] - 이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSnlCcTg0dEJEb016UmN6UmNmdlY4TFZTbUJvWXdwWjJrMU5YT0VLRTJoT1M1Y1Z0d3htYU5PclBmZnFiT3ViZ1VCdGVacHhZOUJqZFJYTlRkUHlBajVDb2s0ZDdlWHpMYjJRVXA5Vm11N3huV20zVGVsZEtnekdvZw?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-18 11:56",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "efd910cbe686",
+   "title": "정부, 해킹 처벌 2배 강화·AI 상시 방어체계 전환…범정부 종합대책 발표 - 스페셜타임스",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTaUhVRVlxMzZCYW43bGIwTER3X0ZuX0ViY1ZzcDd4aE9pVkYxdkxEY1BhblpnLUtZZVh3TEplMTVWZi1NZWE1R3RwUVkwNldrS0F3eFNIN3pLZHNJcG5STkNHc1pzU2tNMEtoamRRX0VSQQ?oc=5",
+   "source": "스페셜타임스",
+   "published": "2026-12-18 11:48",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "d7411518b66e",
+   "title": "개인정보 유출 신고 올해만 1508건…작년 3배 넘자 정부 종합대책 - 아시아투데이",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHdWlGeko3MFA4RUVTSENhaE5SUHhGMDBNRUZRajZSRDJCV1c4emFQcGhTRlByQ3V3QXVEMmxjaDR3TkJIOFhsQmU4ajZndy1NRHM5UEFPSjJMU0c2Sm9wdk1pZEltdXFKTVFIMjFR?oc=5",
+   "source": "아시아투데이",
+   "published": "2026-12-18 11:47",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "38815e87cf81",
+   "title": "금융위, AI 해킹 비상에 5대 은행 소집'해킹 사고 대책 논의' - 세이프머니",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12bXdQWGI1THNsXzMxRUZ4ZzRmR2ZnOHg3OE1TMkFjZnJrYXlRbFpXci03Y25tNTduOXNHc2dpNHJDVVhCcHVqOVZYU01Ick9ULUY0elRQOGtsMHdqWEE4TkZJNnh1X3dLWWtnNUJn?oc=5",
+   "source": "세이프머니",
+   "published": "2026-12-18 11:41",
+   "keywords": [
+    "해킹",
+    "금융",
+    "은행"
+   ],
+   "query": "증권사 해킹 유출"
+  },
+  {
+   "id": "2b9d410811a3",
+   "title": "범정부 해킹범죄 공동대응 강화 - 전파신문",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DY0xlMGpzS0plekVucW52LUxQSkFzbUVHVXRzYnJDbUZXY3E5Wkx3TllMbE96bVFnVnYyVmpPWV9NeU9jc3RrRXEtaG5xS2FiYUFaM1J4UkZfbFRqR01wTW5kZ05DNWJadHc?oc=5",
+   "source": "전파신문",
+   "published": "2026-12-18 11:40",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "1ace86c6f3ed",
+   "title": "연쇄 AI 해킹 피해에…국가 사이버보안 체계, ‘상시 예방·능동 방어’ 중심 전환 - 바이라인네트워크",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzc25kcHBicXJSajJDeUVpNU5Fb2dyY0ZZbnZuckV6QVNhMGlaMHVicmhOSWdVcm9BX0FvNFFMRTBLYTh6WUlKNTVZSDBsUFE?oc=5",
+   "source": "바이라인네트워크",
+   "published": "2026-12-18 11:39",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "6e00d3f4fecc",
+   "title": "범정부 해킹 공동대응 강화…과기부·KISA도 특사경 추진(종합) - 매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oM2hhRWRTeGllUVNxMFBsbUxreE0ycnFKNUFsTjJ0LVdJSjIyaWdmUjRGZWtOTDhJdHlKNFNiYU9YTW1HN2VVUVZBWEE2cnh5NUE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2026-12-18 11:35",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "3d2ca8ba4cc1",
+   "title": "정부, 해킹 범죄 법정형 상한 2배로 높인다…보안 특화 AI 내년 1월 투입 - Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeVlwQjdSdWtZTFgyNHp6Z1E0NUxnOW9PaWQxbnNvdzBwR0VxU19VQU4xUUpLOWh0WjhuU2Z0ZlR3MEd5UVhYcTJ5ZkRqZldmbW0wWFJSemNRelE1eUQ3MjVSOE9XV0F5bE9KV2dWZjlYd1V4M0ZxZXBHQWY2dlhmZktn0gGWAUFVX3lxTE9wa25XVU5Ddk80Tk55OEM3czdiM1p4amJndFVodkxBS3Z2ZDB5cGlWclFQaGd0M21ZTWxBbzBfZzZNNnllY0dBYTNyeEM0X20tRWs4OTVOMjlMajVKaWdLN241eDM1ZUJYUEpHRFFwbTJIUjdITXQtUWV5X2drYVpOaTRiNS1BM25OcllLdW5Md1o5NTI0Zw?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-18 11:29",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "d46ca6088125",
+   "title": "게임사 모비릭스, 외부 해킹에 개인정보 유출…피해 규모 조사 중 - 지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZUFMtQk1WcGo1Qy14d1hXT0FiZWNPS0ZPMWlMb0t3Nld3MVRSWU1oYk1XRXhjLUFGVTU5dF9zTU5raUtfbnY2U0NfMUhOUHotZWZXem9R?oc=5",
+   "source": "지디넷코리아",
+   "published": "2026-12-18 11:28",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "88f7efb2c249",
+   "title": "AI 해킹에 AI로 맞선다…정부 보안 특파모 내년 1월 가동 - 전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50eXVsQ09YMG9ibDA3Z1FPbGtJMGtIaXY1aWJNdHF5S0JySy1HeWhvZ0R0QWRQZmNHbE1teGRzTVd5dDRrVGZ5YTNiV1F1Zw?oc=5",
+   "source": "전자신문",
+   "published": "2026-12-18 11:25",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "93387fef129a",
+   "title": "정부, AI 공격 AI로 대응…해킹범죄 법정형 2배 높여 - 프라임경제",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ucndtQ3g5Sl95c1k3Tnl6WnBSWmktT1pUUFlIVkw0OFEwZ1NKRlBNRUUyODZfMXBveHZjTWdVMXc1dEpaY2ItQXdaRDlUYl9wb1ZyZ3V3X0VmOTExWWRqY0JSM1VMSTlNUlVrN2ZvczIyUQ?oc=5",
+   "source": "프라임경제",
+   "published": "2026-12-18 11:13",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "공공기관 해킹 개인정보"
+  },
+  {
+   "id": "2062669b11aa",
+   "title": "우리은행‧SC제일은행 개인정보 유출…은행권 보안 비상 - 일요주간",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrdjR6NEZjSDVlS3V4d2tMUkVaQWJWWDRXcEwwM3RlMlBUZERpeHR5a2Y4SF8tSU9ySklfaEJvZ3lKNjVXVTlNMU9pZXFxTmNqdlA2SUhnblRLTnJxZGphalNXMTM3bmNDT0xiSktzZVdBQdIBckFVX3lxTFBrdjR6NEZjSDVlS3V4d2tMUkVaQWJWWDRXcEwwM3RlMlBUZERpeHR5a2Y4SF8tSU9ySklfaEJvZ3lKNjVXVTlNMU9pZXFxTmNqdlA2SUhnblRLTnJxZGphalNXMTM3bmNDT0xiSktzZVdBQQ?oc=5",
+   "source": "일요주간",
+   "published": "2026-12-18 11:07",
+   "keywords": [
+    "유출",
+    "은행",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "3b63d5d841bc",
+   "title": "개인정보 유출 ‘수직 상승’…작년 1년 치 유출 신고, 11월 한 달 만에 넘겨 - 서울신문",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83SmVlVUFmTW1HX25lSFlYNkpGMWlkSmNqSmVTODFDemlYaUo1eldTX19fd2xrVGVZOWMtbGJfMENIcUR2U0tQNXktZUlrT0UyYW1teUh5UUJUdUtib1huTWZ6LXBpXzEzekN0alc5Yw?oc=5",
+   "source": "서울신문",
+   "published": "2026-12-18 11:00",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "7e34820d1f9c",
+   "title": "올해 개인정보 유출 사고 3배 껑충... 정부, 침해 신고·유출 신고 드디어 통합 - 보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEbXRkSms4STg4X3c0bXk1MnJBTjA0YklZY3RZd3d3RU9zRjFsbDk3Rm94TERkNHhQd25yUjM5QTdrUFNScFhZY2J6LVdKMi1TNFRNYXZzc2JUUGNITWJfUkRSOWpCdndsR1RB?oc=5",
+   "source": "보안뉴스",
+   "published": "2026-12-18 10:53",
+   "keywords": [
+    "유출",
+    "침해",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "645e0e97bcf9",
+   "title": "해킹 범죄 최대 20년 징역 등 처벌 강화…\"AI 공격에 AI로 대응\" - 아시아경제",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcXg4MXJaSWVHNmZCRFpNVjlKd25xZWE3VHpUQXlNVTMycEo0ZW4ta2h1STNnbDdWT2Y0aWsyVjZscmdSMFZYMVc2SUlFaUlLa1RnUmd6MHdRX0c1OWpBdVhDSGF3NUxhWklCYzhmYl9RNkp4ZUZKRTZIZTZsZ3AwRjRn?oc=5",
+   "source": "아시아경제",
+   "published": "2026-12-18 10:41",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
+  },
+  {
+   "id": "f5d70847718d",
+   "title": "\"AI 해킹, AI로 선제 대응\"…해킹 범죄 법정형 2배 높인다 - 파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yODA2STdnQWtLSEtzSlN6RWVST1o1eVpJQUZzWDhoTXBDZjVZdDZZV3kyNlpVMEtwa01BcXZBT3AtdWtlc3VHNlpSSDR0ZWpzNG1zSjM0OTAwUQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-18 10:41",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "공공기관 해킹 개인정보"
+  },
+  {
+   "id": "85dfc9ff3aaa",
+   "title": "대학 개인정보 유출 또 늘었다…1년 전 교육부 대책은 어디로 - 더에듀",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YU0FXbUg0bUd6eHVzaHd2NnFrSGthUnNzQ2RpQXhsRmdlcURqLWMzTlc5V190aFBRcDR6ZFV4eE9UdmdqRC1aOFNyVUxOdmVSTEVMYW44MmZCY1E?oc=5",
+   "source": "더에듀",
+   "published": "2026-12-18 10:34",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "b5fa62b5044d",
+   "title": "한국 정부, AI 해킹 대응 새로운 사이버보안 종합대책 발표 - NK경제",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LakhkeDdKSlZQVVpBMXJCUUNoLVhHakd3cER0OHhodlJtaUNkd2t0Rkg3Y3pFcFZmOXF5aE9zd09Gc1M4V0lpTmFfWHZEYTkyQWlCSnBLdkJGU2x2ekpIQlZ3eFc3UEJYMndr0gFuQVVfeXFMTlNyMndZM2c0LVhFc1N4cnhwc05qbWl3OF80NXFuS2VKaDI0V05LMjFITm1qWjA5UjUzZi1rTEN4MUhrWTUtYVg5ekRlcHBYRGlid056TGRTTFhsUS0yMG5JRGRqUldpb2lpdzQ4NXc?oc=5",
+   "source": "NK경제",
+   "published": "2026-12-18 10:30",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "공공기관 해킹 개인정보"
+  },
+  {
+   "id": "c72ad5df6c21",
+   "title": "[더벨]한패스, AI 해킹 대응 경과 공개 \"자금 피해 없었다\" - 머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rbmhFLXVIWFRHWlNtY2FTS1RRNUFDajN6akJYLUZ2RkR3ZkVaZDZUdWJISlp4S1ZXNm5jd0d2b0p3aVgzczlUTXVVV2NmNjlLWVJkUlRUejI0THZEbUNEXzUzOGMwOUln0gFuQVVfeXFMUG5xODluX1I2UXhwMTJqM0JOdW42cHgzZ1J2U1VoMVlkMEdDQkVuMzRUQ3M0bHZmc1Rycm4yMmR4N2FfVEtQOWlRT1BrMnFMSTVLX3c1TUl1OHA3LVcydGU0NHBpZklCTlBmUWlQU3c?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-18 10:27",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "증권사 해킹 유출"
+  },
+  {
+   "id": "fc0da4463729",
+   "title": "은행권 개인정보 유출 확산…금융위, 5대 금융지주 긴급 보안 점검 - 제민일보",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PSmhMZGFIVmYtT0U3ZzZkTWU1ZnN2ZkVsaFd5bTV2VGxKOHFmOUtzRGFWVGV4d0tWWktVZXBmUHh5cklYVHFadEE5OGpTT1Iza1ZTMldqblN0T05QQmRNMTJ2SlpzUXM?oc=5",
+   "source": "제민일보",
+   "published": "2026-12-18 10:14",
+   "keywords": [
+    "유출",
+    "금융",
+    "은행",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
+  },
   {
    "id": "599df5b9dfdd",
    "title": "정부, 해킹 범죄 최고형 5년→10년…기업 보안 책임 강화 - IT조선",
@@ -36,6 +1267,17 @@ window.SIT_CANDIDATES = {
    "query": "침해사고 신고"
   },
   {
+   "id": "2b388c096731",
+   "title": "해킹 막고 공격자까지 쫓는다..정부, 사이버 보안 '선제 방어' 전환 - 한국정경신문",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SaVJyc21jdUFvcTUwYXpINDVmY2xxaURFSk43bjZucnZVc0FKUGRMVXVpNjVEazBCSENoQTh2a3JqWlpyODAyeVhEb2VnblpiZmc?oc=5",
+   "source": "한국정경신문",
+   "published": "2026-12-18 10:00",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
    "id": "96b5eef91905",
    "title": "[단독] 정부 'AI 실험실'도 뚫렸다…공무원 개발과제 69개 무단 반출 - 뉴스1",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NalY5ZS16MnlJYlp4bFJZVkFtTzgzWWtXVDZ2QWc2MTM3NTRPSUNjMTN1S1lfa25MUHU5bk1mdFRvZWJGR1BpTWRKcmwxa1E?oc=5",
@@ -43,6 +1285,17 @@ window.SIT_CANDIDATES = {
    "published": "2026-12-18 09:50",
    "keywords": [],
    "query": "공공기관 해킹 개인정보"
+  },
+  {
+   "id": "cd737488bc79",
+   "title": "AI 해킹은 AI로 막는다…해킹 처벌 두 배 높이고, 상시 예방체계 구축 - 경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TNkhxUEwtX05QeHRkdGY2YXpIeC1fNW5PYVd1cVZDSzBBSnFYN2s1UE15bzcxekt3NzZqQ0lSaGF5LUd2dTNQMU9XREtpdG9EeFpLc0s4NXQ0Z9IBX0FVX3lxTE1odDVnalNoV1RfU3NGeHdzb0VBdGNuYlhjQ3hVWk9Lck9rUHVpTHRYSHlSeHNWZFhWME1tUEhsbk96M3pxdHJXaG53MnBXRFd5VXhVdUpTdTRaMF9CMTNR?oc=5",
+   "source": "경향신문",
+   "published": "2026-12-18 09:49",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
   },
   {
    "id": "e3975543d9e4",
@@ -140,6 +1393,17 @@ window.SIT_CANDIDATES = {
    "query": "은행 해킹"
   },
   {
+   "id": "e65a155142ef",
+   "title": "현대해상, 선박 사이버보험 국내 도입 추진…해운업계 해킹 위험 대비 - 이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDk4OGI5dWlxWGh5TTJFaXJWc2V0aFZsTW1VWDVFMGhoSTVDUGdUZ1NFR0t4SWMzcEJacGV4UERfei1aei16WElXZU42eFdGV1JlN0JSSEJzLXhQSlBhdENfY2JMOWhLaTdHUWtsc0w5UGg1ZTlMS2dPVUxtUl9VZQ?oc=5",
+   "source": "이데일리",
+   "published": "2026-12-18 09:04",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "보험사 해킹 유출"
+  },
+  {
    "id": "b10dba42b435",
    "title": "[이슈&논란] 티머니모빌리티 PG관리자웹 뚫렸다…결제내역 8만6734건 유출 - 뉴스스페이스",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82VHJmeS1KSEhfVHd4VEdwdjBBelZYYzdYWjZMQ2dQSzJHbDNIcDdxM21EY3RUYzVJT2M0bDVUTFhXbjFveFlEblpibmlab3l0SWgyWkZic2pvbFFkX2kwZg?oc=5",
@@ -229,6 +1493,15 @@ window.SIT_CANDIDATES = {
    "query": "개인정보 유출 해킹"
   },
   {
+   "id": "7ab78b617dc3",
+   "title": "킹카운티법원 온라인 시스템 먹통 장기화…사이버 공격 우려 > 시애틀 뉴스/핫이슈 - SeattleN",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAteTZsYVdpaGJFOHM2M0xnbFEzTER6cmhIU3FfSzBHOWlsaDAyVmZyUVltUGpHb2tWNTB2ME1xNlRsNzRJMEVrRGZR?oc=5",
+   "source": "SeattleN",
+   "published": "2026-12-18 08:26",
+   "keywords": [],
+   "query": "사이버 공격 서비스 장애 해킹"
+  },
+  {
    "id": "35e62ae9011d",
    "title": "해킹 피해 전액 보상 약속, 그 이후는 [기자수첩-금융] - 데일리안",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYVlHOTRVQlNIOVI2dzFIVlZFUWhBTnk3d2FyZzVUVnZLVW5lS2NxQUVVZ2ljUExnTHA3YTJXQkZVUndqTWNrMjhIM09kbjNSdW41WkpkbDRkeGlUekVVdjdpQWNFbkFDY3VUUkZxbDdPdUJvWXNQblhTZTZuZF9yX04tRlFUdTlNaDBZdFBPWDdBYnZoU202eUcxb2FmQWx3NjhkNjQ1QnIza1hMdTR5NFNGdXdUT3dBR3RZQ2FjYWpiWnRzNVk3SkY4NXJOXzREaXNDQnVGbzRqM0pLQ0RscTd4cTBkUlZOSjBXRVdzdndQeHJrdG5DLV90NUFURkNEQ3c?oc=5",
@@ -266,6 +1539,17 @@ window.SIT_CANDIDATES = {
    "query": "해킹 피해 고객"
   },
   {
+   "id": "08ba60314cc3",
+   "title": "산은, 해킹 직후 맞는 정기인사…보안 수장 위상 달라질까 - 딜사이트",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42bDF1WGZ6MHdKRUY0R01qYlBlWlNxeFFzTGNqTFpVNmFMbnpDdXp1Y3NXS3NEbmJJVlY4OG1JUnpDMHdQU0xZZXRjWTJ3OHM?oc=5",
+   "source": "딜사이트",
+   "published": "2026-12-18 06:02",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "카드사 개인정보 유출"
+  },
+  {
    "id": "b4d3fc7cda1c",
    "title": "우리은행·SC제일은행서 해킹으로 정보 유출 - 연합뉴스TV",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zUFp3RmlKN1RDUUpmalBpZ3k2djhzMkJidjBHQXZLZER6dkV1X0sxeGFUQlA3el9zcmQ3eW1OSENKRXFWdV9ubzIxY2pwdDJ3c19GdVROOHdSR2M2RGFya2xNYzAtLUk?oc=5",
@@ -301,6 +1585,33 @@ window.SIT_CANDIDATES = {
     "은행"
    ],
    "query": "고객정보 유출"
+  },
+  {
+   "id": "774ad57aeded",
+   "title": "우리은행도 AI 해킹당해… 직원 등 개인정보 1만4175건 유출 - 미디어오늘",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xQklFMlFMVWhuV2JQM05qeU1ZSFFvRTBRUTBjRzZXaUhFZXNweUNnY1QwQm92aFhsdHJhZmlxUnVJTmxhTG1IaGNubjBwVHdVRjFqZmZ1ZDlaQVR6eTh0YS0zclpjNkFVdnI0RVY0WWw?oc=5",
+   "source": "미디어오늘",
+   "published": "2026-12-18 03:03",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "8e611c2a47d6",
+   "title": "(보도참고) 개인정보위, 자산운용사 대상으로 랜섬웨어 공격 개인정보 유출조사 착수 - 서울Pn",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45ZzRwV1RKQ1BlWVQyQUI2UzhiZFIxMnRfLWdBQlMxVG94TWhnNklucXZaUVZjbjJ2VUpFSUFuTENmVEFlaXNsOFZwcE1Wc3VSYnNmbGQ4R1ZoUE9lSlZlMTJ4M0JkNHdMbmoxOFRmazBsMFozemZJSkVJUQ?oc=5",
+   "source": "서울Pn",
+   "published": "2026-12-18 02:46",
+   "keywords": [
+    "유출",
+    "랜섬웨어",
+    "개인정보"
+   ],
+   "query": "랜섬웨어 감염"
   },
   {
    "id": "457e0efded17",
@@ -387,6 +1698,19 @@ window.SIT_CANDIDATES = {
     "은행"
    ],
    "query": "은행 해킹"
+  },
+  {
+   "id": "9a068dd1fcf5",
+   "title": "한달 새 두번 해킹당한 상상인플러스저축은행, 계좌 비밀번호까지 유출 - 헤럴드경제 미주판",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45ejlIc2o1OE5mSEhPQ29JMF9sWDFRZzBGa2t6VXpwYWE5SnBKSUUzX0lrbGx4SWJPakd3aHY1Mk94NUotVHAxVVFEdU5oSVQxaFJlWmRMbExwR3hnbE9Xeg?oc=5",
+   "source": "헤럴드경제 미주판",
+   "published": "2026-12-17 22:51",
+   "keywords": [
+    "유출",
+    "해킹",
+    "은행"
+   ],
+   "query": "저축은행 해킹"
   },
   {
    "id": "bebaea551c3c",
@@ -651,6 +1975,18 @@ window.SIT_CANDIDATES = {
     "은행"
    ],
    "query": "개인정보 유출 해킹"
+  },
+  {
+   "id": "761bd402f991",
+   "title": "개인정보위, 2025년 개인정보 유출 신고 및 조사·처분 사례 분석결과 발표 - 서울Pn",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yZDQxZEQ3dUtNLUpKRWpmV1RyMGVkU0Q4ZHkwQUhKbElvNVg4MXVpd24yajZ6T2IyQTdOQ09jSkRfbU1rOVBNS0Q2MjZETUFJM2VDYWNzYTlEUFhBUHdZNzJ3VWE0aWtVSGpXMHNodC1UZktzTnlHdTdB?oc=5",
+   "source": "서울Pn",
+   "published": "2026-12-17 18:23",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보보호위원회 유출 신고"
   },
   {
    "id": "a306a2fc68ad",
@@ -1064,6 +2400,18 @@ window.SIT_CANDIDATES = {
    "query": "회원정보 유출"
   },
   {
+   "id": "a66e73e8fd65",
+   "title": "인터넷우체국 해킹당했다…등기 이용자 11만명 이상 정보 유출 > 뉴스포커스 - SeattleN",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HZnVfVjdWY2RvU2lfZzYxVVFOVWRVM3hFcDlSMWxVaHpyWFdLeEtyaWY0Q0JOeVpQR3FWaW9EaUR1VDJfdDlUMTA5QVM?oc=5",
+   "source": "SeattleN",
+   "published": "2026-12-17 16:42",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
    "id": "b4b12a72c615",
    "title": "시큐어링크, 개인정보 유출 사각지대 잡는다…'SL-Guard' GS인증 1등급 획득 - 전자신문",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHQmlDd28zLVI3aGc1bFA3N2lRUHRfanhjampMTHZqNG9DaW0yQXlIMXl5WGtnNkh1WEx6M3hQV3dBaUdraEVId3JQMjg3QQ?oc=5",
@@ -1086,1455 +2434,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "0fa5fe284bd1",
-   "title": "우리·SC제일은행도 해킹…석 달 새 10곳 털렸다 - 대한데일리",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yQ3dwdEo2anJmQ0NjWFAxX2ptT0t6SlJNTWtMYWlMQk9RU0JoNkh3RFU2VmhlSUd2cjdING1aWEhhSkdaSm1yejNUUUlyU2RsUGlQQUxMQ0xzMS1RZEhMRzFDV2RmZldGNkZV?oc=5",
-   "source": "대한데일리",
-   "published": "2026-12-17 16:37",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "a529636bd1bb",
-   "title": "SC제일은행, 해킹 당해…고객 236명 개인신용정보 유출 - 이슈밸리",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6WmUxamVPcnUydjRJQTdkTFdYcUwtbnJ4elFCUi1waWtfbDc3TEU3QU8yWlRjZDd3VGw4VEZ4ZGlSaVFHWWVPeUNnVWtvbkdjV2tPblRyQ1A1T19YX2Y1VVBwYmJybFdlcnpKXy1B?oc=5",
-   "source": "이슈밸리",
-   "published": "2026-12-17 16:35",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "df5b39c7178f",
-   "title": "'국내 4대 시중은행' 모두 당했다…AI 해킹에 '뻥' 뚫린 방어체계 - news.sbs.co.kr",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZlpwT0RvN3J2OGdUU2MtOGg3bi1KTWI3LXJDUkxrTVRFMHhra2xidGhVd0t4WURoZHRRZ3RaUHhHRHZiTFFKV21SM18zakRFbGZjNGk2Y01JQkZLUVVGMVRVQVItOHBCYmRGZGNHaVU5dGVCeUlRVUdpT3hfZUw5SlR5SkhtNFd2bThiUGNxRQ?oc=5",
-   "source": "news.sbs.co.kr",
-   "published": "2026-12-17 16:30",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "c7d1282b1830",
-   "title": "\"AI 해킹에 은행권 10곳 뚫렸다\" 우리·SC제일은행·티머니모빌리티까지 10만 건 정보유출 '초비상' - 포커스타임즈",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhRVU3X2x6QWk4Yk9sa1ctczFuVDF0SmhGYW5kZ1pXT1F4bjlsMDgtZ3BQZWl1bkZnSWpSajhENzd5RV9JeF8yZXlfQk5uTXAyTWo3R0FjUnQ?oc=5",
-   "source": "포커스타임즈",
-   "published": "2026-12-17 16:28",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "8000221e740e",
-   "title": "LG전자, 정보보안 리스크 ‘중대 이슈’서 제외···랜섬웨어 대응 체계 실효성 논란 - 증권경제신문",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wNnMxbnBOTVBWdEVCandIaUtFcWwwc2VHYzVFb2QtSHk0R2hlYW1RQjZrbTNjdmxUNmxKX0dwZlRac1EzbzU5WjJaMS1fdW5fb0pYbzdEamp0b3dJTE95MjE0dkJFNzl4eVpoY0dXU2FJQU3SAXZBVV95cUxNcUVXRGNmYVl1cTdNLTBwcDJxOXRIOXU1b1phWFRWa2VYcVpMTXNfRS1VYW5hbVlFeWdRcklKUG1TdzlqWHFCV2p2YU1hUVdtUzJOVHp4TktyUlN0a0VvVUdtSXhvWkliVjM4YnBYakhTSkZXbVVB?oc=5",
-   "source": "증권경제신문",
-   "published": "2026-12-17 16:23",
-   "keywords": [
-    "랜섬웨어"
-   ],
-   "query": "랜섬웨어 감염"
-  },
-  {
-   "id": "ec2ca463e14f",
-   "title": "끊이지 않는 AI 악용 해킹⋯4대 은행 모두 뚫렸다 [종합] - 아이뉴스24",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pRGNtQnNfMTgzbUxhdnd2WV9Id1FjTTNHOHpjM3E2T0tvcDR4R1h1bks5ZU5KVE94T0h6QWZYOGo3VHZacENpa21MNA?oc=5",
-   "source": "아이뉴스24",
-   "published": "2026-12-17 16:20",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "97a307def382",
-   "title": "우리은행, 2차 인증에도 뚫렸다…은행 8곳 정보유출 - OBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZDNvRWlwdHl6eWdzaTdQTWlTQWpnTDdleHgtNnJvTjU1aWVETUh1bjA1MmRMdzNVNlJSdVl3cC1wSV9RNGpOeTh6b1J2ZGZ1bVNHWUJmM3ZMby00N2l6OS1mZ3hCQW42dmc?oc=5",
-   "source": "OBC 뉴스",
-   "published": "2026-12-17 16:16",
-   "keywords": [
-    "유출",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "9473dfc09731",
-   "title": "우리·SC제일은행도 해킹에 뚫렸다··· 4대 시중은행 모두 개인정보 유출 - 그린포스트코리아",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTM2JLSFAwVkZ5ajRqSmFWLU9mZE5yS3JmOFpvVmRtRFFvNWxJeDUySmdNZ1UybE5VaGNVeFc1Qi1OX1Z5ZFhVenhKOTgtVXNCbUJJYm00VjZ0ZW9OeHl5VDFaclN2M3E5N2RTTkp0SUV3S2loZEHSAXpBVV95cUxOejN2Y0Y1UDFDdElLbE1JOWNGZ2NJaEpPdjdQZzlJYXFiYVUwLWN0MDZsc1dDT2RWOTRkcFVvNU5NdnJpQjA2blVqc1lpby1oOGpoSXNDY0JveDBhTUk1bEhVUGRLa3RyN2pIbm16c3ZCX3ZzNnU4VVFkZw?oc=5",
-   "source": "그린포스트코리아",
-   "published": "2026-12-17 16:12",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "1299b91fb5f3",
-   "title": "우리은행 1만4175건 해킹 유출…4대 시중은행 모두 피해 - 재경일보",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1YVc5aEF3dk8tT0lUMHNVRVVEYmJRbGZKWnV2WWZQdkszUVZCSVdRbXk1ekNxZVlieVNDeC13VThpeWdjdkJqalM3RQ?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-17 16:11",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "bea8c92a6714",
-   "title": "SC제일은행, 해킹 피해로 고객 236명 개인정보 유출…”2차 피해 주의 당부” - 내외경제TV",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VcGRocjVKZmlaSGlIVkpBU2NpSEVwb2tjVW1TQkhGcndnYmJYMC1LSDdfTVItNE5lYXd0N3J4akxsbUNlNU1FSEJBN3Atc1Q5MFlVWktNTlMxSlgtODJBT3BFeW05VnpCbTJR?oc=5",
-   "source": "내외경제TV",
-   "published": "2026-12-17 16:08",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "41e4fbf6696b",
-   "title": "이성진 본아이에프 대표, 랜섬웨어 피해 - CEO저널",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTWkRqM3N1anE3UFh6ZUhveFZNdkxlWmwtaThjRTNWTG9SNnZnVUZaSDc2cnJtakp0ZUNhRGk5clgxU2JMaWM1eVFvWnl6NllCQ3EzdklwNzc0aUVlNGNKdUxKdkx0czDSAWtBVV95cUxQM0hvTnNNUmQ1ZWNtb2g4RElQdWZ5SzBhWjRoaG9fZnZtc2NIVGpzcC1Hd204dENnaGdsMEhsaXNrSHdWNVhWc21SWUVCMVE1Q2t1LWIzRV9TNEo4MG95QlMxZlVwc0ZzQW5Hcw?oc=5",
-   "source": "CEO저널",
-   "published": "2026-12-17 16:08",
-   "keywords": [
-    "랜섬웨어"
-   ],
-   "query": "랜섬웨어 공격 피해"
-  },
-  {
-   "id": "13ea0c3417d0",
-   "title": "AI 해킹에 우리은행 아성 무너져…SC제일은행도 피해, 은행권 ‘안전지대’ 없다 - 이지경제",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wNlZnbDRlRl80MV85Q2lMZUNPZUdiLUVzWngwTzVZdndOWW1CVXk0U1VNUUdfc2NMbXRBaWpPN203WWdDUEVrbXpxOEktMmw0RnNKV3pScTI5UUl4c3pKcGZTRWxLby01NDZPNWFB?oc=5",
-   "source": "이지경제",
-   "published": "2026-12-17 16:04",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "8bf71749baf0",
-   "title": "우리·SC제일은행도 뚫려…금융권 해킹 피해 잇따라 - 딜사이트",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jdWVoTXBqYVBlSzlhcnMxYlZBS29iSHg0cFNPbUhuMzlscUZFd0pRTENSZEFnQ015dTl3Y2FfR0Y2Vzdzb2JXVWdkNWZySlE?oc=5",
-   "source": "딜사이트",
-   "published": "2026-12-17 16:02",
-   "keywords": [
-    "해킹",
-    "금융",
-    "은행"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "8e59ef1a2fca",
-   "title": "티머니도 뚫렸다…내부 업무 시스템 해킹, 결제 내역 8.6만건 유출 - 뉴시스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rc3h5NTVMQ2VrXzNVSENndHl1c0RTVmFWaDdfRzlrZkZJa1doRlo3LTl2ZlowbkRQRHp3c0xERlRtNjFlWHRvTnhLbnBvQmZ3MzI5Wm5Ocld0cGlFa1JFUNIBeEFVX3lxTE14ODFMN3FKM3pXemQtR2wzTGN0UWdfY1NCVzJuM2lrLTB0bTNCN2U2QWZaZFN0cTB6SzQ4bnUzX01pR3hpREZGa1V6VmpIUk12RWJwdU9HQkVoYXhfTUktVWE5M2ZyT25zZ1BMQi0wRS11WkJGX2c2MA?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-17 16:02",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "침해사고 신고"
-  },
-  {
-   "id": "9d600526daeb",
-   "title": "티머니모빌리티 업무 시스템 해킹 당해…결제 내역 8.6만건 유출 - 뉴시스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rc3h5NTVMQ2VrXzNVSENndHl1c0RTVmFWaDdfRzlrZkZJa1doRlo3LTl2ZlowbkRQRHp3c0xERlRtNjFlWHRvTnhLbnBvQmZ3MzI5Wm5Ocld0cGlFa1JFUNIBeEFVX3lxTE14ODFMN3FKM3pXemQtR2wzTGN0UWdfY1NCVzJuM2lrLTB0bTNCN2U2QWZaZFN0cTB6SzQ4bnUzX01pR3hpREZGa1V6VmpIUk12RWJwdU9HQkVoYXhfTUktVWE5M2ZyT25zZ1BMQi0wRS11WkJGX2c2MA?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-17 16:02",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "침해사고 신고"
-  },
-  {
-   "id": "54f1f83b9eca",
-   "title": "4대 시중은행 모두 개인정보 유출…AI 해킹에 금융권 비상 - 연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03T2o4cXl0U21lRFg2V3ctYXdDdHhVNFdOUHdsTElpQ3o4YXl5Qk10YjZyX3d4MmFydEFBc2E3VzAwRFlRTThIaXBjdEdVcTlPR0VGUWVCeXFrVXFxaFF6d9IBYEFVX3lxTE03T2o4cXl0U21lRFg2V3ctYXdDdHhVNFdOUHdsTElpQ3o4YXl5Qk10YjZyX3d4MmFydEFBc2E3VzAwRFlRTThIaXBjdEdVcTlPR0VGUWVCeXFrVXFxaFF6dw?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-17 16:01",
-   "keywords": [
-    "유출",
-    "해킹",
-    "금융",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "d5f8d8cfa04c",
-   "title": "우리은행도 해킹 공격...개인정보 1만4천 건 유출 - YTN 사이언스",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUFQ4ZkRQMkJKdFJwZXRHNzdjdFJwcHF6X3FnZExyLS1oc0V6YVFnTWV4U1hxODI1S2pCNlliN1FiQi14NU9MMERGQ0hseTdTUFUybVc3RzhKR0FBM1RHX3hBTXdIRTJjTHQ4SERncE9ZRC1BdVBCR0dSMFdSUmdWX0h2SjBVLXFBMVQ4eQ?oc=5",
-   "source": "YTN 사이언스",
-   "published": "2026-12-17 16:01",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "159ec35b2ee5",
-   "title": "또 발생한 공급망 사고... 기업교육 플랫폼 ‘겟스마트’ 개인정보 유출 - 보안뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVb2Fvd0NndG51OHhzUUgyX3pnUEEwMGE3cnVzYkpBY21nbmVCaU1TRzg3eG1ULVZweklEOGQ4OVlxNTA5SUsyNjh4bXpKV29POWZlRktLLWF0SjYtVWR3WHVuQy1jX0JsMm5J?oc=5",
-   "source": "보안뉴스",
-   "published": "2026-12-17 15:55",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "9afd55d085a6",
-   "title": "티머니 PG서비스 해킹 피해…고객 결제내역 8만6천여건 유출 - 재경일보",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtYjd3Wndjc3ZIbzVwMFhEcmJoMnY4dmRhZldaYzNaeHRvbGlZZG5qVTBMUmdocklIeE90TDZfMUxDRVM1RXdCTnViSQ?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-17 15:55",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "f69c59d733f4",
-   "title": "우리은행마저 뚫린 AI 해킹…5대 은행 중 NH농협만 남았다 - 조세금융신문",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14MC1mNVZ2cFJMMzNzMnlRTVc5UG00WDNIOUJXbUI3NG1VN201dkVSNUxQbmttY3RSdU1kcDN4U09QQWdxWkpfMTJjS3VaTUNhVjY0QXpEYmUxc2lVNFd4Qk0ydw?oc=5",
-   "source": "조세금융신문",
-   "published": "2026-12-17 15:52",
-   "keywords": [
-    "해킹",
-    "금융",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "7ccbc1aefd73",
-   "title": "메이크샵, 고객사 일부 회원정보 유출 확인 - 비건뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkYl9yU0c3MUJhd1JKLWo5R0xSOWhtQThNMnJUdHFYQ0ZMMmY2UFBUWFI1a2ZPeVBCc3ZqdmJpMHhpR25ZQ3lRWVYwc3c2OHk2bF9ndXZwVEdRMnE3ZnNQSzRyaXV0UQ?oc=5",
-   "source": "비건뉴스",
-   "published": "2026-12-17 15:49",
-   "keywords": [
-    "유출"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "4f69da4d1ea6",
-   "title": "겟스마트, 기업 교육 플랫폼 회원 개인정보 유출 확인 - 비건뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qNFhPNGo1dDZic2NlV1FWYjR0MFJMcDFlaFhiSmVhdHppZDhBSWYtcGh1NksxQk5jRUkxbjFiWk9Fcmh0UklEMDdONDVtZ29qQ192RG9vRDJTR2djUmdCaXNYSHBVZw?oc=5",
-   "source": "비건뉴스",
-   "published": "2026-12-17 15:49",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "2ce3ab73c811",
-   "title": "은행권, 개인정보 안전지대 없나…AI 해킹 비상 - 시사오늘",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WZEZBTERydnNMRmRqV09NVUFBa2RYTDI3WUs4cUdZWFVlLTFMa0xHOEJKS2tqNTB0NGZTSzcwM0o1RnFpajVNajljN1ZvX1VlUlptUDBXbmxOT2kwOG9wbFJUckR0SUZtRDhB?oc=5",
-   "source": "시사오늘",
-   "published": "2026-12-17 15:49",
-   "keywords": [
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "0a62f7a853b4",
-   "title": "티머니모빌리티 '해킹'에 결제내역 8만6734건 유출 - 세이프타임즈",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05a2dlQ1BfaVpvXy1DUmQtRDNiR21uc1Ezc2FUQWNuejdBQzJfMVNleFA0RzRWZnpLTTBDNHdKX1ZMbHNrWG82S19NUk1JbFZ2RmZWUVVoUUtTRGsyRDdYU2tsTjZkWmE1ZWdHcWpzVdIBc0FVX3lxTFBsNmJhYVN0RzA1Wnd0YUVnTmhJTUxrNTJZaFRQOGtrT3JMajZLelpvTDE0SXJ5OTg5RW1EWVpxSzQyZEJFa3RYX2FFc0E0VVV0QmhfMmZXV0R6ZTZTY0JEajRUZXBhX0g4WGx0OVVpT1RvM2M?oc=5",
-   "source": "세이프타임즈",
-   "published": "2026-12-17 15:42",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "21c6b033aa3b",
-   "title": "우리·SC제일은행도 해킹 피해…개인정보 줄유출 - 뉴스토마토",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GcmF4NmhfcGNQclhnRElsNXZCMElFcGJ5eF9WYlJ0NmRLeFZveWg5LTd0NVYwaWVZNUFCbTFtZER4WlJrTUpYaVNRU3U1a2cxcDBnTjM5MUpaZ3p2Vk9EVQ?oc=5",
-   "source": "뉴스토마토",
-   "published": "2026-12-17 15:41",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "045bdda2de7a",
-   "title": "티머니모빌리티, 개인정보 유출…결제내역 8만6000여건 - 한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mOGVYTS0yY2lYNWNQcTkzaGtMYk5Vb3hLV2VGVVk4b3U1OG5hMFktelRrdzFlQTJjX29PeF92VGFVejFmWDdiVk9NWTkwYVJkY1lXeThKOExyUQ?oc=5",
-   "source": "한국경제",
-   "published": "2026-12-17 15:41",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "1b4577aa04a2",
-   "title": "보험 대기업 메트라이프는 해커들이 고객 데이터를 훔쳐갔다고 확인했습니다. - Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa21pRFVIQmdUWC1BdmlPcHdLenNUMHNhMTRMUkFMcC1Nck53WVMtdXhGdXJIZlRMUVlDZktuMWJHcmlrWVE1cTV0S0hSVm1uc2s5c2VVM212N3g4bDI5T2l3ZmdEZkF6QjhtWVFDWmw4eWduMkJFLURzWWc0RkJ4MWs2cjZSVndJUWQzb2NFTWNJQ2N6WEtfZ0FsZHRSNElJWERUUmVPWm5xRk1Z?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-17 15:38",
-   "keywords": [],
-   "query": "보험사 해킹 유출"
-  },
-  {
-   "id": "30060f5f6211",
-   "title": "은행권, 내부망 넘어 외부 서비스까지 해킹…우리·SC제일은행 정보 유출 - 인더스트리뉴스",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11NEgwV3hwaFBrLUVadkEwS0IwZHoxaUNCUXBLXzZWbzBtOGtwQ1p2Y09RSUxJYU1DSmhTeGx5VE5QQWgtY2dSdkplSHJoTjVwNVZQa0pNeE1sN3hkc2VWTEtrMklMVjRnOVJnWkRLeFdFZw?oc=5",
-   "source": "인더스트리뉴스",
-   "published": "2026-12-17 15:36",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "b06c16ec1094",
-   "title": "우리은행 ‘직원 정보’까지 털렸다⋯SC제일은행 포함 1만4천건 유출, ‘2차 인증’도 무력화 - 엠투데이",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nWFNnWU5oc1R1SG1xNE5KUHlINTZheE1wQjh1QW54ckRpbEUzQUF5Z3ktYjBUZXllbWRWRXFZdnNzU3lvQ3lNVGI2QVh3X1RZTENIRHBUUmQyNWZpcTE4bWU5LVJwOEY4Z1U3Y3ZzYw?oc=5",
-   "source": "엠투데이",
-   "published": "2026-12-17 15:35",
-   "keywords": [
-    "유출",
-    "은행"
-   ],
-   "query": "고객정보 유출 금융감독원 보고"
-  },
-  {
-   "id": "80f62fb680dd",
-   "title": "우리은행·SC제일은행도 해킹사고…개인정보 1만4천건 유출 - 금융소비자뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yaVp4ZHludGhmUVNCZ2dVeTVZdndBV1g2Y2N6Tm9YOGZ3U2kzM09FdWp3bDVHbWFHanZrcW1Cb0k4b3dJNF95cXFIRWVkbjJYcThYSDFfREhuekVYOVRoeUt1R1NQTUxybnc?oc=5",
-   "source": "금융소비자뉴스",
-   "published": "2026-12-17 15:34",
-   "keywords": [
-    "유출",
-    "해킹",
-    "금융",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "9fe57c3b2b3d",
-   "title": "우리은행·SC제일은행도 해킹사고…4대 시중은행 모두 털려 - 금융소비자뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yaVp4ZHludGhmUVNCZ2dVeTVZdndBV1g2Y2N6Tm9YOGZ3U2kzM09FdWp3bDVHbWFHanZrcW1Cb0k4b3dJNF95cXFIRWVkbjJYcThYSDFfREhuekVYOVRoeUt1R1NQTUxybnc?oc=5",
-   "source": "금융소비자뉴스",
-   "published": "2026-12-17 15:34",
-   "keywords": [
-    "해킹",
-    "금융",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "5cc6a5069a36",
-   "title": "SC제일은행서 고객 236명 정보 유출…인터넷뱅킹 조회 사고 - 더팩트",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SdGJacTl1a1lHZklyZTYxaFJYTGpyc292QmdoMHR2dFpPcFNnQll3YzJMMWtncUs0OWtYeVdNTEs1ODlXZ2tzVVhPbFZSY3pZc2Z2cVFmdkpxQdIBVEFVX3lxTE5kZ2FyTFNMSWdqNmxuSkhXUUJTZ1lEUFR2U25Dcm5ORVAtc1NNVHExemRCUzQ2T2RBYUFmS1VWcF80X1g1Q1BHQkZneG5QbFIxTnpBRA?oc=5",
-   "source": "더팩트",
-   "published": "2026-12-17 15:31",
-   "keywords": [
-    "유출",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "27ca817b25e9",
-   "title": "‘190건 실전 포렌식’ 꺼낸 SK쉴더스, 연쇄 해킹 속 기술 1위 ‘쐐기’ - 뉴스프리존",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JTG9pWXhFNWpiZ3NvZ0RJbXBCcW94T3MtNDA1UDdBR3JGS0p0NXk3amE4Y1Z1MHdRZl94cFRmdkxlcnVuUThOVTVlQXA0dnBIcXc3dkR3M2ZLODBCODVoTDlMRWZyN21ENFBOMDRoZmMzWE3SAXdBVV95cUxOY3Ria0FMWHgzeXFyTzRheVo4VlNpd1ZIc1BPZUdULWdKWmhMbmFwZTEzNktfR2JLaWdYUVNQOEF1T0RHdWNHZjRuYUhSeXRBV1dFekNNV1B2c3lQNVFyRzdxZkRQYU1tNXQ1dlhVbVFsTzVXOEk5QQ?oc=5",
-   "source": "뉴스프리존",
-   "published": "2026-12-17 15:31",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "공공기관 해킹 개인정보"
-  },
-  {
-   "id": "79b1f73a56c8",
-   "title": "우리은행·SC제일은행 개인정보 유출 - 연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QV3dVaHhEUl90TnRGWDlGcGRWdGtMUHgxYkJzeGsxdzBJbW9PalBFUFhBbDJHNkhFNnVpT0FtMjJsMldYN1gwNVNwNDZiRkwteUNoNnlJQi1wNFHSAWBBVV95cUxPTlRKMlQ5V053NUtpeHo0TUQ1Rlp1QVMwT2NNeDFTakNGUHFfdDZEdkVfaUZremFkSG15blBHNC02d2ZTZkF4Yi0wTUtXcXhBbUh2N0NENktpUDVEdk9vaW4?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-17 15:31",
-   "keywords": [
-    "유출",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "a3a3230670ee",
-   "title": "티머니모빌리티 PG결제서 개인정보 유출…결제내역 8만6천여건 - 연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfZVhqbExTN2F6SzNxYjhRWVYzRXZtU2dFWE1EY3Q3aGZwSXg0UkdSU01JdUZGM3JYZ0ZhMFBUM2F3eHlSLUo4SUM3UUlfMnpzVEROdkdYTmZRazFBUWJLN9IBYEFVX3lxTFBfZVhqbExTN2F6SzNxYjhRWVYzRXZtU2dFWE1EY3Q3aGZwSXg0UkdSU01JdUZGM3JYZ0ZhMFBUM2F3eHlSLUo4SUM3UUlfMnpzVEROdkdYTmZRazFBUWJLNw?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-17 15:29",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "6f38ef858db9",
-   "title": "우리은행 'AI해킹'‥개인정보 1만 4천여 건 유출 - MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OUG9fanpEVDlSQ2UwWlpZdDRSSEVGMTZtTExhcy04Vkx1VE9yNG5TTTYyMnFsVHgzTmtCdVZCUTFTMlZTcXlKQmpLU2xSOTFydTRwTGViRDlvZk9UOENlWFBfQXdZWk12QWJWR2ZrbTgzLXk1OFI5ZG5n0gF6QVVfeXFMT0UwVmYxQTFVZmVvbVg5S2QzMGVWTVozeVZZQzBlSlRyeHdYVjhGYWk3ZVZHMHlqRGhrWUJRTWpHRWhCVGxFQy1SSllSdXZ6MjJMbVBwR1VIVmZUZ0hEYmdfaW1pOVJyUVFnMFlOZHpZQVhmWHB4NGMyQVE?oc=5",
-   "source": "MBC 뉴스",
-   "published": "2026-12-17 15:24",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "825b7128f262",
-   "title": "우리은행·SC제일은행 ‘AI 해킹’으로 개인정보 유출 - 메트로신문",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ESk4tMlNhRkpxeFl5bmp6eUl1Z1NKR3VZV2c2OWV1SFVOekVXMUVrSTBoLUU2TW5PZTROSEFXZE1RWm1yMnFBWHJRLWNkbUEzMlRDbVdWY1NiekppRWhFSg?oc=5",
-   "source": "메트로신문",
-   "published": "2026-12-17 15:24",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "38a31cecb782",
-   "title": "우리은행, 2차 인증 갖추고도 뚫렸다…해킹 피해 은행 10곳으로 - m.ajuabc.co.kr",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkMF91Z1RQaVlXSkxmblR6c0NkV0t3TmlPRE5MU2xOTVAyNDB4NWtYdUhObnM3TFFTOElWeGRTWFBxYjd3dV9obGV2ZU5ta1JIUnJtcXRacXZKcjNGSlphbElTS0hnRUgyYnNfSGtadw?oc=5",
-   "source": "m.ajuabc.co.kr",
-   "published": "2026-12-17 15:20",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출 금융감독원 보고"
-  },
-  {
-   "id": "89c55f93d1e2",
-   "title": "우리은행도 결국 뚫렸다…AI 해킹에 개인정보 1만4175건 유출 - 알파경제",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SZ0M2RkNfS3loeFFxZ0lrVUR6VExyOXNaWVNuMVdRQWRURnN2dkZnbTlJTDFad2pwRVpwdldFaWN4dG1oV3N6bWFfYUNKWjRjbW5yM3JkLXlGQkVPVjlNbzI3clBaRE1aMklGU2dB?oc=5",
-   "source": "알파경제",
-   "published": "2026-12-17 15:19",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "958d9bee0736",
-   "title": "우리은행 제휴시스템 해킹에 1만4천건 개인정보 유출 - 재경일보",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3YjZOWjhHendidWpMWnprZDJ2ODNhQU1iWTdkNkdHdGVRU01RZmFIQ3ZVQmZUS1FaTDlBTU1JRFRzbzNrTk5RTDdMQQ?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-17 15:18",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "손해보험 해킹 유출"
-  },
-  {
-   "id": "ff9ca8af0ba3",
-   "title": "은행도 믿을 수 없네...AI 해킹에 무너지는 금융보안 - 법치뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SUFA5djZ4WTUwbnU2UThPVkl6MTFWQTAyek5nM21LRm5fLTM1LVQ2ZkQxaTNTVjVONWFyOGFMcnkwLS1TcjJOc1VRQk5ieHFJdlJ0VzdWM1l1SUI1c2d5UU5icFpSZ9IBaEFVX3lxTE9RalB4bXhTdDJTMzhEY21nNEdDMTRVR0EwdWhkTUtURHYwSWd0RjBRZlJTTkpzOUdqVFJoc000NVZ2NUNKNUs2Vmc5SU15YUJSdW1pdVNwUVVJaThsZ1ZRbTVmdmt6SXZj?oc=5",
-   "source": "법치뉴스",
-   "published": "2026-12-17 15:17",
-   "keywords": [
-    "해킹",
-    "금융",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "cbc1795fb43b",
-   "title": "우리은행마저 뚫렸다…4대 은행 모두 해킹 피해, SC제일은행도 개인정보 유출 - 조선일보",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOW94ZTVtRkp1VjlZdEdhY2FqS2I0a2xSRjNlaVRpWmdpY2Y0Sy1KV0U2V2lIRzdTMm95ZFM3bXMtUDN5WHR6dFQ1THZrdTl4a2MyNW1oZUNvUDRrREZtVlVvSElfZDhmMmN5MkZIVkNkSkZRbGpaaE5hNi1zS1A1NktTeXhPc0JvRThOXzZ3?oc=5",
-   "source": "조선일보",
-   "published": "2026-12-17 15:15",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "554fc12a6b4e",
-   "title": "우리은행도 해킹에 개인정보 유출…피해 은행 8곳으로 - MTN 머니투데이방송",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wT2FWbG5abnNFT1N6aF9odjV3aHMySUIwNzRFSGVJaVhfUTJmcEVZR19EbmxWRWtmSzItX2hXcXRNMnhBTmhTczNoNGNNU1NhQl9YWVQxMTQ2bEZnU28w?oc=5",
-   "source": "MTN 머니투데이방송",
-   "published": "2026-12-17 15:13",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "6b33f7edeaa8",
-   "title": "은행권 해킹 또 터졌다…우리·SC제일은행 개인정보 유출 - 전국매일신문",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OeHFGdGJvV3oweV9QSmhqWlNBbnpzUDdPVnJ1REljZjRUczdvME43c1B3TlIwTVFmUlRxcl9PMGNyeW9JSGRBQlpNQWozV2JIWlhOeWdET1lfY0JqbVZDdlJwSGEzLVJBeXVQZ0lR?oc=5",
-   "source": "전국매일신문",
-   "published": "2026-12-17 15:13",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "7e5f63678997",
-   "title": "결국 우리은행마저 AI 해킹에 뚫렸다…4대 은행 모두 해킹 피해 - 뉴시스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1MVQ5UVVOS2ZtZ2VuaVdSZTlFYlA0OTQ4VEpyYm1fOExxNlAyeWpDcW9LMWVIbXMxb2dHenlabUZ6NThBYkQydTdBbnEwM0UtdE9weloxNjFNQl9WTXRTMtIBeEFVX3lxTFBzdzEyOHl2QUVEcU1YT2d3bVA1dFk5YTNMdXdZR1FaalNfb1V1NUhRQ2RTaDNFNG9OenRpV3M1ZXpBWVN3bDVqcG42ZFo2X2pHY1EzZ0l5ZnpPWTZfRGVVS0Q2WHZ2SEZ4ZWQ0RS1KS0ZqWllLVmJucg?oc=5",
-   "source": "뉴시스",
-   "published": "2026-12-17 15:10",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "f4c9d5eb8ba6",
-   "title": "4대 은행 다 뚫렸다… 우리은행도 AI 해킹에 개인정보 1.4만 건 유출 - 한국일보",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WUE1nVWhER05zcEFVcmpLYmpRaTR0ZzlqbWxKUWtuTXpuczBWWTJ1LWhUS0dWck5HZHN1RFZsT2loR0RwRDVwX2o2YmdUSDRZOTNwazI2clk0XzhBOEZvZUFHTDlmZ1Y0YUZoOEtn0gFzQVVfeXFMT2ZXQUoyWS1kUVFiVUdmME84T0d4NEVGWWZBZUQzaFVZakxocklIZ1JJZ0N1VVpnT2dlUVlQRWtlNHFKRk83cTlHVldfQ3VQNG43UGVOWk9EMW5rWWptMHBVUHhwZ0ptSnVXb2tZaHFVMDNsUQ?oc=5",
-   "source": "한국일보",
-   "published": "2026-12-17 15:09",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "86b807d25ee4",
-   "title": "'보안 우수' 증권사도 털렸다…공시로는 안전성 못 가린다 - 머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WRWY0WlgzQVpBWVBCUWY5NkVfNS1XQ09XU2J1eGJpMURPNndKdjJiYVBzcnowalhCbmM0TzlmbmI1ZGJ6U3ZraWk2bmZZOFQwMnVHTzFfSDBtTGl4dllqSnJpMEF2TjJG0gFuQVVfeXFMT3hWN2E4YTE5SGctWjhoYVdiZDlRRUNiRUsxd0lEV1ZVS1lWQ1lBQTZwT2JiU2NkU01YTS13WmZ5OW1vZlZkU29VRmNaWHpOZC1vZGRaTURLbGRwT1VXemVYVGlfTkgzc3cxbHdWeHc?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-17 15:08",
-   "keywords": [],
-   "query": "증권사 해킹 유출"
-  },
-  {
-   "id": "88d841556af1",
-   "title": "크로스파이어·로스트아크 개발사도 털렸다…스마일게이트 개인정보 유출 - 뉴스워커",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80alhYU1hMRndsLU5aLTh4blRSY2dMVGZEczJQM1NIYkQ2RjBoa0Y2OUEwZmpfUDViX3A2RS1jNzVpenBjeEszS1FhcFJDV1ZhS2pYMmNxZWxlMUlpRXU0dlVIUk94ZV9icHNBLTZ1UVjSAXRBVV95cUxOOUtCS3VJWU1Tem1FdVV2VmU4cUlSUzRfcFpsV3lULUxsVU9MX001YlJvcWctOXRaLUVjekFQZzN2alBiNmpoQkNDaEQtcVQ5NUYtOWQ1ZEsyZnFncm1CcE1PcU5uenlZRnJhTFNfTkZSQVlseA?oc=5",
-   "source": "뉴스워커",
-   "published": "2026-12-17 15:06",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "생명 해킹 개인정보 유출"
-  },
-  {
-   "id": "949a3b0f4d39",
-   "title": "우리은행·SC제일은행도 개인정보 유출…4대 시중은행 모두 뚫렸다 - 전자신문",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkRUpBbE1TdEhPNlVmV0VBLUJ3WFJJTTlHUUxOQ01JVkVfVk83ZUUzUFBONUpGN0JqdndMdGNKcHpCQzFBQmpBN0pZRjZnUQ?oc=5",
-   "source": "전자신문",
-   "published": "2026-12-17 15:06",
-   "keywords": [
-    "유출",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "ea7ba8e81867",
-   "title": "금융권 해킹피해 또… 우리은행·제일은행 개인정보 유출 - 매일신문",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kYzVJajVoTVY0Q2ZqcEItNFpIOVA5ZnBCNnczR3lTTFpfVHZOMUpjRGJzNVpxa0hmM0Q3ZVZsMDlvQXUtdFRUNjZEOHQ0cHhVNndETlRnSzdBN3RXai1Yc0J3?oc=5",
-   "source": "매일신문",
-   "published": "2026-12-17 15:05",
-   "keywords": [
-    "유출",
-    "해킹",
-    "금융",
-    "은행",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "37230c0acdc4",
-   "title": "우리은행·SC제일은행 개인정보 유출…금융권 보안사고 잇따라 - 서울경제TV",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qVTVrOXVGYmdFekptTGMxa2dHYkN1cE1jMVhFa1hQV2xyb2ozM2NjNnB3VlVFb1ZXS1hxTXFSajVDLVZIMFN2UUJIeDdMYUtCRGZBeUdUNS1rN21ISHlZS0dVdlU?oc=5",
-   "source": "서울경제TV",
-   "published": "2026-12-17 15:03",
-   "keywords": [
-    "유출",
-    "금융",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "027c3fad51d2",
-   "title": "SC제일은행, 계좌번호 등 236명 고객 정보 유출 - 화이트페이퍼",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zZHh5a1REX1l0eGJOOC1CclphSDNZZURZM3lXYnNCWXJhbVN4d3ppdm1iRUxZMnFfZnNDemRDbUtZS3c2TldlNlFqRXJUX0ZNMTFpdEhsQlA0Y05tckZPcXBIUjk5c092bnZBOVhSd0jSAXNBVV95cUxPbGtBZjVxWWc4RUk5VzlWRENyTllRSHB3V0xJRzRnZ240Sm1YVENrdXo0UlgtMHlhTERGNW45R0c3ZFgwQzV6OFRhWVhHcUw3ejluUzB3VE1OUk9PUm9MbkxJa2UwZ19MV1Zud1p4azBURWtv?oc=5",
-   "source": "화이트페이퍼",
-   "published": "2026-12-17 15:02",
-   "keywords": [
-    "유출",
-    "은행"
-   ],
-   "query": "보험사 해킹 유출"
-  },
-  {
-   "id": "22f44cfa0608",
-   "title": "SC제일은행 해킹… 인터넷뱅킹 이용 고객 236명 정보 유출 - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXNta0E1MDk0YkdxTVk1V0NsZTllbmZNeWFUWXM4emU3bVhXZ0RkNjlka001aEM0VVZ4Z0oxU2RnQk54T2ZkTXV1cnJHSWhsWlNsZVNVNUJGMTZYa2puNm1jWnRxeW9MUWJtTGtqanllNG5vUXp5eWQzMVFGNFNkMQ?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-17 14:59",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "해킹 정보 유출"
-  },
-  {
-   "id": "f079ede52b51",
-   "title": "우리은행·SC제일은행도 해킹 피해...4대 시중은행 모두 정보 유출 사고 발생 - 소비자가 만드는 신문",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uWWNNOFc2ZDQ1OUNxNTRmSFhIdG9GVVFfWGhFRHRGLWxMMG1FdkUxcEVQVHRMaFdCbzZLZFFhLXJNNnhCQm13TE94MEl0T1VWS3BRMlU3d0YwZXRIM0t4SExMeTZWSVhfTDI3NHIyVG5tbnc?oc=5",
-   "source": "소비자가 만드는 신문",
-   "published": "2026-12-17 14:59",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "47cc3f4882ae",
-   "title": "[메가이슈] LG 4개 계열사 임직원 포털 ID 유출…민관 합동조사 진행 - 메가경제",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03ZFlCQTU0TDRrS1Z1aHlxb0ZoUEZNdzRQTXhQbGtpSDlvUmMwUmg1Tm03R3Vsb0pwYW5mV05vZWN2ZkVmcjV1VTRfZC1pUlJFUVRKWGhuZUx5Umx4ekR5UkpjWmlBakp3a3lPV082TkY3UE9U0gFyQVVfeXFMTWd0VjJIVVdJVEhSd25zTTgyN0Iyb1FIanhReVBGZDVPLVZiTWluMjNoeUlIdGxKMVFWeHFIU1RidHhUVTJVVXhrTlIxTEVwRnB5eUxZbVFTUXM1c2tIOExOazZEcjBFY1lTN0ZkcEw5cENn?oc=5",
-   "source": "메가경제",
-   "published": "2026-12-17 14:59",
-   "keywords": [
-    "유출"
-   ],
-   "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "f3c92301e8ff",
-   "title": "우리은행·SC제일은행 개인정보 유출⋯금융권 보안 비상 - 포커스온경제",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93UWE0YWtVeGNNUUNxamY2bzFIbEF5aXJiYjFzSmc0ODFEUng3RjR4dDQ0YWR4QzlZeEtKVEM0SHB0eXVkVVZPZEZZdkhNa3JWNmktUEZLb2ZOREdyVlln?oc=5",
-   "source": "포커스온경제",
-   "published": "2026-12-17 14:56",
-   "keywords": [
-    "유출",
-    "금융",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "4c2bb7a28fcc",
-   "title": "우리·SC제일은행도 해킹 피해…개인정보 1만4천여건 유출 - 팍스경제TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oS3dYeGxXWm5YOFpIcUs3TFFudm44UnBob18yWGNKVkxrbFNHdkVTLWp0WHNnZ0lqTnRzMldJdGNCWmFtSUVWaEZPcks1RFBpeUdhVnRwSjdCSTlPNG8xdXRtVm9JbjQ?oc=5",
-   "source": "팍스경제TV",
-   "published": "2026-12-17 14:55",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "ebac3ce3151a",
-   "title": "우리은행, CI 포함 개인정보 1만7551건 유출 - 톱스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yOVkyaEJnRHJWWk0ySm9Jd0NtajN6dUNlZ3VXbVhtTWZWYm91cEUxYUp3eTI3Q0lhMG9lTzFhbURBZlhlYnBwZTBrS3NHSF9aNVJObW5OSFBpOWpmMXkyZE1qbWtkbS16LWc2aDM1WHlJUQ?oc=5",
-   "source": "톱스타뉴스",
-   "published": "2026-12-17 14:54",
-   "keywords": [
-    "유출",
-    "은행",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "14ddc6d051b3",
-   "title": "우리은행도 AI 해킹 피해 - 연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10ZUJNNkZhUUJoemJIQlItMUZoZzZKdEJTOFVzWmZNdmVUSzlmT3NjclRaUldhbTZBaVgzM2k5Q3BuWWlzTWttZlJOamU1bXRmZFVsakJLNVdCSWwwTG0yTNIBYEFVX3lxTE10ZUJNNkZhUUJoemJIQlItMUZoZzZKdEJTOFVzWmZNdmVUSzlmT3NjclRaUldhbTZBaVgzM2k5Q3BuWWlzTWttZlJOamU1bXRmZFVsakJLNVdCSWwwTG0yTA?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-17 14:53",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "63401c58ef96",
-   "title": "우리은행, 제휴서비스 시스템 해킹 피해…개인정보 1만4000건 유출 - 위키트리",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sMG9QajAyMFNiZXRSOWlWTzRzRkQwUzlBLTRSYTBnU2VfQzZfT0c1blZfUzAwZ19YZFZWVndDc1BNMGNsMDlmeC1tRkFScGVyYlBFamJB?oc=5",
-   "source": "위키트리",
-   "published": "2026-12-17 14:53",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "공공기관 해킹 개인정보"
-  },
-  {
-   "id": "b193aeb49d0e",
-   "title": "우리·SC제일은행도 해킹 사고…석달새 은행 10곳 뚫렸다 - 머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZOWlBdTNuUEdoNWNKQVdPWkZTLXJPZEcyazlqaVY2OGRVMXdiaE05aTNmWFpwZXZzSXlpNEYyVHdwMm1XMHVqUjNZM0FTMU1OWkdsZjlhazZWMWVKNE15aHhWcFIwYkZtYU5r?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-17 14:49",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출 금융감독원 보고"
-  },
-  {
-   "id": "0e444ef123de",
-   "title": "SC제일은행, 고객정보 유출 피해 발생…재발방지 대책 수립 - 매일일보",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03SmxMa2xtaEtfc1lxVkZMelBGTHJTRFVDZllMMmxZeWdkNWZXSzJiNFlmeHRpaXhkaUtNNDBkMGhnS1FXTzY5ZnIyZzlGb0dVa2hVaWc1cVF6bGVUQnFYYXVBVGo?oc=5",
-   "source": "매일일보",
-   "published": "2026-12-17 14:48",
-   "keywords": [
-    "유출",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "ce8202593df7",
-   "title": "우리은행 해킹에 개인정보 1만4175건 유출…주민번호·금융정보는 제외 - 주간시사매거진",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tWGVFNklNU21pXzJlMlc0Ums2Tjl0TG9teFJ6N0xxbE00QUV1ekpzWDBrSllEdjlyOXBrRGFjNGxtZDVyd1RacFhKUUN3NUF3RnBudElwc2djY1l6ajU5YUhjN3IzQ0ZNTGVXcHJ3?oc=5",
-   "source": "주간시사매거진",
-   "published": "2026-12-17 14:48",
-   "keywords": [
-    "유출",
-    "해킹",
-    "금융",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "9dd4922890c0",
-   "title": "우리·SC제일은행서 임직원·고객 개인정보 유출…4대 은행 모두 해킹 피해 발생 - 이슈에디코",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNMlhPLXUtazg5R25MM2dXLWlLbl9XTlpSR3VtOWo4T3BSbDVvTC1TWGdRVk8xQXlPNU5JQ0Y2ZTN1Zk9pUkdtSWh5QTdyQWVaVG52TnhHMTQ3SEVCamVCS2FPcDhEZw?oc=5",
-   "source": "이슈에디코",
-   "published": "2026-12-17 14:48",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "0e67d56f8846",
-   "title": "우리은행·SC제일은행 개인정보 '1만4천여건' 유출 - 세이프타임즈",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDR2VkWUl5enlBcTRDdmc1MkJhRzNFa3B1QllzQ0FUUkpFVUVPVnRCTEVESGwwRVk4dEJ3azB5U2RwVHI0MVMwMzB6b1JodDVTQmpIUzVnUDdhZlZlTGZpMlRwYng3WlByUS0tWG15TdIBc0FVX3lxTE8zRTB3bUkyc24ydTVsTGc1M2V6dFNleFhfUEo3R2ZyOHZLa0pUMDRLckxnZFI0VTVRcjBxMng0ekhoeFJrNTR6eTM0YUhOODFzTWw3aVlCcXhPUF9falgydGczdkdEbnpqNC0tWVV2TUtLQmc?oc=5",
-   "source": "세이프타임즈",
-   "published": "2026-12-17 14:47",
-   "keywords": [
-    "유출",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "6415c752d954",
-   "title": "우리은행도 AI 해킹 피해…직원 등 개인정보 1만4000여건 유출 - 화이트페이퍼",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rTC1yUUdXQUFLMUhRanluV1JPWno4bXIwRFdaX181NENSWjB4RS1ZMlJUUkFrbDVCTXFHc2J4UTd3bDVCNUhMeVA2NnVuTFJ5Z3B6dnN3U0JQNFBYamR3WmYxRWxvVDlQNmNxWU05T1HSAXNBVV95cUxNaHdhYW1DUmFNTVd0ajRWYTE4dGQ2WGVvUjU1dHhvXzdvSlYwTlNlY2NqVk1MVnZQbzE5VHl6U0xxcHZDMFpRRGZvVHBDMkJPWF9qX2xQQmdPQTRTSEZic19ILXFSTS1tNE1CQW1qd2lTZ2tn?oc=5",
-   "source": "화이트페이퍼",
-   "published": "2026-12-17 14:47",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "보험사 해킹 유출"
-  },
-  {
-   "id": "65601ce3e740",
-   "title": "우리은행·SC제일은행도 뚫렸다… 고객 개인정보 유출 - 천지일보",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLVzM2S1B0QkRoYzhMZ0dhb215bW5JcWNYaTB2RGV1TFpPRXZGOFpnMzVKbEtMNnZCWjdOQzZMYlUxY2FLSFplZVc4bjZBWktkSkRGWVNleXlxQi03RWJKZlZRV3BXd0NpVnc?oc=5",
-   "source": "천지일보",
-   "published": "2026-12-17 14:45",
-   "keywords": [
-    "유출",
-    "은행",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "32974556bfa8",
-   "title": "[금융 포커스] 우리은행·SC제일은행도 뚫렸다…AI 해킹 금융권 확산, 개인정보 1만4천여건 유출 - https://www.moneystorm.kr/",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xNllaQllDRmJiNDFnLTl1NDA3VW52eWUyeUkyWTl0VmRpRTNDTFFsU2E2QW9SQ2Q4UGxiUmlVaDlyQWJzNFdueC0zNThzZlFqWkRsWWhteTNSVU93RlhaQXR4WFpqXzBOcUE?oc=5",
-   "source": "https://www.moneystorm.kr/",
-   "published": "2026-12-17 14:45",
-   "keywords": [
-    "유출",
-    "해킹",
-    "금융",
-    "은행",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "4e4389e3be00",
-   "title": "결국 우리은행도 뚫렸다...은행권, 잇단 해킹에 '속수무책' - 테크M",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlUFF4dFlXX2NIeHQ1SnJXVGNBczBqdXNyZXdTTmJpZm02Yl9YOEdBd1EtZE9qN1I3c1ZxMHgxdUlwWTEwRUhBRzJkbHRqblBLdERxZm43NTRIZlk0azdwZVJMQlotQdIBakFVX3lxTFBpZWkxTEdLS2QxdUNUNEswcS1yNHV1dzZqRWVUdGZHTGhackREVGlJWnAwMWpUanRXUERqTmxqaXJXNm5Rb09vYjJSNDZ5MnAtTXJkVXVuRnRTZEVhLVhneUNRZG90QWhraXc?oc=5",
-   "source": "테크M",
-   "published": "2026-12-17 14:43",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출 금융감독원 보고"
-  },
-  {
-   "id": "3f3511f261cd",
-   "title": "우리은행, 해킹으로 개인정보 1만4175건 유출 - 데일리브리프",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02dHB1cndvakJlVl9Oek1ibEZRLWU5Q0s1NkhBQWJWVHRZTFhpTnRHb25oOEdnZGVTRWlUanN2ME52cFFpSUFYemJnSE5NQ1FOT1NDZUJGRjAzbHhjY3gzNWxRaTBSSFk0ZnFuLTVR?oc=5",
-   "source": "데일리브리프",
-   "published": "2026-12-17 14:39",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "d7d75d46e5f4",
-   "title": "우리은행·SC제일은행도 '해킹 피해'...4대 은행 모두 뚫려(종합2) - 부산파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0c24xUWw1UkVkcnBfWmZvcWgwbTZKQlVaSlVsWFFjUWxwTDlkVWRDUzZ4QzZ1T1JIRHQwQWV3MnJFajJROVVsM2h1MVhaYTNKeUNXRURtOXFDWVRZ?oc=5",
-   "source": "부산파이낸셜뉴스",
-   "published": "2026-12-17 14:39",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "7fce80debd1b",
-   "title": "1만4000명 개인정보 유출…우리은행도 AI 해킹에 뚫렸다 - 쿠키뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHdS1iaUlmR0REMGY1NFcyUDRxVlUxNlkyQ3lkdjlyVWIzc0VveUZfYkladW1XTEJyRl90d09XUHY2MGtReG5MaWFDS1NaX081NlRKb2ItaVI4THdma1R0MTUxVQ?oc=5",
-   "source": "쿠키뉴스",
-   "published": "2026-12-17 14:37",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "f7bbbdd5f7c2",
-   "title": "4대 시중은행 모두 뚫렸다⋯우리·SC제일은행도 정보 유출 [종합] - 이투데이",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TRThRdmJ1dHFOTnpyQ1NiczJCeDZWUmtKNlRiTW5Gb2ZfRFZxNUxHTk53eEFmMTcwY0hvR3BIcERsRjVnYjhZNU11bS1XR1Fib3gwTQ?oc=5",
-   "source": "이투데이",
-   "published": "2026-12-17 14:36",
-   "keywords": [
-    "유출",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "cccda740a242",
-   "title": "SC제일은행, 인터넷뱅킹 서비스 고객 236명 정보유출 - 데일리안",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPa2F0ZXBmXzZFM25NOTU3Zk0zTU9PU3RZSDIzempzc0lGYXZQMjl4OElGd0YyQUYtNWdnVWxReUhXLS0zdzRtaVV1SVdEb1BmZ1VjOEsxZ3EyNWx1SnYwcTF5MzItMEZQdkhzbTRCZnFqakJuV09IMU1TajI4T3VzUTZxODBDMWlVMDBsNzJnX0JRMjRrV0tMQnZTZmtINmtpMzlfVXA1VU41YWxlOUFEMUplMnZudkR4QlRlTjBXc0Jzd0VPMlUwcV82UVVWZk9qU0ZqME50Yjd4TTZJZjNRMjhzZHVkaUxaQXJGZTdOaHhtS0VHcUxVS2JGZ2VSRDFCdE9mVXhBV3N2UlNf?oc=5",
-   "source": "데일리안",
-   "published": "2026-12-17 14:33",
-   "keywords": [
-    "유출",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "269e88072ad3",
-   "title": "\"은행권 해킹 확산\"…우리은행·SC제일은행서 개인정보 1만4천여건 유출 - 청년일보",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XbnJteFhlc2xZUXdOTW9Hd2x3Nm1qaFRaM1pZNWZOSlhKZ0FOOVA4cDNia2tiNklVVC1Qay1ia25ZU0RHb2ZoWndQNzhCamJDVzIybG84dmZEeXRadm5oSVlHMWdHRW8?oc=5",
-   "source": "청년일보",
-   "published": "2026-12-17 14:31",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "9ae2213ac526",
-   "title": "우리은행 ‘AI해킹’…개인정보 1만4000건 털렸다 - 뉴스;트리",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43cFpzb0pRa04xcFNuR3JIMGFCdjZGVGJJSUNpTUplV09peF82SmdEdjlSR3h6M3VQTUlxNzVFMVo0a0tNOGJPbkluTzZwbjI3c1BERWI4eEdoV1pvcFBvMENn?oc=5",
-   "source": "뉴스;트리",
-   "published": "2026-12-17 14:31",
-   "keywords": [
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "08c97982ec35",
-   "title": "“막아냈다”던 우리은행마저 뚫렸다…AI 해킹에 임직원·제휴사 정보 1만4175건 유출 - 뉴스퀘스트",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56ZGZCSXZUYUdTdTg5aVVYV0xxWVBIUEsyZFlJZTZkQmI4MHVBM1ZlLWd3VGhXWmVpLVNMOE9BM1NvYzVlNk0wSzhvRkJKay10Tm5TcVpseXJEbVJDbk8tRjZlOHZTaUt2dDJWZUhUZw?oc=5",
-   "source": "뉴스퀘스트",
-   "published": "2026-12-17 14:30",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "증권사 해킹 유출"
-  },
-  {
-   "id": "ed9becac1c61",
-   "title": "은행권 해킹 비상…우리·SC제일은행서 고객정보 유출 - 재경일보",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rVGRodVlwNkRhSDJ2NXdaeG9lZTFWbnpQNW9ZaE1yWTY3cmc5WDkzem5DaC1nRndkTVFieDY0RHJZazFIREI5QktpNA?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-17 14:29",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "공공기관 해킹 개인정보"
-  },
-  {
-   "id": "c8db0e9e2355",
-   "title": "우리은행 해킹 후폭풍…뿔난 노조 은행장실 점거 농성 - 한스경제",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zSHpqZEQzZ1dja0xxT0V6QW5qVnctVWo1RGhhaDRpc0k5RzMtTUVkV0hRZlZwTmtIaGxDLUlqd3VHbjBLVmExRjl4bWdDd3A0dENGNFJxRU15OWdiMUIxV3FmcGp4Ym5qWFFF0gFvQVVfeXFMTk5EaFpkVkY5eVZKWFVHSkdDVk9WbWU1M25PWkVYdjJMLXAzWkR3WkJhZVluNVotbm5Ndm5jRDdKNFZEUWt5VlZVSGw0MTJwMUthclZrRXBBU1FtQzJKdF9JQmliV2xndV9QNERybXJV?oc=5",
-   "source": "한스경제",
-   "published": "2026-12-17 14:29",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "afa1707f48f8",
-   "title": "우리은행, 해킹으로 개인정보 1만4175건 유출…제휴서비스 시스템 피해 - 투데이신문",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LTjdrTGprU2FybTNnQmFQVlo3OE9hTjFzOG5MVlVNcGMtWjQ3VlN3OF93WW1WaWV0WmZwOXlHcmdwUTNDZEVlOVRuZldKRTc2b3JoeGp3UlpXekhseFBqUndjRDdRWW1ZQlNF0gFvQVVfeXFMTXRFZEJDY202NE8tekNnNjBueXhsakNhVEgzcVFhVjZpZFlHTm9FNkJjZ1B3WldsYW9UT1p3VTZpWElEd1pyU0NIcndQbkFENzFHRDI4M0g0RHRxN3N0UnU5WnFmbjUwXzgxTXYxelBN?oc=5",
-   "source": "투데이신문",
-   "published": "2026-12-17 14:27",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "d48db70ff400",
-   "title": "SC제일은행, 인터넷뱅킹 부가서비스 해킹…고객 236명 정보 유출 - 투데이신문",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fZnVwdEVtWEo0aHlLb1JZSFVkbXdRMzNRQmtCQUdxZWNLdTQxX19oZERSZTI0X21ObzY5WFMxZFZtMGIzRmhFNEh1em9iWHRsdlRCa1VJdzNLTzBpajgwYmpjaWgwcDBPUk9z0gFvQVVfeXFMTmVCRDVaSl9xVjl0bzYxdXp1Q1hlREZhT0tVQWZiQnQyelVyMUViU1BrNHlxNVFPRVdQbmZOemxEZkZMa2tvb21oOUt1VDV6OUJwSmwyT2lCSTNhRzJOMHA5SV9MWXRWVmpULTk3U2pZ?oc=5",
-   "source": "투데이신문",
-   "published": "2026-12-17 14:27",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "8dab6a992e79",
-   "title": "우리은행 제휴시스템 AI 해킹…직원 등 개인정보 1만4175건 유출 - 매일일보",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xc096M28zSUVYVzd0TGxrVmZoR2dBWXoydEVlT0p3Y2Y4UTVTUTJjMzV5YndfbW15ZXVBWldMTlJDcU1yVnJvU1h2ZmxCQm9tVmlTa29IU2ItaUJYVlkzX2JDLUY?oc=5",
-   "source": "매일일보",
-   "published": "2026-12-17 14:27",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "91b85fb3e5e4",
-   "title": "정진완 우리은행장 \"고개 숙여 사과\"…해킹 피해 은행 8곳으로 - 뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PUU5hdjl6LWlzWEVuMFU0cEhka3FLRjRvcEo3M2R0eHVHZzhIUzFjTy1FVFJGTzdiOU5WWmpGQVoyM2psN3M2VW5Fb003RlBJMzdUb1Z1U2pucF9SbGxGMFR3?oc=5",
-   "source": "뉴스1",
-   "published": "2026-12-17 14:27",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "d52a1fec9ab2",
-   "title": "\"170곳 뚫어 몇달새 41억\"…작은 먹잇감 노린 AI 해킹 '누구나 위험' - 뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KWElfUXloMGkzYjVJOVJ5OVZ5Zjk1Q3pLaHBkSDdaRng5V05OTDhxSEJrcWVTVHVxRXV2aEJjNU1GQWRxQWN0dnBacnhMUGw0eVRXM3FNTXk?oc=5",
-   "source": "뉴스1",
-   "published": "2026-12-17 14:27",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "병원 개인정보 유출"
-  },
-  {
-   "id": "3a9a59b9ed06",
-   "title": "은행권 줄줄이 개인정보 유출, 아직 안 뚫린 은행은?…5대 은행 중 NH농협은행만 남았다 - 매일신문",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WQnRRbHhqbDZENGVOWU45WURtZnBJWEVEb2lKbkZrcE9NRkJhMXVsVEtKSHR2TVd3cm94Vm5uZGhBS3Q2dHI2amVIUVk5VGdNMmNYNkc3X19MSDBqeFhpLVRB?oc=5",
-   "source": "매일신문",
-   "published": "2026-12-17 14:26",
-   "keywords": [
-    "유출",
-    "은행",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "c33b51c45fe5",
-   "title": "우리은행도 뚫렸다…행원 개인정보 1.4만건 유출 - 딜사이트",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OSzVHalpTeUdtRi1OaEJhczR3YkYyclJ0NTRMNDM3a0MzT24wRzVTRE9fTm5NVmdoQWlyelo4MXlMeFRqVWcxVHNOZXJCeXM?oc=5",
-   "source": "딜사이트",
-   "published": "2026-12-17 14:23",
-   "keywords": [
-    "유출",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "2d2349e24796",
-   "title": "SC제일은행, 해킹으로 고객 236명 정보 유출 - 에너지경제신문",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MUGItUk04U0l3NWFJNUJKRC1TYnhyakN3NjAzRExJOExkUFFCY1NhU2phUDRDNDJBMTBpT0JzMHBFNXlIdk9KMXphZWZUUFJSWWpMQVRaZ1Jma2c?oc=5",
-   "source": "에너지경제신문",
-   "published": "2026-12-17 14:22",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "해킹 정보 유출"
-  },
-  {
-   "id": "d0a64b3cff5e",
-   "title": "우리은행마저…4대은행, 단 3개월만에 AI 해킹에 뚫렸다 - 매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kalNzWVpjZThXRkVzSFNpTnY5MTQ3RVpPRERFYUgzaG84WlR1MEFfZzRIN2VObXA2NUZLdmpVc2Q4LUFPZkZkdlJtS3lIaWxnY0E?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-12-17 14:21",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "a4be5327340e",
-   "title": "SC제일은행 고객 236명 정보 유출···번호·계좌번호 등 노출 - 뉴스웨이",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRZHFrVUtXdVh6aVVKVHBndXRqV05QbzlPeGpFUjlSQV9FaU9ObjFoQXZYb2p2aGVqV2JlY3dwcURLT1VVMVFud240ZDNxUUo1V0oxcndaNmF0bTNGRWJfQVE2V2dOdlV5WHc?oc=5",
-   "source": "뉴스웨이",
-   "published": "2026-12-17 14:21",
-   "keywords": [
-    "유출",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "d79157189d2f",
-   "title": "우리은행도 AI 해킹에 뚫렸다…개인정보 1만4175건 유출 - 에너지경제신문",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UMVgyN0lhLVBCR1hyRFM4aThjSnMxVGEyekZBTWMzTDh4aGJaRVZoMXdTOGFCOW9YTHdqV2dlNlNha1dPQmdzTzd2Q2M3NGxHR0ZhYXVKbEJwT21xVHlqaW9rTQ?oc=5",
-   "source": "에너지경제신문",
-   "published": "2026-12-17 14:21",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "bef99e7991f9",
-   "title": "SC제일은행도 해킹⋯고객 236명 개인정보 유출 - 아이뉴스24",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfZGN2VmdtUmZUQVI4LWY0ckVtWDFDa1ZkWXN1cUpBWkllZ0kySEJmU0RDdjc1RHlTaUZHYzRqSmV6VlQxaGFveGlQZw?oc=5",
-   "source": "아이뉴스24",
-   "published": "2026-12-17 14:17",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "0c7ae66fae8d",
-   "title": "SC제일은행도 해킹…인터넷뱅킹 서비스서 고객 236명 정보 유출 - SBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CdU52R2RJV2ZpRTRaU3ZYRkxFM0E0bTlCNlpNU1k1Z1k0LXZTejdyOEtQZmU0Z2NwTndwYl8yd0FGX0VEUExCV2g3NXpvZDhjSUpRampRemFGRzNKT09lVFVtZ210aGR1OGc?oc=5",
-   "source": "SBS 뉴스",
-   "published": "2026-12-17 14:17",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "26ca05fc9114",
-   "title": "우리은행도 AI 해킹…개인정보 1만4천건 유출 - 코리아리포트",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TVTlTNGJlMWZFZUZTS1pzNDdCeV9ONGtMbkFIY3UzN2RJdXFGamktRjhlM1BIQlY5U05BTFJpWXRWdk03UEVXUF9KLUJGUFU5dzN2bUtKaHdxdmZodjFKQ0l6bmFHc0pzMTllTEhtc2o?oc=5",
-   "source": "코리아리포트",
-   "published": "2026-12-17 14:17",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "58df4c0b63ab",
-   "title": "우리은행, 직원 등 1만4000건 정보 유출…SC제일은행도 해킹 - 경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54TzFpa21iRHBwblFmelJmdUZmRk1BVTVRYmdoRHQ4TnFqal9HUVI3dWFnT1JGR2RndlF1SEd2cDZzelBHTWl3LXhITEFqY09FWmp0RUxCczQ5QdIBX0FVX3lxTE9oM2Z3U2EyT0VoaFIyaUhPbEVzQnhqZXBVSmstWkxKN25RVmR3em9VUzlibFhUWlFwaFM4dVdOTG1uNWVBQkw3dU9faE94Y3V0SnI5SHFBbVU5a29kNlZZ?oc=5",
-   "source": "경향신문",
-   "published": "2026-12-17 14:16",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "51ce396f1ce1",
-   "title": "우리은행 사실상 전 직원 정보 털려, 1만4000건 정보 유출…SC제일은행도 해킹 - 경향신문",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeC1lSFREc0c5QkR0eVc1QUNtR0tXWFN4RHRGYnRiSWI3NFdOSk1FWU5zOGVCcFB3T2V2SkRPRjZYZ0wyRDRpTTQ1RXAxN2xwZGFOZFV2N0F5amlkRzVUdVlPbjE0YmdvNWpVS01MRDJ5dkFBQURaQ090UDJGb2pBczh2b3ZWdUZjWlRrYmt6ZUJqR2FpYTJOX0taSFg2QklJb2U0N0tFTE5veGti0gFfQVVfeXFMT2gzZndTYTJPRWhoUjJpSE9sRXNCeGplcFVKay1aTEo3blFWZHd6b1VTOWJsWFRaUXBoUzh1V05MbW41ZUFCTDd1T19oT3hjdXRKcjlIcUFtVTlrb2Q2Vlk?oc=5",
-   "source": "경향신문",
-   "published": "2026-12-17 14:16",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "b0096ee5203e",
-   "title": "SC제일은행·우리은행 개인정보 유출…내 계좌 안전할까, 피해 예방법은 - 톱스타뉴스",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DeHhmR29lQ3FDYnJPSXRDNnVNSlYwRkF1RFpsZWJVa0ZNeFV4RERyMGlvdUxOZTB6VC1STmNJZ1JiaktDSmFTVGFXNTBBRkRYV0xzc2otOFNYSi1MZ21UeW5XVlVaUFIwaEJlUDJzSDB4dw?oc=5",
-   "source": "톱스타뉴스",
-   "published": "2026-12-17 14:16",
-   "keywords": [
-    "유출",
-    "은행",
-    "개인정보"
-   ],
-   "query": "고객정보 유출 금융감독원 보고"
-  },
-  {
-   "id": "198a4aa6ee62",
-   "title": "[속보]우리은행 개인정보 1만4000건 유출…SC제일은행도 236명 정보 유출 - 채널A",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6RWlOek1DLS0tNW9MR19aWG5VSml3YVZQYzNrQWpaaHoxZ09qS0Q2Q0w3QlhqRzZKX1ptaEwtOXNwVEZnOTU4UWhTdlZFZlZMY2R1M1h0bGJJUXQ1R2fSAWNBVV95cUxOTUV6SXZBeURWTWVDWkF4TFBvQ2hDaF96MktENkwwZjJ4RkJ5MVl3VjV1VU9fcDhLRy1HSzBUVGc4RGJ4ejdNSk1LaGtpY2pVSS0zRVg0SzBfTHlod0xQRlBMU0U?oc=5",
-   "source": "채널A",
-   "published": "2026-12-17 14:14",
-   "keywords": [
-    "유출",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "16fd5b53a080",
-   "title": "SC제일은행, 해킹으로 고객 236명 계좌번호 유출 - 전자신문",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dF9VMEJWbE5BWVROblFfbGpSOVRDUnU1cHhFSjZpZk9rZS1iN3pVbEwwSEc5UHdCbXE1N0hPR1owWEE4Q2hjTDNnV2lYQQ?oc=5",
-   "source": "전자신문",
-   "published": "2026-12-17 14:14",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "32ddbd17783c",
-   "title": "우리은행·SC제일은행도 뚫렸다…개인정보 1만4천건 유출(종합2보) - 연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jN1hQdlVINUVXRlJyakpQSWxzV3VkY3JaSnNrZWR3bGRJN3RMMG1IUWVZaEg3cUR6b1ZzZ2hyekxIU2xnLV90cXE0cmhTX0lVOW56ck1SRG16amfSAWBBVV95cUxQY012Sk81Y2I5TGF4a25HWXhSMWxQcXlfc2hfZlJ3eE5EeXQ5RjZBcGV6anM1dHY1cVgyMGNESkJpQUtxTWRaR0U3MktycVpVcWlCY3gwbjFCZENBU1lndG4?oc=5",
-   "source": "연합뉴스",
-   "published": "2026-12-17 14:13",
-   "keywords": [
-    "유출",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "bfa8bbfd1033",
-   "title": "우리은행 외부 제휴시스템서 개인정보 유출...“고객·금융정보 유출 없어” - 뉴시안",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ILXdhYnNvQkhkUFBXY2JzWUd4VzdheWhoa1hhb3BkUGdydXFHZi1aZElNdWVONFJEQWxQS2ppNU5JLW0tRW03T1IzczR6S29WT29IVUdwWGRUdldjdnhxMFdGaUVTemNxZ3ZIcg?oc=5",
-   "source": "뉴시안",
-   "published": "2026-12-17 14:13",
-   "keywords": [
-    "유출",
-    "금융",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "d7f5b7e77315",
-   "title": "SC제일은행도 해킹 피해…고객 236명 개인정보 유출 - 파이낸셜포스트",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4Yy1peVNtd3N4VHJQYlZXdWlXeTJyMnU2Yl9tOTVVUmlZb1JDZWRhOEsyQmMxVENRdWlVN0ppa2Jocmx3QUI4c0FIVjdKcFU4SHV5RE9JQ202dDduQmdhdmprRGJmTzJQSVdvMWx6TVFkZlFv?oc=5",
-   "source": "파이낸셜포스트",
-   "published": "2026-12-17 14:11",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "76b726f6edfe",
-   "title": "우리은행, 제휴 서비스 해킹으로 개인 정보 1만4175건 유출 - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTzBWN2g4UXN3ai1pTF96cXRnYkdoYVFWcjFqS2VnZHd4SmJpdUpTWHlMNHhlZVQ1QmJadlVfZXpOQzFsc0pUMXJkN3VlOWZnNk4yVjFaZVh4cUt5RnJmQlR3cWs1bm5xSEduc2xBV29ERHVlU2NSekZteEhuVXM4RdIBlAFBVV95cUxPbGJQN3pSS3hleUxDQTJtTFpFbVo4ekE5aVFReU9HSkxIeHNMUW91Z2ZLLWJKYkM1ZV9Ta1dpY2NRemJxVFYzUTZvWHJlWlg3cktERXMwbnVHNDZ6Tnc1TXNWNXVLQnZiLW8zRS1YXzkzdEtzRDJuZVY2Tk1JVnplRTJNUFFFLXVSUXZ5SE1udWN6UktV?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-17 14:11",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "8fab0333d9dc",
-   "title": "우리은행도 AI 해킹에 뚫렸다…임직원 등 개인정보 1만4천여 건 유출 - 비즈중앙",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3MmZKOHR3elJ1TnRncmhocUFMWGt6SzlyQkMtRVZVMm1iOGNleEdkQnVJYzh6NjQwS2h1U2pmRUhuMzZ5a0lVYTc2QmdjRGNmVDA3Y0RNby05UDQyRkF2RHBBejJ6bnFiY0VCNFZCbEg?oc=5",
-   "source": "비즈중앙",
-   "published": "2026-12-17 14:10",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "f7d4b08946c6",
-   "title": "은행권 해킹 도미노...우리은행도 'AI 공격'에 개인정보 유출 - 청년일보",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43VEJBdWVUNGtwdHpEMVJVaUlfMEJsdXZ4NDRoVURnWWRaUEJwTm9TaUJPYnh6N1lIQzZXTFMwUjJ6dHpmNWwwU29QOF9ZOU9HYjBlRENuYXB5Y3gtVHFkSmh5emhyUWlRS0E?oc=5",
-   "source": "청년일보",
-   "published": "2026-12-17 14:09",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "생명 해킹 개인정보 유출"
-  },
-  {
-   "id": "7bae4645fa43",
-   "title": "SC제일은행 해킹으로 고객 236명 개인정보 유출‥계좌번호 포함 - MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0TWg1R3BibjdieG1UOFpZRDdfVFliZng0OUEtLWNyT1VPX3NJVVBnNEVMNlpnNUtYV19KUVNscllEU1RFa2F6OHRJeGZfN1A3d1E1RHVwZXNQYWs2OWZMOEtrdVMwUHREaTRqbzdPTUZ3Ql9DMFHSAXZBVV95cUxNYlhkWHV0OF9YRFdYZl8zMnJteExUdlBUYjZLUUtRZmQ0WmJFYUFzSnBiMGk5bGZ0dFJFcTlUekRPclpleVFvaHRodEpISndUbTN3V3ZJeDlaTlVWdTgyV1VvVVJsdFVGX09LMlhUX2RUeU02M0FB?oc=5",
-   "source": "MBC 뉴스",
-   "published": "2026-12-17 14:08",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "8df55d52c4de",
-   "title": "우리은행마저 뚫렸다…AI해킹에 개인정보 1만4000여건 유출 - 머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3bUZlTGJNQUMyWVJmNVRqZXN4Q3lVR2ZIejI4dEFBNUFDdjNhc2FqU09SdTZ3Zy1nTGV0SWpIbFdaZkZKTC1MSVFSUV9oTGpoQ1BtbXVGc3lPdG4tY3E4T19DRkhSUzdPOUJJ0gFwQVVfeXFMTTdubnVRMGdXZjIwY3FjYWdaZExqYzk4MmJ3UGVyY2t1Nlh4YjktNmVjMmhoZUNrNVlYZ0pEUTdMN05Vc1htRUwyTXN5dTh6Z2wzdDZKYUZ1bGo5ZHVFeHJBc2xwZ0M3dlUwUzdoLWUyQg?oc=5",
-   "source": "머니투데이",
-   "published": "2026-12-17 14:07",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출 해킹"
-  },
-  {
-   "id": "5561023ac495",
-   "title": "우리·SC제일은행도 해킹에 뚫렸다···개인정보 유출 잇따라 - 서울파이낸스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vd216cFNKdml4bVhWU0xseW5hZXRvdldIejdoVDdYc3dLdjNPR3R3Uk5YS2wweDVXczRuWV9pcHJXdHBhdThiVExmNjZNaGpxdlVUX1JrYkFkN2UwM0hwRWpNVmpjZ2lJa0E?oc=5",
-   "source": "서울파이낸스",
-   "published": "2026-12-17 14:06",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "2a015231028d",
-   "title": "SC제일은행도 해킹 공격으로 고객 236명 개인정보 유출 - 아시아에이",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZTFhsSEJBQXdFa2YtTDBkcEFGTldrMXFhX1R2Yldzd2N3bFZFWlNOdlZuQVFlcmxCLUxkcnRkRW01blVyVjNkVEpkckJpZTJSZ1g4RlpMRlR0RmVlOXRFWlZMemFJQXpGRGfSAW5BVV95cUxOOWFlSTJocEZKcTMzVGRLNDY3U1ZwenNnQXJMSFRWR2xZeFk4TTNJZnNPUE93dnZyTTRBSmUzS2V1d0ltTmtSMUpadzhVZVlXdWF4ZUlGam5XZkVQSDZsbm85OGE0TWt0Y0lNd1VWZw?oc=5",
-   "source": "아시아에이",
-   "published": "2026-12-17 14:05",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "135259111108",
-   "title": "SC제일은행도 해킹...인터넷뱅킹 이용자 번호·입출금 계좌번호 유출 - 생생비즈플러스",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xaHZKbU54eDFJUFp4Z2wxakx0VU5lWHdUeGxsSVlpV09yMHI4SFA1cTBhZEFEWWRoeWJWYXpDWlB3MEk0T0xfQkZ2SlFEemlSbF9pc2kxc0JFS3dLTGZSZmVaU1B5Zk9zdlhpZQ?oc=5",
-   "source": "생생비즈플러스",
-   "published": "2026-12-17 14:05",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "57be98a141f1",
-   "title": "우리은행·SC제일은행도 뚫렸다…5대 시중은행 중 4곳 해킹 피해 - www.hidomin.com",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PaFotTnk1aHQxZUdIa2V3NGVKOGlKWkVqQ2EzaV8xdFFzR0s5Y2ctVnU3b0dkTjdNLXF2Vm5yZHA1dXZRaFZxX1JNclA0d3I1LXBRMWo5Ykc5X3YwMWVjZ0dkT1F2RFpnRGc?oc=5",
-   "source": "www.hidomin.com",
-   "published": "2026-12-17 14:05",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "e4a4360534b9",
-   "title": "우리은행, AI 해킹에 뚫렸다…자랑하던 '2차 인증'도 무용지물 - 경북도민일보",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PaFotTnk1aHQxZUdIa2V3NGVKOGlKWkVqQ2EzaV8xdFFzR0s5Y2ctVnU3b0dkTjdNLXF2Vm5yZHA1dXZRaFZxX1JNclA0d3I1LXBRMWo5Ykc5X3YwMWVjZ0dkT1F2RFpnRGc?oc=5",
-   "source": "경북도민일보",
-   "published": "2026-12-17 14:05",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "해킹 피해 고객"
-  },
-  {
-   "id": "1b647c41b444",
-   "title": "우리은행, AI 해킹으로 개인정보 1만4000건 유출 - 전자신문",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MbTZDc01jZW9rZlNrU0QtR25SWnh0cHVhOTZkb2xfZ2JYMmM3ZGMzZTdBbWZYQjhHMEVhbGVJQXpEVks3Uml0S0xORlRNUQ?oc=5",
-   "source": "전자신문",
-   "published": "2026-12-17 14:03",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
   }
  ]
 };
