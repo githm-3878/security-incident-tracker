@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-20T04:46:45+09:00",
+ "generated_at": "2026-12-20T07:58:10+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6017,6 +6017,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "서울시설공단",
+     "date": "2026-11-18",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "이영남 시의원 \"서울시설공단, 따릉이 개인정보 유출…책임 회피 논란 가중\"",
+     "dup": false
+    },
+    {
      "org": "SK쉴더스",
      "date": "2026-11-18",
      "type": "ransomware",
@@ -6089,6 +6097,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "에이비엘바이오",
+     "date": "2026-11-21",
+     "type": "ransomware",
+     "pii": "possible",
+     "title": "[단독] 랜섬웨어 조직 에베레스트, 에이비엘바이오 해킹 주장…실제 유출 여부 조사해야",
+     "dup": false
+    },
+    {
      "org": "한전",
      "date": "2026-11-22",
      "type": "hacking",
@@ -6153,14 +6169,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "AI發",
-     "date": "2026-11-24",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "AI發 사이버 공격 진화… 개인정보 유출 사태 ‘이제 시작’",
-     "dup": false
-    },
-    {
      "org": "하나저축은행",
      "date": "2026-11-24",
      "type": "hacking",
@@ -6182,6 +6190,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "디지털자산업자, 해킹 피해 과실 없어도 배상…금융사 수준 규제",
+     "dup": false
+    },
+    {
+     "org": "AI發",
+     "date": "2026-11-24",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "AI發 사이버 공격 진화… 개인정보 유출 사태 ‘이제 시작’",
      "dup": false
     },
     {
@@ -6401,8 +6417,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 61,
-   "pii": 45
+   "count": 63,
+   "pii": 46
   },
   "2026-12": {
    "orgs": [
@@ -6631,6 +6647,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "LG",
+     "date": "2026-12-12",
+     "type": "hacking",
+     "pii": "none",
+     "title": "LG·삼성 잇단 침해 정황...해커들은 왜 VDI를 노리나",
+     "dup": false
+    },
+    {
      "org": "믹스패널",
      "date": "2026-12-12",
      "type": "hacking",
@@ -6695,6 +6719,14 @@ window.SIT_TREND = {
      "dup": true
     },
     {
+     "org": "언론중재위",
+     "date": "2026-12-14",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "언론중재위, 해킹으로 전자신청시스템 개인정보 유출 가능성",
+     "dup": false
+    },
+    {
      "org": "라라스윗",
      "date": "2026-12-14",
      "type": "misconfig",
@@ -6743,6 +6775,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "카디프생명",
+     "date": "2026-12-14",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "카디프생명도 고객정보 유출…협력 GA서 침해사고",
+     "dup": false
+    },
+    {
      "org": "한미사이언스",
      "date": "2026-12-14",
      "type": "privacy_leak",
@@ -6775,14 +6815,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "제주도시가스",
-     "date": "2026-12-14",
-     "type": "ransomware",
-     "pii": "possible",
-     "title": "제주도시가스, 랜섬웨어 공격···자동이체 계좌·결제기록 노출 우려",
-     "dup": false
-    },
-    {
      "org": "한미",
      "date": "2026-12-14",
      "type": "hacking",
@@ -6804,6 +6836,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "법무부 '전자여행허가' 신청 외국인 1만2천명 개인정보 유출",
+     "dup": false
+    },
+    {
+     "org": "제주도시가스",
+     "date": "2026-12-14",
+     "type": "ransomware",
+     "pii": "possible",
+     "title": "[주요 단신] 제주도시가스 랜섬웨어 공격…고객 개인정보 유출 가능성 외",
      "dup": false
     },
     {
@@ -6863,6 +6903,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "본죽",
+     "date": "2026-12-16",
+     "type": "ransomware",
+     "pii": "confirmed",
+     "title": "본죽, 랜섬웨어 공격에 임직원 개인정보 유출…주민번호도 포함",
+     "dup": false
+    },
+    {
      "org": "지역사랑상품권",
      "date": "2026-12-16",
      "type": "hacking",
@@ -6876,14 +6924,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "스마일게이트, 이용자 개인정보 유출…이메일·회원번호",
-     "dup": false
-    },
-    {
-     "org": "본죽",
-     "date": "2026-12-16",
-     "type": "ransomware",
-     "pii": "possible",
-     "title": "본죽·본도시락 운영 본아이에프 서버 랜섬웨어 침해…개인정보 유출 우려",
      "dup": false
     },
     {
@@ -7279,8 +7319,8 @@ window.SIT_TREND = {
      "dup": true
     }
    ],
-   "count": 103,
-   "pii": 71
+   "count": 106,
+   "pii": 73
   }
  }
 };

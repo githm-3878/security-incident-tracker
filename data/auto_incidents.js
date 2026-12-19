@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-20T04:45:11+09:00",
+ "generated_at": "2026-12-20T07:56:48+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -4644,6 +4644,14 @@ window.SIT_AUTO = {
      "aid": "5c51cfa675a5"
     },
     {
+     "title": "'한투 인수추진' 카디프생명…GA 협력사 고객 개인정보 약 80건 유출",
+     "publisher": "아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yNDRUeGh4MER5MndyUWpGN3RFTWtVaHVnRXRWU2QyUGo1QUFqRUdmc3ExZUtTRmR0RWNVQUYwaGtSdmNwUU5XNkxmVlRjenBXeWo5N2o3bnFpZmVpVnB6Yw?oc=5",
+     "published_date": "2026-12-14",
+     "published_at": "2026-12-14 15:52",
+     "aid": "bdaa93a2da7a"
+    },
+    {
      "title": "카디프생명도 고객정보 유출…협력 GA서 침해사고",
      "publisher": "SBS Biz",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJNzg2M2pMN2dNeF92aUtpLUJhNnFvOEhaZVJNNk5ZWXhGOUF0NGw4ZjFaeUF5dGRrM2pBenR6ZFhDUGJ6d3NhNE1BeVJyN1UxMVk00gFYQVVfeXFMTWg3TWNtaFRQcWdHa0prX3NoY242VWtGWi02MzRveEI4MUR4TDRMWFZCeVRRVUctU2FKZk5mTnBnS0NGQ3JLSVZCTkc0WW5DYWZiNlA5aEZjdQ?oc=5",
@@ -4668,7 +4676,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "BNP파리바카디프생명도 고객정보 유출…한국투자금융 인수 앞두고 보안 리스크",
-   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “BNP파리바카디프생명도 고객정보 유출…한국투자금융 인수 앞두고 보안 리스크” (지이코노미). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “BNP파리바카디프생명도 고객정보 유출…한국투자금융 인수 앞두고 보안 리스크” (지이코노미). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-15"
   },
   {
@@ -12306,6 +12314,50 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-19"
   },
   {
+   "id": "auto-2026-12-19-fad344d4",
+   "org_name": "텝스",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19 19:25",
+   "sources": [
+    {
+     "title": "텝스 홈페이지 해킹, 이틀간 몰랐다고? 개인정보 6개 항목 유출에 홈페이지 임시 폐쇄",
+     "publisher": "뉴닉",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qR29lRVlNNU9SR3VnRVJ1VHFmTTdMVVF2QXppQXJ4ekQtRWRtc05ZbTlLYXJKbnpUaWxHYmtXcTRtYzlobWd6M0I4cWdsam1jTU5j?oc=5",
+     "published_date": "2026-12-19",
+     "published_at": "2026-12-19 19:25",
+     "aid": "3cb8f71164b9"
+    },
+    {
+     "title": "텝스 홈페이지 해킹으로 생년월일 등 개인정보 유출",
+     "publisher": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TVExjemhaZTVNZEEyTjhBQm1DYzNlWEVaS3U2RU9EUEJBNjJmUmNRd1ZsQmFoVkVOSDEzbG5HUnpFeUh1SlJjOHhmaThveTJSeXgwcWdJUktZdUhqb1NSVFFubG8xQTJ6UUxB0gFwQVVfeXFMTVJzeUIzUVc1d3JZczZ5NkF0b3lLeFhwSm9hdkJpTzFWWTdsamxtY2U2WWRwODRNcENEMXV3Q3oyTml6SE1nTXE1UmdOLV9qd2NJdFB4Mi02X2VCU05Rak1BME1ZVHN5cFlZYXdXWFRIdw?oc=5",
+     "published_date": "2026-12-19",
+     "published_at": "2026-12-19 15:38",
+     "aid": "0aecac54b20a"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-19",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-19",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "텝스 홈페이지 해킹, 이틀간 몰랐다고? 개인정보 6개 항목 유출에 홈페이지 임시 폐쇄",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “텝스 홈페이지 해킹, 이틀간 몰랐다고? 개인정보 6개 항목 유출에 홈페이지 임시 폐쇄” (뉴닉). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-19"
+  },
+  {
    "id": "auto-2026-12-17-1d27b97c",
    "org_name": "상상인플러스저축은행",
    "org_subsector": null,
@@ -12651,42 +12703,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "이번엔 통장 비밀번호까지…상상인플러스저축은행 한 달 새 두 번째 해킹",
    "description": "구글 뉴스에서 자동 수집한 보도 62건을 하나의 사고로 묶었습니다. 최신 보도: “이번엔 통장 비밀번호까지…상상인플러스저축은행 한 달 새 두 번째 해킹” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-19"
-  },
-  {
-   "id": "auto-2026-12-19-fad344d4",
-   "org_name": "텝스",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19 15:38",
-   "sources": [
-    {
-     "title": "텝스 홈페이지 해킹으로 생년월일 등 개인정보 유출",
-     "publisher": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TVExjemhaZTVNZEEyTjhBQm1DYzNlWEVaS3U2RU9EUEJBNjJmUmNRd1ZsQmFoVkVOSDEzbG5HUnpFeUh1SlJjOHhmaThveTJSeXgwcWdJUktZdUhqb1NSVFFubG8xQTJ6UUxB0gFwQVVfeXFMTVJzeUIzUVc1d3JZczZ5NkF0b3lLeFhwSm9hdkJpTzFWWTdsamxtY2U2WWRwODRNcENEMXV3Q3oyTml6SE1nTXE1UmdOLV9qd2NJdFB4Mi02X2VCU05Rak1BME1ZVHN5cFlZYXdXWFRIdw?oc=5",
-     "published_date": "2026-12-19",
-     "published_at": "2026-12-19 15:38",
-     "aid": "0aecac54b20a"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-19",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-19",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "텝스 홈페이지 해킹으로 생년월일 등 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “텝스 홈페이지 해킹으로 생년월일 등 개인정보 유출” (머니투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-19"
   },
   {
