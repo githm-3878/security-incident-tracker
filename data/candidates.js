@@ -1,6 +1,6 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-20T00:50:02+09:00",
+ "generated_at": "2026-12-20T04:45:11+09:00",
  "items": [
   {
    "id": "daca878d8e12",

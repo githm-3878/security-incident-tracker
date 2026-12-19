@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-20T00:50:02+09:00",
+ "generated_at": "2026-12-20T04:45:11+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -459,10 +459,10 @@ window.SIT_AUTO = {
    "org_sector": "finance",
    "incident_type": "hacking",
    "pii": "confirmed",
-   "occurred_date": "2026-12-17",
+   "occurred_date": "2026-12-13",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-17",
+   "disclosed_date": "2026-12-13",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": 14000,
@@ -472,7 +472,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "4대 은행 모두 AI 해킹 피해…우리은행 직원 정보 1.4만 건 유출, 금융권 보안 비상 🔐",
-   "description": "구글 뉴스에서 자동 수집한 보도 101건을 하나의 사고로 묶었습니다. 최신 보도: “4대 은행 모두 AI 해킹 피해…우리은행 직원 정보 1.4만 건 유출, 금융권 보안 비상 🔐” (뉴닉). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 100건을 하나의 사고로 묶었습니다. 최신 보도: “4대 은행 모두 AI 해킹 피해…우리은행 직원 정보 1.4만 건 유출, 금융권 보안 비상 🔐” (뉴닉). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-18"
   },
   {
@@ -1324,7 +1324,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "SC제일은행 해킹 비상…236명 계좌정보 노출, 고객 2명 자금 이체 시도까지",
-   "description": "구글 뉴스에서 자동 수집한 보도 54건을 하나의 사고로 묶었습니다. 최신 보도: “SC제일은행 해킹 비상…236명 계좌정보 노출, 고객 2명 자금 이체 시도까지” (제민일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 55건을 하나의 사고로 묶었습니다. 최신 보도: “SC제일은행 해킹 비상…236명 계좌정보 노출, 고객 2명 자금 이체 시도까지” (제민일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-18"
   },
   {
@@ -4592,7 +4592,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[금융권 해킹①] NHN페이코, 606만명 정보유출 \"국민 10명중 1명꼴\"",
-   "description": "구글 뉴스에서 자동 수집한 보도 41건을 하나의 사고로 묶었습니다. 최신 보도: “[금융권 해킹①] NHN페이코, 606만명 정보유출 \"국민 10명중 1명꼴\"” (데일리브리프). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “[금융권 해킹①] NHN페이코, 606만명 정보유출 \"국민 10명중 1명꼴\"” (데일리브리프). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-15"
   },
   {
@@ -5120,7 +5120,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "풀무원까지…식품업계 개인정보 유출 줄줄이 터졌다",
-   "description": "구글 뉴스에서 자동 수집한 보도 41건을 하나의 사고로 묶었습니다. 최신 보도: “풀무원까지…식품업계 개인정보 유출 줄줄이 터졌다” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “풀무원까지…식품업계 개인정보 유출 줄줄이 터졌다” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-14"
   },
   {
@@ -15278,6 +15278,50 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-16"
   },
   {
+   "id": "auto-2026-12-14-f63cfe4e",
+   "org_name": "본아이에프",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-16 17:34",
+   "sources": [
+    {
+     "title": "본아이에프, 개인정보 유출 우려···랜섬웨어 공격 여파",
+     "publisher": "증권경제신문",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXd09UN04tVDFiOThMTzN2R2JTOERSSnJ3Nm9fQ0lXUVdSUEUzWC02V1lyMDQwQmY2Q29icl9kWnNvRExCUU40VUE2aXBFZjdSSFhnTFNkbzFydzJDLUdDUWdHZ210TlVxMU1talZtU2swQdIBdkFVX3lxTFBiQktRS2wtSWFJdzRKUm11aGJxVzVjazVWMVo5NWhIdmtJV0w1N19DMkZETHgwUjhaZHlDMGVua0RJbzlXMXUxWUdkY2tKc3NDb1I5Wm85RkZYR3FEODNVeWxGaUxBaHVCenp3aWFvY3N5SG5LSEE?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 17:34",
+     "aid": "fad8e77835cb"
+    },
+    {
+     "title": "본아이에프, 랜섬웨어 공격 피해…일부 가맹점 운영 차질",
+     "publisher": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fNkVrcE54U2hFZ1AzNjdPdWlac2lSQTNVWHNiMS11NTVvYW1zZElBWTJ2R19lRkhNM2tmNmFOWl9NcW4ya3JYRnFVUDVLSm1QdHJ3d0dwY19EX0owR1lIZ3lTSUo?oc=5",
+     "published_date": "2026-12-14",
+     "published_at": "2026-12-14 15:05",
+     "aid": "251b1797d0bf"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "ransomware",
+   "pii": "possible",
+   "occurred_date": "2026-12-14",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-14",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "본아이에프, 개인정보 유출 우려···랜섬웨어 공격 여파",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “본아이에프, 개인정보 유출 우려···랜섬웨어 공격 여파” (증권경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-16"
+  },
+  {
    "id": "auto-2026-12-14-6976f653",
    "org_name": "본그룹",
    "org_subsector": null,
@@ -17538,42 +17582,6 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-14"
   },
   {
-   "id": "auto-2026-12-14-f63cfe4e",
-   "org_name": "본아이에프",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14 15:05",
-   "sources": [
-    {
-     "title": "본아이에프, 랜섬웨어 공격 피해…일부 가맹점 운영 차질",
-     "publisher": "매일일보",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fNkVrcE54U2hFZ1AzNjdPdWlac2lSQTNVWHNiMS11NTVvYW1zZElBWTJ2R19lRkhNM2tmNmFOWl9NcW4ya3JYRnFVUDVLSm1QdHJ3d0dwY19EX0owR1lIZ3lTSUo?oc=5",
-     "published_date": "2026-12-14",
-     "published_at": "2026-12-14 15:05",
-     "aid": "251b1797d0bf"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "ransomware",
-   "pii": "none",
-   "occurred_date": "2026-12-14",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-14",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "본아이에프, 랜섬웨어 공격 피해…일부 가맹점 운영 차질",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “본아이에프, 랜섬웨어 공격 피해…일부 가맹점 운영 차질” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-14"
-  },
-  {
    "id": "auto-2026-12-14-26238271",
    "org_name": "에스투더블유",
    "org_subsector": null,
@@ -18039,6 +18047,50 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "의약기관들도 개인정보 노출 늑장 사과 언제까지‥권리 구제는 어떻게",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “의약기관들도 개인정보 노출 늑장 사과 언제까지‥권리 구제는 어떻게” (뉴스맥). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-14"
+  },
+  {
+   "id": "auto-2026-12-04-bbb02cb4",
+   "org_name": "삼성전자",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-14 03:31",
+   "sources": [
+    {
+     "title": "삼성전자, 클라우드 협력사發 해킹 조사 착수… 8일간 국내 8개 기업 피해",
+     "publisher": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXlQWjRERVlxWTg3bjdsM0U2elVIOGx0MVo5MHlMZWMtQi1XTDBWNmRKZ2c0dFZkZWoyb25wR0ZMNTg3QUo4eU1oR05ZUE9BdGo2dGo4cnJtWEFicExZTHlfcUdkVXlzU3c5VkVHTlhmNmRzTXpMYlpReE44Uy15V19wQTlHX0N1dnBINVA0ZndHZEJVaVBOX1RJVVRWVGo2V0pOOGZRajhBQ0NS?oc=5",
+     "published_date": "2026-12-14",
+     "published_at": "2026-12-14 03:31",
+     "aid": "7e03acfc67a0"
+    },
+    {
+     "title": "[개인정보 유출 사건] ‘삼성전자 고객정보 유출’ 집단 소송 3라운드 본격적 시작",
+     "publisher": "sundayjournalusa",
+     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPYllOdmFLeWVHdzB3X21ucWM5NEZ2OHhTUHBLQWV0eC13YWotV05MV3g5MDJ5eDQyYnlGTXVOekZpSTVCbi1HZjM0Z2xxSnh1VnFLM29MLVBhR3pKTktrbC0xcUx6QjdvNDBkY3dra3NqeXNnNHU3VjZVYXMteTFWSHNCLXVhaGxEdThJZ3locDdfREYxOFh2NGJuQ0hWTE1BeDBQWWlpSmNhNEpmU3ZFNWd5bW1lLTRQRGpDYUZjcGZEWkR4RUpIVmpReHRDc0QybndlV1RFMzJhNGt1aWhHNzlKLXlhcGpmaVlaaExNUnA4NzA3TEtzb296MXBpY2NzaDE4U3otSFhFM1IwM1V5ZmJHVzBCZUhBbENFbVo0THM3eUd3d0pHRzN4TXg2SlhVMDUzMkNTbEVicVNMZC1B?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 05:15",
+     "aid": "74df1b123978"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-04",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-04",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "삼성전자, 클라우드 협력사發 해킹 조사 착수… 8일간 국내 8개 기업 피해",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “삼성전자, 클라우드 협력사發 해킹 조사 착수… 8일간 국내 8개 기업 피해” (CEO Economy). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-14"
   },
   {
@@ -24147,42 +24199,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "모바일 청첩장마저 털렸다…바른컴퍼니 개인정보 유출",
    "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “모바일 청첩장마저 털렸다…바른컴퍼니 개인정보 유출” (서울경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-04"
-  },
-  {
-   "id": "auto-2026-12-04-bbb02cb4",
-   "org_name": "삼성전자",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04 05:15",
-   "sources": [
-    {
-     "title": "[개인정보 유출 사건] ‘삼성전자 고객정보 유출’ 집단 소송 3라운드 본격적 시작",
-     "publisher": "sundayjournalusa",
-     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPYllOdmFLeWVHdzB3X21ucWM5NEZ2OHhTUHBLQWV0eC13YWotV05MV3g5MDJ5eDQyYnlGTXVOekZpSTVCbi1HZjM0Z2xxSnh1VnFLM29MLVBhR3pKTktrbC0xcUx6QjdvNDBkY3dra3NqeXNnNHU3VjZVYXMteTFWSHNCLXVhaGxEdThJZ3locDdfREYxOFh2NGJuQ0hWTE1BeDBQWWlpSmNhNEpmU3ZFNWd5bW1lLTRQRGpDYUZjcGZEWkR4RUpIVmpReHRDc0QybndlV1RFMzJhNGt1aWhHNzlKLXlhcGpmaVlaaExNUnA4NzA3TEtzb296MXBpY2NzaDE4U3otSFhFM1IwM1V5ZmJHVzBCZUhBbENFbVo0THM3eUd3d0pHRzN4TXg2SlhVMDUzMkNTbEVicVNMZC1B?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 05:15",
-     "aid": "74df1b123978"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-04",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-04",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "[개인정보 유출 사건] ‘삼성전자 고객정보 유출’ 집단 소송 3라운드 본격적 시작",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[개인정보 유출 사건] ‘삼성전자 고객정보 유출’ 집단 소송 3라운드 본격적 시작” (sundayjournalusa). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-04"
   },
   {
