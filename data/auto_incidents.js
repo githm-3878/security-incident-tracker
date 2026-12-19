@@ -1,8 +1,52 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-19T19:39:16+09:00",
+ "generated_at": "2026-12-20T00:50:02+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
+  {
+   "id": "auto-2026-12-19-26c2a2a0",
+   "org_name": "한국수자원공사",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19 23:46",
+   "sources": [
+    {
+     "title": "수자원공사, 고객·직원 1만6600여명 개인정보 유출",
+     "publisher": "신아일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PaFRNY2Z0OVRhRXVZRzlXeFlCay10MUhRNl9iUWFoQ3l2dU9VbGhsQmtBNjZlT1J6VlJ6SXpMYlVHckMxSk9XMkV4QkxSTWdhd20xZzhUYzdqaExJTERPd2tDS1lfSEtiRkVzWkd0WWs?oc=5",
+     "published_date": "2026-12-19",
+     "published_at": "2026-12-19 23:46",
+     "aid": "daca878d8e12"
+    },
+    {
+     "title": "한국수자원공사, 1만5,602명 개인정보 유출 확인…상수도 고객 1,000명도 유출 정황",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DSFA2eERxNXJrNDhILTFQZ0N3R1c5cVYtTkZQaXdxWmlsNXl2ZDJmTE1VOVhuUktOQ0ZCQXd0Uk5YWWNXSTJPbDVkdmE0RTA3V2djMVVpa3BWbG1FUUVYVWVIN2ZDVGg3OGpHZQ?oc=5",
+     "published_date": "2026-12-19",
+     "published_at": "2026-12-19 19:01",
+     "aid": "1f5391b17b7a"
+    }
+   ],
+   "org_sector": "public",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-19",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-19",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 16600,
+   "leak_unit": "명",
+   "leak_estimate": true,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (신아일보 2026-12-19). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "수자원공사, 고객·직원 1만6600여명 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “수자원공사, 고객·직원 1만6600여명 개인정보 유출” (신아일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-19"
+  },
   {
    "id": "auto-2026-12-19-b1dc2823",
    "org_name": "한컴위드",
@@ -1280,7 +1324,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "SC제일은행 해킹 비상…236명 계좌정보 노출, 고객 2명 자금 이체 시도까지",
-   "description": "구글 뉴스에서 자동 수집한 보도 55건을 하나의 사고로 묶었습니다. 최신 보도: “SC제일은행 해킹 비상…236명 계좌정보 노출, 고객 2명 자금 이체 시도까지” (제민일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 54건을 하나의 사고로 묶었습니다. 최신 보도: “SC제일은행 해킹 비상…236명 계좌정보 노출, 고객 2명 자금 이체 시도까지” (제민일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-18"
   },
   {
@@ -4220,6 +4264,14 @@ window.SIT_AUTO = {
      "aid": "048a5893c5b3"
     },
     {
+     "title": "NHN페이코 해킹에 카페24·메이크샵 방어 나서…이커머스 '연결의 역설'",
+     "publisher": "데일리한국",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRTzN2eldNd1NnVlBuQ2xuUHhEZUJrOFdJTFlMX1ozTVduSGlaUEtaMThoYmE2NksxMFhhVldsMGVxLS1HakxUMDZLUXRMNWJMMmFxLVhiems5dDdTWEVxN3hsNlQzU3FXd3RubHVvQdIBc0FVX3lxTFB3eXFSdFZFWnpKNC1Ic1B4NHhHRktsQktQQnlRWE1INW1FRHRBVlNWclBWS1Nrejl1RHZmeW9WQWMtYzlTM2IzcUlScVowSTZiUTRMU29XRU9leTVMWlpBd1hBNUh4aGl2UlJ4Qk5HV2tMck0?oc=5",
+     "published_date": "2026-12-14",
+     "published_at": "2026-12-14 16:53",
+     "aid": "ff0c33cc3861"
+    },
+    {
      "title": "NHN페이코 해킹 후폭풍…카페24·메이크샵 신규 신청 중단",
      "publisher": "이데일리",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPazMtUFFFbGNORVo0bHQ2ZlZfNlFaVGxDaHFWdlo2d3lTTVo4SHpiR2lSR2lON2NveXl2T2dSNXNRbEhlRkpCdHE0WU9XNGRVZGp3eEwzR0w3YkxSNGRPQUQxOUUwQTdwWDNWOTdUWGdkQ0ZBZjBTbWVJWHFvU3FsNg?oc=5",
@@ -4522,14 +4574,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-08",
      "published_at": "2026-12-08 16:48",
      "aid": "6dca7f756888"
-    },
-    {
-     "title": "NHN페이코 해킹으로 606만명 개인정보 유출…금감원 현장점검 착수(종합)",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11eHRubkxlT1pmU2ZKX1VxUnNmRGZGeURtZjlFTmRUcXZMd2hzcFJzVlpqOHNPcXpEbUFtNVlpaEhoaFRNbjJYaW1qTHA4Y1Y3ZEgwUGxjbWg4Z3IxMmpaUNIBeEFVX3lxTFBVc3VraDh4cVp4akJFaVpiZ3N0VnJMTVBPMUJOQXNrYjhUOEtCREh2NVNMMXFnUTFucFgwMDREam5fU1ozQVBJdk1RMlcwdXRDTk4tMmxyTXNXZG43dFZ1RkRCOGtZTkpLdm5CYkFTMTlXSzFrbWNWdw?oc=5",
-     "published_date": "2026-12-08",
-     "published_at": "2026-12-08 16:46",
-     "aid": "4e61ac8e2c64"
     }
    ],
    "org_sector": "finance",
@@ -4548,7 +4592,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[금융권 해킹①] NHN페이코, 606만명 정보유출 \"국민 10명중 1명꼴\"",
-   "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “[금융권 해킹①] NHN페이코, 606만명 정보유출 \"국민 10명중 1명꼴\"” (데일리브리프). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 41건을 하나의 사고로 묶었습니다. 최신 보도: “[금융권 해킹①] NHN페이코, 606만명 정보유출 \"국민 10명중 1명꼴\"” (데일리브리프). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-15"
   },
   {
@@ -4804,6 +4848,14 @@ window.SIT_AUTO = {
      "aid": "f5e0df95c6f7"
     },
     {
+     "title": "풀무원 고객 57만명 개인정보 유출",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Mdml0U0ZPRmJCTHY0QXFyOTBuMS1YMVRxRDFaSE5laWZZQmxRZVJJamFoWWNJcEdxbXhjTGFBR2p6d2d4S3NQX2lSdUtycU1uVERyVVNnVTlTVTlfbG5SZNIBYEFVX3lxTE5Mdml0U0ZPRmJCTHY0QXFyOTBuMS1YMVRxRDFaSE5laWZZQmxRZVJJamFoWWNJcEdxbXhjTGFBR2p6d2d4S3NQX2lSdUtycU1uVERyVVNnVTlTVTlfbG5SZA?oc=5",
+     "published_date": "2026-12-13",
+     "published_at": "2026-12-13 15:10",
+     "aid": "8c16be2c769d"
+    },
+    {
      "title": "풀무원 고객 57만명 개인정보 유출…주소·공동현관 비밀번호도 포함",
      "publisher": "더파워",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EaDZGNU9SWklmZlJaTVFjXy1WbFI5dlZiSWlSZmh4azN4bGR3QWFMWDcxYWQ4SFF2TEUwSWNxV09QWGZyQ1RzT3ljS2lJSFBHMm11TXZ5V0RxdkU1VzI5V0ktbW9mUmplc0xtWThHTkZYeFJxcG8xaEgzdEhiQQ?oc=5",
@@ -5050,14 +5102,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-12",
      "published_at": "2026-12-12 15:50",
      "aid": "d4596f8f1a96"
-    },
-    {
-     "title": "[속보] 풀무원 유출 정보 57만명분…휴면 회원도 39만명 포함",
-     "publisher": "www.dt.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xZ2V5UmdvYlhjblJoWjR6YmM3RkdXbjVkQ3JlTXJNZm0xdjd4Rnd4Q2FIZFlneHJmRklCSHBobXdQcVFDYm9OTE9ObDBkQQ?oc=5",
-     "published_date": "2026-12-12",
-     "published_at": "2026-12-12 15:46",
-     "aid": "7be41a2889d0"
     }
    ],
    "org_sector": "enterprise",
@@ -5076,7 +5120,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "풀무원까지…식품업계 개인정보 유출 줄줄이 터졌다",
-   "description": "구글 뉴스에서 자동 수집한 보도 43건을 하나의 사고로 묶었습니다. 최신 보도: “풀무원까지…식품업계 개인정보 유출 줄줄이 터졌다” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 41건을 하나의 사고로 묶었습니다. 최신 보도: “풀무원까지…식품업계 개인정보 유출 줄줄이 터졌다” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-14"
   },
   {
@@ -12226,6 +12270,42 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-19-9fd36eca",
+   "org_name": "웹젠",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19 21:55",
+   "sources": [
+    {
+     "title": "웹젠 ‘뮤 모나크’ 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQWmN0MEYzNXFjMG9QU0VtbnpHNVhsT190X3Vyb2o4RFNKa3E3WnNHb3FpWHJWUkk1eHVaZF9zMnRxT1RWanBFZVd3N1AzUXhENG5lR3F0TlpsMDY2NjA1eWctcDRTakF2VThXOA?oc=5",
+     "published_date": "2026-12-19",
+     "published_at": "2026-12-19 21:55",
+     "aid": "5252777c80b3"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-19",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-19",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "웹젠 ‘뮤 모나크’ 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “웹젠 ‘뮤 모나크’ 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-19"
+  },
+  {
    "id": "auto-2026-12-17-1d27b97c",
    "org_name": "상상인플러스저축은행",
    "org_subsector": null,
@@ -12570,7 +12650,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "이번엔 통장 비밀번호까지…상상인플러스저축은행 한 달 새 두 번째 해킹",
-   "description": "구글 뉴스에서 자동 수집한 보도 63건을 하나의 사고로 묶었습니다. 최신 보도: “이번엔 통장 비밀번호까지…상상인플러스저축은행 한 달 새 두 번째 해킹” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 62건을 하나의 사고로 묶었습니다. 최신 보도: “이번엔 통장 비밀번호까지…상상인플러스저축은행 한 달 새 두 번째 해킹” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-19"
   },
   {
@@ -12643,6 +12723,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "[단독] 교보문고, 학회 서비스 해킹···애꿎은 학회·연구소 42곳 유출",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] 교보문고, 학회 서비스 해킹···애꿎은 학회·연구소 42곳 유출” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-19"
+  },
+  {
+   "id": "auto-2026-12-19-b6cc9e92",
+   "org_name": "영어시험",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19 14:34",
+   "sources": [
+    {
+     "title": "영어시험 '텝스' 홈페이지 회원 개인정보 유출‥이름·전화번호·생년월일 등",
+     "publisher": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55VERVdUNlV1gzLVo4aGRLYUJOeVRJd25OY0NvMWFTOVB0RWdUd3JhS3VRZGkwa3FYcnBzMV9iX2dZSVFxQTNBS0dBdW5oNXNMTms3MzBhLUtkZVRGcjgzVk42VjE2VFlHS0ljMFg4OHJkbGhRTEJuU9IBeEFVX3lxTE10MXoxRjhSS0xHZmdONlZiZGdNQklzOGVWNTlrakIxdlhPcnByZDBkQmRjQ2lRTU5aQUtXeTNuY2JrbUhwTWZoVjV1R1ZmQ2dsaEdlaGFPR0IwbVB4VUl5Ry0weUczaDZ5eXF3ajhRTE5YOGtubGpQWQ?oc=5",
+     "published_date": "2026-12-19",
+     "published_at": "2026-12-19 14:34",
+     "aid": "e426dc87375e"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-19",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-19",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "영어시험 '텝스' 홈페이지 회원 개인정보 유출‥이름·전화번호·생년월일 등",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “영어시험 '텝스' 홈페이지 회원 개인정보 유출‥이름·전화번호·생년월일 등” (MBC 뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-19"
   },
   {
@@ -12983,6 +13099,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "[AI카툰] Bob, Senior IT guy - 밥, 은행해킹에 대처하기",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[AI카툰] Bob, Senior IT guy - 밥, 은행해킹에 대처하기” (AI타임스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-19"
+  },
+  {
+   "id": "auto-2026-12-19-83cdbc0a",
+   "org_name": "금융그룹",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19 10:00",
+   "sources": [
+    {
+     "title": "[MD포커스] 금융당국·5대 금융그룹 ‘해킹 대응’ 공조…AI發 보안 전쟁",
+     "publisher": "마이데일리",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yZWNlN1lRdW1kWDYwb0JCMzdKcVpPdmtsckI0V0FNU21DWHJTRXRuQnhMQXhyYjBGdEc2RVFsOXBHMzM3VlQxamRNTU9Xa1ppMVowQXNldGI0R3JTVjRJLQ?oc=5",
+     "published_date": "2026-12-19",
+     "published_at": "2026-12-19 10:00",
+     "aid": "3b7011136039"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-19",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-19",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "[MD포커스] 금융당국·5대 금융그룹 ‘해킹 대응’ 공조…AI發 보안 전쟁",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[MD포커스] 금융당국·5대 금융그룹 ‘해킹 대응’ 공조…AI發 보안 전쟁” (마이데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-19"
   },
   {
