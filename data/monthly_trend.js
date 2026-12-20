@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-21T04:17:01+09:00",
+ "generated_at": "2026-12-21T08:25:08+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5945,12 +5945,28 @@ window.SIT_TREND = {
      "dup": true
     },
     {
+     "org": "SKT",
+     "date": "2026-11-12",
+     "type": "hacking",
+     "pii": "none",
+     "title": "SKT, 침해사고 이후 신뢰 복구...성실성 평가 90% 회복",
+     "dup": false
+    },
+    {
      "org": "카카오",
      "date": "2026-11-13",
      "type": "hacking",
      "pii": "confirmed",
      "title": "카카오 ‘기업용 메신저’ 뚫렸다…개인정보·메일·첨부파일까지 유출",
      "dup": true
+    },
+    {
+     "org": "한화오션",
+     "date": "2026-11-13",
+     "type": "hacking",
+     "pii": "none",
+     "title": "한화오션, 해킹 방어시스템 VLCC 인도 국내 첫 선박 인도 전 사이버 보안 인증",
+     "dup": false
     },
     {
      "org": "KB캐피탈",
@@ -6091,7 +6107,7 @@ window.SIT_TREND = {
     {
      "org": "포항공대",
      "date": "2026-11-20",
-     "type": "privacy_leak",
+     "type": "hacking",
      "pii": "confirmed",
      "title": "포항공대, 개인정보 유출... 대학 통합 계정·대학 소속 정보 등 2만여건 유출",
      "dup": false
@@ -6225,6 +6241,14 @@ window.SIT_TREND = {
      "dup": true
     },
     {
+     "org": "가상자산업자",
+     "date": "2026-11-25",
+     "type": "hacking",
+     "pii": "none",
+     "title": "가상자산업자 '해킹피해' 과실 없어도 배상한다",
+     "dup": false
+    },
+    {
      "org": "CJ올리브영",
      "date": "2026-11-26",
      "type": "hacking",
@@ -6257,19 +6281,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "다나와",
-     "date": "2026-11-26",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 다나와, 보안 사고로 서비스 이용 중단…“개인정보 유출 여부 확인 중”",
-     "dup": false
-    },
-    {
      "org": "수협은행",
      "date": "2026-11-26",
      "type": "hacking",
      "pii": "confirmed",
      "title": "수협은행도 해킹에 뚫렸다…고객 54명 정보 유출",
+     "dup": false
+    },
+    {
+     "org": "다나와",
+     "date": "2026-11-26",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "다나와, 해킹 사고로 서비스 중단…회원 개인정보 유출 여부 촉각",
      "dup": false
     },
     {
@@ -6337,6 +6361,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "평강제일교회",
+     "date": "2026-11-29",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독] 교인 7만 명 규모 평강제일교회 해킹…개인정보·신앙·건강 민감정보까지 유출",
+     "dup": false
+    },
+    {
      "org": "한국거래소",
      "date": "2026-11-30",
      "type": "hacking",
@@ -6385,8 +6417,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 60,
-   "pii": 44
+   "count": 64,
+   "pii": 45
   },
   "2026-12": {
    "orgs": [
@@ -6535,6 +6567,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "유통업계",
+     "date": "2026-12-11",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "유통업계 개인정보 유출 잇따라…고객정보 보안망 곳곳 허점",
+     "dup": false
+    },
+    {
      "org": "CU",
      "date": "2026-12-11",
      "type": "hacking",
@@ -6551,19 +6591,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "유통업계",
-     "date": "2026-12-11",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "유통업계 개인정보 유출 잇따라…고객정보 보안망 곳곳 허점",
-     "dup": false
-    },
-    {
      "org": "NHN클라우드",
      "date": "2026-12-11",
      "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] NHN클라우드 해킹 일파만파…NHN커머스 거쳐 기아까지 피해",
+     "dup": false
+    },
+    {
+     "org": "전자금융",
+     "date": "2026-12-11",
+     "type": "hacking",
+     "pii": "none",
+     "title": "전자금융·온투업체 40곳서 해킹 등 침해사고 47건…60억원 무단이체 피해",
      "dup": false
     },
     {
@@ -6679,6 +6719,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "언론중재위",
+     "date": "2026-12-14",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "언론중재위, 해킹으로 전자신청시스템 개인정보 유출 가능성",
+     "dup": false
+    },
+    {
      "org": "라라스윗",
      "date": "2026-12-14",
      "type": "misconfig",
@@ -6751,14 +6799,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "언론중재위",
-     "date": "2026-12-14",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "언론중재위 ‘전자신청시스템’ 해킹 공격…개인정보 유출 가능성",
-     "dup": false
-    },
-    {
      "org": "온라인팜",
      "date": "2026-12-14",
      "type": "hacking",
@@ -6786,7 +6826,7 @@ window.SIT_TREND = {
      "org": "한미",
      "date": "2026-12-14",
      "type": "hacking",
-     "pii": "confirmed",
+     "pii": "possible",
      "title": "대웅 이어 한미도… 제약업계 사이버 공격 유출 우려 잇따라",
      "dup": false
     },
@@ -7207,14 +7247,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "한컴위드",
-     "date": "2026-12-19",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "한컴위드 해킹으로 개인정보 2만5,903건 유출…홈페이지·이메일 백업 서버 침해",
-     "dup": false
-    },
-    {
      "org": "농협몰",
      "date": "2026-12-19",
      "type": "hacking",
@@ -7228,6 +7260,14 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "영어시험 '텝스' 홈페이지 회원 개인정보 유출‥이름·전화번호·생년월일 등",
+     "dup": false
+    },
+    {
+     "org": "한컴위드",
+     "date": "2026-12-19",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
      "dup": false
     },
     {
@@ -7297,14 +7337,14 @@ window.SIT_TREND = {
     {
      "org": "산업인력공단",
      "date": "2026-12-20",
-     "type": "privacy_leak",
+     "type": "hacking",
      "pii": "confirmed",
      "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
      "dup": false
     }
    ],
-   "count": 108,
-   "pii": 78
+   "count": 109,
+   "pii": 77
   }
  }
 };
