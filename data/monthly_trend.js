@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-20T23:24:28+09:00",
+ "generated_at": "2026-12-21T04:17:01+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5905,19 +5905,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "한일네트웍스",
-     "date": "2026-11-10",
-     "type": "ransomware",
-     "pii": "possible",
-     "title": "한일네트웍스 랜섬웨어 공격받아... “즉시 차단, 유출 피해 없어”",
-     "dup": false
-    },
-    {
      "org": "무인양품",
      "date": "2026-11-10",
      "type": "hacking",
      "pii": "possible",
      "title": "니토리 3762만 건 유출 우려…무인양품도 해킹에 온라인몰 중단",
+     "dup": false
+    },
+    {
+     "org": "한일네트웍스",
+     "date": "2026-11-10",
+     "type": "ransomware",
+     "pii": "possible",
+     "title": "한일네트웍스 랜섬웨어 공격받아... “즉시 차단, 유출 피해 없어”",
      "dup": false
     },
     {
@@ -5951,14 +5951,6 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "카카오 ‘기업용 메신저’ 뚫렸다…개인정보·메일·첨부파일까지 유출",
      "dup": true
-    },
-    {
-     "org": "한화오션",
-     "date": "2026-11-13",
-     "type": "hacking",
-     "pii": "none",
-     "title": "한화오션, 해킹 방어시스템 VLCC 인도 국내 첫 선박 인도 전 사이버 보안 인증",
-     "dup": false
     },
     {
      "org": "KB캐피탈",
@@ -6393,11 +6385,19 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 61,
+   "count": 60,
    "pii": 44
   },
   "2026-12": {
    "orgs": [
+    {
+     "org": "한화생명",
+     "date": "2026-12-01",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "한화생명 개인정보 288명 유출... 고객·보험설계사 정보 빠져나가",
+     "dup": false
+    },
     {
      "org": "레진코믹스",
      "date": "2026-12-03",
@@ -6409,7 +6409,7 @@ window.SIT_TREND = {
     {
      "org": "NH투자증권",
      "date": "2026-12-04",
-     "type": "hacking",
+     "type": "privacy_leak",
      "pii": "possible",
      "title": "NH투자증권서 고객 2,800여 명 정보 추가 유출",
      "dup": true
@@ -6535,14 +6535,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "유통업계",
-     "date": "2026-12-11",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "유통업계 개인정보 유출 잇따라…고객정보 보안망 곳곳 허점",
-     "dup": false
-    },
-    {
      "org": "CU",
      "date": "2026-12-11",
      "type": "hacking",
@@ -6556,6 +6548,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
+     "dup": false
+    },
+    {
+     "org": "유통업계",
+     "date": "2026-12-11",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "유통업계 개인정보 유출 잇따라…고객정보 보안망 곳곳 허점",
      "dup": false
     },
     {
@@ -6580,6 +6580,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "BGF리테일 고객센터 해킹…개인정보 497건 유출",
+     "dup": false
+    },
+    {
+     "org": "LG",
+     "date": "2026-12-12",
+     "type": "hacking",
+     "pii": "none",
+     "title": "LG·삼성 잇단 침해 정황...해커들은 왜 VDI를 노리나",
      "dup": false
     },
     {
@@ -6623,19 +6631,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "나이스정보통신",
-     "date": "2026-12-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독]나이스정보통신 정보 유출…대형 PG사 또 해킹",
-     "dup": false
-    },
-    {
      "org": "풀무원",
      "date": "2026-12-12",
      "type": "hacking",
      "pii": "confirmed",
      "title": "풀무원도 개인정보 유출…고객 이름·주소에 공동현관 비밀번호까지",
+     "dup": false
+    },
+    {
+     "org": "나이스정보통신",
+     "date": "2026-12-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "[단독]나이스정보통신 정보 유출…대형 PG사 또 해킹",
      "dup": false
     },
     {
@@ -6663,6 +6671,14 @@ window.SIT_TREND = {
      "dup": true
     },
     {
+     "org": "본그룹",
+     "date": "2026-12-13",
+     "type": "ransomware",
+     "pii": "possible",
+     "title": "‘본죽’ 운영사 본그룹, 랜섬웨어 공격…일부 매장 주문 차질",
+     "dup": false
+    },
+    {
      "org": "라라스윗",
      "date": "2026-12-14",
      "type": "misconfig",
@@ -6679,11 +6695,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "본그룹",
+     "org": "엘케이파트너스",
      "date": "2026-12-14",
-     "type": "ransomware",
-     "pii": "possible",
-     "title": "‘본죽’ 운영하는 본그룹, 랜섬웨어 공격받아… 일부 매장 운영 차질",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "엘케이파트너스, '롯데온 개인정보 유출' 공동소송 참여자 모집",
      "dup": false
     },
     {
@@ -6855,14 +6871,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "이나인페이",
-     "date": "2026-12-16",
-     "type": "hacking",
-     "pii": "none",
-     "title": "해킹 피해 반영했나…리서치알음 \"이나인페이 공모가 재산정해야\"",
-     "dup": true
-    },
-    {
      "org": "본죽",
      "date": "2026-12-16",
      "type": "ransomware",
@@ -6951,28 +6959,12 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "식약처",
-     "date": "2026-12-17",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "식약처, 개인정보 유출 공식 인정…AI 학습용 데이터 관리체계 재검토",
-     "dup": false
-    },
-    {
      "org": "SK쉴더스",
      "date": "2026-12-17",
      "type": "hacking",
      "pii": "none",
      "title": "SK쉴더스, 주요 보안사고 분석 결과 공개···공급망 침해 최다",
      "dup": true
-    },
-    {
-     "org": "울워스",
-     "date": "2026-12-17",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "울워스 사이버 공격, 당초 발표보다 훨씬 많은 데이터 유출… 연구원 주장",
-     "dup": false
     },
     {
      "org": "공주페이",
@@ -7036,6 +7028,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "KISA, 현대해상화재보험 제휴...중소기업 사이버 침해사고 지원",
+     "dup": false
+    },
+    {
+     "org": "울워스",
+     "date": "2026-12-17",
+     "type": "privacy_leak",
+     "pii": "possible",
+     "title": "울워스 고객정보 유출 의혹 확산",
      "dup": false
     },
     {
@@ -7159,14 +7159,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "네덜란드",
-     "date": "2026-12-18",
-     "type": "privacy_leak",
-     "pii": "possible",
-     "title": "네덜란드, 주당 500건 이상의 데이터 유출 기록",
-     "dup": false
-    },
-    {
      "org": "협력사",
      "date": "2026-12-18",
      "type": "hacking",
@@ -7239,14 +7231,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "반스앤노블",
-     "date": "2026-12-19",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "반스앤노블 고객 이름·연락처·주문 내역 유출... 상품 후기 맡은 외부 업체 해킹",
-     "dup": false
-    },
-    {
      "org": "갈라게임즈",
      "date": "2026-12-19",
      "type": "hacking",
@@ -7313,9 +7297,9 @@ window.SIT_TREND = {
     {
      "org": "산업인력공단",
      "date": "2026-12-20",
-     "type": "hacking",
+     "type": "privacy_leak",
      "pii": "confirmed",
-     "title": "산업인력공단 사이트도 해킹‥8만839명 개인정보 유출",
+     "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
      "dup": false
     }
    ],
