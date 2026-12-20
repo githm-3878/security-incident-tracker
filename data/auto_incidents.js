@@ -1,16 +1,136 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-20T16:56:26+09:00",
+ "generated_at": "2026-12-20T23:23:02+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
+  {
+   "id": "auto-2026-12-20-4fa6a088",
+   "org_name": "산업인력공단",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20 22:47",
+   "sources": [
+    {
+     "title": "산업인력공단 \"8만839명 구인·구직자 개인정보 유출\"…아이디·성명 등 9개 항목",
+     "publisher": "생생비즈플러스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xUE04bmUwdkQtaFJoVGpQSWVVWW82ZzVsZFVWX1BPVGNNWmRpaTRaM00zWURpX3FuazNDT2RCUloyY0FXVzBnTGg1NThmZWlBZElwRGNoMTEwdWFtbk5zQW5vdUU0VVQ5RWs4ZQ?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 22:47",
+     "aid": "13928f29420f"
+    },
+    {
+     "title": "산업인력공단 사이트도 해킹‥8만839명 개인정보 유출",
+     "publisher": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wTXk5aElBMDJiMWVQVkxSbWtaMFBhX0ljV001YlZjMFpqbU1RemMxdGVoV05SRmh4bDhsLXlxNXZEQXhvcW9aQXpXWXVIMFRmcTdTS2NNdnExbGFWblNKazN1U183RnU0TkE1d213MVQydTNxWWZJadIBeEFVX3lxTFBTRlBzMzUyOWJpOGJsWHJVSHhpYTlPN1VxeUo2bnlIRThYVlgzNDZHN2tsZGpTbnNqc21TM3dZZ1JMeS1pVVBOSF9Bdmt0OTFRSDVrLTNvbjk0NHpEQjl6LW5lRzRaNHY3N2ZIYWVsbGh2U3JzU2c1WA?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 21:58",
+     "aid": "c4f80dd11975"
+    }
+   ],
+   "org_sector": "public",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-20",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-20",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 80839,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (생생비즈플러스 2026-12-20). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "산업인력공단 \"8만839명 구인·구직자 개인정보 유출\"…아이디·성명 등 9개 항목",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “산업인력공단 \"8만839명 구인·구직자 개인정보 유출\"…아이디·성명 등 9개 항목” (생생비즈플러스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-20"
+  },
+  {
+   "id": "auto-2026-12-20-d2c2e85a",
+   "org_name": "한수원",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20 20:50",
+   "sources": [
+    {
+     "title": "한수원 해킹…전·현직 임직원 만 7천 명 개인정보 유출",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KTlZxQUM0LUdaOTdNMmF6NWxvVzNMcDJQMHViaXVMaDhOYjFRLTk1dWlFWjNXbXB5ZHNQWXVYd1hTUjkyVUZrdExpbFloaTQxaGlET3ZpSkZ5aGRzQzhuWTh4S2xTdw?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 20:50",
+     "aid": "7f68393fda64"
+    },
+    {
+     "title": "한수원 해킹으로 임직원 1만7천 명 개인정보 유출…\"원전 제어망은 안전\"",
+     "publisher": "KBC광주방송",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00WW5TbWxhWmZVNHczcmFXZlEzTHMxdE1GRTBjVDQzWnByM0xacmFQd2RpdDdES3hLd1BKYnlzZlB6bVhiTlE4WHM5NXVQSkFTYUxkc2VOdzJwOTE2ME03cQ?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 20:35",
+     "aid": "f1299e0397aa"
+    },
+    {
+     "title": "한수원, 직원 정보 일부 유출…\"원전 제어망은 해킹 불가\"(종합)",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3VHhFbXQzbWNFY29VajBwVnJ5OE9yVHNPRm1JYVU2TVpRcEdQSHl4UzNzOFZrQml1X1Fncng0LUZQVlc4bzBjZjhpYjIzd1c2R05lZnE3Zi1Fd0nSAWBBVV95cUxPTGRmZzdMWlItRlJWUG1HZ2hYTjhHbnV6LTFkcmlaRGxHMGZEVXNIWXFERmVENjFzM1V4Z28zeUNVOElBLUduV2UzTmJ6RTlyUVNQOXFNNEwwc3NOdy1KN0w?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 19:41",
+     "aid": "0e4afc5a83bf"
+    },
+    {
+     "title": "한수원, 해킹에 임직원 1만6993명 개인정보 유출…“원전 제어망 영향 없어”",
+     "publisher": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyVURFeGZCc1hKaF9UQ25saU9GdHEzcFhOeHdjS05RMkwxem9lVGpLdFpWUkVRREJsUFhRc2ZmNXpySE8zeDZKcHctQ29zZw?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 19:05",
+     "aid": "3c5e5a0ace15"
+    },
+    {
+     "title": "한수원, 해킹으로 임직원 정보 유출…“원전 제어망은 안뚫려”",
+     "publisher": "강원도민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QMHhzNi1lQUhxdmdBYUl3dHJjeFZFVGJhWTQ1RzQwcnlfTzM0ai1vclBsdmg3QjZKWEczdlgxUjlvWHg4WDUyRERwZEFFMzQtOGNETDIzR3I0OWpFQ3FjTzhOZ2dsbHM?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 17:42",
+     "aid": "2957e0438554"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-20",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-20",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 7000,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (KBS 뉴스 2026-12-20). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "한수원 해킹…전·현직 임직원 만 7천 명 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “한수원 해킹…전·현직 임직원 만 7천 명 개인정보 유출” (KBS 뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-20"
+  },
   {
    "id": "auto-2026-11-29-dc7eb8a6",
    "org_name": "우리은행",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20 15:04",
+   "last_seen": "2026-12-20 19:43",
    "sources": [
+    {
+     "title": "보안 투자 줄인 우리은행… 10월엔 막았던 해킹, 12월엔 뚫려",
+     "publisher": "뉴스피릿",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85Um9uYnZxbXVEZnk0Rl8waW5wNjVfcmRYUkUwSnZDUDAzZ3JHV3E5d0kwVEkxNERRZEZkWFh1S0pQZFRrUEFWS0NfR29pQ1lJMjVFMWJRWjk5TUxCcWhKbmRWZVlTVE5uZkRB?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 19:43",
+     "aid": "fab4fb13e92f"
+    },
     {
      "title": "우리은행 노조, 직원 정보 유출에 행장실 앞 농성…담당 임원 인사 요구",
      "publisher": "알티케이뉴스",
@@ -322,23 +442,15 @@ window.SIT_AUTO = {
      "published_date": "2026-12-17",
      "published_at": "2026-12-17 16:04",
      "aid": "13ea0c3417d0"
-    },
-    {
-     "title": "우리은행도 해킹 공격...개인정보 1만4천 건 유출",
-     "publisher": "YTN 사이언스",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUFQ4ZkRQMkJKdFJwZXRHNzdjdFJwcHF6X3FnZExyLS1oc0V6YVFnTWV4U1hxODI1S2pCNlliN1FiQi14NU9MMERGQ0hseTdTUFUybVc3RzhKR0FBM1RHX3hBTXdIRTJjTHQ4SERncE9ZRC1BdVBCR0dSMFdSUmdWX0h2SjBVLXFBMVQ4eQ?oc=5",
-     "published_date": "2026-12-17",
-     "published_at": "2026-12-17 16:01",
-     "aid": "d5f8d8cfa04c"
     }
    ],
    "org_sector": "finance",
    "incident_type": "hacking",
    "pii": "confirmed",
-   "occurred_date": "2026-12-13",
+   "occurred_date": "2026-12-17",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-13",
+   "disclosed_date": "2026-12-17",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": 14000,
@@ -347,8 +459,8 @@ window.SIT_AUTO = {
    "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (뉴닉 2026-12-18). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "우리은행 노조, 직원 정보 유출에 행장실 앞 농성…담당 임원 인사 요구",
-   "description": "구글 뉴스에서 자동 수집한 보도 98건을 하나의 사고로 묶었습니다. 최신 보도: “우리은행 노조, 직원 정보 유출에 행장실 앞 농성…담당 임원 인사 요구” (알티케이뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "보안 투자 줄인 우리은행… 10월엔 막았던 해킹, 12월엔 뚫려",
+   "description": "구글 뉴스에서 자동 수집한 보도 96건을 하나의 사고로 묶었습니다. 최신 보도: “보안 투자 줄인 우리은행… 10월엔 막았던 해킹, 12월엔 뚫려” (뉴스피릿). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-20"
   },
   {
@@ -357,8 +469,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-20 14:59",
+   "last_seen": "2026-12-20 15:52",
    "sources": [
+    {
+     "title": "웅진씽크빅 해킹 피해 어디까지…개인정보 유출 시스템 16곳",
+     "publisher": "미디어펜",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NZXBDcGMtVDZQYTJfOHJfRUoyRlRFXzV5S3FSWkNrVlVNVU9Pak9BRUVZN0hQRDg3am9GNXRDMjFjNU1wV2l2bG8ycUhrMXdFeHVYNtIBWEFVX3lxTE93c0UyUXFGSzJTT0d5UXYxbE50cUk5M3VfN3JBTFJQeklDZE5EaFg4RU1TcU5Sb2tISy14dkphaWxpT3hEVmRuWkFZVXFTY2hkZURDekhLbGg?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 15:52",
+     "aid": "a2463502c476"
+    },
     {
      "title": "웅진씽크빅, 또 개인정보 유출‥주민번호·아동 정보 등",
      "publisher": "MBC 뉴스",
@@ -670,23 +790,15 @@ window.SIT_AUTO = {
      "published_date": "2026-12-05",
      "published_at": "2026-12-05 19:46",
      "aid": "021aee6cbe53"
-    },
-    {
-     "title": "웅진씽크빅 해킹에 개인정보 212건 유출…고객·교사 정보 포함",
-     "publisher": "강원도민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qemI2X3FpRnBaVzBkblJoSnN4d1dyOWJaRThKNU5UMERub3I0ZVBLRllsZy1XX1l5YlVzcVkzVFQzOG5QMXZObm8tRDN2a3UxSmVWQ0ZJa2xhYWNndXBtd1U4ZEx6X2c?oc=5",
-     "published_date": "2026-12-05",
-     "published_at": "2026-12-05 19:35",
-     "aid": "fd3a428ba908"
     }
    ],
    "org_sector": "enterprise",
    "incident_type": "hacking",
    "pii": "confirmed",
-   "occurred_date": "2026-12-03",
+   "occurred_date": "2026-12-05",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-03",
+   "disclosed_date": "2026-12-05",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": 5441,
@@ -695,8 +807,8 @@ window.SIT_AUTO = {
    "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-12). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "웅진씽크빅, 또 개인정보 유출‥주민번호·아동 정보 등",
-   "description": "구글 뉴스에서 자동 수집한 보도 45건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅, 또 개인정보 유출‥주민번호·아동 정보 등” (MBC 뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "웅진씽크빅 해킹 피해 어디까지…개인정보 유출 시스템 16곳",
+   "description": "구글 뉴스에서 자동 수집한 보도 41건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅 해킹 피해 어디까지…개인정보 유출 시스템 16곳” (미디어펜). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-20"
   },
   {
@@ -872,6 +984,14 @@ window.SIT_AUTO = {
      "aid": "cdb86ed5652e"
     },
     {
+     "title": "4대 시중은행 모두 해킹 피해…금융권 보안 관리 비상",
+     "publisher": "세계비즈",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzRzVaejhEOXJVTGRrMnA0VHFaTkFwZEZRbnNuTU1yLS1HU0FYWTFBMVdqUVE2TUFoclM4bmtrSGNCb21CaFo3N2d2NW4ycUQ2UlZabnFKNnpMUlRw?oc=5",
+     "published_date": "2026-12-17",
+     "published_at": "2026-12-17 16:40",
+     "aid": "3233d869f5da"
+    },
+    {
      "title": "'국내 4대 시중은행' 모두 당했다…AI 해킹에 '뻥' 뚫린 방어체계",
      "publisher": "news.sbs.co.kr",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZlpwT0RvN3J2OGdUU2MtOGg3bi1KTWI3LXJDUkxrTVRFMHhra2xidGhVd0t4WURoZHRRZ3RaUHhHRHZiTFFKV21SM18zakRFbGZjNGk2Y01JQkZLUVVGMVRVQVItOHBCYmRGZGNHaVU5dGVCeUlRVUdpT3hfZUw5SlR5SkhtNFd2bThiUGNxRQ?oc=5",
@@ -920,7 +1040,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "10월엔 막아냈던 우리, 두 달 만에 뚫려···4대 시중은행 모두 해킹 피해",
-   "description": "구글 뉴스에서 자동 수집한 보도 9건을 하나의 사고로 묶었습니다. 최신 보도: “10월엔 막아냈던 우리, 두 달 만에 뚫려···4대 시중은행 모두 해킹 피해” (여성경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “10월엔 막아냈던 우리, 두 달 만에 뚫려···4대 시중은행 모두 해킹 피해” (여성경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-19"
   },
   {
@@ -1716,7 +1836,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "SC제일은행 해킹 비상…236명 계좌정보 노출, 고객 2명 자금 이체 시도까지",
-   "description": "구글 뉴스에서 자동 수집한 보도 55건을 하나의 사고로 묶었습니다. 최신 보도: “SC제일은행 해킹 비상…236명 계좌정보 노출, 고객 2명 자금 이체 시도까지” (제민일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 51건을 하나의 사고로 묶었습니다. 최신 보도: “SC제일은행 해킹 비상…236명 계좌정보 노출, 고객 2명 자금 이체 시도까지” (제민일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-18"
   },
   {
@@ -12335,8 +12455,48 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20 15:51",
+   "last_seen": "2026-12-20 20:30",
    "sources": [
+    {
+     "title": "준오헤어 고객 개인정보 유출…상품 주문·배송 정보도",
+     "publisher": "디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05T0xnN0VYbVdISE5XSEFZb25kbHUxOGpUUGRhVzZWWWRQOWpNcVZTUDJaZmVKcjJ0aWt0NUpMUVg4MExVbHNqdldqMVFRSGJscXFENlRvTmUtRFdwNVdjMG1QQ00?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 20:30",
+     "aid": "8789e44ea706"
+    },
+    {
+     "title": "준오헤어, 개인정보 유출…연락처·주소·주문 내역 포함",
+     "publisher": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pMUFwQTdjMlBndHMtSzlmbE9WRWdmaXlETUw4Y2pKd1NIbGx0VWtnOEExazhETm95Q0V3OUJFWDVoQ2xlZEUtdmt1Ym9uY2NqTXBucTNOQlFOaUJsU2pLb2QwNFAyR2E4SzRuM1RCc1fSAXRBVV95cUxNa0xlWUFHbV85b3ZaQjN0cEpzcXhWNXVqa3VYaXl4Y0x1dERuUTQxcEpwdkk0elZxeEVneGhSeFBPdXhMSXBncERCeWI4OWI1czR6aGNLMEZvdmJUZWtFUTk0emVjU2FMOUZzSVFxdS1RNTM1cg?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 17:44",
+     "aid": "0f5fda26fc00"
+    },
+    {
+     "title": "준오헤어 고객 개인정보 유출…이름·연락처·주소까지 빠졌다",
+     "publisher": "스페셜타임스",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80MmJENWNjdFVHRWZ5LTZBWTh5TGpfQXd5N3hMZk1ZbW5KcVEtSzJiTWhPc0lmNTBhRFBhS3l1VGVnTTdvT2xWVFhvRmdrV01RMWN0dHR1bHFaLUJZbXB3ZEp6OWZZS1J2YkJsekxVUXRSN1U?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 17:01",
+     "aid": "950fe4d045ca"
+    },
+    {
+     "title": "준오헤어 고객정보 털렸다…이름·연락처·주소 노출",
+     "publisher": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GNmxNZ0pQSFhxWXRqR09hVkNyNHB4N2IwUmplenZVNjlIbFpDc1lSWmtzdGJvSF8yZk5nOXVibjNBVlF4eXJtRllpRThjQjYxX3RESQ?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 16:28",
+     "aid": "05a837a57fd2"
+    },
+    {
+     "title": "준오헤어, 고객 개인정보 유출...이름·연락처 등 포함",
+     "publisher": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Kb3V0aTI0SjBtVEpWOHppTVQ5a2VJWDdmbUdsRG40cW5aQkYxcExqSlRxWk5mSVNPbTNmX2ZfZE5LSGF1cXJFNEx6clVYTl9BeURrWEdBenZjaW1XclRGQ2ZqUlA3dnctQWNWLXlOSQ?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 16:15",
+     "aid": "cb52a8801b5a"
+    },
     {
      "title": "준오헤어 고객 개인정보 유출…이름·연락처부터 배송지 주소까지",
      "publisher": "경기일보",
@@ -12393,8 +12553,8 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "준오헤어 고객 개인정보 유출…이름·연락처부터 배송지 주소까지",
-   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “준오헤어 고객 개인정보 유출…이름·연락처부터 배송지 주소까지” (경기일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "준오헤어 고객 개인정보 유출…상품 주문·배송 정보도",
+   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “준오헤어 고객 개인정보 유출…상품 주문·배송 정보도” (디지털데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-20"
   },
   {
@@ -12403,8 +12563,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20 15:20",
+   "last_seen": "2026-12-20 19:26",
    "sources": [
+    {
+     "title": "대기업 침해사고 보름 만에 68건…전년比 9.7배 '해킹 비상'",
+     "publisher": "시사매거진",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsTjNRMm9OSzhoZTRKcE1vdjBNRzd0cjlRd1o3WGVleDNNTVJPa1puYlpzYzltcUF5cy16SGU3cXFJbEw0bUR5d2p5SkNaVmhpWldYMU5GbWJDMnpkcm1SRFJB?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 19:26",
+     "aid": "afa7afa54ce0"
+    },
     {
      "title": "대기업도 해킹 안전지대 아니었다…보름간 침해사고 신고 68건, 전년의 9.7배",
      "publisher": "뉴스홈(newshome)",
@@ -12493,8 +12661,52 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "대기업도 해킹 안전지대 아니었다…보름간 침해사고 신고 68건, 전년의 9.7배",
-   "description": "구글 뉴스에서 자동 수집한 보도 9건을 하나의 사고로 묶었습니다. 최신 보도: “대기업도 해킹 안전지대 아니었다…보름간 침해사고 신고 68건, 전년의 9.7배” (뉴스홈(newshome)). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "대기업 침해사고 보름 만에 68건…전년比 9.7배 '해킹 비상'",
+   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “대기업 침해사고 보름 만에 68건…전년比 9.7배 '해킹 비상'” (시사매거진). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-20"
+  },
+  {
+   "id": "auto-2026-12-13-c6050ca1",
+   "org_name": "산업계",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-20 15:01",
+   "sources": [
+    {
+     "title": "산업계 '사이버 안전' 비상 … 대기업 최소 31곳 뚫렸다",
+     "publisher": "세이프타임즈",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iSzBwaG15QllOSXQtU0YxcXJQd1BIVHJidGlPR1Q2SVV0V0Rpc1ZaUTJfc0tHQkNNa2NiODdscndsZnZnRXJDWjdBaVNhd0FrdDc1TE5kdlYxOHp2RHpVbV9JMHJ6b293cktDeElCb9IBc0FVX3lxTFBoUXBDX1pnYmRwTk0tWnhkVUhkZDhQbWxKekZETlBxQXNiemZUaWRndXNlUVdEY29iaHBxRjE2ZXpzN25EQWtRM0sxMXRCbG9kb1EzRGc2QkhVYW1ENFk2RzM4a0RraUVKR25HR1V0S3dPWVU?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 15:01",
+     "aid": "2ac6b16150b2"
+    },
+    {
+     "title": "산업계 랜섬웨어 10건 중 7건이 '제조업' 집중…공급망 피해 확산",
+     "publisher": "https://www.2news.co.kr/",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKUUk0RGcxRG9Pa096SlNfMGFSTkkwZVZDWkRjZGM1YUJ5Vjlsam1fZS1HWWl6YlJCVkNNZk1XOXg3SXlOTVZuN00wTU5TNHRHUGZLQ0pKNTJkTlNBM25KcS1naFU4ckZq?oc=5",
+     "published_date": "2026-12-13",
+     "published_at": "2026-12-13 16:32",
+     "aid": "1e7696c92aa1"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "ransomware",
+   "pii": "none",
+   "occurred_date": "2026-12-13",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-13",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "산업계 '사이버 안전' 비상 … 대기업 최소 31곳 뚫렸다",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “산업계 '사이버 안전' 비상 … 대기업 최소 31곳 뚫렸다” (세이프타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-20"
   },
   {
@@ -14867,6 +15079,58 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "골프존카운티·골프존클라우드 잇따라 해킹…고객 연락처·라운드 일정·동반자 정보 유출 우려",
    "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “골프존카운티·골프존클라우드 잇따라 해킹…고객 연락처·라운드 일정·동반자 정보 유출 우려” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-18"
+  },
+  {
+   "id": "auto-2026-11-16-d14cb05e",
+   "org_name": "롯데카드",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-12-18 13:44",
+   "sources": [
+    {
+     "title": "롯데카드 개인정보 유출 손배소…정신적 손해 인정 여부 쟁점",
+     "publisher": "뉴스임팩트",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QNmtkd2d3M0p2bVlQdWNGck1qcllrOEc1THhBUjlqN0JlUEdkTTM1TlB2VURvQzdfbWIyNzM5RUNWRlRSbnkxNmppWjR5eG9RaTN5SU9PQzdNa3drSWRJcXdjczVUaEZJdkZuT3h4WWlZdw?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 13:44",
+     "aid": "4177d58c04a8"
+    },
+    {
+     "title": "롯데카드, 개인정보 유출 소송서 \"유출된 건 DB 아닌 로그파일\"",
+     "publisher": "뉴스드림",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WT3VPUGJyNDhpWkJvU01uSmhUblRqSlJRUUR1WXBJRHdEeVNENkstRDdSNXhvQndtRkRrNFJWOWJ4eHNyVWR1WXNUTFhSaUxrdFBmU3Q2S0JLMU9uSHVVblJUSWdSMlJrekE?oc=5",
+     "published_date": "2026-11-19",
+     "published_at": "2026-11-19 17:00",
+     "aid": "569e42a9cf21"
+    },
+    {
+     "title": "롯데카드, 3분기 누적 순익 5.4%↓…개인정보 유출 여파",
+     "publisher": "MTN 머니투데이방송",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DdWM0NGZwaUw2SVliQ3FsZ0VoNzA2UnFLVWhZZkxtSFV0MV9GcTEyd1drVElTVmZ6cHNNNGYxT292OTYxLXVFRGJZNWxtXzlaZUF2LTJnbGxfLWdBRjdn?oc=5",
+     "published_date": "2026-11-16",
+     "published_at": "2026-11-16 17:00",
+     "aid": "939295f83344"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-11-16",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-11-16",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "롯데카드 개인정보 유출 손배소…정신적 손해 인정 여부 쟁점",
+   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “롯데카드 개인정보 유출 손배소…정신적 손해 인정 여부 쟁점” (뉴스임팩트). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-18"
   },
   {
@@ -17318,6 +17582,146 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-15"
   },
   {
+   "id": "auto-2026-11-27-f167359c",
+   "org_name": "이나인페이",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-15 15:59",
+   "sources": [
+    {
+     "title": "해킹 뒤 보안 투자 계획 그대로 상장만 서두르는 '이나인페이'",
+     "publisher": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RN2hLbXcxUXZ0enpTTEQxajBkbFZwYktKcURuZ21ZY2VkMlZBUFJuQnlHODVueW4tSjZZd3VFX1JCbDBoWmI1dTd3RXI3SFBLZkxieFpQdmhvWFV5Wno5S0ZsSkQ?oc=5",
+     "published_date": "2026-12-15",
+     "published_at": "2026-12-15 15:59",
+     "aid": "4e207bc658ef"
+    },
+    {
+     "title": "이나인페이, 해킹 사고 25억 유출에도 희망 공모가 그대로…연간 실적 공개 전 확정 추진",
+     "publisher": "녹색경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBub3NjQ2NMQzlXbWt4Tlg0cWlSVUFyNzhMRXo3SDlBZWNOT1FNN3NESmk1UlJ6bUFvLXRJQ0pES3RKVmNodzJpOHQ2cnNILTBENUY4TUd2cHlhOVQ5TjUyUDJWaWk2eFl2?oc=5",
+     "published_date": "2026-12-10",
+     "published_at": "2026-12-10 16:28",
+     "aid": "aca1cb531811"
+    },
+    {
+     "title": "전혁구 이나인페이 대표, 25억 탈취 이어 고객정보 407건 유출 확인…상장 일정 보류",
+     "publisher": "CEO저널",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94MGxSSDRwRHZzTm1ZUDE5eHZZOHd4Z056eDRmNmdPa2FkRl9fZzY5MlNkYzZwa1hkaG4wTE5kTUJXRzU0Ujgyd1hqRHJ5UnFuR2h6VGFudlkxVzFYcTdkN0VmZkZvYWx4QXdJ0gFrQVVfeXFMT3gwbFJINHBEdnNObVlQMTl4dlk4d3hnTnp4NGY2Z09rYWRGX19nNjkyU2RjNnBrWGRobjBMTmRNQldHNTRSODJ3WGpEcnlScW5HaHpUYW52WTFXMVhxN2Q3RWZmRm9hbHhBd0k?oc=5",
+     "published_date": "2026-12-07",
+     "published_at": "2026-12-07 13:47",
+     "aid": "3488361775d7"
+    },
+    {
+     "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04VlpwYmk1Y0NQZFRhd284VXpOMkxlU01IS28wOS13VExxdlJkanZPak5Cb0lYM2t3WnA4eVVxYmZhbGlGeDZ0aG9PUkY5VE0ydlNUUDM4TFM0azNiQ2hfZUlHa3dCSlVnZ2djTg?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 23:50",
+     "aid": "c3b553fc66d2"
+    },
+    {
+     "title": "[데이터 사건파일] 이나인페이 해킹 25억 탈취, 코스닥 상장 앞두고 금감원 현장점검",
+     "publisher": "한국데이터경제신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6UWRFR0JCazJualhFd1FzbmdPc1JzQTNyYzBsczM2Y1RTQXdHallJbDIyLTE5RVgtcHNmaklfdmFSQnhmOXE0Q2ZlaDBOdWNvejdCQ292ZE1hd2VrLWg2N0hvcjhpWk1LdWFwc1d6R2rSAXRBVV95cUxOY2NHWkVra19OU1IzSXdNLS11RXVSUEo5NmVMSkg4cGpiaHFoTVhxZHl2YmhDX0NmWkpLM1l0dXBIVDdwbU5IRS1QQjIzMGV1eUVhSWNfblFkUGNiUjdRbFpRY1kxX0paNVBDcDlwQWxwRkc3Vw?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 06:10",
+     "aid": "9d7544bfddff"
+    },
+    {
+     "title": "25억 해킹 피해 이나인페이 “고객 돈 아닌 운영자금”",
+     "publisher": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zRXBKTndvd3ZkZ1VNa3V6dkd1X0tPYUtRZGFBLTFuTnpGaUdRSEZTbnJxclRlbzFxWHM5YXlWUG12NXEyQUtSMG9YTC0yRy03dkhPaG1GUGpwR1dNM3ZBSEc4Qk42Nm11QVBjb1ktR1LSAXRBVV95cUxNVGNPSFRKeUdHMVVOMUZDQXdNcU5rTmg0WFhiRUpXZzNoTGpVclpuQmxCS0UtZkVGd2pPak5zcnJpaVQ3bS00YTVNdFc4b1A5WUlZLVVQYU13dGdmMjdOdGtwRVhqdlR6M3h3Nmw1QkNOekMwXw?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 16:44",
+     "aid": "1c221f7b1964"
+    },
+    {
+     "title": "이나인페이, 25억원 유출 의혹에 \"운영자금…고객 자금 피해 없어\" 해명",
+     "publisher": "알파경제",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaRGQ3azRQRHNaOXJNT2xnSjBpek1IOEsxbE5rVE1LcGdZN0pLdmtmQk5DWVdsUFVVd01mRDFJanNZc09hZmNTeXV2bG1NcUw3b0NvV0dLRS1FU05rS0k0V2JrRDJrcEdpNE11eFpR?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 15:48",
+     "aid": "fd04047ac210"
+    },
+    {
+     "title": "이나인페이, 25억원 해킹 피해…\"무단 이체된 돈은 회사 운영자금\"",
+     "publisher": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc0czVHNlcEtZSEpkeTg4d0F3SGxieEZHN0JQV2tEU01kT3pYeGpfRUtqSXhuZTVVV2M1UnZrQU9faHU3WG9LTXB1UzM0Y2NLQjM5X3c0cUtCRnc3a0l3a0lHRFRfQnlRemFueTd5dXF0ZEQ4QUxoS0J5SFh6RVJMYQ?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 15:12",
+     "aid": "75ddbc03d0ca"
+    },
+    {
+     "title": "이나인페이, 해킹 유출 자금 '회사 돈' 해명…\"고객 피해 없다\"",
+     "publisher": "테크월드",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56bVlta1p2NTJmdXBYTlNlWnJlUXJPMzVab1lGcHJTM3RYTHhyMkFQNTBqLUt1Tks4TDFvazZxTjg2Nm1rU0hhZHlNN3QxS1VNY25ETE9tSHB0eU51X1Jva0RkWFl2Rkt2?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 14:39",
+     "aid": "490d2825c35d"
+    },
+    {
+     "title": "이나인페이 \"해킹 피해금은 회사 운영자금…고객 자금 피해無\"",
+     "publisher": "뉴스포스트",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3TG9kUU1SNnpQVkFtaDlZbmpXR2dYbG5QQzJzendJYXZaOEoxM2dSZGpXVndPa1l0ak50QkEtMXEtZWswaDE0OVpFcnRoMFEtRXFuWU5FQ2VKQU9feGpSRDNMQnJCNWRT?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 13:25",
+     "aid": "c2b8228377da"
+    },
+    {
+     "title": "이나인페이 \"보안사고 피해는 회사 운영자금…개인정보 유출 정황 없어\"",
+     "publisher": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EcXQ5Rno1TURaa1hWTUV6MUR6MGVEXzExREN1UVR0TEJYWjYyYjlBTW83UlJsMkdTU0p3dGYxZ21CTUFPdDVYR0hjUmwtZ01IQ2xaZlVuQUh6TzZpWW1HZUlFUFlxR0Rp0gFuQVVfeXFMUEJzSmR1MTBDU3pheWlWemJzYjNsYmdsSHdBMTZ0MURxU2Joai05d0cxM212NFJyVktyWXhWdU82RjlJUzctOHJ1VE5lR29naWpZXzd0RVhBeFpaT1VUendpcUN6NzdmYWFwX1JoWEE?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 13:16",
+     "aid": "8a6dbfc44820"
+    },
+    {
+     "title": "이나인페이 \"보안사고 피해는 회사 운영자금…개인정보 유출 정황 없어\" - 머니투데이",
+     "publisher": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EcXQ5Rno1TURaa1hWTUV6MUR6MGVEXzExREN1UVR0TEJYWjYyYjlBTW83UlJsMkdTU0p3dGYxZ21CTUFPdDVYR0hjUmwtZ01IQ2xaZlVuQUh6TzZpWW1HZUlFUFlxR0Rp0gFuQVVfeXFMUEJzSmR1MTBDU3pheWlWemJzYjNsYmdsSHdBMTZ0MURxU2Joai05d0cxM212NFJyVktyWXhWdU82RjlJUzctOHJ1VE5lR29naWpZXzd0RVhBeFpaT1VUendpcUN6NzdmYWFwX1JoWEE?oc=5",
+     "published_date": "2026-11-30",
+     "published_at": "2026-11-30 13:16",
+     "aid": "df980b8563ab"
+    },
+    {
+     "title": "'소액 해외송금업체' 이나인페이 해킹으로 자금 유출 피해, 금감원 현장점검",
+     "publisher": "비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sN2JWMTNYOF9ENHU5MTRNZzRlX29UUE9FRXpZQXRJOWgzZXZ1d0JJSHVaRFVFVjlSY3V1UzlYVDRqMGhnbjc5Vk5nTzlQM2Z5YldPQm1zT2w0dXB1NTk1QTlrWTVEaE1JMzZ4N3RLbGd6N3M?oc=5",
+     "published_date": "2026-11-27",
+     "published_at": "2026-11-27 20:16",
+     "aid": "310b4e6c5dee"
+    },
+    {
+     "title": "금감원, 이나인페이 해킹 사고 현장점검…피해 규모 파악 중",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SNmpZWGlJWXBoblQ2UTRJY05KV2VLVkZ6YXQ5RkVvSk1aMVBSMGx1SC1RRExvTl9acTJzc1diWWFFWnJLZFI0Q1pTbzlIVVhKck1Ja0l5el82QnBhV1VGdNIBeEFVX3lxTE9LcG1sRFZFcDhFTFp5eEFRZUYtVEgySWZBOHJlYnNWcEpya3pZeE9FVHgtdEEtMDJ1ejZFTUppdmR0aWJiTGhhblRFRTdfeWhnTWtsS0RMYVBwUnZtMzlvYzJFcHduTEhOZGRzaTZGR1hLeUpKekJZQQ?oc=5",
+     "published_date": "2026-11-27",
+     "published_at": "2026-11-27 14:36",
+     "aid": "5576eda67b27"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-11-27",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-11-27",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "해킹 뒤 보안 투자 계획 그대로 상장만 서두르는 '이나인페이'",
+   "description": "구글 뉴스에서 자동 수집한 보도 14건을 하나의 사고로 묶었습니다. 최신 보도: “해킹 뒤 보안 투자 계획 그대로 상장만 서두르는 '이나인페이'” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-15"
+  },
+  {
    "id": "auto-2026-12-14-a20c985e",
    "org_name": "한미약품",
    "org_subsector": null,
@@ -19010,42 +19414,6 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-13"
   },
   {
-   "id": "auto-2026-12-13-c6050ca1",
-   "org_name": "산업계",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13 16:32",
-   "sources": [
-    {
-     "title": "산업계 랜섬웨어 10건 중 7건이 '제조업' 집중…공급망 피해 확산",
-     "publisher": "https://www.2news.co.kr/",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKUUk0RGcxRG9Pa096SlNfMGFSTkkwZVZDWkRjZGM1YUJ5Vjlsam1fZS1HWWl6YlJCVkNNZk1XOXg3SXlOTVZuN00wTU5TNHRHUGZLQ0pKNTJkTlNBM25KcS1naFU4ckZq?oc=5",
-     "published_date": "2026-12-13",
-     "published_at": "2026-12-13 16:32",
-     "aid": "1e7696c92aa1"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "ransomware",
-   "pii": "none",
-   "occurred_date": "2026-12-13",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-13",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "산업계 랜섬웨어 10건 중 7건이 '제조업' 집중…공급망 피해 확산",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “산업계 랜섬웨어 10건 중 7건이 '제조업' 집중…공급망 피해 확산” (https://www.2news.co.kr/). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-13"
-  },
-  {
    "id": "auto-2026-12-06-efaae89b",
    "org_name": "LG엔솔",
    "org_subsector": null,
@@ -20683,138 +21051,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "[단독] 월패드 해킹 막는다더니…서울 아파트 안전진단 이행률 19%",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] 월패드 해킹 막는다더니…서울 아파트 안전진단 이행률 19%” (뉴스핌). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-10"
-  },
-  {
-   "id": "auto-2026-11-27-f167359c",
-   "org_name": "이나인페이",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-10 16:28",
-   "sources": [
-    {
-     "title": "이나인페이, 해킹 사고 25억 유출에도 희망 공모가 그대로…연간 실적 공개 전 확정 추진",
-     "publisher": "녹색경제신문",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBub3NjQ2NMQzlXbWt4Tlg0cWlSVUFyNzhMRXo3SDlBZWNOT1FNN3NESmk1UlJ6bUFvLXRJQ0pES3RKVmNodzJpOHQ2cnNILTBENUY4TUd2cHlhOVQ5TjUyUDJWaWk2eFl2?oc=5",
-     "published_date": "2026-12-10",
-     "published_at": "2026-12-10 16:28",
-     "aid": "aca1cb531811"
-    },
-    {
-     "title": "전혁구 이나인페이 대표, 25억 탈취 이어 고객정보 407건 유출 확인…상장 일정 보류",
-     "publisher": "CEO저널",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94MGxSSDRwRHZzTm1ZUDE5eHZZOHd4Z056eDRmNmdPa2FkRl9fZzY5MlNkYzZwa1hkaG4wTE5kTUJXRzU0Ujgyd1hqRHJ5UnFuR2h6VGFudlkxVzFYcTdkN0VmZkZvYWx4QXdJ0gFrQVVfeXFMT3gwbFJINHBEdnNObVlQMTl4dlk4d3hnTnp4NGY2Z09rYWRGX19nNjkyU2RjNnBrWGRobjBMTmRNQldHNTRSODJ3WGpEcnlScW5HaHpUYW52WTFXMVhxN2Q3RWZmRm9hbHhBd0k?oc=5",
-     "published_date": "2026-12-07",
-     "published_at": "2026-12-07 13:47",
-     "aid": "3488361775d7"
-    },
-    {
-     "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04VlpwYmk1Y0NQZFRhd284VXpOMkxlU01IS28wOS13VExxdlJkanZPak5Cb0lYM2t3WnA4eVVxYmZhbGlGeDZ0aG9PUkY5VE0ydlNUUDM4TFM0azNiQ2hfZUlHa3dCSlVnZ2djTg?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 23:50",
-     "aid": "c3b553fc66d2"
-    },
-    {
-     "title": "[데이터 사건파일] 이나인페이 해킹 25억 탈취, 코스닥 상장 앞두고 금감원 현장점검",
-     "publisher": "한국데이터경제신문",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6UWRFR0JCazJualhFd1FzbmdPc1JzQTNyYzBsczM2Y1RTQXdHallJbDIyLTE5RVgtcHNmaklfdmFSQnhmOXE0Q2ZlaDBOdWNvejdCQ292ZE1hd2VrLWg2N0hvcjhpWk1LdWFwc1d6R2rSAXRBVV95cUxOY2NHWkVra19OU1IzSXdNLS11RXVSUEo5NmVMSkg4cGpiaHFoTVhxZHl2YmhDX0NmWkpLM1l0dXBIVDdwbU5IRS1QQjIzMGV1eUVhSWNfblFkUGNiUjdRbFpRY1kxX0paNVBDcDlwQWxwRkc3Vw?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 06:10",
-     "aid": "9d7544bfddff"
-    },
-    {
-     "title": "25억 해킹 피해 이나인페이 “고객 돈 아닌 운영자금”",
-     "publisher": "IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zRXBKTndvd3ZkZ1VNa3V6dkd1X0tPYUtRZGFBLTFuTnpGaUdRSEZTbnJxclRlbzFxWHM5YXlWUG12NXEyQUtSMG9YTC0yRy03dkhPaG1GUGpwR1dNM3ZBSEc4Qk42Nm11QVBjb1ktR1LSAXRBVV95cUxNVGNPSFRKeUdHMVVOMUZDQXdNcU5rTmg0WFhiRUpXZzNoTGpVclpuQmxCS0UtZkVGd2pPak5zcnJpaVQ3bS00YTVNdFc4b1A5WUlZLVVQYU13dGdmMjdOdGtwRVhqdlR6M3h3Nmw1QkNOekMwXw?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 16:44",
-     "aid": "1c221f7b1964"
-    },
-    {
-     "title": "이나인페이, 25억원 유출 의혹에 \"운영자금…고객 자금 피해 없어\" 해명",
-     "publisher": "알파경제",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaRGQ3azRQRHNaOXJNT2xnSjBpek1IOEsxbE5rVE1LcGdZN0pLdmtmQk5DWVdsUFVVd01mRDFJanNZc09hZmNTeXV2bG1NcUw3b0NvV0dLRS1FU05rS0k0V2JrRDJrcEdpNE11eFpR?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 15:48",
-     "aid": "fd04047ac210"
-    },
-    {
-     "title": "이나인페이, 25억원 해킹 피해…\"무단 이체된 돈은 회사 운영자금\"",
-     "publisher": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc0czVHNlcEtZSEpkeTg4d0F3SGxieEZHN0JQV2tEU01kT3pYeGpfRUtqSXhuZTVVV2M1UnZrQU9faHU3WG9LTXB1UzM0Y2NLQjM5X3c0cUtCRnc3a0l3a0lHRFRfQnlRemFueTd5dXF0ZEQ4QUxoS0J5SFh6RVJMYQ?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 15:12",
-     "aid": "75ddbc03d0ca"
-    },
-    {
-     "title": "이나인페이, 해킹 유출 자금 '회사 돈' 해명…\"고객 피해 없다\"",
-     "publisher": "테크월드",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56bVlta1p2NTJmdXBYTlNlWnJlUXJPMzVab1lGcHJTM3RYTHhyMkFQNTBqLUt1Tks4TDFvazZxTjg2Nm1rU0hhZHlNN3QxS1VNY25ETE9tSHB0eU51X1Jva0RkWFl2Rkt2?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 14:39",
-     "aid": "490d2825c35d"
-    },
-    {
-     "title": "이나인페이 \"해킹 피해금은 회사 운영자금…고객 자금 피해無\"",
-     "publisher": "뉴스포스트",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3TG9kUU1SNnpQVkFtaDlZbmpXR2dYbG5QQzJzendJYXZaOEoxM2dSZGpXVndPa1l0ak50QkEtMXEtZWswaDE0OVpFcnRoMFEtRXFuWU5FQ2VKQU9feGpSRDNMQnJCNWRT?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 13:25",
-     "aid": "c2b8228377da"
-    },
-    {
-     "title": "이나인페이 \"보안사고 피해는 회사 운영자금…개인정보 유출 정황 없어\"",
-     "publisher": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EcXQ5Rno1TURaa1hWTUV6MUR6MGVEXzExREN1UVR0TEJYWjYyYjlBTW83UlJsMkdTU0p3dGYxZ21CTUFPdDVYR0hjUmwtZ01IQ2xaZlVuQUh6TzZpWW1HZUlFUFlxR0Rp0gFuQVVfeXFMUEJzSmR1MTBDU3pheWlWemJzYjNsYmdsSHdBMTZ0MURxU2Joai05d0cxM212NFJyVktyWXhWdU82RjlJUzctOHJ1VE5lR29naWpZXzd0RVhBeFpaT1VUendpcUN6NzdmYWFwX1JoWEE?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 13:16",
-     "aid": "8a6dbfc44820"
-    },
-    {
-     "title": "이나인페이 \"보안사고 피해는 회사 운영자금…개인정보 유출 정황 없어\" - 머니투데이",
-     "publisher": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EcXQ5Rno1TURaa1hWTUV6MUR6MGVEXzExREN1UVR0TEJYWjYyYjlBTW83UlJsMkdTU0p3dGYxZ21CTUFPdDVYR0hjUmwtZ01IQ2xaZlVuQUh6TzZpWW1HZUlFUFlxR0Rp0gFuQVVfeXFMUEJzSmR1MTBDU3pheWlWemJzYjNsYmdsSHdBMTZ0MURxU2Joai05d0cxM212NFJyVktyWXhWdU82RjlJUzctOHJ1VE5lR29naWpZXzd0RVhBeFpaT1VUendpcUN6NzdmYWFwX1JoWEE?oc=5",
-     "published_date": "2026-11-30",
-     "published_at": "2026-11-30 13:16",
-     "aid": "df980b8563ab"
-    },
-    {
-     "title": "'소액 해외송금업체' 이나인페이 해킹으로 자금 유출 피해, 금감원 현장점검",
-     "publisher": "비즈니스포스트",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sN2JWMTNYOF9ENHU5MTRNZzRlX29UUE9FRXpZQXRJOWgzZXZ1d0JJSHVaRFVFVjlSY3V1UzlYVDRqMGhnbjc5Vk5nTzlQM2Z5YldPQm1zT2w0dXB1NTk1QTlrWTVEaE1JMzZ4N3RLbGd6N3M?oc=5",
-     "published_date": "2026-11-27",
-     "published_at": "2026-11-27 20:16",
-     "aid": "310b4e6c5dee"
-    },
-    {
-     "title": "금감원, 이나인페이 해킹 사고 현장점검…피해 규모 파악 중",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SNmpZWGlJWXBoblQ2UTRJY05KV2VLVkZ6YXQ5RkVvSk1aMVBSMGx1SC1RRExvTl9acTJzc1diWWFFWnJLZFI0Q1pTbzlIVVhKck1Ja0l5el82QnBhV1VGdNIBeEFVX3lxTE9LcG1sRFZFcDhFTFp5eEFRZUYtVEgySWZBOHJlYnNWcEpya3pZeE9FVHgtdEEtMDJ1ejZFTUppdmR0aWJiTGhhblRFRTdfeWhnTWtsS0RMYVBwUnZtMzlvYzJFcHduTEhOZGRzaTZGR1hLeUpKekJZQQ?oc=5",
-     "published_date": "2026-11-27",
-     "published_at": "2026-11-27 14:36",
-     "aid": "5576eda67b27"
-    }
-   ],
-   "org_sector": "finance",
-   "incident_type": "hacking",
-   "pii": "none",
-   "occurred_date": "2026-11-27",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-11-27",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "이나인페이, 해킹 사고 25억 유출에도 희망 공모가 그대로…연간 실적 공개 전 확정 추진",
-   "description": "구글 뉴스에서 자동 수집한 보도 13건을 하나의 사고로 묶었습니다. 최신 보도: “이나인페이, 해킹 사고 25억 유출에도 희망 공모가 그대로…연간 실적 공개 전 확정 추진” (녹색경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-10"
   },
   {
@@ -27112,50 +27348,6 @@ window.SIT_AUTO = {
    "summary": "웰컴페이먼츠·KIS정보통신서도 개인정보 유출",
    "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “웰컴페이먼츠·KIS정보통신서도 개인정보 유출” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-11-24"
-  },
-  {
-   "id": "auto-2026-11-16-d14cb05e",
-   "org_name": "롯데카드",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-19 17:00",
-   "sources": [
-    {
-     "title": "롯데카드, 개인정보 유출 소송서 \"유출된 건 DB 아닌 로그파일\"",
-     "publisher": "뉴스드림",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WT3VPUGJyNDhpWkJvU01uSmhUblRqSlJRUUR1WXBJRHdEeVNENkstRDdSNXhvQndtRkRrNFJWOWJ4eHNyVWR1WXNUTFhSaUxrdFBmU3Q2S0JLMU9uSHVVblJUSWdSMlJrekE?oc=5",
-     "published_date": "2026-11-19",
-     "published_at": "2026-11-19 17:00",
-     "aid": "569e42a9cf21"
-    },
-    {
-     "title": "롯데카드, 3분기 누적 순익 5.4%↓…개인정보 유출 여파",
-     "publisher": "MTN 머니투데이방송",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DdWM0NGZwaUw2SVliQ3FsZ0VoNzA2UnFLVWhZZkxtSFV0MV9GcTEyd1drVElTVmZ6cHNNNGYxT292OTYxLXVFRGJZNWxtXzlaZUF2LTJnbGxfLWdBRjdn?oc=5",
-     "published_date": "2026-11-16",
-     "published_at": "2026-11-16 17:00",
-     "aid": "939295f83344"
-    }
-   ],
-   "org_sector": "finance",
-   "incident_type": "privacy_leak",
-   "pii": "confirmed",
-   "occurred_date": "2026-11-16",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-11-16",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "롯데카드, 개인정보 유출 소송서 \"유출된 건 DB 아닌 로그파일\"",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “롯데카드, 개인정보 유출 소송서 \"유출된 건 DB 아닌 로그파일\"” (뉴스드림). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-11-19"
   },
   {
    "id": "auto-2026-11-17-24d3308e",
