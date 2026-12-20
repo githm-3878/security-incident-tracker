@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-20T07:58:10+09:00",
+ "generated_at": "2026-12-20T10:50:52+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5937,6 +5937,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "엔피코어",
+     "date": "2026-11-11",
+     "type": "hacking",
+     "pii": "none",
+     "title": "엔피코어, 방콕서 AI 악용 사이버공격 대응 전략 공유",
+     "dup": false
+    },
+    {
      "org": "GS건설",
      "date": "2026-11-11",
      "type": "hacking",
@@ -6014,14 +6022,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "레고랜드서 고객 개인정보 유출 사태… 연간권 바코드까지 털려",
-     "dup": false
-    },
-    {
-     "org": "서울시설공단",
-     "date": "2026-11-18",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "이영남 시의원 \"서울시설공단, 따릉이 개인정보 유출…책임 회피 논란 가중\"",
      "dup": false
     },
     {
@@ -6169,6 +6169,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "AI發",
+     "date": "2026-11-24",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "AI發 사이버 공격 진화… 개인정보 유출 사태 ‘이제 시작’",
+     "dup": false
+    },
+    {
      "org": "하나저축은행",
      "date": "2026-11-24",
      "type": "hacking",
@@ -6190,14 +6198,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "디지털자산업자, 해킹 피해 과실 없어도 배상…금융사 수준 규제",
-     "dup": false
-    },
-    {
-     "org": "AI發",
-     "date": "2026-11-24",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "AI發 사이버 공격 진화… 개인정보 유출 사태 ‘이제 시작’",
      "dup": false
     },
     {
@@ -6418,7 +6418,7 @@ window.SIT_TREND = {
     }
    ],
    "count": 63,
-   "pii": 46
+   "pii": 45
   },
   "2026-12": {
    "orgs": [
@@ -6615,11 +6615,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "LG전자",
+     "org": "기아샵",
      "date": "2026-12-11",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "LG CNS·LG엔솔 6일, LG전자 8일…해킹 신고 ‘이틀 차’ 이유는",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
      "dup": false
     },
     {
@@ -6631,11 +6631,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "기아샵",
+     "org": "LG전자",
      "date": "2026-12-11",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "LG CNS·LG엔솔 6일, LG전자 8일…해킹 신고 ‘이틀 차’ 이유는",
      "dup": false
     },
     {
@@ -6783,6 +6783,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "제주도시가스",
+     "date": "2026-12-14",
+     "type": "ransomware",
+     "pii": "possible",
+     "title": "제주도시가스 해킹에 개인정보 유출 및 2차 피해 우려",
+     "dup": false
+    },
+    {
      "org": "한미사이언스",
      "date": "2026-12-14",
      "type": "privacy_leak",
@@ -6818,7 +6826,7 @@ window.SIT_TREND = {
      "org": "한미",
      "date": "2026-12-14",
      "type": "hacking",
-     "pii": "confirmed",
+     "pii": "possible",
      "title": "대웅 이어 한미도… 제약업계 사이버 공격 유출 우려 잇따라",
      "dup": false
     },
@@ -6839,19 +6847,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "제주도시가스",
-     "date": "2026-12-14",
-     "type": "ransomware",
-     "pii": "possible",
-     "title": "[주요 단신] 제주도시가스 랜섬웨어 공격…고객 개인정보 유출 가능성 외",
-     "dup": false
-    },
-    {
      "org": "국가기관",
      "date": "2026-12-14",
      "type": "hacking",
      "pii": "confirmed",
      "title": "국가기관도 해킹에 속수무책…외국인 1.2만명 정보 유출",
+     "dup": false
+    },
+    {
+     "org": "KCC정보통신",
+     "date": "2026-12-15",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "KCC정보통신·한싹도 랜섬웨어 명단에…보안 솔루션 업체 피해 여부 촉각",
      "dup": false
     },
     {
@@ -6879,20 +6887,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "더존비즈온",
-     "date": "2026-12-15",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위",
-     "dup": true
-    },
-    {
      "org": "인천공항보안",
      "date": "2026-12-15",
      "type": "ransomware",
      "pii": "possible",
      "title": "인천공항보안, 랜섬웨어 공격에 비상…전·현직 직원 개인정보 유출 우려",
      "dup": false
+    },
+    {
+     "org": "더존비즈온",
+     "date": "2026-12-16",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "인천공항 보안 자회사 서버 '랜섬웨어' 감염…더존비즈온과 피해 파악중",
+     "dup": true
     },
     {
      "org": "스테이폴리오",
@@ -7143,14 +7151,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "부킹닷컴",
-     "date": "2026-12-18",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "부킹닷컴 본인확인 위탁사 침해…신분증 정보·인증용 이미지 노출 가능성",
-     "dup": false
-    },
-    {
      "org": "범정부",
      "date": "2026-12-18",
      "type": "hacking",
@@ -7311,16 +7311,32 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "웹젠",
+     "date": "2026-12-19",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "웹젠 ‘뮤 모나크’ 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
+     "dup": false
+    },
+    {
      "org": "데이터",
      "date": "2026-12-19",
      "type": "privacy_leak",
      "pii": "possible",
      "title": "데이터 유출로 벨기에 납세자 60만 명이 피해를 입었습니다.",
      "dup": true
+    },
+    {
+     "org": "대기업",
+     "date": "2026-12-20",
+     "type": "hacking",
+     "pii": "none",
+     "title": "대기업 침해사고 신고 작년보다 9.7배 폭증…'AI 화이트해커법' 추진",
+     "dup": false
     }
    ],
-   "count": 106,
-   "pii": 73
+   "count": 108,
+   "pii": 72
   }
  }
 };
