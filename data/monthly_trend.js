@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-20T10:50:52+09:00",
+ "generated_at": "2026-12-20T16:57:46+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6025,6 +6025,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "서울시설공단",
+     "date": "2026-11-18",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "이영남 시의원 \"서울시설공단, 따릉이 개인정보 유출…책임 회피 논란 가중\"",
+     "dup": false
+    },
+    {
      "org": "SK쉴더스",
      "date": "2026-11-18",
      "type": "ransomware",
@@ -6249,6 +6257,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "가상자산업자",
+     "date": "2026-11-25",
+     "type": "hacking",
+     "pii": "none",
+     "title": "가상자산업자 '해킹피해' 과실 없어도 배상한다",
+     "dup": false
+    },
+    {
      "org": "팸텍",
      "date": "2026-11-26",
      "type": "ransomware",
@@ -6417,8 +6433,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 63,
-   "pii": 45
+   "count": 65,
+   "pii": 46
   },
   "2026-12": {
    "orgs": [
@@ -6429,14 +6445,6 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "레진코믹스 해킹으로 개인정보 유출…회원 ID부터 환불계좌정보·상담 이력까지",
      "dup": false
-    },
-    {
-     "org": "삼성증권",
-     "date": "2026-12-03",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "삼성증권, 정보 유출 고객에 3만원 지급·보상보험 무료 가입",
-     "dup": true
     },
     {
      "org": "NH투자증권",
@@ -6452,14 +6460,6 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
-     "dup": false
-    },
-    {
-     "org": "웅진씽크빅",
-     "date": "2026-12-05",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
      "dup": false
     },
     {
@@ -6551,11 +6551,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "코웨이",
-     "date": "2026-12-10",
+     "org": "웅진그룹 계열사",
+     "date": "2026-12-09",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "코웨이 고객 7만8천명 개인정보 유출…코웨이 “머리 숙여 사과”",
+     "title": "웅진그룹 계열사 잇단 해킹…웅진프리드라이프 침해사고 발생, 개인정보 유출 조사",
      "dup": false
     },
     {
@@ -6572,6 +6572,14 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
+     "dup": false
+    },
+    {
+     "org": "코웨이",
+     "date": "2026-12-10",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "코웨이 해킹으로 고객 7만 8,000명 개인정보 유출…모바일 주문 시스템 인증 취약점 악용",
      "dup": false
     },
     {
@@ -6647,14 +6655,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "LG",
-     "date": "2026-12-12",
-     "type": "hacking",
-     "pii": "none",
-     "title": "LG·삼성 잇단 침해 정황...해커들은 왜 VDI를 노리나",
-     "dup": false
-    },
-    {
      "org": "믹스패널",
      "date": "2026-12-12",
      "type": "hacking",
@@ -6663,11 +6663,27 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "소개팅",
+     "date": "2026-12-12",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "소개팅 앱 아만다, 가입한 적 없는 비회원 개인정보까지 유출 확인",
+     "dup": false
+    },
+    {
      "org": "삼성",
      "date": "2026-12-12",
      "type": "hacking",
      "pii": "confirmed",
      "title": "삼성은 해킹을 당해 내부 데이터가 유출되었습니다.",
+     "dup": false
+    },
+    {
+     "org": "웅진씽크빅",
+     "date": "2026-12-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "웅진씽크빅 \"고객·직원 개인정보 5400여건 유출\"",
      "dup": false
     },
     {
@@ -6759,11 +6775,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "쿠팡",
+     "date": "2026-12-14",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "개인정보위원장, 쿠팡 등 플랫폼 대표 만나... “AI 시대 개인정보 유출 사전예방 논의”",
+     "dup": false
+    },
+    {
      "org": "다올투자증권",
      "date": "2026-12-14",
      "type": "hacking",
      "pii": "none",
-     "title": "다올투자증권 홈페이지 해킹 시도…\"고객정보 유출은 없어\"",
+     "title": "다올투자증권, 해킹 시도에 홈페이지 서비스 중단…\"고객정보 유출 없어\"",
      "dup": false
     },
     {
@@ -7059,7 +7083,7 @@ window.SIT_TREND = {
      "date": "2026-12-17",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "SC제일은행도 뚫렸다…고객 236명 계좌번호 유출",
+     "title": "SC제일은행도 해킹…인터넷뱅킹 서비스에서 고객 236명 정보유출(종합)",
      "dup": false
     },
     {
@@ -7068,14 +7092,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "티머니모빌리티, 해킹 피해 발생…결제내역 8만6000여건 유출",
-     "dup": false
-    },
-    {
-     "org": "메이크샵",
-     "date": "2026-12-17",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "메이크샵, 고객사 일부 회원정보 유출 확인",
      "dup": false
     },
     {
@@ -7127,6 +7143,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "삼성증권",
+     "date": "2026-12-17",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "삼성증권도 해킹 피해…8천여명 개인정보 유출",
+     "dup": true
+    },
+    {
      "org": "마트페이",
      "date": "2026-12-18",
      "type": "hacking",
@@ -7148,6 +7172,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "중대사고시 '해커 무력화 협의체' 구성…해킹범죄 법정형 2배로",
+     "dup": false
+    },
+    {
+     "org": "한패스",
+     "date": "2026-12-18",
+     "type": "hacking",
+     "pii": "none",
+     "title": "[더벨]한패스, AI 해킹 대응 경과 공개 \"자금 피해 없었다\"",
      "dup": false
     },
     {
@@ -7333,10 +7365,34 @@ window.SIT_TREND = {
      "pii": "none",
      "title": "대기업 침해사고 신고 작년보다 9.7배 폭증…'AI 화이트해커법' 추진",
      "dup": false
+    },
+    {
+     "org": "아동",
+     "date": "2026-12-20",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "아동 개인정보까지 털렸다…커지는 웅진씽크빅 유출 파장",
+     "dup": false
+    },
+    {
+     "org": "준오헤어",
+     "date": "2026-12-20",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "준오헤어 고객정보 유출…이름·연락처·주문 내역 포함",
+     "dup": false
+    },
+    {
+     "org": "팬박스",
+     "date": "2026-12-20",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "팬박스 해킹…기존 회원 전원 개인정보 유출 대상, 관리자 평문 비밀번호까지 노출",
+     "dup": false
     }
    ],
-   "count": 108,
-   "pii": 72
+   "count": 113,
+   "pii": 77
   }
  }
 };
