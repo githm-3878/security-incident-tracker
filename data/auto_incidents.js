@@ -1,8 +1,44 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-21T23:56:25+09:00",
+ "generated_at": "2026-12-22T07:31:21+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
+  {
+   "id": "auto-2026-12-22-ca1af20a",
+   "org_name": "코나미",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22 01:37",
+   "sources": [
+    {
+     "title": "코나미 '코나미 스타일' 해킹… 고객정보 최대 224만건 유출 우려",
+     "publisher": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEsyU09Tazh6dmNubWQzVjBTMkdFM09PWWk2ekZvV3IzM0NoWlRFUng1SjFYSDhDWEhib3lTc2ZQdnU1MFNGME1oRkY5ZWNYZm1ucGlwUHY5Z3gtX2ltMV9RRWpSdUVBY2diSjJtaHRBVVRtUnZhUE1tNURBVzZRX0JzTEdRYm9DMExTVWF5TWhXQ01RLURQX2g3QldXbndrTHl2ZHpMUmIyQXZ4NWc?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 01:37",
+     "aid": "5eac53d01c5e"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-22",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-22",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 2240000,
+   "leak_unit": "건",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (CEO Economy 2026-12-22). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "코나미 '코나미 스타일' 해킹… 고객정보 최대 224만건 유출 우려",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “코나미 '코나미 스타일' 해킹… 고객정보 최대 224만건 유출 우려” (CEO Economy). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-22"
+  },
   {
    "id": "auto-2026-12-21-5f454560",
    "org_name": "현대차증권",
@@ -50,6 +86,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-21",
      "published_at": "2026-12-21 19:04",
      "aid": "152c478fa368"
+    },
+    {
+     "title": "현대차증권, 해킹 사고 발생…고객 1만9225명 정보 유출",
+     "publisher": "딜사이트",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VMW51aXEzR0FkRDJOOG8yX25jU096eG15NTd5R2pWWlNoSVBGdkZYQ2JhUGtKNGxOcUFuY2FhNVRuTklGWlVMZnFJaDBSSFk?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 18:47",
+     "aid": "7756b691ee0a"
     },
     {
      "title": "현대차증권도 해킹 사고 발생...1만9225명 고객 정보 유출",
@@ -220,6 +264,14 @@ window.SIT_AUTO = {
      "aid": "6b7f729f8821"
     },
     {
+     "title": "현대차증권도 해킹 피해…고객 1만9225명 개인정보 유출",
+     "publisher": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SSzN6dWFvUlVwYTRyZ19ETWVoTnFyVk1EZzUxaUc1RjhOaUdvcHNJbGRjbjgxdW8wdElSbDJ2WDlpNjB4WnpILUdnMWM1cGxmMVE?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 15:25",
+     "aid": "35c36c7053f9"
+    },
+    {
      "title": "현대차증권 모바일 웹 해킹, 1만9225명 유출…보안투자 30억 최하위권",
      "publisher": "알파경제",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rajdLWlh3X3FyTkFDSmdiSzBZQktlbDJpX05nZUVRMjRSSkN2ZGZJR1h5Nk9qM3gtbEs1Ykl2ZFV4eEMtalkzOXhxWjE1dFlIRWFKTmttLXNJbTRWTU13bjhoNE81YUNJOFE5STh3?oc=5",
@@ -242,6 +294,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-21",
      "published_at": "2026-12-21 15:18",
      "aid": "31b16a85eba4"
+    },
+    {
+     "title": "현대차증권 해킹 공격…고객 1만9000여명 개인정보 유출",
+     "publisher": "딜라이트닷넷",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6VGt0RDc0bnUxaGNlMzZkX0VCd2hOenBvbGtHQ21KWXdPS2RPYW9iNms4dnA3encxdUZzMGZCZ3dUT2FwWHJaaFlYcV9YaEtJYmFaTy1GUHVDT3oweUloN1pKcGZ0MTRqbkFpY2JR0gFyQVVfeXFMTXJ2V3ZRU1o5Z0tINkZscHgweVpoTTYzMHJvYmJDdVZxdDNYbldONnEzbkFEbHpCTnoxQlU2NzAwTWdMaXZvV2EzRkZYV0lnbkx6enBlOFBGY1Vqb0c5amFtZF9ESmJ0MmFXZkhTUmZ1aXVn?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 15:17",
+     "aid": "37eaf32cafc4"
     },
     {
      "title": "현대차증권, 외부 해킹 시도로 개인정보 유출... 긴급 차단·보상 추진",
@@ -284,6 +344,14 @@ window.SIT_AUTO = {
      "aid": "37766f6a8775"
     },
     {
+     "title": "현대차증권도 뚫렸다…고객 1만9225명 개인정보 유출",
+     "publisher": "조세일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYbXE1dmotSHd4YjhHT3ZOR25KZUhKdlNBVjU4all6Y2ZDeDZCSndFUjcxZE15bVF2NHJHbkVVYnQ5VGk1Qnp5dzFQR2dVak1mX3N6M3BNb0hzdk9UYUc5RlVtTHFYNHVNVFpQVVVEVQ?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 15:00",
+     "aid": "aa7232073bc2"
+    },
+    {
      "title": "현대차증권, 해킹으로 고객 1만9225명 개인정보 유출",
      "publisher": "매일일보",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05NFhMRjllbFpLNnF2c0FTbzUzcGpjR2h3TkdQbWZSQWp6LVE2MDdSNE5NcFpvUDhlMjBrUUdhRTJELWdzOGRIOGcwdW5HMVhOYXBKZnpGUUZwMWRJcUVTd0dGYTU?oc=5",
@@ -298,38 +366,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-21",
      "published_at": "2026-12-21 14:55",
      "aid": "182b95ac9251"
-    },
-    {
-     "title": "현대차증권 해킹에 1만9225명 고객정보 유출",
-     "publisher": "서울경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByVzVNWW1DV3ZEY1I2eHRWbG9IQ0VqX1MzUEtGYXdBcnJkdGFDdWI5NENxUktpZWozWGNkM3FoYUUzRDlQcFowbUFmRWFXWE5ITFRONUo2aS1DN0xDRE1ubFdNaTc?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 14:50",
-     "aid": "3ce371e438cf"
-    },
-    {
-     "title": "현대차증권도 고객 1만9225명 정보 유출…ID·계좌번호·주소 노출",
-     "publisher": "마이데일리",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKM1l0UllHYjV1VTBybXRxOFR3dThOS053MzdJS0ZldzV0VDZJUm1xb1dsTkFjVS1hYnR3NnhiMzhOa05ySjk0SW9UYkxTRHlYN3BfNUNsZVlkaW82N1JBOGZDN1BVUQ?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 14:49",
-     "aid": "0f0d363cb9d9"
-    },
-    {
-     "title": "현대차증권, 고객 1만9225명 개인정보 유출…계좌번호 등 11개 항목",
-     "publisher": "뉴스저널리즘",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BaFFhajFwNVhrcF9Za211UVFMcWt0c2U5X2lrazV3anJQVTE2MS1XSmk5WTRvTXg0dnJFaFotMHR1YV9DaTZ3SWZqTC1tY0NIVEVXbTVLN2RHSW91MnBxbkE0bk1Ka3lnaHcw?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 14:48",
-     "aid": "dfa229a24771"
-    },
-    {
-     "title": "현대차증권도 뚫렸다···고객정보 1.9만명 유출",
-     "publisher": "이뉴스투데이",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tUWxRRVdmdkRDbE1NOWxSZVhlS2dRSk5EMER5ZUQyWk1kS2dRa09jS3VHeTd1TFdvZmlEUVh5cUU5ZmN3My01TXJCZTlCeHFXZk1uczIxaUNXcXh2UDBhbGFWMGsySkhLQmtsT3p1WjLSAXRBVV95cUxNb1oxM0NMRi1PLWhZU3dMV0JFLWJPQjl4dHBPcFNEUllCZTRzVTduMU1vaU9ueXJiU2hFVUxlb0JBblJPU2FXODV0Sl8yNEpyeWRzZG9NbENNM0ZZcEhNdFlRZzRjSHdoY0kybDJRbGZ4LVNOSw?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 14:40",
-     "aid": "3e85beb10bc0"
     }
    ],
    "org_sector": "finance",
@@ -348,7 +384,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "현대차증권도 해킹…고객 1.9만명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 67건을 하나의 사고로 묶었습니다. 최신 보도: “현대차증권도 해킹…고객 1.9만명 정보 유출” (연합뉴스TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 69건을 하나의 사고로 묶었습니다. 최신 보도: “현대차증권도 해킹…고객 1.9만명 정보 유출” (연합뉴스TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-21"
   },
   {
@@ -892,6 +928,14 @@ window.SIT_AUTO = {
      "aid": "5d010902471b"
     },
     {
+     "title": "결국 우리은행마저 뚫렸다…4대 은행 모두 AI 해킹 피해",
+     "publisher": "이지경제",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12dDZNSjNqR3B1VXlESjVaSFFXQ2phMHhDZjJzck9EdWZCWEIxaHFUWGJxZEZfd0NfZWZHNXBwSU0zY21Sb0N6WGZMejJ6aG1kcEZVOGlxVDczVDdqUExuRWFCZk5tc01zWDQ1UG5R?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 17:00",
+     "aid": "76ec8c068225"
+    },
+    {
      "title": "전수점검한다더니···금융당국, 우리은행 해킹에 보안대책 도마",
      "publisher": "서울파이낸스",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHbDEwaHozcll6Z1ZudE9ZMVltNl9QbWZ1MFJKODlLWjhEbkR5aUNQNDc0VURkaWhqVnhtTnVwRVpBT3RnR2RZM016NDJ2ZW1MelNwRXBLUkN6eFhaZ0c5eVpKaHdFaUVndnc?oc=5",
@@ -1154,14 +1198,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-17",
      "published_at": "2026-12-17 16:47",
      "aid": "361df2eca560"
-    },
-    {
-     "title": "우리은행·SC제일은행도 개인정보 유출, 은행권 해킹 피해 확산",
-     "publisher": "비즈니스포스트",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFOGpOeGhkX0hBV2UtRlZnb29EeTVtSU9tRS1DTDZoV3J6TGxjRVVuNkw1UGs1Rk5fV1Q5N2d5blJaejcwMTV6YXJjcHd3eXNnTTVySk1MbEg0ajAzSE0ybGFjbXM5dG56UjJEeWFiQkhqY2M?oc=5",
-     "published_date": "2026-12-17",
-     "published_at": "2026-12-17 16:45",
-     "aid": "b4e9b797b5e9"
     }
    ],
    "org_sector": "finance",
@@ -1180,7 +1216,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "보안 투자 줄인 우리은행… 10월엔 막았던 해킹, 12월엔 뚫려",
-   "description": "구글 뉴스에서 자동 수집한 보도 69건을 하나의 사고로 묶었습니다. 최신 보도: “보안 투자 줄인 우리은행… 10월엔 막았던 해킹, 12월엔 뚫려” (뉴스피릿). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 71건을 하나의 사고로 묶었습니다. 최신 보도: “보안 투자 줄인 우리은행… 10월엔 막았던 해킹, 12월엔 뚫려” (뉴스피릿). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-20"
   },
   {
@@ -1473,8 +1509,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-18 17:13",
+   "last_seen": "2026-12-18 18:47",
    "sources": [
+    {
+     "title": "LF, 고객 개인정보 추가 유출…이름·연락처 등 7개 항목",
+     "publisher": "아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9talVjZlZHU3ZFMmhGbUxDejRwUG1hbXlsUDVoRXJXVWluNnlwNUdWWjRoRFVGbGVWSFhia3RpSXBVOWJHWGhZWVh5QlE3RFItbGlabTZfYkVRUXpNR0I2cw?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 18:47",
+     "aid": "2eaee9bfe50e"
+    },
     {
      "title": "LF 개인정보 추가 유출 확인, 이름·연락처 등 7개 항목",
      "publisher": "공감신문",
@@ -1515,8 +1559,8 @@ window.SIT_AUTO = {
    "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리한국 2026-12-07). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "LF 개인정보 추가 유출 확인, 이름·연락처 등 7개 항목",
-   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “LF 개인정보 추가 유출 확인, 이름·연락처 등 7개 항목” (공감신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "LF, 고객 개인정보 추가 유출…이름·연락처 등 7개 항목",
+   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “LF, 고객 개인정보 추가 유출…이름·연락처 등 7개 항목” (아시아경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-18"
   },
   {
@@ -3412,6 +3456,14 @@ window.SIT_AUTO = {
      "aid": "a1949bcd6f1d"
     },
     {
+     "title": "스마일게이트, 외부 침입에 개인정보 유출…이메일·회원번호 등",
+     "publisher": "한국아이닷컴",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XSDYtQkJfVHExZ3dZQS02UjRybnpvdndiRExMbENSRmQ2WVczVl9NVjhpcnA3X0cybzJMakEySjcwS0xUbmNrMG9wbTN5UTZybmxzcWV0VlNucVo5YXVNbVZOQmFsdzRuQVFn0gFvQVVfeXFMTkxmZEdMU3NVVGNmLVlSLS1IZzZCcklyMjJXdXp1dTA0Q3NWU29IVzdEZmtrcXdmZ1AyazA1Vk1Dci1vWUFpNURhb3UxY3BFNHZmeFJLRDlhN25VVWtCZ0lpTTJXbU5RQmJZb1pLR0lB?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 14:50",
+     "aid": "139d8be81378"
+    },
+    {
      "title": "스마일게이트, 이용자 개인정보 유출… \"결제정보·주민번호는 아니다\"",
      "publisher": "한국일보",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwTF9CS0M3Z3g2bGFER0pBWV85RDdDUkJUbmwwT0REcXYteEVqcFV1M2tQUU10UGhaY3RRTW1qTF9oOVdLR2JQbTJDaDk0VmZvM0c0a2t0cDRfblRVdjV2dlJmSTU5enVyeG9XeHp6RUl5U1HSAXNBVV95cUxQMExfQktDN2d4NmxhREdKQVlfOUQ3Q1JCVG5sME9ERHF2LXhFanBVdTNrUFFNdFBoWmN0UU1takxfaDlXS0diUG0yQ2g5NFZmbzNHNGtrdHA0X25UVXY1dnZSZkk1OXp1cnhvV3h6ekVJeVNR?oc=5",
@@ -3492,7 +3544,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "스마일게이트, 개인정보 6953건 유출…이메일 주소·회원번호 노출",
-   "description": "구글 뉴스에서 자동 수집한 보도 19건을 하나의 사고로 묶었습니다. 최신 보도: “스마일게이트, 개인정보 6953건 유출…이메일 주소·회원번호 노출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 20건을 하나의 사고로 묶었습니다. 최신 보도: “스마일게이트, 개인정보 6953건 유출…이메일 주소·회원번호 노출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-16"
   },
   {
@@ -12738,6 +12790,186 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-22-4b0e049d",
+   "org_name": "코인베이스",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22 06:23",
+   "sources": [
+    {
+     "title": "코인베이스 고객 신분증 정보 유출...외부 신원 확인 업체 해킹",
+     "publisher": "디지털투데이",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OaXRCN005ZWN3S05jSW9pc2JQeXFScXVjMlpSSFY1MlE0bEk1YnlHb2pjbm9yd2JXWTVHRjRhSmlWWTA5MkdpN1VVX2IwRmFTczhod2NzcVgzeVA1M3kyMkRLTXZpMThQVlpKSy0tYU9QX2M?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 06:23",
+     "aid": "acc734d10983"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-22",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-22",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "코인베이스 고객 신분증 정보 유출...외부 신원 확인 업체 해킹",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “코인베이스 고객 신분증 정보 유출...외부 신원 확인 업체 해킹” (디지털투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-22"
+  },
+  {
+   "id": "auto-2026-12-18-d2ab3b9b",
+   "org_name": "경희대",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-22 03:19",
+   "sources": [
+    {
+     "title": "경희대 홈페이지·인포21 비인가 접근…개인정보 유출 확인",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxRTFUSmhtU0dHakYxcUg2M2ZCQUFmUElTRFpnTTBLR05DLXE2MExWdFZsYVJua1YtY1ZpbW9rS1JHV1dDblhEbmRhVQ?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 03:19",
+     "aid": "e4147170c008"
+    },
+    {
+     "title": "경희대 개인정보 유출, 형식적 사과 넘어 실질적 책임 물어야",
+     "publisher": "뉴스프리존",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OQjlySTliV2JTN0xpYjhyc2VDWFJrSDVrUmwxTkhiSkpzWGMzc3REU1prUjZMTWxKUzVlWXZwWjhmTlFzRUJESU4xUC1GUEtpTFc1UE9JQV9EVGNTX3VDaXFuSUctOWJMOFAtVndnUms1QXfSAXdBVV95cUxNMzlVeVpncnZId29qWTdhaUhNdFJaT1RZd2djVEE0clRHNHdRTm1TdUg4WHczLW83UlF1YkFYSGhzdFpQV0tUQl9ITzM2VUJ1MjROamloaGRUYTdDQnl3dmlZMzI5TTJXY2g4QnhxQWtUMmUyZHlIaw?oc=5",
+     "published_date": "2026-12-19",
+     "published_at": "2026-12-19 10:32",
+     "aid": "2faf2a2cc1d8"
+    },
+    {
+     "title": "경희대 개인정보 유출 … 졸업생·외국인 유학생도 피해",
+     "publisher": "세이프타임즈",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBINkRvbkczVm5CX21SY28yMVltOGpva0pjOWo3THZjZXNoeTlRelJtYTJwTFo3Y1htREhjUXRkNGdXRFAwcWVaeUxvN3RZTVNVMUZWZFo1UHdjaTk3Q2V4VUhGZWl6M0hzdi1VQjczONIBc0FVX3lxTE0wc0txVFY1d2VPTGgzWWtjSTZ6V1hTZEdpZV9pNWR0M01HU3JfUVBBYS03T2l4NnFvNzRNSVR6QmNTbVNuS1ViNV9HbThzWXItSGVtQ3pXZzVsNm5qaU9hLWxpWkpPTFgxU2ZYYS1ucFdsUm8?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 23:55",
+     "aid": "9f6d9a21a56a"
+    },
+    {
+     "title": "경희대 '인포21' 7시간 뚫려…주민등록번호 등 17개 항목 유출",
+     "publisher": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WMmhJRFBvMFlqbmd1UWgzZUlrX3FMc1NIbE1JWG5QQkdKejAtWXNOWWxGRWEwTGVlLWg3ZnRCdDVScVQyYkZTY0VVdGMycExkRWlBNUtkVUtlVVlPM3QtbFNaUHBHNnc?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 22:49",
+     "aid": "924ee1ee365a"
+    },
+    {
+     "title": "경희대서 개인정보 유출 사고…졸업생·유학생 정보도 유출",
+     "publisher": "news.sbs.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMFRYc0l1LUVxUTBlOUVzVG1nZWlnSGhLTmV1RHRhbUVuaUNMZE9GVFdyYlBpY2VoMlZ1TldoQ1RvNGtweVJjUFlrN3pfSm01TEJ6U3NTdHpGQ1kzcnM1QUFhNGpPd0lsOWpoRXpXWnVDLWFsd3NhMXQzSlhTWi1BNERLMGhsM201RjBMRjJCaw?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 22:33",
+     "aid": "1f71695990d3"
+    },
+    {
+     "title": "경희대, 재학생 주민등록번호 등 개인정보 유출‥\"외부 비정상적 접근\"",
+     "publisher": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QUVFKQXFKWlBsbUN2YTZkNGJibmMtcF9icC1DM2xBakNLVEtvV3p2aDF3Yk1aQm1RaVlfdHdkVm5PajlJallwbDU1TXVWcUJoVUNFNjRzR1pMejVfTy1GM0dKRVc1UGRoQ3hmd0d0LWU5S2o5TWtrY9IBeEFVX3lxTE1jY3NiSXFEWThRamF0LTJIU3FjNUdDa3Vld0ZYQ1dBTkJteTI2QzhQTFFHLUZLRDd2Q2Y4MmdPMjNmSFlYcHR6a1Z5ak1KQ0p3ZDRmTlZmWXFwZUxSSm1KOVN3aE9PbzBJbDdlbmJYLWJCNmRlRi0xUg?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 21:50",
+     "aid": "0357103fdfde"
+    },
+    {
+     "title": "경희대서 개인정보 유출 사고...재학생·졸업생 등 피해",
+     "publisher": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEOXVQeTI0QU9SdWdESWVLaG8tUEV4MUVTNE56S3J1b2tjLXNhd2ZuSEs0eEdMWG05VzVsUzFzZkZpMFQ5WDE4WmhFY3ZWMGdqRUh3dHMxaWJDb0xZekE?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 21:15",
+     "aid": "44f45c9ce056"
+    },
+    {
+     "title": "경희대, 전화번호·주민등록번호 등 개인정보 유출…경위·범위 조사 중",
+     "publisher": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IX3l3Y0pNel9KSmM4cURWUkUySThtVmNjVG80MWloVy04VXpodVQza0VNczRIcE8yQWJULUhUMmpwdHNveExEY1doc052R2M3VHctXzNGV2NMSUZqc3Rtb1g5MDNsMHh6bzZz0gFwQVVfeXFMTUJYNmR2ZVpkaHN3QTQ5MXVjMEJGOWlvV25mZF9LVDM3cF9YY3FJODA1Y1d0YmtGbTdMTlYxMzhFVEp0czVrM2c5ZklLRXI2VlJEYlh3WnR1TmJqOFpiLTYtZUpKd3pSbkZSaFotVUJ2ZA?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 20:56",
+     "aid": "49d0d45b62bc"
+    },
+    {
+     "title": "경희대서 개인정보 유출 사고…졸업생·유학생까지 피해",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44Y1VVZDNFZXdWVnY2bVBLd3Ftd2NrVWVSRWUybzNRU285Um9lUWVjRnFLeFlHdHdjaVJrOUlqWkR3VG15Vlh1Qjk0SkljTE43eVZMQ19DYjVRWjjSAWBBVV95cUxNYWNiMjZsSFd1Z0lZalZYWVlsZ3dYVjFpdHdqNWYxZVdrRFFxb1Zjc2VIQmlEbnFRZ2t0QlJhT3VISDNmeU5JVVRhalpLUEs3ZGxRMEE3Vjh6Sl9peU1sbkE?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 20:50",
+     "aid": "382549020b1b"
+    },
+    {
+     "title": "경희대서 개인정보 유출 사고 발생…주민등록번호도 포함",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TdFR0a2ZnMFNPSi1OeEdmS0R6U2dpMDRvUEkxcHZxUkI2YUZmLW81N3BjaHM4dkZLV1UwcXpDWFRVbnp2TXFVVG5EcFRGOFZwTWpzdVlJWUJKM3RmY1pzUdIBeEFVX3lxTE83ZWJjRmtOUGpPZ2V6eXUtRk5kX1d3RVRrNUoxTk9GMzh6LTVpSXVqM1BoeFRZUThwbTB0Sy1yZEVuejg0TTBnSm9faFQzdl80d2VrNUREVFhqWkFNdVB0ZFRkNnB3Mm40LXpWT0tTQkhnVzFsYVUxVA?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 20:04",
+     "aid": "fc25784aecc1"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-18",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-18",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "경희대 홈페이지·인포21 비인가 접근…개인정보 유출 확인",
+   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “경희대 홈페이지·인포21 비인가 접근…개인정보 유출 확인” (재경일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-22"
+  },
+  {
+   "id": "auto-2026-12-22-a6387a3d",
+   "org_name": "뷰리드",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22 00:39",
+   "sources": [
+    {
+     "title": "뷰리드, 마캉스 개인정보 유출···로그 파일서 번호·메일 노출",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuZDFYTFlfbnhyaC1fZ0hEVndNVWRlYWQxSmY4V0VJM2Z1TzM2VktjUGFRNlpHNTIyY2kwR1I5SzJoRTBKbDl2dXEwa05seV9RT0VzXzVCOFVpRy1NRktuLU9UcmMzVVQ4dmtB?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 00:39",
+     "aid": "909dbe7877c0"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "misconfig",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-22",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-22",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "뷰리드, 마캉스 개인정보 유출···로그 파일서 번호·메일 노출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “뷰리드, 마캉스 개인정보 유출···로그 파일서 번호·메일 노출” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-22"
+  },
+  {
    "id": "auto-2026-12-21-f566bb9d",
    "org_name": "이케아",
    "org_subsector": null,
@@ -12862,6 +13094,14 @@ window.SIT_AUTO = {
      "aid": "4ec171c89e31"
     },
     {
+     "title": "크릭앤리버엔터테인먼트 해킹…비밀번호·주민번호 암호화도 안 됐다",
+     "publisher": "아이티데일리",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sUEp3cWJMTXJZTl83UUJRRzNWcGwyQ2c5czFJRzJZbklGRHRxZFhDUmRxV3AyYURHSlJ6YlYycHl0UzBqemRoZFFzRWppS2hrSzFibGdCeENzYkwxSGJhWTBiaFk1QmNj?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 17:51",
+     "aid": "d46762fb9fc9"
+    },
+    {
      "title": "크릭앤리버엔터테인먼트, 해킹으로 구인구직 개인정보 유출",
      "publisher": "센트럴경제",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jZHg0bEhOMnlUYVhiTjMyQ0lWQ2lESEJhQW1ZRElLSXdma2FCRmFKSlp4ZTgtZVJmUW5odjZ4c2JMNkZvLUZ3bHA5akgzaGNrbTZITXVrN3dmWFJKMDl2cmdhYnI1QdIBakFVX3lxTE5fdzZiNVdjbTUyQlFUMkFtMEJHMkZqTDNLVXllcEE2Q3dOMDZzOHdqTFp0TkZGUDdGdVhRSENQZnVrUGRHc2h3NElaVzI4eUsyREhFaGpQY2Vaa1VoODdmb0djVlM1eHZPQlE?oc=5",
@@ -12886,7 +13126,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "크릭앤리버엔터테인먼트서 개인정보 유출…비밀번호·주민번호 싹 털렸다",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “크릭앤리버엔터테인먼트서 개인정보 유출…비밀번호·주민번호 싹 털렸다” (아이티데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “크릭앤리버엔터테인먼트서 개인정보 유출…비밀번호·주민번호 싹 털렸다” (아이티데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-21"
   },
   {
@@ -13286,7 +13526,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "웅진씽크빅, 정보유출 16곳 확대 '아동정보·주민번호 노출'",
-   "description": "구글 뉴스에서 자동 수집한 보도 42건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅, 정보유출 16곳 확대 '아동정보·주민번호 노출'” (세이프머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅, 정보유출 16곳 확대 '아동정보·주민번호 노출'” (세이프머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-21"
   },
   {
@@ -13670,6 +13910,14 @@ window.SIT_AUTO = {
      "aid": "a7651f95ece1"
     },
     {
+     "title": "대기업도 해킹에 속수무책…침해사고 1년 새 10배 폭증",
+     "publisher": "한스경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsR3gwR0s3bUlCYzhUamJvS0xPdVpHVWVlNlF6cS1IeDJnSmlRMEsybGtMMF83ZXJoYkkzOFRMTlhlRkxBd2NhUWl4SjNXZnJQUXZ5a3JJSGNrWExNMG9STzNqR2dKVmRYaFhz0gFvQVVfeXFMUDJfNUNVWG5HbV9vVmtmWlNOSF84RDlpd2k3bWkwcHc3V1dISko4YkQ1NFFqQ1pLUUFEQzBFV2NXdUlOeVdhUUd1cXFCa3NpRnRSSjdXWWpyd3B3QnZCaVF3OXlPblJsMjZTZER2TjNV?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 09:57",
+     "aid": "eff27c67a4a4"
+    },
+    {
      "title": "대기업 해킹 급증…황정아 국회의원, 화이트해커 제도화 추진",
      "publisher": "굿모닝충청",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sV2tlY2tVaTBlTlJyQUh4UzNzNm5VaVVxdXh4eWV1UEY5SU1sNy0zYUhvbG50U3B2bjRmWVJEVWRWY3RTVGhDVmRHQWVuVnZUT2YwaVdiSlcyZGRNNUxqaWZ5bVVLSUlhRU1SY2hXZU1hZw?oc=5",
@@ -13774,7 +14022,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "대기업 해킹 신고 1년 새 9.7배 급증…황정아, AI 화이트해커 제도화 추진",
-   "description": "구글 뉴스에서 자동 수집한 보도 14건을 하나의 사고로 묶었습니다. 최신 보도: “대기업 해킹 신고 1년 새 9.7배 급증…황정아, AI 화이트해커 제도화 추진” (포커스경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 15건을 하나의 사고로 묶었습니다. 최신 보도: “대기업 해킹 신고 1년 새 9.7배 급증…황정아, AI 화이트해커 제도화 추진” (포커스경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-21"
   },
   {
@@ -14066,6 +14314,14 @@ window.SIT_AUTO = {
      "aid": "90c8297e6173"
     },
     {
+     "title": "포스코이앤씨, '더샵' 개인정보 유출···회원 ID·생년월일 등 5종",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtN2lXVDZtVHZoRGNaUUVobTVxMEFCWFRidURJVjgtZUw5eFBSOF9TRWs2U0IwQm5fbmw2c0V2S0tydDJkSHF2QVhvVjlBOWVuT2NtYk9Oc3BxcTQwdFROQWd6clZUQmNEUGJV?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 12:05",
+     "aid": "a38dbdfaf8cd"
+    },
+    {
      "title": "포스코이앤씨 ‘더샵’ 개인정보 유출…고객정보 보안 우려",
      "publisher": "산경투데이",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rRXY1eWxCT1NNTWhzQVFvV0tMdEdSMk1MSFF2MHFhSnV3d2NndmFRc0NfS2Z2MFFhZGUtVldtZUIyX1NlNFRoTlF5amNDRnRlaHU2UmVnbXJ6ODB1Y2FBVmJSWWp1MkZsU3VWWkZQRlXSAXRBVV95cUxNM1FyVERMeU5wdDRGVnpUUDY3ZFlVeUVXVS1nNE85Mk9fLUF3NjA3U3VCcmRBdHNKUVZlX0tHWklLTWdDcHhZaUdPZ3Q1N2xwd0g3NjZLZGtKT3phMmxxbjlXRlNwd2lSQ3ZudlYyajVGZFAzSQ?oc=5",
@@ -14096,6 +14352,22 @@ window.SIT_AUTO = {
      "published_date": "2026-12-18",
      "published_at": "2026-12-18 17:45",
      "aid": "617a1eb3b3ed"
+    },
+    {
+     "title": "포스코이앤씨 '더샵' 홈페이지 개인정보 유출, 성명 생년월일 전화번호 포함 5종",
+     "publisher": "비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQTmFIY25ySUxFbnN3ODNUUURoZS1tc1JCWEJfOVRrbTlodF8wblVyRUM3QmlIdVdKSUR3LTU4NzdMbHRFcDNIWXE3RUZDcUFRMkM3T1JKc3o4YVk1OXU5cnZSZ0FtWWNpTEhVLUhBU1lwZTg?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 17:10",
+     "aid": "b0074c66c9df"
+    },
+    {
+     "title": "포스코이앤씨 ‘더샵’ 회원 개인정보 유출…휴대전화 등 5개 항목",
+     "publisher": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlRmVBNTNJR0J5U1RQUDFvMEZjaTVuSGlmMXAxbXlnSzB6Qk9IS0ExbllNVTZLN3VwUEFmM1l2dVU0Z2tmUVR5WTJfVnNZZzZrekHSAVNBVV95cUxQMGMxUkhWYi1YYTZIWHpZRm16NkxrSWFTczBiZXg1enNHaXRDeWpfVmFJejJnekpaMlhoTlJLN0t0MHNXR3RyWmhOdzdRb3E0TGwydw?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 16:56",
+     "aid": "bb27988cb91e"
     },
     {
      "title": "포스코이앤씨 ‘더샵’ 개인정보 유출…“외부 해킹 의심”",
@@ -14130,7 +14402,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "포스코이앤씨, 더샵 홈페이지 회원 개인정보 유출 확인",
-   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “포스코이앤씨, 더샵 홈페이지 회원 개인정보 유출 확인” (비건뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “포스코이앤씨, 더샵 홈페이지 회원 개인정보 유출 확인” (비건뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-20"
   },
   {
@@ -15323,98 +15595,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "[오경이 뽑은 은행 10대 이슈] 포용금융 속 '역대급 실적'…AI해킹·세대교체 후폭풍",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[오경이 뽑은 은행 10대 이슈] 포용금융 속 '역대급 실적'…AI해킹·세대교체 후폭풍” (오늘경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-19"
-  },
-  {
-   "id": "auto-2026-12-18-d2ab3b9b",
-   "org_name": "경희대",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19 10:32",
-   "sources": [
-    {
-     "title": "경희대 개인정보 유출, 형식적 사과 넘어 실질적 책임 물어야",
-     "publisher": "뉴스프리존",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OQjlySTliV2JTN0xpYjhyc2VDWFJrSDVrUmwxTkhiSkpzWGMzc3REU1prUjZMTWxKUzVlWXZwWjhmTlFzRUJESU4xUC1GUEtpTFc1UE9JQV9EVGNTX3VDaXFuSUctOWJMOFAtVndnUms1QXfSAXdBVV95cUxNMzlVeVpncnZId29qWTdhaUhNdFJaT1RZd2djVEE0clRHNHdRTm1TdUg4WHczLW83UlF1YkFYSGhzdFpQV0tUQl9ITzM2VUJ1MjROamloaGRUYTdDQnl3dmlZMzI5TTJXY2g4QnhxQWtUMmUyZHlIaw?oc=5",
-     "published_date": "2026-12-19",
-     "published_at": "2026-12-19 10:32",
-     "aid": "2faf2a2cc1d8"
-    },
-    {
-     "title": "경희대 개인정보 유출 … 졸업생·외국인 유학생도 피해",
-     "publisher": "세이프타임즈",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBINkRvbkczVm5CX21SY28yMVltOGpva0pjOWo3THZjZXNoeTlRelJtYTJwTFo3Y1htREhjUXRkNGdXRFAwcWVaeUxvN3RZTVNVMUZWZFo1UHdjaTk3Q2V4VUhGZWl6M0hzdi1VQjczONIBc0FVX3lxTE0wc0txVFY1d2VPTGgzWWtjSTZ6V1hTZEdpZV9pNWR0M01HU3JfUVBBYS03T2l4NnFvNzRNSVR6QmNTbVNuS1ViNV9HbThzWXItSGVtQ3pXZzVsNm5qaU9hLWxpWkpPTFgxU2ZYYS1ucFdsUm8?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 23:55",
-     "aid": "9f6d9a21a56a"
-    },
-    {
-     "title": "경희대 '인포21' 7시간 뚫려…주민등록번호 등 17개 항목 유출",
-     "publisher": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WMmhJRFBvMFlqbmd1UWgzZUlrX3FMc1NIbE1JWG5QQkdKejAtWXNOWWxGRWEwTGVlLWg3ZnRCdDVScVQyYkZTY0VVdGMycExkRWlBNUtkVUtlVVlPM3QtbFNaUHBHNnc?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 22:49",
-     "aid": "924ee1ee365a"
-    },
-    {
-     "title": "경희대서 개인정보 유출 사고…졸업생·유학생 정보도 유출",
-     "publisher": "news.sbs.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMFRYc0l1LUVxUTBlOUVzVG1nZWlnSGhLTmV1RHRhbUVuaUNMZE9GVFdyYlBpY2VoMlZ1TldoQ1RvNGtweVJjUFlrN3pfSm01TEJ6U3NTdHpGQ1kzcnM1QUFhNGpPd0lsOWpoRXpXWnVDLWFsd3NhMXQzSlhTWi1BNERLMGhsM201RjBMRjJCaw?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 22:33",
-     "aid": "1f71695990d3"
-    },
-    {
-     "title": "경희대, 재학생 주민등록번호 등 개인정보 유출‥\"외부 비정상적 접근\"",
-     "publisher": "MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QUVFKQXFKWlBsbUN2YTZkNGJibmMtcF9icC1DM2xBakNLVEtvV3p2aDF3Yk1aQm1RaVlfdHdkVm5PajlJallwbDU1TXVWcUJoVUNFNjRzR1pMejVfTy1GM0dKRVc1UGRoQ3hmd0d0LWU5S2o5TWtrY9IBeEFVX3lxTE1jY3NiSXFEWThRamF0LTJIU3FjNUdDa3Vld0ZYQ1dBTkJteTI2QzhQTFFHLUZLRDd2Q2Y4MmdPMjNmSFlYcHR6a1Z5ak1KQ0p3ZDRmTlZmWXFwZUxSSm1KOVN3aE9PbzBJbDdlbmJYLWJCNmRlRi0xUg?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 21:50",
-     "aid": "0357103fdfde"
-    },
-    {
-     "title": "경희대서 개인정보 유출 사고...재학생·졸업생 등 피해",
-     "publisher": "YTN",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEOXVQeTI0QU9SdWdESWVLaG8tUEV4MUVTNE56S3J1b2tjLXNhd2ZuSEs0eEdMWG05VzVsUzFzZkZpMFQ5WDE4WmhFY3ZWMGdqRUh3dHMxaWJDb0xZekE?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 21:15",
-     "aid": "44f45c9ce056"
-    },
-    {
-     "title": "경희대, 전화번호·주민등록번호 등 개인정보 유출…경위·범위 조사 중",
-     "publisher": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IX3l3Y0pNel9KSmM4cURWUkUySThtVmNjVG80MWloVy04VXpodVQza0VNczRIcE8yQWJULUhUMmpwdHNveExEY1doc052R2M3VHctXzNGV2NMSUZqc3Rtb1g5MDNsMHh6bzZz0gFwQVVfeXFMTUJYNmR2ZVpkaHN3QTQ5MXVjMEJGOWlvV25mZF9LVDM3cF9YY3FJODA1Y1d0YmtGbTdMTlYxMzhFVEp0czVrM2c5ZklLRXI2VlJEYlh3WnR1TmJqOFpiLTYtZUpKd3pSbkZSaFotVUJ2ZA?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 20:56",
-     "aid": "49d0d45b62bc"
-    },
-    {
-     "title": "경희대서 개인정보 유출 사고…졸업생·유학생까지 피해",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44Y1VVZDNFZXdWVnY2bVBLd3Ftd2NrVWVSRWUybzNRU285Um9lUWVjRnFLeFlHdHdjaVJrOUlqWkR3VG15Vlh1Qjk0SkljTE43eVZMQ19DYjVRWjjSAWBBVV95cUxNYWNiMjZsSFd1Z0lZalZYWVlsZ3dYVjFpdHdqNWYxZVdrRFFxb1Zjc2VIQmlEbnFRZ2t0QlJhT3VISDNmeU5JVVRhalpLUEs3ZGxRMEE3Vjh6Sl9peU1sbkE?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 20:50",
-     "aid": "382549020b1b"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-18",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-18",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "경희대 개인정보 유출, 형식적 사과 넘어 실질적 책임 물어야",
-   "description": "구글 뉴스에서 자동 수집한 보도 8건을 하나의 사고로 묶었습니다. 최신 보도: “경희대 개인정보 유출, 형식적 사과 넘어 실질적 책임 물어야” (뉴스프리존). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-19"
   },
   {
@@ -17027,6 +17207,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "크로스파이어·로스트아크 개발사도 털렸다…스마일게이트 개인정보 유출",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “크로스파이어·로스트아크 개발사도 털렸다…스마일게이트 개인정보 유출” (뉴스워커). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-17"
+  },
+  {
+   "id": "auto-2026-12-17-37e0d0be",
+   "org_name": "팸텍 자회사",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17 13:59",
+   "sources": [
+    {
+     "title": "팸텍 자회사 티아이에스, 랜섬웨어 공격···과거 임직원 유출 가능성",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54STctaUV6dWNncTd1aHV4V0tvR1VwVkRERWllWUljaDg4WHZ1emtSNVYtY056WXRiNmhSa0N4RzM3VmJJOFFKWHNPUVlSUEdUUkVzMkJmZlVJMDh6WnlNRy05bkVLVjNaWVFB?oc=5",
+     "published_date": "2026-12-17",
+     "published_at": "2026-12-17 13:59",
+     "aid": "c44f1dc662a7"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "ransomware",
+   "pii": "possible",
+   "occurred_date": "2026-12-17",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-17",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "팸텍 자회사 티아이에스, 랜섬웨어 공격···과거 임직원 유출 가능성",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “팸텍 자회사 티아이에스, 랜섬웨어 공격···과거 임직원 유출 가능성” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-17"
   },
   {
@@ -19327,6 +19543,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "코인원 \"외주업체 해킹으로 이름·계좌번호 등 고객 정보 유출\"",
    "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “코인원 \"외주업체 해킹으로 이름·계좌번호 등 고객 정보 유출\"” (TradingView). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-15"
+  },
+  {
+   "id": "auto-2026-12-15-2de11fe7",
+   "org_name": "제약바이오",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15 11:30",
+   "sources": [
+    {
+     "title": "\"신약 노리나\"…제약바이오 군침 흘리는 해커들",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EOW1jMmhLeXQ3U0YzbHduOUhhckJjUExpWnQwOTRJYm52bjNQYm9nSXd0Ql9SeTBlaU9pSnVmVTVGRnFoXzJYeFBOUEIzSE9WUjBTWXlZYWRwZmxXWElBaNIBeEFVX3lxTE56ekZ2SThPNnRvdmdSbVAzSmFFVjZpZ0N3Qmd3LUxaQ044NUFIREdKUFFuNDdmalZHUzNHaVowd1dnT1I3TkZnVWhGcnlQWnRYZW0yVm5QanhVS2daTXZrWUhrM1gyUkl2NndLQjg4Q0h3ZGd3bWJ1dw?oc=5",
+     "published_date": "2026-12-15",
+     "published_at": "2026-12-15 11:30",
+     "aid": "2afba205c119"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-15",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-15",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "\"신약 노리나\"…제약바이오 군침 흘리는 해커들",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “\"신약 노리나\"…제약바이오 군침 흘리는 해커들” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-15"
   },
   {
