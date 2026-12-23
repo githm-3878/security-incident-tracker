@@ -1,208 +1,24 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-23T04:11:22+09:00",
+ "generated_at": "2026-12-23T09:22:36+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
-  {
-   "id": "auto-2026-12-22-f3cfbd05",
-   "org_name": "나인뷰",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22 23:58",
-   "sources": [
-    {
-     "title": "나인뷰, 나주다 스쿨 해킹···회원 7017명 개인정보 유출",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92S2o0ZDUyTTdBTHViRVV5QWc2cWwzc2J6THBrMmJzWWNiUjA2UUU3RVNGTDdod0Rzek1ZX0RVN0dUUmliUVAzbTN2aHRRMXI1UWJJRDlkdEx3azFxRGdhYXRSSmNUaWZmbXI4?oc=5",
-     "published_date": "2026-12-22",
-     "published_at": "2026-12-22 23:58",
-     "aid": "9c520540c9d1"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-22",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-22",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 7017,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (내외경제TV 2026-12-22). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "나인뷰, 나주다 스쿨 해킹···회원 7017명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “나인뷰, 나주다 스쿨 해킹···회원 7017명 개인정보 유출” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-22"
-  },
-  {
-   "id": "auto-2026-12-20-4fa6a088",
-   "org_name": "산업인력공단",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22 23:50",
-   "sources": [
-    {
-     "title": "한국산업인력공단, NCS 누리집 해킹…8만839명 개인정보 유출",
-     "publisher": "얼리어답터뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1FZzRKNjQxUUZUaFlva0dyWXlqS2ctN0JFTy1sRklQdkU3UzZNQl9XejlpdlVKTGd3QmprMmxaVTJmOExKXzVmRWFB?oc=5",
-     "published_date": "2026-12-22",
-     "published_at": "2026-12-22 23:50",
-     "aid": "fcb622fb2787"
-    },
-    {
-     "title": "이병훈 한국산업인력공단 이사장, 직무능력은행 해킹 8만 839명 유출",
-     "publisher": "CEO저널",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9adzJfdXYwMldQem9meG01TUUtejdfUjI1QkR0T2Rmc3FKZ1FhWU1BdVVyQ29Wb2NEMDFIOFkyV012eDYydHZyMUNIYmVQTFV2MWNZZFdIVTlLcUFPamRONzFxZFpKWmPSAWtBVV95cUxPSmRmd2FiWEU4UTlNUnJDZmQzUk5YM1BROUxabnZuR0pVVjZnNk1ZWGx0OXVteHpYYm1VZnZoREo4SEYyMktqVnAwelhEQVpMZXJicERRdmI4UEZLZzZDSmdQemFVbGVwTmtRMA?oc=5",
-     "published_date": "2026-12-22",
-     "published_at": "2026-12-22 11:05",
-     "aid": "70255be6f017"
-    },
-    {
-     "title": "산업인력공단 해킹 8만839명 개인정보 유출",
-     "publisher": "세이프머니",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvUzJ5NDk5bF80QUlFcXVFOWNVTXhyci1LZ3ZmNC1FNHJoMzE1Tld6bEQ5NnJPcGxwNFJrRzM1R081dkt6b3lKLXVRLWowc0NsX2dsV3c2dWU2bS1HTXpvMk44OGVEVEREMk1HZXNB?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 14:54",
-     "aid": "0454e979da88"
-    },
-    {
-     "title": "한수원·산업인력공단도 해킹 피해…공공부문 보안 우려↑",
-     "publisher": "리더스팩트",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lNS1tSWxYZEFrd2ktd1lVMnc1QVh6NXhNZzJTZmJ4M2VmWTU1YTEtdFYtRl90UkMxaU5lNTJjWnhtSGRUME9WYWxUbXVtSXZhX2NnRDFvWnp0Uml6aXRrVWdqV0J4cHNEWURLNEd1YTU?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 13:50",
-     "aid": "fbc858526956"
-    },
-    {
-     "title": "산업인력공단 NCS 누리집 해킹, 8만여 명 개인정보 유출된 이유는? 🔐",
-     "publisher": "뉴닉",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VczJyMmJja1Z5UmFaNmVReXd0b3ctaWcyTEl6czRhNF94Vnh4Z2ZVWXhlYVdGX0xNZWlTSURXWEFFNlBrTFpNZjNpRG5nUU44YzY4?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 11:00",
-     "aid": "412c7b904f04"
-    },
-    {
-     "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pejV6bUJsY2tZOGE4cmNyY283RXlkNVRLSW1LZVJSN3lRUnZpeXJYdXBBM3FtOHVvNzZKVkl1WjFNSXN4SzROZjRlYXQtZG5FcVlxZl8zNndYVGlBUVdaWmJ3WVo2Q3BOVmlMUw?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 08:39",
-     "aid": "7f6a5b3c785f"
-    },
-    {
-     "title": "산업인력공단 8만839명 개인정보 유출…공공기관 보안 비상",
-     "publisher": "포쓰저널",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yS2F6Yzl2QWxRX1R1ZHg4MU53TTc4TExYTUJtbHRmR3lRR1BXN0dXNE5uaFVoVnRWa3dxLWlvTHZMQURQVW16U1l5TmY1WjIzQ0tuVFREUVVSYUwtb1hzN1NrNjA?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 23:20",
-     "aid": "530f2db431db"
-    },
-    {
-     "title": "산업인력공단 \"8만839명 구인·구직자 개인정보 유출\"…아이디·성명 등 9개 항목",
-     "publisher": "생생비즈플러스",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xUE04bmUwdkQtaFJoVGpQSWVVWW82ZzVsZFVWX1BPVGNNWmRpaTRaM00zWURpX3FuazNDT2RCUloyY0FXVzBnTGg1NThmZWlBZElwRGNoMTEwdWFtbk5zQW5vdUU0VVQ5RWs4ZQ?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 22:47",
-     "aid": "13928f29420f"
-    },
-    {
-     "title": "한국산업인력공단, 8만839명 개인정보 유출… 민감 정보는 유출 없음",
-     "publisher": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTFhhcmduU3doam5Pdy1XN0k0dlRzUDg5MmRfTGFIMVo4ZXhmYmEtZ1FKTXJKTnlIYXJEMnNkZnVZd1JVa1BITnpxRmR3VzR3aGUwTnVBdG1Lb2dSZmc1dk5JOHpMN1diMDM0NVZySC1QVzF5SzlxOFU5TU5ULWZ5TTVlazNXcDJic0HSAZ4BQVVfeXFMT1JIT3I2dEpxVEVUODVMV0NFTUxTUW44VDdqTEhQelJOdkJNYnU3aDN3MEwxSFgtRWd3OVh4TUE2MV9XMGdfLWlMS0NJUjdyRkdVdWgxd0RoZ2JTSTdDZ2hpYk9rQkRBSS01TWEyTWp3dG5NRDE2OF9sY2NFbEVzQ1RjOUlaNFltU1lCNWh6WDUzUV8zME9NMTVTdmlsWnc?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 22:37",
-     "aid": "536b13e92267"
-    },
-    {
-     "title": "산업인력공단 사이트도 해킹‥8만839명 개인정보 유출",
-     "publisher": "MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wTXk5aElBMDJiMWVQVkxSbWtaMFBhX0ljV001YlZjMFpqbU1RemMxdGVoV05SRmh4bDhsLXlxNXZEQXhvcW9aQXpXWXVIMFRmcTdTS2NNdnExbGFWblNKazN1U183RnU0TkE1d213MVQydTNxWWZJadIBeEFVX3lxTFBTRlBzMzUyOWJpOGJsWHJVSHhpYTlPN1VxeUo2bnlIRThYVlgzNDZHN2tsZGpTbnNqc21TM3dZZ1JMeS1pVVBOSF9Bdmt0OTFRSDVrLTNvbjk0NHpEQjl6LW5lRzRaNHY3N2ZIYWVsbGh2U3JzU2c1WA?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 21:58",
-     "aid": "c4f80dd11975"
-    },
-    {
-     "title": "산업인력공단 누리집 해킹…이용자 8만839명 개인정보 노출",
-     "publisher": "전기신문",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UU21wdnpzYWl5TlBHRllrSnU0Q29YN04wRW1ycW5lNEZrYnladDBwYVB6YzBvcHhsYk5LenUzeDlNMG8wUTdBYlB2a1pNLWg0Zl9PRkVOQkNEWEczREZYOUJCdTQwdnZ0ZWRhaNIBcEFVX3lxTE1UNWY5T0t2MG1WaXFCX0N5dUFoa0NFNzg0QTlnQ2FIVEhNa3dGaVd0LW42MlJFSXBtTmJhZjQzOENJcEtKRTdFQWN2a0Y4bGhCbUVNWjZfQTVYWUtRSk1aLWhOSC1IU19yLWRIb2dnSDY?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 21:51",
-     "aid": "e1ef70e0a236"
-    },
-    {
-     "title": "산업인력공단 해킹…8만여 명 이름·주소·전화번호 등 유출",
-     "publisher": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQU9CS2JIY1VGZ1BlOWRoc3RCaXozSkpxS1R1NF9IejY2VW5aemNGZi1sZm5UYmloaGtUYjRieHZQUExaUklOYzF0aDZqZGtaOElUWXV1eTlUN2lsU1dONHhtcWxuMGEzTS1oVVRBenRYN01WRi05ajg3Y3ZHU3ZQMUdR?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 21:33",
-     "aid": "e7a849596fd4"
-    },
-    {
-     "title": "산업인력공단 NCS 홈페이지 해킹…8만명 개인정보 유출",
-     "publisher": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUZGZ0YzWjFTUjJwS2o4Z1VEdVZ5d3dzdnZjRHZBaExPdGwzbDFHSGNVSFJGVHNNM0NHVHZRYnZCSXNnclVJcHYxZGJKVWdwWG5vQTZsZEJNbGtCejc1SmgzdlJXcWM3Ujdma3o5VjgzVHdIY2pBUHhVcjZra1hQdA?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 21:24",
-     "aid": "7e8b697d7c07"
-    },
-    {
-     "title": "산업인력공단 NCS 홈페이지 해킹…8만여 명 개인정보 유출",
-     "publisher": "서울경제",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wU1ptQ1d6a0tlV3FYWTAyRzRpbHo5LUo3Q2V3T051dXkxSW1PbFp5dmpRZFZXZGxSdk5iS09ZSkY0WnRKWHBiMGlNTzFNcXBoRHfSAVNBVV95cUxQelRJV2FraDJKdmExb0VzSzV0OWRtM1hrUHF6b012ZDhFcGNwb2ZnOFB3eWhXMm91ME9BNHdQbGV4RGFZeC02YzczOUdqSlFySUZ1Zw?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 21:17",
-     "aid": "9de3cece6a8c"
-    },
-    {
-     "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XeFFDM2Y5QnV1c3hROUxLdE5tZ2VWME1WZDlHT0kxSFVTU3V3U0xwa1dtZ3dhYXk2dlEtTWZ5cm1TaEs1dW9JdDFvMURqeUVyQXZ6MW9DZ1Y3OFXSAWBBVV95cUxON0U5SWJNWmdwdnpSSkxEWDNuZGs3cUk1SEhqZWE2dTdKenAwdnhfUHdpT1RFLU5zcTVUZWF5bVdoUHdLUlo5MTNDVDZEbkEwY3NiVkxSVzYyV3NyR2E2ZEc?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 21:13",
-     "aid": "213163e045fe"
-    },
-    {
-     "title": "산업인력공단 8만839명 개인정보 유출…이름·생년월일·주소 등",
-     "publisher": "헤럴드경제",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPUno3UEdJWVdmQ3RGdXRqTmdSWFptWmRvbG9uOUV0TjR6VU9vU0R1T1lQVmdlUjFDR0tHSFR5QXlEaEpnai1wam1JUFFtTUVxRFRpbGx3?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 21:08",
-     "aid": "fb0ac97ed892"
-    }
-   ],
-   "org_sector": "public",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-20",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-20",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 80839,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (얼리어답터뉴스 2026-12-22). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "한국산업인력공단, NCS 누리집 해킹…8만839명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 16건을 하나의 사고로 묶었습니다. 최신 보도: “한국산업인력공단, NCS 누리집 해킹…8만839명 개인정보 유출” (얼리어답터뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-22"
-  },
   {
    "id": "auto-2026-12-08-461ba249",
    "org_name": "현대카드",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-22 18:18",
+   "last_seen": "2026-12-23 07:50",
    "sources": [
+    {
+     "title": "정태영 현대카드 부회장, ‘80만명 개인정보 유출’ 공개 사과",
+     "publisher": "www.ppss.kr",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwVFhFam1nLVFkREl2VlZfRDFhZWFQM2hCaVloNXpLWVVKNjNsell4eTJ6MDRtNzQ2OFV3enBiRE5QVmRWRkpkTUhLYXRteEZYdUZvcFBlVGI3TVdvcmZHZDlkY3o?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 07:50",
+     "aid": "affcaa0b31a9"
+    },
     {
      "title": "정태영 현대카드 부회장, 해킹 2주 만에 고개 숙여…네거티브 버리고 포지티브로 `제로 세팅`",
      "publisher": "매일신문",
@@ -514,14 +330,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-09",
      "published_at": "2026-12-09 12:37",
      "aid": "30645d97e380"
-    },
-    {
-     "title": "[삐딱경제] 현대카드도 뚫렸다...개인정보 털린 가맹점주 '날벼락'",
-     "publisher": "논객닷컴",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LMk84TEpOOE1lSUtMQzhQd1ZpOGpmdGl1MUdUM2JWMlM5ZF9zT1QzS2lxTFRSRXhuQkNsWUJFamtVQzY0T3RvXzBpbkV1X09ZSjJOUUQ0anB6cjFIS3d1TFJBQmdsSW9sMmVB0gFrQVVfeXFMTksyTzhMSk44TWVJS0xDOFB3Vmk4amZ0aXUxR1QzYlYyUzlkX3NPVDNLaXFMVFJFeG5CQ2xZQkVqa1VDNjRPdG9fMGluRXVfT1lKMk5RRDRqcHpyMUhLd3VMUkFCZ2xJb2wyZUE?oc=5",
-     "published_date": "2026-12-09",
-     "published_at": "2026-12-09 11:07",
-     "aid": "c449c0725e9c"
     }
    ],
    "org_sector": "finance",
@@ -534,13 +342,205 @@ window.SIT_AUTO = {
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": 800000,
-   "leak_unit": "건",
+   "leak_unit": "명",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (생생비즈플러스 2026-12-22). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (www.ppss.kr 2026-12-23). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "정태영 현대카드 부회장, 해킹 2주 만에 고개 숙여…네거티브 버리고 포지티브로 `제로 세팅`",
-   "description": "구글 뉴스에서 자동 수집한 보도 43건을 하나의 사고로 묶었습니다. 최신 보도: “정태영 현대카드 부회장, 해킹 2주 만에 고개 숙여…네거티브 버리고 포지티브로 `제로 세팅`” (매일신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "정태영 현대카드 부회장, ‘80만명 개인정보 유출’ 공개 사과",
+   "description": "구글 뉴스에서 자동 수집한 보도 41건을 하나의 사고로 묶었습니다. 최신 보도: “정태영 현대카드 부회장, ‘80만명 개인정보 유출’ 공개 사과” (www.ppss.kr). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-23"
+  },
+  {
+   "id": "auto-2026-12-22-f3cfbd05",
+   "org_name": "나인뷰",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22 23:58",
+   "sources": [
+    {
+     "title": "나인뷰, 나주다 스쿨 해킹···회원 7017명 개인정보 유출",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92S2o0ZDUyTTdBTHViRVV5QWc2cWwzc2J6THBrMmJzWWNiUjA2UUU3RVNGTDdod0Rzek1ZX0RVN0dUUmliUVAzbTN2aHRRMXI1UWJJRDlkdEx3azFxRGdhYXRSSmNUaWZmbXI4?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 23:58",
+     "aid": "9c520540c9d1"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-22",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-22",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 7017,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (내외경제TV 2026-12-22). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "나인뷰, 나주다 스쿨 해킹···회원 7017명 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “나인뷰, 나주다 스쿨 해킹···회원 7017명 개인정보 유출” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-22"
+  },
+  {
+   "id": "auto-2026-12-20-4fa6a088",
+   "org_name": "산업인력공단",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-22 23:50",
+   "sources": [
+    {
+     "title": "한국산업인력공단, NCS 누리집 해킹…8만839명 개인정보 유출",
+     "publisher": "얼리어답터뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1FZzRKNjQxUUZUaFlva0dyWXlqS2ctN0JFTy1sRklQdkU3UzZNQl9XejlpdlVKTGd3QmprMmxaVTJmOExKXzVmRWFB?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 23:50",
+     "aid": "fcb622fb2787"
+    },
+    {
+     "title": "이병훈 한국산업인력공단 이사장, 직무능력은행 해킹 8만 839명 유출",
+     "publisher": "CEO저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9adzJfdXYwMldQem9meG01TUUtejdfUjI1QkR0T2Rmc3FKZ1FhWU1BdVVyQ29Wb2NEMDFIOFkyV012eDYydHZyMUNIYmVQTFV2MWNZZFdIVTlLcUFPamRONzFxZFpKWmPSAWtBVV95cUxPSmRmd2FiWEU4UTlNUnJDZmQzUk5YM1BROUxabnZuR0pVVjZnNk1ZWGx0OXVteHpYYm1VZnZoREo4SEYyMktqVnAwelhEQVpMZXJicERRdmI4UEZLZzZDSmdQemFVbGVwTmtRMA?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 11:05",
+     "aid": "70255be6f017"
+    },
+    {
+     "title": "산업인력공단 해킹 8만839명 개인정보 유출",
+     "publisher": "세이프머니",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvUzJ5NDk5bF80QUlFcXVFOWNVTXhyci1LZ3ZmNC1FNHJoMzE1Tld6bEQ5NnJPcGxwNFJrRzM1R081dkt6b3lKLXVRLWowc0NsX2dsV3c2dWU2bS1HTXpvMk44OGVEVEREMk1HZXNB?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 14:54",
+     "aid": "0454e979da88"
+    },
+    {
+     "title": "한수원·산업인력공단도 해킹 피해…공공부문 보안 우려↑",
+     "publisher": "리더스팩트",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lNS1tSWxYZEFrd2ktd1lVMnc1QVh6NXhNZzJTZmJ4M2VmWTU1YTEtdFYtRl90UkMxaU5lNTJjWnhtSGRUME9WYWxUbXVtSXZhX2NnRDFvWnp0Uml6aXRrVWdqV0J4cHNEWURLNEd1YTU?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 13:50",
+     "aid": "fbc858526956"
+    },
+    {
+     "title": "산업인력공단 NCS 누리집 해킹, 8만여 명 개인정보 유출된 이유는? 🔐",
+     "publisher": "뉴닉",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VczJyMmJja1Z5UmFaNmVReXd0b3ctaWcyTEl6czRhNF94Vnh4Z2ZVWXhlYVdGX0xNZWlTSURXWEFFNlBrTFpNZjNpRG5nUU44YzY4?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 11:00",
+     "aid": "412c7b904f04"
+    },
+    {
+     "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pejV6bUJsY2tZOGE4cmNyY283RXlkNVRLSW1LZVJSN3lRUnZpeXJYdXBBM3FtOHVvNzZKVkl1WjFNSXN4SzROZjRlYXQtZG5FcVlxZl8zNndYVGlBUVdaWmJ3WVo2Q3BOVmlMUw?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 08:39",
+     "aid": "7f6a5b3c785f"
+    },
+    {
+     "title": "산업인력공단 8만839명 개인정보 유출…공공기관 보안 비상",
+     "publisher": "포쓰저널",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yS2F6Yzl2QWxRX1R1ZHg4MU53TTc4TExYTUJtbHRmR3lRR1BXN0dXNE5uaFVoVnRWa3dxLWlvTHZMQURQVW16U1l5TmY1WjIzQ0tuVFREUVVSYUwtb1hzN1NrNjA?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 23:20",
+     "aid": "530f2db431db"
+    },
+    {
+     "title": "산업인력공단 \"8만839명 구인·구직자 개인정보 유출\"…아이디·성명 등 9개 항목",
+     "publisher": "생생비즈플러스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xUE04bmUwdkQtaFJoVGpQSWVVWW82ZzVsZFVWX1BPVGNNWmRpaTRaM00zWURpX3FuazNDT2RCUloyY0FXVzBnTGg1NThmZWlBZElwRGNoMTEwdWFtbk5zQW5vdUU0VVQ5RWs4ZQ?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 22:47",
+     "aid": "13928f29420f"
+    },
+    {
+     "title": "한국산업인력공단, 8만839명 개인정보 유출… 민감 정보는 유출 없음",
+     "publisher": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTFhhcmduU3doam5Pdy1XN0k0dlRzUDg5MmRfTGFIMVo4ZXhmYmEtZ1FKTXJKTnlIYXJEMnNkZnVZd1JVa1BITnpxRmR3VzR3aGUwTnVBdG1Lb2dSZmc1dk5JOHpMN1diMDM0NVZySC1QVzF5SzlxOFU5TU5ULWZ5TTVlazNXcDJic0HSAZ4BQVVfeXFMT1JIT3I2dEpxVEVUODVMV0NFTUxTUW44VDdqTEhQelJOdkJNYnU3aDN3MEwxSFgtRWd3OVh4TUE2MV9XMGdfLWlMS0NJUjdyRkdVdWgxd0RoZ2JTSTdDZ2hpYk9rQkRBSS01TWEyTWp3dG5NRDE2OF9sY2NFbEVzQ1RjOUlaNFltU1lCNWh6WDUzUV8zME9NMTVTdmlsWnc?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 22:37",
+     "aid": "536b13e92267"
+    },
+    {
+     "title": "산업인력공단 사이트도 해킹‥8만839명 개인정보 유출",
+     "publisher": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wTXk5aElBMDJiMWVQVkxSbWtaMFBhX0ljV001YlZjMFpqbU1RemMxdGVoV05SRmh4bDhsLXlxNXZEQXhvcW9aQXpXWXVIMFRmcTdTS2NNdnExbGFWblNKazN1U183RnU0TkE1d213MVQydTNxWWZJadIBeEFVX3lxTFBTRlBzMzUyOWJpOGJsWHJVSHhpYTlPN1VxeUo2bnlIRThYVlgzNDZHN2tsZGpTbnNqc21TM3dZZ1JMeS1pVVBOSF9Bdmt0OTFRSDVrLTNvbjk0NHpEQjl6LW5lRzRaNHY3N2ZIYWVsbGh2U3JzU2c1WA?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 21:58",
+     "aid": "c4f80dd11975"
+    },
+    {
+     "title": "산업인력공단 누리집 해킹…이용자 8만839명 개인정보 노출",
+     "publisher": "전기신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UU21wdnpzYWl5TlBHRllrSnU0Q29YN04wRW1ycW5lNEZrYnladDBwYVB6YzBvcHhsYk5LenUzeDlNMG8wUTdBYlB2a1pNLWg0Zl9PRkVOQkNEWEczREZYOUJCdTQwdnZ0ZWRhaNIBcEFVX3lxTE1UNWY5T0t2MG1WaXFCX0N5dUFoa0NFNzg0QTlnQ2FIVEhNa3dGaVd0LW42MlJFSXBtTmJhZjQzOENJcEtKRTdFQWN2a0Y4bGhCbUVNWjZfQTVYWUtRSk1aLWhOSC1IU19yLWRIb2dnSDY?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 21:51",
+     "aid": "e1ef70e0a236"
+    },
+    {
+     "title": "산업인력공단 해킹…8만여 명 이름·주소·전화번호 등 유출",
+     "publisher": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQU9CS2JIY1VGZ1BlOWRoc3RCaXozSkpxS1R1NF9IejY2VW5aemNGZi1sZm5UYmloaGtUYjRieHZQUExaUklOYzF0aDZqZGtaOElUWXV1eTlUN2lsU1dONHhtcWxuMGEzTS1oVVRBenRYN01WRi05ajg3Y3ZHU3ZQMUdR?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 21:33",
+     "aid": "e7a849596fd4"
+    },
+    {
+     "title": "산업인력공단 NCS 홈페이지 해킹…8만명 개인정보 유출",
+     "publisher": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUZGZ0YzWjFTUjJwS2o4Z1VEdVZ5d3dzdnZjRHZBaExPdGwzbDFHSGNVSFJGVHNNM0NHVHZRYnZCSXNnclVJcHYxZGJKVWdwWG5vQTZsZEJNbGtCejc1SmgzdlJXcWM3Ujdma3o5VjgzVHdIY2pBUHhVcjZra1hQdA?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 21:24",
+     "aid": "7e8b697d7c07"
+    },
+    {
+     "title": "산업인력공단 NCS 홈페이지 해킹…8만여 명 개인정보 유출",
+     "publisher": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wU1ptQ1d6a0tlV3FYWTAyRzRpbHo5LUo3Q2V3T051dXkxSW1PbFp5dmpRZFZXZGxSdk5iS09ZSkY0WnRKWHBiMGlNTzFNcXBoRHfSAVNBVV95cUxQelRJV2FraDJKdmExb0VzSzV0OWRtM1hrUHF6b012ZDhFcGNwb2ZnOFB3eWhXMm91ME9BNHdQbGV4RGFZeC02YzczOUdqSlFySUZ1Zw?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 21:17",
+     "aid": "9de3cece6a8c"
+    },
+    {
+     "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XeFFDM2Y5QnV1c3hROUxLdE5tZ2VWME1WZDlHT0kxSFVTU3V3U0xwa1dtZ3dhYXk2dlEtTWZ5cm1TaEs1dW9JdDFvMURqeUVyQXZ6MW9DZ1Y3OFXSAWBBVV95cUxON0U5SWJNWmdwdnpSSkxEWDNuZGs3cUk1SEhqZWE2dTdKenAwdnhfUHdpT1RFLU5zcTVUZWF5bVdoUHdLUlo5MTNDVDZEbkEwY3NiVkxSVzYyV3NyR2E2ZEc?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 21:13",
+     "aid": "213163e045fe"
+    },
+    {
+     "title": "산업인력공단 8만839명 개인정보 유출…이름·생년월일·주소 등",
+     "publisher": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPUno3UEdJWVdmQ3RGdXRqTmdSWFptWmRvbG9uOUV0TjR6VU9vU0R1T1lQVmdlUjFDR0tHSFR5QXlEaEpnai1wam1JUFFtTUVxRFRpbGx3?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 21:08",
+     "aid": "fb0ac97ed892"
+    }
+   ],
+   "org_sector": "public",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-20",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-20",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 80839,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (얼리어답터뉴스 2026-12-22). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "한국산업인력공단, NCS 누리집 해킹…8만839명 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 16건을 하나의 사고로 묶었습니다. 최신 보도: “한국산업인력공단, NCS 누리집 해킹…8만839명 개인정보 유출” (얼리어답터뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -888,7 +888,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "SC제일은행 해킹, 유출된 계좌정보로 ‘출금 시도’ 정황 확인",
-   "description": "구글 뉴스에서 자동 수집한 보도 45건을 하나의 사고로 묶었습니다. 최신 보도: “SC제일은행 해킹, 유출된 계좌정보로 ‘출금 시도’ 정황 확인” (메디컬투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 46건을 하나의 사고로 묶었습니다. 최신 보도: “SC제일은행 해킹, 유출된 계좌정보로 ‘출금 시도’ 정황 확인” (메디컬투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -1236,7 +1236,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[리포트] 해킹 사과한 정진완 행장…우리은행, AI로 업무 재편·임원 평가도 바꾼다",
-   "description": "구글 뉴스에서 자동 수집한 보도 62건을 하나의 사고로 묶었습니다. 최신 보도: “[리포트] 해킹 사과한 정진완 행장…우리은행, AI로 업무 재편·임원 평가도 바꾼다” (팍스경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 60건을 하나의 사고로 묶었습니다. 최신 보도: “[리포트] 해킹 사과한 정진완 행장…우리은행, AI로 업무 재편·임원 평가도 바꾼다” (팍스경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -1584,7 +1584,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 74건을 하나의 사고로 묶었습니다. 최신 보도: “현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 73건을 하나의 사고로 묶었습니다. 최신 보도: “현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -1696,6 +1696,14 @@ window.SIT_AUTO = {
      "aid": "384cd81ebf49"
     },
     {
+     "title": "신한은행 AI해킹 더해 베트남법인 사고까지, 새 은행장 김정남 내부통제 강화 절실하다",
+     "publisher": "비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ua0ptMzdTNHNPSWxsUEE3RDlmN24wYlNHMnpaUl9KcWxoanZ5UUMyV3o1VWh1dWVsMHpOTGllWE9QdDJQQVRGa1cwRl91dkpyd2JQSG5ydkJuQndOUzM4dU5DbFVGQjVFMFNlNWpnbzRCZDg?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 15:29",
+     "aid": "df3e21607699"
+    },
+    {
      "title": "[금융권 해킹⑤] 신한은행 베트남 법인도 해킹 위협...\"보안 사각지대\"",
      "publisher": "데일리브리프",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90MjRxMDlWaEFDTEFtY21VNEVtUGZkZzJ4VlpsbTNuamE4dGlLSjdIV2E3OU1YNGJuMEhmb2o1UnE3dWZtb1U5WUltVlpoOXpTNy1kbUM0dG92T1otM2J4Qmg0b2JvWnBBSmcxSnB3?oc=5",
@@ -1728,7 +1736,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "신한은행 AI해킹에 베트남법인 사고까지, 김정남 최우선 과제는 내부통제 강화",
-   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “신한은행 AI해킹에 베트남법인 사고까지, 김정남 최우선 과제는 내부통제 강화” (비즈니스포스트). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “신한은행 AI해킹에 베트남법인 사고까지, 김정남 최우선 과제는 내부통제 강화” (비즈니스포스트). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -12974,6 +12982,42 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-22-4675218f",
+   "org_name": "시프트원",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22 23:57",
+   "sources": [
+    {
+     "title": "시프트원, 정치플랫폼 폴폴 회원정보 무단 조회···정치 성향 노출",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zOUJDZUpkWk5tWUdxRVJVRDY2WlBkM0dzVk4tWEJuS2xVaVk5REFTbEtWYVBmX1Buc3hGODhNLUtta2RXV1c5LWxjYVVhdTVHTGFDWTdGd25SZjdEUmpyLUkySGZLQy1YdUNv?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 23:57",
+     "aid": "3558cb7f3e6c"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "misconfig",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-22",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-22",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "시프트원, 정치플랫폼 폴폴 회원정보 무단 조회···정치 성향 노출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “시프트원, 정치플랫폼 폴폴 회원정보 무단 조회···정치 성향 노출” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-22"
+  },
+  {
    "id": "auto-2026-12-21-f566bb9d",
    "org_name": "이케아",
    "org_subsector": null,
@@ -14670,6 +14714,14 @@ window.SIT_AUTO = {
      "aid": "9a068dd1fcf5"
     },
     {
+     "title": "상상인플러스저축은행, 해킹으로 계좌 비밀번호까지 유출",
+     "publisher": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pVkhHdE5FU1l2MG9YU1FyR1BlZkFTeVRVWUpyQUdVQWdnS2FocWItX1R4ODk3LWFfbkdHYkxJLVBLb2NrckFMbzdHZVcwbHd0UGt3bUVR?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 15:51",
+     "aid": "e1f7645278a7"
+    },
+    {
      "title": "상상인플러스저축은행, 계좌번호 유출…통장 비밀번호까지",
      "publisher": "금융소비자뉴스",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wUjZKbXpuMkI0eEd3OHVUclgxa2p5MXVvbVFUMFpSVzB1OTVtZXNvdmkxNFZCVmdnZ0x3c0xwVGdmcHFVWll4LVhMM1JyTG9JdjVFQVQza2NEdWN6UEVPem93dVMzWnZnR3c?oc=5",
@@ -14684,14 +14736,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-18",
      "published_at": "2026-12-18 15:41",
      "aid": "e2d5d15ca9a8"
-    },
-    {
-     "title": "상상인플러스저축은행 고객정보 유출…“예금 출금은 불가”",
-     "publisher": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zcXp1aklDMVM1QTRTTENNa1pHUVZyTUZRT19SS24wcTRPMFpUNXBOWDI0VHJZYU9nOWJXZ3hjaGc4Y2t6VE1LSzlzdw?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 15:40",
-     "aid": "9af136372367"
     }
    ],
    "org_sector": "finance",
@@ -14710,7 +14754,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "이인섭 상상인플러스저축은행 대표, 한 달 만에 또 해킹",
-   "description": "구글 뉴스에서 자동 수집한 보도 61건을 하나의 사고로 묶었습니다. 최신 보도: “이인섭 상상인플러스저축은행 대표, 한 달 만에 또 해킹” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 62건을 하나의 사고로 묶었습니다. 최신 보도: “이인섭 상상인플러스저축은행 대표, 한 달 만에 또 해킹” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -15559,6 +15603,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "태광·교보 계열사 잇단 해킹…고객정보 줄줄이 샜다",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “태광·교보 계열사 잇단 해킹…고객정보 줄줄이 샜다” (일간투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-21"
+  },
+  {
+   "id": "auto-2026-12-21-5db69ec1",
+   "org_name": "호주",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21 08:28",
+   "sources": [
+    {
+     "title": "호주, 사이버보안 담당 내무부도 사이버 공격… 일부 포털 접속 차단",
+     "publisher": "시큐리티팩트",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5UR3VJbXh3T2tjWVhDU19ocmhOUTNFak0waGhrM0NJaTBkV2JsdFBuaXBwNWg2eHUtVm9RMXhBZldBWmNCbHJsa25n?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 08:28",
+     "aid": "e5b7f11d7f8e"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-21",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-21",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "호주, 사이버보안 담당 내무부도 사이버 공격… 일부 포털 접속 차단",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “호주, 사이버보안 담당 내무부도 사이버 공격… 일부 포털 접속 차단” (시큐리티팩트). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-21"
   },
   {
