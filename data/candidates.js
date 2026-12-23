@@ -1,7 +1,30 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-23T23:50:40+09:00",
+ "generated_at": "2026-12-24T05:35:50+09:00",
  "items": [
+  {
+   "id": "d783af89a6ca",
+   "title": "한국신용카드결제 해킹…카드번호 유출에 병원 환자정보까지 - https://www.ppss.kr/",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YV042MUNDMjhoemFXVmQ3bU9IMjZRaWVpbENWTEY2Y3Y1YW9FQ3pfQktZVzBWR2czZ1RjSUFDY0RFLVV4TFlQSHBMMWFiYzZPcFRqSWtSR1psa1dhc2UwN29lbS0?oc=5",
+   "source": "https://www.ppss.kr/",
+   "published": "2026-12-24 01:17",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "카드사 개인정보 유출"
+  },
+  {
+   "id": "24e79dac3d9e",
+   "title": "대기업 침해사고 보름 새 68건…황정아 의원, AI 화이트해커 제도화 추진 - 불탑뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XUFNodFRsTUpNYjZSZlU5UzBFWkpwYUxyakduaXVVYkJkNnQ0TEVtMWoyTFdUdms3V05vMVRFVHVscXY4clRNUVhFYjlsRC1sV2ZpWHVhek9jOFZwZmRybExsYw?oc=5",
+   "source": "불탑뉴스",
+   "published": "2026-12-23 23:45",
+   "keywords": [
+    "침해"
+   ],
+   "query": "침해사고 신고"
+  },
   {
    "id": "47024e5cf22c",
    "title": "한전 \"지난달 해킹으로 비공개 군사정보 6건 유출\" - 연합뉴스",
@@ -39,6 +62,30 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "고객정보 유출"
+  },
+  {
+   "id": "04e000fabf59",
+   "title": "롤렉스 개인정보 유출…계좌·비밀번호는 괜찮을까 - 재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtT2FDTnRoYnZCd3g4Rm9qOE9GOWdSNXJlbzZOYmtPakJqcGdBbHNHaWxZQ3h1RUprRldwR0JBODR5NU55Y0JIT1RXSQ?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-23 20:53",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "쇼핑몰 회원 정보 유출"
+  },
+  {
+   "id": "e13027311054",
+   "title": "한국신용카드결제 해킹 … 암호화된 카드번호 유출 - 세이프타임즈",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11ZXpWdjFzeFpTYTFBbndyTlJ2c3lsUEV4TV9ZeHJnZUxIUVF3dHhrU2dWYzk5Wlcxb2gxZW5PcWd5Wkk3MWFOd2h2Rl9BZVdTUGVack1QR0JEUWxsNHdoTm1ydldJR283UHVIaTM0Z9IBc0FVX3lxTE5QS0FXQVJEdkV2VHZ5N3lUUW0tLS1aVE9RZ3NrQlhlRGYxTXdMX1h2LWN3czg2VVJqZjNkN1hxWUtvZHpXSURXbWNfWXpwcVZubHRtano4aEt3bEhWSkR6ZEUxUHZ3QTVJS3otQlJhbHItSVE?oc=5",
+   "source": "세이프타임즈",
+   "published": "2026-12-23 20:51",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "카드사 개인정보 유출"
   },
   {
    "id": "cd26093feaa1",
@@ -319,6 +366,18 @@ window.SIT_CANDIDATES = {
    "query": "개인정보 유출"
   },
   {
+   "id": "1b754eeaaa52",
+   "title": "[단독] 여행 플랫폼 ‘투어비스’, 보안 취약점 악용 공격으로 고객 개인정보 유출 - 보안뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFc1lvNGRsRzdRRFZxYm1oN0tGSk5vNm5HVUFfSEtkVG5NQS1nRlZuTmQ0YS1jcTVJZGxmbk83c0VaMnZodEhUNWJHbm8zQWtFSzNsOVFhSTVHel9BdDBOenRPT3ZSNlNrdHJz?oc=5",
+   "source": "보안뉴스",
+   "published": "2026-12-23 17:36",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
    "id": "a75fbbe0abb0",
    "title": "한국신용카드결제, 개인정보 유출...신용카드번호 포함 - 전자신문",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrR3RaSGpVc1dvR05HRTNnTTc3ZEo0WkVueWxjcmd0SWotWldraXdPTkFXOUItVUJpSnVYdlRPcEo2UXVWX242QTZMd1F5UQ?oc=5",
@@ -398,6 +457,18 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "공공기관 해킹 개인정보"
+  },
+  {
+   "id": "7da1ba3e0459",
+   "title": "외교부 영사안전콜센터 해킹, 210명 정보 유출…임웅순 \"대비책 마련\" 지시 - JTBC",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rUV9pdjFQVm1sQ0R3dFpCTnBUd0RmZ3M1TVdKRU81UkpCOHlyQXVUZ1Z5d0lneEF6bjdldGFGUUNtVno4X0VUMDdLVm1qSWg5RC1rSw?oc=5",
+   "source": "JTBC",
+   "published": "2026-12-23 17:11",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "해킹 정보 유출"
   },
   {
    "id": "ded03fff818a",
@@ -514,6 +585,17 @@ window.SIT_CANDIDATES = {
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vZmdtb2pwSFV3T2dNdWFiNGM1cTRGYWhUZTJSaUFCVlBOQTJIa2otb0VtaFZna1FybXMyZDV4dUNsVVpxMWRydE1JTF9DNjdndkd1RlV0R0NTODRDdkJ6aXJvbXRfRExROHo5Mw?oc=5",
    "source": "데일리시큐",
    "published": "2026-12-23 16:41",
+   "keywords": [
+    "랜섬웨어"
+   ],
+   "query": "랜섬웨어 공격 피해"
+  },
+  {
+   "id": "06e1f3ce3d6d",
+   "title": "시큐브, AI 안티랜섬웨어 ‘rGRIFFIN 3.0’ 보안기능확인서 획득 - 이투데이",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KN0MxcUR3OUtjbUFqUHA2RjZpcG4tM1dJLTVQZkMxbzJ0V3JwNnNFamFsUW55V1ZGZmRFdktuc25BRGZrYWRvYkhBSWNSU3BvSVFfUlFfQkotV1RZLXotV0F5Y1luNXppUkpQdVBmS3lpTVBK?oc=5",
+   "source": "이투데이",
+   "published": "2026-12-23 16:30",
    "keywords": [
     "랜섬웨어"
    ],
@@ -683,6 +765,17 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "저축은행 해킹"
+  },
+  {
+   "id": "8245fe5dba78",
+   "title": "경희대학교 포털·인포21, 주민번호·전화번호 유출 정황 - 내외경제TV",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zQW50a3gyQk5sRkFzT2pBWS1XcDZUUHI4WUl2Q2N3Rmh2REFyd1FYU0VmWTRrakY3QTdzOHgxdGpLMHRadTdlV3NwOXZiV3o2RjdrSWMwZjRYTWM4ZmxLdnNaLWNWYl8yS0M4?oc=5",
+   "source": "내외경제TV",
+   "published": "2026-12-23 13:42",
+   "keywords": [
+    "유출"
+   ],
+   "query": "대학 개인정보 유출"
   },
   {
    "id": "989bf678d1fa",
@@ -1154,6 +1247,18 @@ window.SIT_CANDIDATES = {
    "query": "카드사 개인정보 유출"
   },
   {
+   "id": "df1b910da9ef",
+   "title": "SPC 계열 섹타나인, 개인정보 추가 유출 확인…주민등록번호·계좌번호·카드정보까지 - 데일리시큐",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JelE1djlkS2c0MDJYd01zd2diT2N6OGVjOGhnZUFnY3JWQVFReFJqVHl2cWhrSGJLQVFNT3B6d1pYV1B0UWU0QlhtV0JGbWg4S3dXNVNjUVhxcWZwRWFPeFhXcG5FbXRwQzJTZQ?oc=5",
+   "source": "데일리시큐",
+   "published": "2026-12-22 20:06",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
    "id": "614a4de787f6",
    "title": "섹타나인 PG서 개인정보 추가 유출…계좌번호·주민번호 포함 - 재경일보",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TcjZpU2p2X0pzeEdEZ3BLLWt2V21MeUgzSjhVSnVLWmZGbE1SOGJtSEhiVzNyQWFMdXNKNVlNZ01sajk2elpFaUtSUQ?oc=5",
@@ -1292,6 +1397,17 @@ window.SIT_CANDIDATES = {
    "keywords": [
     "유출",
     "해킹"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "06c534068cc1",
+   "title": "스마트카라 A/S 고객정보 유출…2022년 접수 기록까지 빠져나갔다 - 하이뉴스",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ReFY3T0Q2Tm5iZUhyV3pKUDUyRG0zRVN0ZW5CVjdoY2hkczRMclBJUTgzWU1jbl83TEJmRkFyVUVqNkxROFQxdGZEWnU4VU5SMzdIVFpWYy1MWU92NzFNOXZtU0xzNmFRdlVvZ3pPY2dOLXNaY2c?oc=5",
+   "source": "하이뉴스",
+   "published": "2026-12-22 18:50",
+   "keywords": [
+    "유출"
    ],
    "query": "고객정보 유출"
   },
@@ -2073,6 +2189,17 @@ window.SIT_CANDIDATES = {
    "query": "지자체 개인정보 유출"
   },
   {
+   "id": "1ad8e26fb64e",
+   "title": "이케아 협력업체서 고객정보 유출…국내 피해는 미확인 - 민주신문",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByMlNnd090LW5wOFl2Q05YRDNFUm43ZTlDeEZWZGhUV085M2x1VDNLSHhQRC1EZDNjcVlOX3E5OGJIWmdBMjdqdTRjX25UZ2dFOS1aRDJTRldTTW9DUTRZbGZXQ1VpSW_SAWtBVV95cUxPUmd6LUdYa19nOE56VnlKdW5SenNMelVNblplTzZUYUI0WVdRNDZjVzAyeGNyWHk4d1NWbDNQTG55VldYSk9KMGNYdHFpQ1VUdGhOdWprRVJGNXRleHdSVnRTREI0anhiWWtHbw?oc=5",
+   "source": "민주신문",
+   "published": "2026-12-22 13:21",
+   "keywords": [
+    "유출"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
    "id": "1e065db4762a",
    "title": "코인베이스 고객 얼굴·신분증 털렸다…KYC 외주화의 덫 - 디일렉",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93U043UEMzTnU1U3g4aVVZSGRHb1ZOYlFRYXhvWkV2N2lCc0M1eVZFZ21tTnBESG1HVV90TjkxM016WjBIY1FYTkc5cUYwd3BkSFduYmRRU1QwU194MkExOVVWZC1wUQ?oc=5",
@@ -2224,135 +2351,6 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "생명 해킹 개인정보 유출"
-  },
-  {
-   "id": "2d563d722831",
-   "title": "정태영 현대카드 부회장, 해킹 사고 사과…\"여전히 부족했다\" - KB Think",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tQnRsalpZaXhpRXNTUk5PTUVKeHFuTXNvc1hIeUVuWWJxMjc5MkVnd3lIaHc3ZjQ0ZWxxMFZVQzdrZGVaeXBVRXJVa1UzZGpqdmtEWDllMVNtQndlX1d3UGNUaGN6U3NqZXoySEEtbEhiQQ?oc=5",
-   "source": "KB Think",
-   "published": "2026-12-22 11:06",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "고객정보 유출 금융감독원 보고"
-  },
-  {
-   "id": "70255be6f017",
-   "title": "이병훈 한국산업인력공단 이사장, 직무능력은행 해킹 8만 839명 유출 - CEO저널",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9adzJfdXYwMldQem9meG01TUUtejdfUjI1QkR0T2Rmc3FKZ1FhWU1BdVVyQ29Wb2NEMDFIOFkyV012eDYydHZyMUNIYmVQTFV2MWNZZFdIVTlLcUFPamRONzFxZFpKWmPSAWtBVV95cUxPSmRmd2FiWEU4UTlNUnJDZmQzUk5YM1BROUxabnZuR0pVVjZnNk1ZWGx0OXVteHpYYm1VZnZoREo4SEYyMktqVnAwelhEQVpMZXJicERRdmI4UEZLZzZDSmdQemFVbGVwTmtRMA?oc=5",
-   "source": "CEO저널",
-   "published": "2026-12-22 11:05",
-   "keywords": [
-    "유출",
-    "해킹",
-    "은행"
-   ],
-   "query": "공공기관 해킹 개인정보"
-  },
-  {
-   "id": "b752e9ec0f42",
-   "title": "김회천 한수원 사장, 협력사 관리시스템 해킹…1만 6,993명 유출 - CEO저널",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44UEhqQlZGWGoyU1FMeUNhc1RpQkdsNFk4a3RXWGZnR0g4OGdwMTlYLVRxUW15X25SYWtiaE1hNGJfS3hCY0NWR21IaXNXQXdLZzYzUnpuaXhOdHVsamVxb0NOX0FMNTTSAWtBVV95cUxNMkJGV3doLUpkazBWS0x3YWkzNVJxQmlLS21wZlBwdURMbnNienY1d1QycE4tTnZMRUNPU2tZSjdGNl96RVhzNThGQ3JITDR3bDdRVzFDRHpDTVFOTXYtQ2Nqb29pT0xveWxZZw?oc=5",
-   "source": "CEO저널",
-   "published": "2026-12-22 11:05",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "공공기관 해킹 개인정보"
-  },
-  {
-   "id": "9e323189011a",
-   "title": "소노스테이션 '해킹' 회원 개인정보 유출 - 세이프타임즈",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UM3BybHRkUmZnUHMzMWJDb3M1dFBMNEJBM1lDWnc4NWo0OUFmTFZUMWNlUHE4T1BPM3ZEX1NCZW9md0lnblhBYldFZGRTbGdmYTNYWlpWbXpWaVl6LXpFTnRaQVEtQWNqMGYtVEtCSdIBc0FVX3lxTE1zb1N5dnlUMHQ0dWcxZi1DbUs0a196cDQySkh5UjVnVGFzSGdDdFhSOV9IWHBqNU50UVlCUmg1alh5RFEwMV9nc1V2M2pPTE1TQkVndlhiQWZudlpRTUwzVjVCZzlUcThGT3IwZFdld1VGd0U?oc=5",
-   "source": "세이프타임즈",
-   "published": "2026-12-22 11:00",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "742d3d6985e2",
-   "title": "온라인팜, 고객 개인정보 추가 유출 확인… 피해 고객에 통지 - 히트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5laDcwcjY0LU1NTW95MGQtUUVSVzdDOHhNcFpFamhvMjRjdlVmOEZkX21wb0JMSWVxcVQ0UFUyT1FpODdBZjMzcmZ3MjVWcTNlV2E5aHJSdG9DVGsyU2FZUFBudVhKQVBoN2Jv?oc=5",
-   "source": "히트뉴스",
-   "published": "2026-12-22 10:57",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "0deb7d5c1c5d",
-   "title": "현대카드 정태영 \"여전히 부족했다\"…해킹 2주 만에 사과글 - 뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTNHNaU2FHd3BFM1h1UzVqY2ctVjltb1hyUm5xa1AxSGhVY0kxTHFObjJ6ZWpwRk53dS1NZzRKQUNDQnAtWnJMYlVRM3JZVVE2UkFmMnZNb2lDVEtSYTJSOXRB?oc=5",
-   "source": "뉴스1",
-   "published": "2026-12-22 10:54",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "생명 해킹 개인정보 유출"
-  },
-  {
-   "id": "b689c1022e3f",
-   "title": "이인섭 상상인플러스저축은행 대표, 한 달 만에 또 해킹 - CEO저널",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51UVo4Mk1lQWRHbEZFWmxRaVpaSHRyMmFQcFRKVUxBZ2xFZGtFMnJjVl9JdFpQVDJ6NDg1a0dPb2h0ZU1TRDF6bTlNQ3lVME5MT0JyQlVhMUtCcEotcTZET1FWX24xU3PSAWtBVV95cUxQeVhybjhtQ3YtYll0REdsaU1PN0hVWE9TTVFkdFRGd3c0ci1sYnZIdzAyanVHYjg0SkJUN1NGRnA2VTRqYnROWGVGdGZKYlFnQkh3Unl2SkhHV2VObks2Vk40TmxPOUZRRENDRQ?oc=5",
-   "source": "CEO저널",
-   "published": "2026-12-22 10:49",
-   "keywords": [
-    "해킹",
-    "은행"
-   ],
-   "query": "저축은행 해킹"
-  },
-  {
-   "id": "2af686b97ca3",
-   "title": "호주 50곳 연쇄 사이버 공격에 긴급 국가내각…총리 “사재기·현금 인출 불필요” - 제민일보",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hOU5lRzNmSlBBakVocDdJZlNrOW83elVVQS1kcTEtbVpyYlo1X00tbWxkeFFCc09NakQyalZEUV9abHItRUJlNGdOSWZGaDRJZXFoVC1ZZFU3eVZENEhLYTd4Yk90Nm8?oc=5",
-   "source": "제민일보",
-   "published": "2026-12-22 10:48",
-   "keywords": [],
-   "query": "사이버 공격 서비스 장애 해킹"
-  },
-  {
-   "id": "685fbcd705ca",
-   "title": "배형근 현대차증권 사장, 해킹으로 1만 9,225명 정보 유출 - CEO저널",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01VFh2Y3dReUxJb1VfVWhzQnZIcGdLNjBjNW9EMy1XZ0Z2Uk96OUFXZFJYUGxfZTgyM0dydE1PTndjQ2l2Q0VEU18ySjUtWllLYmx5X2lmdTU4WHVBNGliQ1ZqdG5FeWvSAWtBVV95cUxOSklXemdtMlpvUU1EVHZjNXVzUkdHNGlzbGpyMXhFbWFNQVRnMWV5MUw2cFhMRkdPa3dka1M0LTlmUnNOYUxORHRRTHhLTHJGM1d6dnBpN210NllwX3k2c09yckd4Y2ttcWhISQ?oc=5",
-   "source": "CEO저널",
-   "published": "2026-12-22 10:47",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "증권사 해킹 유출"
-  },
-  {
-   "id": "3a3ea779a817",
-   "title": "오규식 LF 대표, LF몰 해킹 추가 유출 확인…7개 항목 노출 - CEO저널",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oVEVpb3VNOFVLd3pkUkE1M3NlU1puTExKOXQybnIzcEY0RDR1TGxjdjNzblBpcTRTY2hZUW8xVnhhVTBCLUp5Y0hhRXdKWEV4cjN1VUFCWkVHRUd1NUlwdThmX1ZRRWfSAWtBVV95cUxPdjZDOUJJV3JvbGFBS3dybFZWeXM5dXg3VlJBcHZLZWFPNEhNdkpOdVNBQnhOOGU0TnZ3OUpHT1p4UzdYd21BX1AzajBpQUMtYWZzOUNCelZhXzZpZmh4bFg2SXNfSld3Nnd2dw?oc=5",
-   "source": "CEO저널",
-   "published": "2026-12-22 10:46",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "쇼핑몰 회원 정보 유출"
-  },
-  {
-   "id": "9b32755231a3",
-   "title": "AI 모델 개발사도 뚫렸다… 업스테이지, 콘솔 고객 1% 개인정보 유출 - 디지털데일리",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HbDljWW9yTVlIX2RtRE9fS0dKUUFQMWpFR0pYbldOcGtKY3Y2dEtGR1hESW91dkxCbHR0YzMyRFg0VldMekNuUFJzLUVPV1JWWHFTVE4zUDFpdDRIczd5R1plZTk?oc=5",
-   "source": "디지털데일리",
-   "published": "2026-12-22 10:45",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
   }
  ]
 };

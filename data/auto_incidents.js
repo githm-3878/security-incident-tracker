@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-23T23:50:40+09:00",
+ "generated_at": "2026-12-24T05:35:50+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -72,6 +72,14 @@ window.SIT_AUTO = {
      "aid": "731445345302"
     },
     {
+     "title": "외교부 영사안전콜센터 해킹, 210명 정보 유출…임웅순 \"대비책 마련\" 지시",
+     "publisher": "JTBC",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rUV9pdjFQVm1sQ0R3dFpCTnBUd0RmZ3M1TVdKRU81UkpCOHlyQXVUZ1Z5d0lneEF6bjdldGFGUUNtVno4X0VUMDdLVm1qSWg5RC1rSw?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 17:11",
+     "aid": "7da1ba3e0459"
+    },
+    {
      "title": "외교부 또 개인정보 유출…국립외교원·이메일 이어 영사안전콜센터까지",
      "publisher": "아시아투데이",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvY21MNDN5dEVaM3BFbU1SVnRjY3VPT3VwRGxSRzZUSDBaY2xIS25wLXRnOUlXZUR0c2lRQ2lWTUpReFl2ZnlCc0hJNHM3OHVPczdSWC16cEZGYjk4bC1JX09WMkFUcWtDcDJySFV3?oc=5",
@@ -120,7 +128,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "외교부 영사안전콜센터 해킹…상담관 등 직원 210명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “외교부 영사안전콜센터 해킹…상담관 등 직원 210명 개인정보 유출” (동아일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “외교부 영사안전콜센터 해킹…상담관 등 직원 210명 개인정보 유출” (동아일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-23"
   },
   {
@@ -768,7 +776,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "정태영 현대카드 부회장, 해킹사고 ‘뒷북 사과’…연임 군불때기?",
-   "description": "구글 뉴스에서 자동 수집한 보도 43건을 하나의 사고로 묶었습니다. 최신 보도: “정태영 현대카드 부회장, 해킹사고 ‘뒷북 사과’…연임 군불때기?” (ESG경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “정태영 현대카드 부회장, 해킹사고 ‘뒷북 사과’…연임 군불때기?” (ESG경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-23"
   },
   {
@@ -1116,7 +1124,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "SC제일은행 해킹 충격…고객 236명 정보 털리고 돈까지 빼내려 했다",
-   "description": "구글 뉴스에서 자동 수집한 보도 46건을 하나의 사고로 묶었습니다. 최신 보도: “SC제일은행 해킹 충격…고객 236명 정보 털리고 돈까지 빼내려 했다” (코리아데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 43건을 하나의 사고로 묶었습니다. 최신 보도: “SC제일은행 해킹 충격…고객 236명 정보 털리고 돈까지 빼내려 했다” (코리아데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-23"
   },
   {
@@ -1202,6 +1210,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-21",
      "published_at": "2026-12-21 11:00",
      "aid": "412c7b904f04"
+    },
+    {
+     "title": "산업인력공단 NCS 누리집 해킹…8만 명 개인정보 유출",
+     "publisher": "노컷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1b3BqMlNhUV9XQmx3aXcwUjlCbUNiX3puTGFHd1ZxQk5jbHFycjg5cnhqUERSNWg4NUYwQWVuQXdVX2FLNXd5TTIwVTBPTGJhUHc?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 09:42",
+     "aid": "374b1cb8b5a7"
     },
     {
      "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라",
@@ -1308,7 +1324,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "한국산업인력공단, NCS 누리집 해킹…8만839명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 16건을 하나의 사고로 묶었습니다. 최신 보도: “한국산업인력공단, NCS 누리집 해킹…8만839명 개인정보 유출” (얼리어답터뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 17건을 하나의 사고로 묶었습니다. 최신 보도: “한국산업인력공단, NCS 누리집 해킹…8만839명 개인정보 유출” (얼리어답터뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -1656,7 +1672,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[리포트] 해킹 사과한 정진완 행장…우리은행, AI로 업무 재편·임원 평가도 바꾼다",
-   "description": "구글 뉴스에서 자동 수집한 보도 58건을 하나의 사고로 묶었습니다. 최신 보도: “[리포트] 해킹 사과한 정진완 행장…우리은행, AI로 업무 재편·임원 평가도 바꾼다” (팍스경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 57건을 하나의 사고로 묶었습니다. 최신 보도: “[리포트] 해킹 사과한 정진완 행장…우리은행, AI로 업무 재편·임원 평가도 바꾼다” (팍스경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -13206,57 +13222,29 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
-   "id": "auto-2026-12-16-a32b379c",
-   "org_name": "효성에프엠에스",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23 20:20",
-   "sources": [
-    {
-     "title": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1UUZCUldYSUtlVXlyS3dVVER5dFdURkRtQk1Sb0Y2aXRUX193TjlfaHJqNXllVmRIdE13M3ZTZDV0Z25zRXNyUDZTQU4ydE5EVndkLWlaV21iRWp4WVlHdnZwNVNVbGVwbDdVaw?oc=5",
-     "published_date": "2026-12-23",
-     "published_at": "2026-12-23 20:20",
-     "aid": "c0df582102e4"
-    },
-    {
-     "title": "효성에프엠에스 해킹 여파 확산…테이블오더 업체 메뉴잇 고객정보 유출",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mYlpPSEx5UVZ3RDJCdlVwMlFqYXE0SnZkbHJQcXpuRndld1FUdWUtWTZZcVZ4M1d6UmJWbGpXVVpMVmN2NTZvcmxLOXBNQTI2ZHpPYWFMSEJlQTZmX2JtZzU0bEYweDlYYUVnRg?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 14:55",
-     "aid": "46d095ba00b3"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-16",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-16",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-23"
-  },
-  {
    "id": "auto-2026-12-23-5b8053f8",
    "org_name": "한국신용카드결제",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23 20:09",
+   "last_seen": "2026-12-24 01:17",
    "sources": [
+    {
+     "title": "한국신용카드결제 해킹…카드번호 유출에 병원 환자정보까지",
+     "publisher": "https://www.ppss.kr/",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YV042MUNDMjhoemFXVmQ3bU9IMjZRaWVpbENWTEY2Y3Y1YW9FQ3pfQktZVzBWR2czZ1RjSUFDY0RFLVV4TFlQSHBMMWFiYzZPcFRqSWtSR1psa1dhc2UwN29lbS0?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 01:17",
+     "aid": "d783af89a6ca"
+    },
+    {
+     "title": "한국신용카드결제 해킹 … 암호화된 카드번호 유출",
+     "publisher": "세이프타임즈",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11ZXpWdjFzeFpTYTFBbndyTlJ2c3lsUEV4TV9ZeHJnZUxIUVF3dHhrU2dWYzk5Wlcxb2gxZW5PcWd5Wkk3MWFOd2h2Rl9BZVdTUGVack1QR0JEUWxsNHdoTm1ydldJR283UHVIaTM0Z9IBc0FVX3lxTE5QS0FXQVJEdkV2VHZ5N3lUUW0tLS1aVE9RZ3NrQlhlRGYxTXdMX1h2LWN3czg2VVJqZjNkN1hxWUtvZHpXSURXbWNfWXpwcVZubHRtano4aEt3bEhWSkR6ZEUxUHZ3QTVJS3otQlJhbHItSVE?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 20:51",
+     "aid": "e13027311054"
+    },
     {
      "title": "한국신용카드결제 해킹…고객 카드번호까지 유출",
      "publisher": "한국IT산업뉴스",
@@ -13377,8 +13365,260 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "한국신용카드결제 해킹…고객 카드번호까지 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 13건을 하나의 사고로 묶었습니다. 최신 보도: “한국신용카드결제 해킹…고객 카드번호까지 유출” (한국IT산업뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "한국신용카드결제 해킹…카드번호 유출에 병원 환자정보까지",
+   "description": "구글 뉴스에서 자동 수집한 보도 15건을 하나의 사고로 묶었습니다. 최신 보도: “한국신용카드결제 해킹…카드번호 유출에 병원 환자정보까지” (https://www.ppss.kr/). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-24"
+  },
+  {
+   "id": "auto-2026-12-18-2a046a98",
+   "org_name": "대기업",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-23 23:45",
+   "sources": [
+    {
+     "title": "대기업 침해사고 보름 새 68건…황정아 의원, AI 화이트해커 제도화 추진",
+     "publisher": "불탑뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XUFNodFRsTUpNYjZSZlU5UzBFWkpwYUxyakduaXVVYkJkNnQ0TEVtMWoyTFdUdms3V05vMVRFVHVscXY4clRNUVhFYjlsRC1sV2ZpWHVhek9jOFZwZmRybExsYw?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 23:45",
+     "aid": "24e79dac3d9e"
+    },
+    {
+     "title": "대기업 해킹 신고 9.7배 급증…황정아 의원, ‘AI 화이트해커 제도화법’ 대표발의",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ta3Z0eHZVbjZud2RTdHBkSTRvUkMyZ0QyLTBNdEdkRXJ5VUZCeTljb1MzM0hkUmZtZXBHc1VPX05nRVoxRHJLNlllcHBFQXBzWEtkeFBsRmN4dHU4T2ZqcDAzNEpnUGNRT0JUdw?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 13:38",
+     "aid": "22f52b8c9b80"
+    },
+    {
+     "title": "대기업 해킹 10배 폭증…AI 화이트해커 제도화법 추진",
+     "publisher": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhYzNNZ2JHT21BOEFoQXVDWkdCRmgyY21zXzIzWHI1ckVENFMzWjA0WU5hbm1HcVpWNHZ5Wk52cXRCRzVHb3k2cUVYNzQ5ejM2SmhNTDhTeXg2T0d3c0pRWm5uRHFkMWhV?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 01:14",
+     "aid": "8a76e8323bae"
+    },
+    {
+     "title": "대기업 해킹 신고 1년 새 9.7배 급증…황정아, AI 화이트해커 제도화 추진",
+     "publisher": "포커스경제",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sSENEdDBiYU1DUDkySVFCMVlLSmxLWmM4RlY5cDZvOTk4YWJqWjhxUDJOaFpNcWtoQTJySUZ3aGlxVHl4cUVaTExrMWdlTG5ZOVJwZWJ3LVhrcHZtSUZHVkY0M2c2ejNYWThJcWFR?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 13:09",
+     "aid": "90c0ae16d52b"
+    },
+    {
+     "title": "대기업 침해사고 신고 보름 만에 68건… 황정아 의원, ‘AI 화이트해커 제도화법’ 추진",
+     "publisher": "일요서울i",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jMld3ZzFUUFZxd2dFTk9QUW1GWDdBQU9pSTI0Rk94NXE5Z1ozNmVEVVA1SmY0d2s0TFg4U19XWXB4SGtRdlJRSU9MenFGZGJCUHNsbmgtRGM2S3cwb2FxUVFFaVRHTVlsSTRYajc2UQ?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 11:53",
+     "aid": "7cafe9c7564e"
+    },
+    {
+     "title": "대기업 사이버 침해사고 신고…보름 동안 '68건' 작년의 9.7배",
+     "publisher": "SBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiemRiVy0tZVZqbi1QUU9WeWZfaDFSOURXMGpfcFhYWmJ5UFZvR2daQUYycFJoU3lZXzNoOUxKX29ReXZQZUxfSVJRU1lnM3U2b1pnZHV4ci1Gek1BQy15M2hMNlhOSzhidEHSAWZBVV95cUxPeDd6LVMyOVBQak9rdWRXRGtrTTdXQXFhdGVaS2ROTW15dlJjcGFVbmJpRVRxRkMwbFA5NDBjLTFSUFQ3SzNQc1NRMklvYXBTUGNfUTZDTTJMbjJoVDU0Z25YVGpfbWc?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 10:23",
+     "aid": "a7651f95ece1"
+    },
+    {
+     "title": "대기업도 해킹에 속수무책…침해사고 1년 새 10배 폭증",
+     "publisher": "한스경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsR3gwR0s3bUlCYzhUamJvS0xPdVpHVWVlNlF6cS1IeDJnSmlRMEsybGtMMF83ZXJoYkkzOFRMTlhlRkxBd2NhUWl4SjNXZnJQUXZ5a3JJSGNrWExNMG9STzNqR2dKVmRYaFhz0gFvQVVfeXFMUDJfNUNVWG5HbV9vVmtmWlNOSF84RDlpd2k3bWkwcHc3V1dISko4YkQ1NFFqQ1pLUUFEQzBFV2NXdUlOeVdhUUd1cXFCa3NpRnRSSjdXWWpyd3B3QnZCaVF3OXlPblJsMjZTZER2TjNV?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 09:57",
+     "aid": "eff27c67a4a4"
+    },
+    {
+     "title": "대기업 해킹 급증…황정아 국회의원, 화이트해커 제도화 추진",
+     "publisher": "굿모닝충청",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sV2tlY2tVaTBlTlJyQUh4UzNzNm5VaVVxdXh4eWV1UEY5SU1sNy0zYUhvbG50U3B2bjRmWVJEVWRWY3RTVGhDVmRHQWVuVnZUT2YwaVdiSlcyZGRNNUxqaWZ5bVVLSUlhRU1SY2hXZU1hZw?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 21:23",
+     "aid": "01e9819245fb"
+    },
+    {
+     "title": "대기업 침해사고 보름 만에 68건…전년比 9.7배 '해킹 비상'",
+     "publisher": "시사매거진",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsTjNRMm9OSzhoZTRKcE1vdjBNRzd0cjlRd1o3WGVleDNNTVJPa1puYlpzYzltcUF5cy16SGU3cXFJbEw0bUR5d2p5SkNaVmhpWldYMU5GbWJDMnpkcm1SRFJB?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 19:26",
+     "aid": "afa7afa54ce0"
+    },
+    {
+     "title": "대기업도 해킹 안전지대 아니었다…보름간 침해사고 신고 68건, 전년의 9.7배",
+     "publisher": "뉴스홈(newshome)",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85cWRka3YwSHlBWjh3TzBSbkRDbE9uLVJCMHpBNjZpbXVPQWdsOWJPQ1VubG9icTdjZllCMVV2WmE3emxYM092aVlPQlp1SGlpY0o2a0RiS3ZyR3FKQUkya1VxRkVHajhtZXc3RUNR?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 15:20",
+     "aid": "050b1a17eb0f"
+    },
+    {
+     "title": "대기업 침해사고 급증…황정아, ‘AI 화이트해커 제도화법’ 추진",
+     "publisher": "충청투데이",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92TGJaM1NoenA3RFFxS29wYmNTdFB4OVdtTlRkU3Y4T2ZLOVZPd2pyT3R5NU1pNVFDUV82bGJkS19WeDZpUHBmdXM1V1k4VnlWRHpydFdNbXFiaG5QZ1lGNl96aDRUUVl6eTBmeWJ3?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 14:37",
+     "aid": "108089791ef7"
+    },
+    {
+     "title": "대기업조차 침해사고 10배 가까이 폭증…털린 곳 더 있었다",
+     "publisher": "대한경제",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WVHF4dzVNZ1JrUnFPNnBJTHFCbTdFUy02amw1YVJ0b0dQS29zUEZ3MGE5WmFKNlFCZkd6eG5Sd1hFbWlLbVlmQ0prVzNrWVdNclBvX1FGdkVVcVNtR1lOaGZSeVlWWU5NUHFKTnd3YUxnaXdI?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 14:31",
+     "aid": "964f5ec98a90"
+    },
+    {
+     "title": "대기업도 해킹에 뚫렸다…보름간 68건, 1년 새 10배 급증",
+     "publisher": "SBS Biz",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Bb1d2REc4RGYtd1VSeDh5UkFMb0JMNVktX1RraDZJSVRaLWYtNkNJSzhTbGRKekZVS3FNQzVQem5MdUQxakVhV0VFeklYbGhsM2RZ0gFYQVVfeXFMTlIzZ2RFQ0s2dWxPVncwVi1BaDNiZnB6Qkx3TDNGc3VpYlQ3S0piekpjOGlsbE5FaEkzdlk3VGxPT3k2U0J3MWxnZ2RIZnVZMXFqU0tpZGQ4Ng?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 13:42",
+     "aid": "b067f133ce8c"
+    },
+    {
+     "title": "대기업 사이버 침해 신고 9.7배 폭증…'AI 화이트해커' 법제화 추진",
+     "publisher": "조세일보",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HTGFTZk8wNlE3cDRPUUxxYmxyNGxVYmdWUU5RVkZFcldZZHRSWmdpODIzM041ZUJKWE1vcXFMN29KbUdIM0VfTHhlLWdJeXNnWHJUZ0ZfOE44SXIxdk5uYXdDMHprMWpycG5UaWQxajZjSVdm?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 13:29",
+     "aid": "8438ab0c098c"
+    },
+    {
+     "title": "대기업도 사이버 침해 피해 폭증... 이달 신고 작년보다 9.7배 늘어",
+     "publisher": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QRlkwQWFCeWFVejlxRWFVelRRVVJGcHljQUQ5MVRBVHJxUUI1cDYtUHVFQk15dE4wM2NBSUUwcnB4eFZQZDQ5ZXVUR3M5NWJrUlJkcXdwNFJtNHh0Mnp4TFJEaWNRNWZKYjg0?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 10:09",
+     "aid": "5fed5bebd4ba"
+    },
+    {
+     "title": "대기업 해킹 신고 보름새 68건…작년 동기 10배 달해",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96a1BGeGN4UTVqSHNZemN4MWMxallQZDEwNml2ajBFNjY3bm5JNFRWU01IRTByMmJkX09MdEhpdFlqT0JQNEM5VWF3QQ?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 10:06",
+     "aid": "6f55edaad70f"
+    },
+    {
+     "title": "대기업 침해사고 신고 작년보다 9.7배 폭증…'AI 화이트해커법' 추진",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnZHZ2cU5nc2dNZEpGZlZMajRIejA1d09ndVAwMms5aEtKSWV4UXEyWjhvb0VFblNjdllqSDNTZDFVQXlOQTJneVJ3WFhxN01LeFFQZ0RyMW5UQTBTM3RhOdIBeEFVX3lxTFBBTU11Y1B2b1Eta2cyeG42LXlCc2pVb1c4bWNZN1NiWTRyODJHeTJXQzE5UWdYb2ZmZGRHWUNWUHl1TUdNMXNodlN1cnZoZEJoVDFZTzBua1ZiOWRLMVpBdkk3cUhhdjB0Y3ZtSi0yemlzVkFOZGV6Sw?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 09:26",
+     "aid": "6c90b54e2eee"
+    },
+    {
+     "title": "대기업 사이버 침해 신고 68건…시스템 해킹 63건·92.6%",
+     "publisher": "국제뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZRElnMVVtbXhPM2ZqdTFjdmU1YmZTWWtPdHJ2STZxLUJLSFRLM2tFS00zQnpGZE1UanZYanJBcDNicVNuaFFNSGN1RTJOeGxzNGZ4SE5peWFPRHJ0VGR6eEtJY0p0c1lfRHQyMjFB?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 17:00",
+     "aid": "268aa43e81b6"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-18",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-18",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "대기업 침해사고 보름 새 68건…황정아 의원, AI 화이트해커 제도화 추진",
+   "description": "구글 뉴스에서 자동 수집한 보도 18건을 하나의 사고로 묶었습니다. 최신 보도: “대기업 침해사고 보름 새 68건…황정아 의원, AI 화이트해커 제도화 추진” (불탑뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-23"
+  },
+  {
+   "id": "auto-2026-12-23-de8e32be",
+   "org_name": "롤렉스",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23 20:53",
+   "sources": [
+    {
+     "title": "롤렉스 개인정보 유출…계좌·비밀번호는 괜찮을까",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtT2FDTnRoYnZCd3g4Rm9qOE9GOWdSNXJlbzZOYmtPakJqcGdBbHNHaWxZQ3h1RUprRldwR0JBODR5NU55Y0JIT1RXSQ?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 20:53",
+     "aid": "04e000fabf59"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-23",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-23",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "롤렉스 개인정보 유출…계좌·비밀번호는 괜찮을까",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “롤렉스 개인정보 유출…계좌·비밀번호는 괜찮을까” (재경일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-23"
+  },
+  {
+   "id": "auto-2026-12-16-a32b379c",
+   "org_name": "효성에프엠에스",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-23 20:20",
+   "sources": [
+    {
+     "title": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1UUZCUldYSUtlVXlyS3dVVER5dFdURkRtQk1Sb0Y2aXRUX193TjlfaHJqNXllVmRIdE13M3ZTZDV0Z25zRXNyUDZTQU4ydE5EVndkLWlaV21iRWp4WVlHdnZwNVNVbGVwbDdVaw?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 20:20",
+     "aid": "c0df582102e4"
+    },
+    {
+     "title": "효성에프엠에스 해킹 여파 확산…테이블오더 업체 메뉴잇 고객정보 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mYlpPSEx5UVZ3RDJCdlVwMlFqYXE0SnZkbHJQcXpuRndld1FUdWUtWTZZcVZ4M1d6UmJWbGpXVVpMVmN2NTZvcmxLOXBNQTI2ZHpPYWFMSEJlQTZmX2JtZzU0bEYweDlYYUVnRg?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 14:55",
+     "aid": "46d095ba00b3"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-16",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-16",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-23"
   },
   {
@@ -13422,6 +13662,14 @@ window.SIT_AUTO = {
      "aid": "c7b97e6184f4"
     },
     {
+     "title": "시큐브, AI 안티랜섬웨어 ‘rGRIFFIN 3.0’ 보안기능확인서 획득",
+     "publisher": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KN0MxcUR3OUtjbUFqUHA2RjZpcG4tM1dJLTVQZkMxbzJ0V3JwNnNFamFsUW55V1ZGZmRFdktuc25BRGZrYWRvYkhBSWNSU3BvSVFfUlFfQkotV1RZLXotV0F5Y1luNXppUkpQdVBmS3lpTVBK?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 16:30",
+     "aid": "06e1f3ce3d6d"
+    },
+    {
      "title": "[히트상품] 시큐브, 미끼 파일로 랜섬웨어 선제 탐지",
      "publisher": "www.dt.co.kr",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94VzdfYVJNVl9BYTI1ZDNDOFhJaWhDX1Z0aUNuTHFTeHNZaHJFT1dWYnBqUWphaWdLdEdOS2VZZkNHNFE3U3FQdnEyWTRadw?oc=5",
@@ -13446,7 +13694,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "시큐브, '알그리핀 3.0' 보안기능확인서 획득… AI 기반 랜섬웨어 대응 기술 적용",
-   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “시큐브, '알그리핀 3.0' 보안기능확인서 획득… AI 기반 랜섬웨어 대응 기술 적용” (MTN 머니투데이방송). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “시큐브, '알그리핀 3.0' 보안기능확인서 획득… AI 기반 랜섬웨어 대응 기술 적용” (MTN 머니투데이방송). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-23"
   },
   {
@@ -13919,6 +14167,130 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "더치트, 개인정보 유출에 따른 2차 피해 예방법…'전화 받을 때, 송금 직전' 두 번 확인",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “더치트, 개인정보 유출에 따른 2차 피해 예방법…'전화 받을 때, 송금 직전' 두 번 확인” (로이슈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-23"
+  },
+  {
+   "id": "auto-2026-12-18-d2ab3b9b",
+   "org_name": "경희대",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-23 13:42",
+   "sources": [
+    {
+     "title": "경희대학교 포털·인포21, 주민번호·전화번호 유출 정황",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zQW50a3gyQk5sRkFzT2pBWS1XcDZUUHI4WUl2Q2N3Rmh2REFyd1FYU0VmWTRrakY3QTdzOHgxdGpLMHRadTdlV3NwOXZiV3o2RjdrSWMwZjRYTWM4ZmxLdnNaLWNWYl8yS0M4?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 13:42",
+     "aid": "8245fe5dba78"
+    },
+    {
+     "title": "경희대 홈페이지·인포21 비인가 접근…개인정보 유출 확인",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxRTFUSmhtU0dHakYxcUg2M2ZCQUFmUElTRFpnTTBLR05DLXE2MExWdFZsYVJua1YtY1ZpbW9rS1JHV1dDblhEbmRhVQ?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 03:19",
+     "aid": "e4147170c008"
+    },
+    {
+     "title": "경희대 개인정보 유출, 형식적 사과 넘어 실질적 책임 물어야",
+     "publisher": "뉴스프리존",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OQjlySTliV2JTN0xpYjhyc2VDWFJrSDVrUmwxTkhiSkpzWGMzc3REU1prUjZMTWxKUzVlWXZwWjhmTlFzRUJESU4xUC1GUEtpTFc1UE9JQV9EVGNTX3VDaXFuSUctOWJMOFAtVndnUms1QXfSAXdBVV95cUxNMzlVeVpncnZId29qWTdhaUhNdFJaT1RZd2djVEE0clRHNHdRTm1TdUg4WHczLW83UlF1YkFYSGhzdFpQV0tUQl9ITzM2VUJ1MjROamloaGRUYTdDQnl3dmlZMzI5TTJXY2g4QnhxQWtUMmUyZHlIaw?oc=5",
+     "published_date": "2026-12-19",
+     "published_at": "2026-12-19 10:32",
+     "aid": "2faf2a2cc1d8"
+    },
+    {
+     "title": "경희대서 개인정보 유출...재학생·졸업생·유학생 피해",
+     "publisher": "여성신문",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wYnl0ODJGUVR4ZUpSbHJkdmMwRUtGazl0M1FvcDc1ejVacGsxRllDNFVWT0p3b3IzVTF6ckd0QnA3Q1lXU1haTURHQWo3YlIyVGdTSjdSY2tWNFZMU2g5d3EwM0xYeGRrUDRiUS1hZ9IBc0FVX3lxTE1kVDJDQm00b0JBYzF3QThKa1RRWklLeE5iNVNUUTZFV1B4c1B6LTNkeW41SGFCNmNaQnJTR0hXLS1yajR2V3V4anF5SjhuNGJZMkdBY3VUM0JWVUE4Z2s3VW1NZmZYN2xacnVwZEMxOEQyMjA?oc=5",
+     "published_date": "2026-12-19",
+     "published_at": "2026-12-19 07:08",
+     "aid": "6da58dd9f7c7"
+    },
+    {
+     "title": "경희대 개인정보 유출 … 졸업생·외국인 유학생도 피해",
+     "publisher": "세이프타임즈",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBINkRvbkczVm5CX21SY28yMVltOGpva0pjOWo3THZjZXNoeTlRelJtYTJwTFo3Y1htREhjUXRkNGdXRFAwcWVaeUxvN3RZTVNVMUZWZFo1UHdjaTk3Q2V4VUhGZWl6M0hzdi1VQjczONIBc0FVX3lxTE0wc0txVFY1d2VPTGgzWWtjSTZ6V1hTZEdpZV9pNWR0M01HU3JfUVBBYS03T2l4NnFvNzRNSVR6QmNTbVNuS1ViNV9HbThzWXItSGVtQ3pXZzVsNm5qaU9hLWxpWkpPTFgxU2ZYYS1ucFdsUm8?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 23:55",
+     "aid": "9f6d9a21a56a"
+    },
+    {
+     "title": "경희대 '인포21' 7시간 뚫려…주민등록번호 등 17개 항목 유출",
+     "publisher": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WMmhJRFBvMFlqbmd1UWgzZUlrX3FMc1NIbE1JWG5QQkdKejAtWXNOWWxGRWEwTGVlLWg3ZnRCdDVScVQyYkZTY0VVdGMycExkRWlBNUtkVUtlVVlPM3QtbFNaUHBHNnc?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 22:49",
+     "aid": "924ee1ee365a"
+    },
+    {
+     "title": "경희대서 개인정보 유출 사고…졸업생·유학생 정보도 유출",
+     "publisher": "news.sbs.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMFRYc0l1LUVxUTBlOUVzVG1nZWlnSGhLTmV1RHRhbUVuaUNMZE9GVFdyYlBpY2VoMlZ1TldoQ1RvNGtweVJjUFlrN3pfSm01TEJ6U3NTdHpGQ1kzcnM1QUFhNGpPd0lsOWpoRXpXWnVDLWFsd3NhMXQzSlhTWi1BNERLMGhsM201RjBMRjJCaw?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 22:33",
+     "aid": "1f71695990d3"
+    },
+    {
+     "title": "경희대, 재학생 주민등록번호 등 개인정보 유출‥\"외부 비정상적 접근\"",
+     "publisher": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QUVFKQXFKWlBsbUN2YTZkNGJibmMtcF9icC1DM2xBakNLVEtvV3p2aDF3Yk1aQm1RaVlfdHdkVm5PajlJallwbDU1TXVWcUJoVUNFNjRzR1pMejVfTy1GM0dKRVc1UGRoQ3hmd0d0LWU5S2o5TWtrY9IBeEFVX3lxTE1jY3NiSXFEWThRamF0LTJIU3FjNUdDa3Vld0ZYQ1dBTkJteTI2QzhQTFFHLUZLRDd2Q2Y4MmdPMjNmSFlYcHR6a1Z5ak1KQ0p3ZDRmTlZmWXFwZUxSSm1KOVN3aE9PbzBJbDdlbmJYLWJCNmRlRi0xUg?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 21:50",
+     "aid": "0357103fdfde"
+    },
+    {
+     "title": "경희대서 개인정보 유출 사고...재학생·졸업생 등 피해",
+     "publisher": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEOXVQeTI0QU9SdWdESWVLaG8tUEV4MUVTNE56S3J1b2tjLXNhd2ZuSEs0eEdMWG05VzVsUzFzZkZpMFQ5WDE4WmhFY3ZWMGdqRUh3dHMxaWJDb0xZekE?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 21:15",
+     "aid": "44f45c9ce056"
+    },
+    {
+     "title": "경희대, 전화번호·주민등록번호 등 개인정보 유출…경위·범위 조사 중",
+     "publisher": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IX3l3Y0pNel9KSmM4cURWUkUySThtVmNjVG80MWloVy04VXpodVQza0VNczRIcE8yQWJULUhUMmpwdHNveExEY1doc052R2M3VHctXzNGV2NMSUZqc3Rtb1g5MDNsMHh6bzZz0gFwQVVfeXFMTUJYNmR2ZVpkaHN3QTQ5MXVjMEJGOWlvV25mZF9LVDM3cF9YY3FJODA1Y1d0YmtGbTdMTlYxMzhFVEp0czVrM2c5ZklLRXI2VlJEYlh3WnR1TmJqOFpiLTYtZUpKd3pSbkZSaFotVUJ2ZA?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 20:56",
+     "aid": "49d0d45b62bc"
+    },
+    {
+     "title": "경희대서 개인정보 유출 사고…졸업생·유학생까지 피해",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44Y1VVZDNFZXdWVnY2bVBLd3Ftd2NrVWVSRWUybzNRU285Um9lUWVjRnFLeFlHdHdjaVJrOUlqWkR3VG15Vlh1Qjk0SkljTE43eVZMQ19DYjVRWjjSAWBBVV95cUxNYWNiMjZsSFd1Z0lZalZYWVlsZ3dYVjFpdHdqNWYxZVdrRFFxb1Zjc2VIQmlEbnFRZ2t0QlJhT3VISDNmeU5JVVRhalpLUEs3ZGxRMEE3Vjh6Sl9peU1sbkE?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 20:50",
+     "aid": "382549020b1b"
+    },
+    {
+     "title": "경희대서 개인정보 유출 사고 발생…주민등록번호도 포함",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TdFR0a2ZnMFNPSi1OeEdmS0R6U2dpMDRvUEkxcHZxUkI2YUZmLW81N3BjaHM4dkZLV1UwcXpDWFRVbnp2TXFVVG5EcFRGOFZwTWpzdVlJWUJKM3RmY1pzUdIBeEFVX3lxTE83ZWJjRmtOUGpPZ2V6eXUtRk5kX1d3RVRrNUoxTk9GMzh6LTVpSXVqM1BoeFRZUThwbTB0Sy1yZEVuejg0TTBnSm9faFQzdl80d2VrNUREVFhqWkFNdVB0ZFRkNnB3Mm40LXpWT0tTQkhnVzFsYVUxVA?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 20:04",
+     "aid": "fc25784aecc1"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-18",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-18",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "경희대학교 포털·인포21, 주민번호·전화번호 유출 정황",
+   "description": "구글 뉴스에서 자동 수집한 보도 12건을 하나의 사고로 묶었습니다. 최신 보도: “경희대학교 포털·인포21, 주민번호·전화번호 유출 정황” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-23"
   },
   {
@@ -14962,170 +15334,6 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-22"
   },
   {
-   "id": "auto-2026-12-18-2a046a98",
-   "org_name": "대기업",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22 13:38",
-   "sources": [
-    {
-     "title": "대기업 해킹 신고 9.7배 급증…황정아 의원, ‘AI 화이트해커 제도화법’ 대표발의",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ta3Z0eHZVbjZud2RTdHBkSTRvUkMyZ0QyLTBNdEdkRXJ5VUZCeTljb1MzM0hkUmZtZXBHc1VPX05nRVoxRHJLNlllcHBFQXBzWEtkeFBsRmN4dHU4T2ZqcDAzNEpnUGNRT0JUdw?oc=5",
-     "published_date": "2026-12-22",
-     "published_at": "2026-12-22 13:38",
-     "aid": "22f52b8c9b80"
-    },
-    {
-     "title": "대기업 해킹 10배 폭증…AI 화이트해커 제도화법 추진",
-     "publisher": "Dosya Haber",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhYzNNZ2JHT21BOEFoQXVDWkdCRmgyY21zXzIzWHI1ckVENFMzWjA0WU5hbm1HcVpWNHZ5Wk52cXRCRzVHb3k2cUVYNzQ5ejM2SmhNTDhTeXg2T0d3c0pRWm5uRHFkMWhV?oc=5",
-     "published_date": "2026-12-22",
-     "published_at": "2026-12-22 01:14",
-     "aid": "8a76e8323bae"
-    },
-    {
-     "title": "대기업 해킹 신고 1년 새 9.7배 급증…황정아, AI 화이트해커 제도화 추진",
-     "publisher": "포커스경제",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sSENEdDBiYU1DUDkySVFCMVlLSmxLWmM4RlY5cDZvOTk4YWJqWjhxUDJOaFpNcWtoQTJySUZ3aGlxVHl4cUVaTExrMWdlTG5ZOVJwZWJ3LVhrcHZtSUZHVkY0M2c2ejNYWThJcWFR?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 13:09",
-     "aid": "90c0ae16d52b"
-    },
-    {
-     "title": "대기업 침해사고 신고 보름 만에 68건… 황정아 의원, ‘AI 화이트해커 제도화법’ 추진",
-     "publisher": "일요서울i",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jMld3ZzFUUFZxd2dFTk9QUW1GWDdBQU9pSTI0Rk94NXE5Z1ozNmVEVVA1SmY0d2s0TFg4U19XWXB4SGtRdlJRSU9MenFGZGJCUHNsbmgtRGM2S3cwb2FxUVFFaVRHTVlsSTRYajc2UQ?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 11:53",
-     "aid": "7cafe9c7564e"
-    },
-    {
-     "title": "대기업 사이버 침해사고 신고…보름 동안 '68건' 작년의 9.7배",
-     "publisher": "SBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiemRiVy0tZVZqbi1QUU9WeWZfaDFSOURXMGpfcFhYWmJ5UFZvR2daQUYycFJoU3lZXzNoOUxKX29ReXZQZUxfSVJRU1lnM3U2b1pnZHV4ci1Gek1BQy15M2hMNlhOSzhidEHSAWZBVV95cUxPeDd6LVMyOVBQak9rdWRXRGtrTTdXQXFhdGVaS2ROTW15dlJjcGFVbmJpRVRxRkMwbFA5NDBjLTFSUFQ3SzNQc1NRMklvYXBTUGNfUTZDTTJMbjJoVDU0Z25YVGpfbWc?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 10:23",
-     "aid": "a7651f95ece1"
-    },
-    {
-     "title": "대기업도 해킹에 속수무책…침해사고 1년 새 10배 폭증",
-     "publisher": "한스경제",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsR3gwR0s3bUlCYzhUamJvS0xPdVpHVWVlNlF6cS1IeDJnSmlRMEsybGtMMF83ZXJoYkkzOFRMTlhlRkxBd2NhUWl4SjNXZnJQUXZ5a3JJSGNrWExNMG9STzNqR2dKVmRYaFhz0gFvQVVfeXFMUDJfNUNVWG5HbV9vVmtmWlNOSF84RDlpd2k3bWkwcHc3V1dISko4YkQ1NFFqQ1pLUUFEQzBFV2NXdUlOeVdhUUd1cXFCa3NpRnRSSjdXWWpyd3B3QnZCaVF3OXlPblJsMjZTZER2TjNV?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 09:57",
-     "aid": "eff27c67a4a4"
-    },
-    {
-     "title": "대기업 해킹 급증…황정아 국회의원, 화이트해커 제도화 추진",
-     "publisher": "굿모닝충청",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sV2tlY2tVaTBlTlJyQUh4UzNzNm5VaVVxdXh4eWV1UEY5SU1sNy0zYUhvbG50U3B2bjRmWVJEVWRWY3RTVGhDVmRHQWVuVnZUT2YwaVdiSlcyZGRNNUxqaWZ5bVVLSUlhRU1SY2hXZU1hZw?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 21:23",
-     "aid": "01e9819245fb"
-    },
-    {
-     "title": "대기업 침해사고 보름 만에 68건…전년比 9.7배 '해킹 비상'",
-     "publisher": "시사매거진",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsTjNRMm9OSzhoZTRKcE1vdjBNRzd0cjlRd1o3WGVleDNNTVJPa1puYlpzYzltcUF5cy16SGU3cXFJbEw0bUR5d2p5SkNaVmhpWldYMU5GbWJDMnpkcm1SRFJB?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 19:26",
-     "aid": "afa7afa54ce0"
-    },
-    {
-     "title": "대기업도 해킹 안전지대 아니었다…보름간 침해사고 신고 68건, 전년의 9.7배",
-     "publisher": "뉴스홈(newshome)",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85cWRka3YwSHlBWjh3TzBSbkRDbE9uLVJCMHpBNjZpbXVPQWdsOWJPQ1VubG9icTdjZllCMVV2WmE3emxYM092aVlPQlp1SGlpY0o2a0RiS3ZyR3FKQUkya1VxRkVHajhtZXc3RUNR?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 15:20",
-     "aid": "050b1a17eb0f"
-    },
-    {
-     "title": "대기업 침해사고 급증…황정아, ‘AI 화이트해커 제도화법’ 추진",
-     "publisher": "충청투데이",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92TGJaM1NoenA3RFFxS29wYmNTdFB4OVdtTlRkU3Y4T2ZLOVZPd2pyT3R5NU1pNVFDUV82bGJkS19WeDZpUHBmdXM1V1k4VnlWRHpydFdNbXFiaG5QZ1lGNl96aDRUUVl6eTBmeWJ3?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 14:37",
-     "aid": "108089791ef7"
-    },
-    {
-     "title": "대기업조차 침해사고 10배 가까이 폭증…털린 곳 더 있었다",
-     "publisher": "대한경제",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WVHF4dzVNZ1JrUnFPNnBJTHFCbTdFUy02amw1YVJ0b0dQS29zUEZ3MGE5WmFKNlFCZkd6eG5Sd1hFbWlLbVlmQ0prVzNrWVdNclBvX1FGdkVVcVNtR1lOaGZSeVlWWU5NUHFKTnd3YUxnaXdI?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 14:31",
-     "aid": "964f5ec98a90"
-    },
-    {
-     "title": "대기업도 해킹에 뚫렸다…보름간 68건, 1년 새 10배 급증",
-     "publisher": "SBS Biz",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Bb1d2REc4RGYtd1VSeDh5UkFMb0JMNVktX1RraDZJSVRaLWYtNkNJSzhTbGRKekZVS3FNQzVQem5MdUQxakVhV0VFeklYbGhsM2RZ0gFYQVVfeXFMTlIzZ2RFQ0s2dWxPVncwVi1BaDNiZnB6Qkx3TDNGc3VpYlQ3S0piekpjOGlsbE5FaEkzdlk3VGxPT3k2U0J3MWxnZ2RIZnVZMXFqU0tpZGQ4Ng?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 13:42",
-     "aid": "b067f133ce8c"
-    },
-    {
-     "title": "대기업 사이버 침해 신고 9.7배 폭증…'AI 화이트해커' 법제화 추진",
-     "publisher": "조세일보",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HTGFTZk8wNlE3cDRPUUxxYmxyNGxVYmdWUU5RVkZFcldZZHRSWmdpODIzM041ZUJKWE1vcXFMN29KbUdIM0VfTHhlLWdJeXNnWHJUZ0ZfOE44SXIxdk5uYXdDMHprMWpycG5UaWQxajZjSVdm?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 13:29",
-     "aid": "8438ab0c098c"
-    },
-    {
-     "title": "대기업도 사이버 침해 피해 폭증... 이달 신고 작년보다 9.7배 늘어",
-     "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QRlkwQWFCeWFVejlxRWFVelRRVVJGcHljQUQ5MVRBVHJxUUI1cDYtUHVFQk15dE4wM2NBSUUwcnB4eFZQZDQ5ZXVUR3M5NWJrUlJkcXdwNFJtNHh0Mnp4TFJEaWNRNWZKYjg0?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 10:09",
-     "aid": "5fed5bebd4ba"
-    },
-    {
-     "title": "대기업 해킹 신고 보름새 68건…작년 동기 10배 달해",
-     "publisher": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96a1BGeGN4UTVqSHNZemN4MWMxallQZDEwNml2ajBFNjY3bm5JNFRWU01IRTByMmJkX09MdEhpdFlqT0JQNEM5VWF3QQ?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 10:06",
-     "aid": "6f55edaad70f"
-    },
-    {
-     "title": "대기업 침해사고 신고 작년보다 9.7배 폭증…'AI 화이트해커법' 추진",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnZHZ2cU5nc2dNZEpGZlZMajRIejA1d09ndVAwMms5aEtKSWV4UXEyWjhvb0VFblNjdllqSDNTZDFVQXlOQTJneVJ3WFhxN01LeFFQZ0RyMW5UQTBTM3RhOdIBeEFVX3lxTFBBTU11Y1B2b1Eta2cyeG42LXlCc2pVb1c4bWNZN1NiWTRyODJHeTJXQzE5UWdYb2ZmZGRHWUNWUHl1TUdNMXNodlN1cnZoZEJoVDFZTzBua1ZiOWRLMVpBdkk3cUhhdjB0Y3ZtSi0yemlzVkFOZGV6Sw?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 09:26",
-     "aid": "6c90b54e2eee"
-    },
-    {
-     "title": "대기업 사이버 침해 신고 68건…시스템 해킹 63건·92.6%",
-     "publisher": "국제뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZRElnMVVtbXhPM2ZqdTFjdmU1YmZTWWtPdHJ2STZxLUJLSFRLM2tFS00zQnpGZE1UanZYanJBcDNicVNuaFFNSGN1RTJOeGxzNGZ4SE5peWFPRHJ0VGR6eEtJY0p0c1lfRHQyMjFB?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 17:00",
-     "aid": "268aa43e81b6"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "none",
-   "occurred_date": "2026-12-18",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-18",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "대기업 해킹 신고 9.7배 급증…황정아 의원, ‘AI 화이트해커 제도화법’ 대표발의",
-   "description": "구글 뉴스에서 자동 수집한 보도 17건을 하나의 사고로 묶었습니다. 최신 보도: “대기업 해킹 신고 9.7배 급증…황정아 의원, ‘AI 화이트해커 제도화법’ 대표발의” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-22"
-  },
-  {
    "id": "auto-2026-12-22-4b0e049d",
    "org_name": "코인베이스",
    "org_subsector": null,
@@ -15829,10 +16037,10 @@ window.SIT_AUTO = {
    "org_sector": "finance",
    "incident_type": "hacking",
    "pii": "confirmed",
-   "occurred_date": "2026-12-18",
+   "occurred_date": "2026-12-17",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-18",
+   "disclosed_date": "2026-12-17",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": null,
@@ -15842,7 +16050,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "이인섭 상상인플러스저축은행 대표, 한 달 만에 또 해킹",
-   "description": "구글 뉴스에서 자동 수집한 보도 53건을 하나의 사고로 묶었습니다. 최신 보도: “이인섭 상상인플러스저축은행 대표, 한 달 만에 또 해킹” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 54건을 하나의 사고로 묶었습니다. 최신 보도: “이인섭 상상인플러스저축은행 대표, 한 달 만에 또 해킹” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -15951,122 +16159,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "[금융이슈] KDB생명 매각은 난항, 퇴직연금 고객정보는 유출...산업은행 현안 산적",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[금융이슈] KDB생명 매각은 난항, 퇴직연금 고객정보는 유출...산업은행 현안 산적” (더퍼블릭). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-22"
-  },
-  {
-   "id": "auto-2026-12-18-d2ab3b9b",
-   "org_name": "경희대",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22 03:19",
-   "sources": [
-    {
-     "title": "경희대 홈페이지·인포21 비인가 접근…개인정보 유출 확인",
-     "publisher": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxRTFUSmhtU0dHakYxcUg2M2ZCQUFmUElTRFpnTTBLR05DLXE2MExWdFZsYVJua1YtY1ZpbW9rS1JHV1dDblhEbmRhVQ?oc=5",
-     "published_date": "2026-12-22",
-     "published_at": "2026-12-22 03:19",
-     "aid": "e4147170c008"
-    },
-    {
-     "title": "경희대 개인정보 유출, 형식적 사과 넘어 실질적 책임 물어야",
-     "publisher": "뉴스프리존",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OQjlySTliV2JTN0xpYjhyc2VDWFJrSDVrUmwxTkhiSkpzWGMzc3REU1prUjZMTWxKUzVlWXZwWjhmTlFzRUJESU4xUC1GUEtpTFc1UE9JQV9EVGNTX3VDaXFuSUctOWJMOFAtVndnUms1QXfSAXdBVV95cUxNMzlVeVpncnZId29qWTdhaUhNdFJaT1RZd2djVEE0clRHNHdRTm1TdUg4WHczLW83UlF1YkFYSGhzdFpQV0tUQl9ITzM2VUJ1MjROamloaGRUYTdDQnl3dmlZMzI5TTJXY2g4QnhxQWtUMmUyZHlIaw?oc=5",
-     "published_date": "2026-12-19",
-     "published_at": "2026-12-19 10:32",
-     "aid": "2faf2a2cc1d8"
-    },
-    {
-     "title": "경희대서 개인정보 유출...재학생·졸업생·유학생 피해",
-     "publisher": "여성신문",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wYnl0ODJGUVR4ZUpSbHJkdmMwRUtGazl0M1FvcDc1ejVacGsxRllDNFVWT0p3b3IzVTF6ckd0QnA3Q1lXU1haTURHQWo3YlIyVGdTSjdSY2tWNFZMU2g5d3EwM0xYeGRrUDRiUS1hZ9IBc0FVX3lxTE1kVDJDQm00b0JBYzF3QThKa1RRWklLeE5iNVNUUTZFV1B4c1B6LTNkeW41SGFCNmNaQnJTR0hXLS1yajR2V3V4anF5SjhuNGJZMkdBY3VUM0JWVUE4Z2s3VW1NZmZYN2xacnVwZEMxOEQyMjA?oc=5",
-     "published_date": "2026-12-19",
-     "published_at": "2026-12-19 07:08",
-     "aid": "6da58dd9f7c7"
-    },
-    {
-     "title": "경희대 개인정보 유출 … 졸업생·외국인 유학생도 피해",
-     "publisher": "세이프타임즈",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBINkRvbkczVm5CX21SY28yMVltOGpva0pjOWo3THZjZXNoeTlRelJtYTJwTFo3Y1htREhjUXRkNGdXRFAwcWVaeUxvN3RZTVNVMUZWZFo1UHdjaTk3Q2V4VUhGZWl6M0hzdi1VQjczONIBc0FVX3lxTE0wc0txVFY1d2VPTGgzWWtjSTZ6V1hTZEdpZV9pNWR0M01HU3JfUVBBYS03T2l4NnFvNzRNSVR6QmNTbVNuS1ViNV9HbThzWXItSGVtQ3pXZzVsNm5qaU9hLWxpWkpPTFgxU2ZYYS1ucFdsUm8?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 23:55",
-     "aid": "9f6d9a21a56a"
-    },
-    {
-     "title": "경희대 '인포21' 7시간 뚫려…주민등록번호 등 17개 항목 유출",
-     "publisher": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WMmhJRFBvMFlqbmd1UWgzZUlrX3FMc1NIbE1JWG5QQkdKejAtWXNOWWxGRWEwTGVlLWg3ZnRCdDVScVQyYkZTY0VVdGMycExkRWlBNUtkVUtlVVlPM3QtbFNaUHBHNnc?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 22:49",
-     "aid": "924ee1ee365a"
-    },
-    {
-     "title": "경희대서 개인정보 유출 사고…졸업생·유학생 정보도 유출",
-     "publisher": "news.sbs.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMFRYc0l1LUVxUTBlOUVzVG1nZWlnSGhLTmV1RHRhbUVuaUNMZE9GVFdyYlBpY2VoMlZ1TldoQ1RvNGtweVJjUFlrN3pfSm01TEJ6U3NTdHpGQ1kzcnM1QUFhNGpPd0lsOWpoRXpXWnVDLWFsd3NhMXQzSlhTWi1BNERLMGhsM201RjBMRjJCaw?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 22:33",
-     "aid": "1f71695990d3"
-    },
-    {
-     "title": "경희대, 재학생 주민등록번호 등 개인정보 유출‥\"외부 비정상적 접근\"",
-     "publisher": "MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QUVFKQXFKWlBsbUN2YTZkNGJibmMtcF9icC1DM2xBakNLVEtvV3p2aDF3Yk1aQm1RaVlfdHdkVm5PajlJallwbDU1TXVWcUJoVUNFNjRzR1pMejVfTy1GM0dKRVc1UGRoQ3hmd0d0LWU5S2o5TWtrY9IBeEFVX3lxTE1jY3NiSXFEWThRamF0LTJIU3FjNUdDa3Vld0ZYQ1dBTkJteTI2QzhQTFFHLUZLRDd2Q2Y4MmdPMjNmSFlYcHR6a1Z5ak1KQ0p3ZDRmTlZmWXFwZUxSSm1KOVN3aE9PbzBJbDdlbmJYLWJCNmRlRi0xUg?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 21:50",
-     "aid": "0357103fdfde"
-    },
-    {
-     "title": "경희대서 개인정보 유출 사고...재학생·졸업생 등 피해",
-     "publisher": "YTN",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEOXVQeTI0QU9SdWdESWVLaG8tUEV4MUVTNE56S3J1b2tjLXNhd2ZuSEs0eEdMWG05VzVsUzFzZkZpMFQ5WDE4WmhFY3ZWMGdqRUh3dHMxaWJDb0xZekE?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 21:15",
-     "aid": "44f45c9ce056"
-    },
-    {
-     "title": "경희대, 전화번호·주민등록번호 등 개인정보 유출…경위·범위 조사 중",
-     "publisher": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IX3l3Y0pNel9KSmM4cURWUkUySThtVmNjVG80MWloVy04VXpodVQza0VNczRIcE8yQWJULUhUMmpwdHNveExEY1doc052R2M3VHctXzNGV2NMSUZqc3Rtb1g5MDNsMHh6bzZz0gFwQVVfeXFMTUJYNmR2ZVpkaHN3QTQ5MXVjMEJGOWlvV25mZF9LVDM3cF9YY3FJODA1Y1d0YmtGbTdMTlYxMzhFVEp0czVrM2c5ZklLRXI2VlJEYlh3WnR1TmJqOFpiLTYtZUpKd3pSbkZSaFotVUJ2ZA?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 20:56",
-     "aid": "49d0d45b62bc"
-    },
-    {
-     "title": "경희대서 개인정보 유출 사고…졸업생·유학생까지 피해",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44Y1VVZDNFZXdWVnY2bVBLd3Ftd2NrVWVSRWUybzNRU285Um9lUWVjRnFLeFlHdHdjaVJrOUlqWkR3VG15Vlh1Qjk0SkljTE43eVZMQ19DYjVRWjjSAWBBVV95cUxNYWNiMjZsSFd1Z0lZalZYWVlsZ3dYVjFpdHdqNWYxZVdrRFFxb1Zjc2VIQmlEbnFRZ2t0QlJhT3VISDNmeU5JVVRhalpLUEs3ZGxRMEE3Vjh6Sl9peU1sbkE?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 20:50",
-     "aid": "382549020b1b"
-    },
-    {
-     "title": "경희대서 개인정보 유출 사고 발생…주민등록번호도 포함",
-     "publisher": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TdFR0a2ZnMFNPSi1OeEdmS0R6U2dpMDRvUEkxcHZxUkI2YUZmLW81N3BjaHM4dkZLV1UwcXpDWFRVbnp2TXFVVG5EcFRGOFZwTWpzdVlJWUJKM3RmY1pzUdIBeEFVX3lxTE83ZWJjRmtOUGpPZ2V6eXUtRk5kX1d3RVRrNUoxTk9GMzh6LTVpSXVqM1BoeFRZUThwbTB0Sy1yZEVuejg0TTBnSm9faFQzdl80d2VrNUREVFhqWkFNdVB0ZFRkNnB3Mm40LXpWT0tTQkhnVzFsYVUxVA?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 20:04",
-     "aid": "fc25784aecc1"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-18",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-18",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "경희대 홈페이지·인포21 비인가 접근…개인정보 유출 확인",
-   "description": "구글 뉴스에서 자동 수집한 보도 11건을 하나의 사고로 묶었습니다. 최신 보도: “경희대 홈페이지·인포21 비인가 접근…개인정보 유출 확인” (재경일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -17406,6 +17498,14 @@ window.SIT_AUTO = {
      "aid": "5f22a3b535a2"
     },
     {
+     "title": "저축은행중앙회서 해킹 사고로 개인정보 유출사고 발생",
+     "publisher": "아시아에이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xWVZGM0Vza3lqSXYweVEtMXpnTnJQTXNldXlyQ1hGeTdFVmZ5REtibFZpemhUaVlwVzZ0a29KMGJPUDc1eml0bmZ3dTNYZlJCRXlMS0Y1WGZNTGpKYzdfWVl3ZDFldTZfalHSAW5BVV95cUxNcmYxWmpYNTFEajE3MHdOU2ZzcDBUdTdKaUh5cC1WYWx0MWpLOThDVWdxLThxM1Flb2s0YmpYNVQ5YmJlOS1Rc2RveENLZG5ScHl3ajhHNWoxZ3gzQlZmdXd3RFdhQnVZZER6ZTRTZw?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 22:14",
+     "aid": "461aef1f103d"
+    },
+    {
      "title": "저축은행중앙회 광고심의시스템 해킹… 직원 개인정보 유출",
      "publisher": "IT조선",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NZVBJX3NaQjlISjZ2N1AyMTltdlY2cTZJUGdkNGwxX0hIXzVIZzM4TlpBazFvMUV3NUhoOG1WV2FkZEhfcEN6VFZyeW1aaXk3cW5aU3M4bE5YUjU4WjhScXFYemVacXBWV3ZubGhrYnrSAXRBVV95cUxQVDlncUtOamFKVzU3VlkxMU9hb1N2aXpQMXVJX3BFU2hiZ0E4RFFURkctUV9CMTQwUGR3WDRzaDFmdXN5aTg5dHJycm5CSGhlRTNsTlVOWHdxUzg4UDJTSndGQUNVUlp5ekhacFdBVFl3SnM3bA?oc=5",
@@ -17518,7 +17618,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "저축은행중앙회 광고심의시스템 해킹…저축은행 직원 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 16건을 하나의 사고로 묶었습니다. 최신 보도: “저축은행중앙회 광고심의시스템 해킹…저축은행 직원 개인정보 유출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 17건을 하나의 사고로 묶었습니다. 최신 보도: “저축은행중앙회 광고심의시스템 해킹…저축은행 직원 개인정보 유출” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-20"
   },
   {
