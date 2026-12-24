@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-24T05:35:50+09:00",
+ "generated_at": "2026-12-24T10:22:01+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -9,8 +9,24 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23 22:20",
+   "last_seen": "2026-12-24 09:21",
    "sources": [
+    {
+     "title": "홈플러스 해킹에 임직원 8700명 개인정보 유출",
+     "publisher": "서울파이낸스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jV1VzNnB3US1wV18xbVE3ODloaVMtTGdLQXVQOXFOSzdUVFdaU0FGZ1V3UWp3WFFtOU9KVlhIcHIwRkhkNHZtdjd1T01xODJFOTJkWE9ZVUlfaF9mYVpDNWJjYjJhc1NGbGc?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 09:21",
+     "aid": "32b3bfe4dde5"
+    },
+    {
+     "title": "홈플러스, 외부 해킹에 임직원 최대 8700명 개인정보 유출",
+     "publisher": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpNE84SU5ubXVMenBaN2ZWTnlBVHhjeVpRZzMyZVZFRWw0UFFyYl9hSUR5clVWclRxMHhZNGkxS3FEWWR5TW5ybGtBOFNuVV9pSGZ3cg?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 09:03",
+     "aid": "47877d86e229"
+    },
     {
      "title": "홈플러스, 이번엔 해킹 악재…직원 8700여 명 개인정보 유출",
      "publisher": "대전일보",
@@ -39,13 +55,81 @@ window.SIT_AUTO = {
    "cause_status": "investigating",
    "leak_count": 8700,
    "leak_unit": "명",
-   "leak_estimate": true,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (대전일보 2026-12-23). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (서울파이낸스 2026-12-24). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "홈플러스, 이번엔 해킹 악재…직원 8700여 명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “홈플러스, 이번엔 해킹 악재…직원 8700여 명 개인정보 유출” (대전일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-23"
+   "summary": "홈플러스 해킹에 임직원 8700명 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “홈플러스 해킹에 임직원 8700명 개인정보 유출” (서울파이낸스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-24"
+  },
+  {
+   "id": "auto-2026-12-16-936f1f9e",
+   "org_name": "신한은행장",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-24 08:23",
+   "sources": [
+    {
+     "title": "신한은행 베트남, 해킹 위험에 온라인뱅킹 일시 중단",
+     "publisher": "더구루",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mYXZkYXFzQ2ZaZURRamZENkY5dlV0TnIzQjNlSU1IU3NFaHZlS0pqSkFtOGdkemVPX1pHempyZnVXRDI5RFB2dm9pRTNfV0h2X3F6YXFxVGJhOGlPUnVKeUlMQQ?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 08:23",
+     "aid": "92ab75399e15"
+    },
+    {
+     "title": "신한은행 AI해킹에 베트남법인 사고까지, 김정남 최우선 과제는 내부통제 강화",
+     "publisher": "비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ua0ptMzdTNHNPSWxsUEE3RDlmN24wYlNHMnpaUl9KcWxoanZ5UUMyV3o1VWh1dWVsMHpOTGllWE9QdDJQQVRGa1cwRl91dkpyd2JQSG5ydkJuQndOUzM4dU5DbFVGQjVFMFNlNWpnbzRCZDg?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 15:29",
+     "aid": "384cd81ebf49"
+    },
+    {
+     "title": "신한은행 AI해킹 더해 베트남법인 사고까지, 새 은행장 김정남 내부통제 강화 절실하다",
+     "publisher": "비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ua0ptMzdTNHNPSWxsUEE3RDlmN24wYlNHMnpaUl9KcWxoanZ5UUMyV3o1VWh1dWVsMHpOTGllWE9QdDJQQVRGa1cwRl91dkpyd2JQSG5ydkJuQndOUzM4dU5DbFVGQjVFMFNlNWpnbzRCZDg?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 15:29",
+     "aid": "df3e21607699"
+    },
+    {
+     "title": "[금융권 해킹⑤] 신한은행 베트남 법인도 해킹 위협...\"보안 사각지대\"",
+     "publisher": "데일리브리프",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90MjRxMDlWaEFDTEFtY21VNEVtUGZkZzJ4VlpsbTNuamE4dGlLSjdIV2E3OU1YNGJuMEhmb2o1UnE3dWZtb1U5WUltVlpoOXpTNy1kbUM0dG92T1otM2J4Qmg0b2JvWnBBSmcxSnB3?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 14:21",
+     "aid": "535cfc9110f3"
+    },
+    {
+     "title": "신한은행장 \"2만5000명 고객정보 유출…손해 전액 보상\"",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnbEpEekdweFNBQjMySllOZmFfRmdzZjJiZ29OZ3lqOTlGQm9TeWhBUVNIZ0VNaVE3aHRKblZnSDRjek1VZ21uQnNYZE54eldPeXlVazNvYmRfaW9qZlRzc2k0VjFxOUNT?oc=5",
+     "published_date": "2026-12-16",
+     "published_at": "2026-12-16 01:59",
+     "aid": "ab592cbe50e5"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-16",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-16",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 25000,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (TradingView 2026-12-16). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "신한은행 베트남, 해킹 위험에 온라인뱅킹 일시 중단",
+   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “신한은행 베트남, 해킹 위험에 온라인뱅킹 일시 중단” (더구루). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-24"
   },
   {
    "id": "auto-2026-12-23-fe7b01e5",
@@ -1124,7 +1208,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "SC제일은행 해킹 충격…고객 236명 정보 털리고 돈까지 빼내려 했다",
-   "description": "구글 뉴스에서 자동 수집한 보도 43건을 하나의 사고로 묶었습니다. 최신 보도: “SC제일은행 해킹 충격…고객 236명 정보 털리고 돈까지 빼내려 했다” (코리아데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 45건을 하나의 사고로 묶었습니다. 최신 보도: “SC제일은행 해킹 충격…고객 236명 정보 털리고 돈까지 빼내려 했다” (코리아데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-23"
   },
   {
@@ -1672,7 +1756,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "[리포트] 해킹 사과한 정진완 행장…우리은행, AI로 업무 재편·임원 평가도 바꾼다",
-   "description": "구글 뉴스에서 자동 수집한 보도 57건을 하나의 사고로 묶었습니다. 최신 보도: “[리포트] 해킹 사과한 정진완 행장…우리은행, AI로 업무 재편·임원 평가도 바꾼다” (팍스경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 55건을 하나의 사고로 묶었습니다. 최신 보도: “[리포트] 해킹 사과한 정진완 행장…우리은행, AI로 업무 재편·임원 평가도 바꾼다” (팍스경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -2113,66 +2197,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "쿠팡 ISMS-P 인증 취소 여부 주목, ‘3,755만 명 개인정보 유출",
    "description": "구글 뉴스에서 자동 수집한 보도 8건을 하나의 사고로 묶었습니다. 최신 보도: “쿠팡 ISMS-P 인증 취소 여부 주목, ‘3,755만 명 개인정보 유출” (얼리어답터뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-22"
-  },
-  {
-   "id": "auto-2026-12-16-936f1f9e",
-   "org_name": "신한은행장",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22 15:29",
-   "sources": [
-    {
-     "title": "신한은행 AI해킹에 베트남법인 사고까지, 김정남 최우선 과제는 내부통제 강화",
-     "publisher": "비즈니스포스트",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ua0ptMzdTNHNPSWxsUEE3RDlmN24wYlNHMnpaUl9KcWxoanZ5UUMyV3o1VWh1dWVsMHpOTGllWE9QdDJQQVRGa1cwRl91dkpyd2JQSG5ydkJuQndOUzM4dU5DbFVGQjVFMFNlNWpnbzRCZDg?oc=5",
-     "published_date": "2026-12-22",
-     "published_at": "2026-12-22 15:29",
-     "aid": "384cd81ebf49"
-    },
-    {
-     "title": "신한은행 AI해킹 더해 베트남법인 사고까지, 새 은행장 김정남 내부통제 강화 절실하다",
-     "publisher": "비즈니스포스트",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ua0ptMzdTNHNPSWxsUEE3RDlmN24wYlNHMnpaUl9KcWxoanZ5UUMyV3o1VWh1dWVsMHpOTGllWE9QdDJQQVRGa1cwRl91dkpyd2JQSG5ydkJuQndOUzM4dU5DbFVGQjVFMFNlNWpnbzRCZDg?oc=5",
-     "published_date": "2026-12-22",
-     "published_at": "2026-12-22 15:29",
-     "aid": "df3e21607699"
-    },
-    {
-     "title": "[금융권 해킹⑤] 신한은행 베트남 법인도 해킹 위협...\"보안 사각지대\"",
-     "publisher": "데일리브리프",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90MjRxMDlWaEFDTEFtY21VNEVtUGZkZzJ4VlpsbTNuamE4dGlLSjdIV2E3OU1YNGJuMEhmb2o1UnE3dWZtb1U5WUltVlpoOXpTNy1kbUM0dG92T1otM2J4Qmg0b2JvWnBBSmcxSnB3?oc=5",
-     "published_date": "2026-12-22",
-     "published_at": "2026-12-22 14:21",
-     "aid": "535cfc9110f3"
-    },
-    {
-     "title": "신한은행장 \"2만5000명 고객정보 유출…손해 전액 보상\"",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnbEpEekdweFNBQjMySllOZmFfRmdzZjJiZ29OZ3lqOTlGQm9TeWhBUVNIZ0VNaVE3aHRKblZnSDRjek1VZ21uQnNYZE54eldPeXlVazNvYmRfaW9qZlRzc2k0VjFxOUNT?oc=5",
-     "published_date": "2026-12-16",
-     "published_at": "2026-12-16 01:59",
-     "aid": "ab592cbe50e5"
-    }
-   ],
-   "org_sector": "finance",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-16",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-16",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 25000,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (TradingView 2026-12-16). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "신한은행 AI해킹에 베트남법인 사고까지, 김정남 최우선 과제는 내부통제 강화",
-   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “신한은행 AI해킹에 베트남법인 사고까지, 김정남 최우선 과제는 내부통제 강화” (비즈니스포스트). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -13222,6 +13246,126 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-24-218e2069",
+   "org_name": "리벨리온",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24 10:01",
+   "sources": [
+    {
+     "title": "리벨리온, 외부 비인가 접근에 고객 정보 유출",
+     "publisher": "디일렉",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vZ2lBcm5KNUE4NURNOWxBMnE3SlRualFlYkhHNUtVd2QwTHFUZHJSRlY5SlFTaFBLRHVvSjJFQ1JIR1pzZE5PRW9ZVkRpaVhBSkZMVl8xZUhfQURfMnhzWVA0ajk5UQ?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 10:01",
+     "aid": "17d9ef536861"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-24",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-24",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "리벨리온, 외부 비인가 접근에 고객 정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “리벨리온, 외부 비인가 접근에 고객 정보 유출” (디일렉). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-24"
+  },
+  {
+   "id": "auto-2026-12-21-40060cf1",
+   "org_name": "시큐브",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-24 09:25",
+   "sources": [
+    {
+     "title": "시큐브, 독자 AI 기술로 '랜섬웨어 대응' 고도화…리눅스까지 확대",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11bGg0bGwxQnlOc0ZHNHBxQUk2S0FnMDRRVTFNbmFCZVVRNlIwdDE0U3ZzUloxM3RmMnpScjhhdHo1TnpZNndtaHNaQUoxakFvYWhubVc5UlJlSC1RVzNHWNIBeEFVX3lxTE4wcDJKdlIwWUQ1R1Q0U3NNTXdMRkdfZzBWODE3QU5FakJOXzJNMjZwaHh3STZWU0luWV9VUXNYZV8yVWJ0MlVuUWdWUkwySDdVUDJrQ3FSSGtJQzFhZC1oLUFKRnFBRVBaelRWRnRZMFhXYUZLWFNyWQ?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 09:25",
+     "aid": "12407ef463e3"
+    },
+    {
+     "title": "시큐브, '알그리핀 3.0' 보안기능확인서 획득… AI 기반 랜섬웨어 대응 기술 적용",
+     "publisher": "MTN 머니투데이방송",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGdDNTNUkyYUxsejI4c1Y0RlpOWXBQeUlzTzYtUVRJb3VUc09GYjNiZXREcHBlNjI0OUZIT3FtdEUxa2ZyVklQSkp2YnZ2U3dyTUZfb3BhaEpCeGVVNFdZ?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 18:07",
+     "aid": "5a309e5b82eb"
+    },
+    {
+     "title": "시큐브, AI 기반 랜섬웨어 대응 기술 적용 안티랜섬웨어 솔루션 rGRIFFIN 3.0 보안기능확인서 획득",
+     "publisher": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NMmhZU3NwSmc2RXJOYjBxSVljejcwbEtCX05MTUE0WllMbWc2WGFuZmZuNWp3cFg3eUk1YmRINms2NFJYb3Y5ZFh6TWFNUQ?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 17:16",
+     "aid": "462842a95407"
+    },
+    {
+     "title": "시큐브, AI로 랜섬웨어 실시간 차단…윈도·리눅스 모두 지원",
+     "publisher": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeGlfS3ZTZ2xjbFQ2UWJJMUZPZEhxbGVWSnhzT1k1b3hfN0Y3UjJtR2lDTEFyemNtRWg1VVhnTG9QVFZROVJNTk9POWFJN2JoTk9RTHFPQVRFazVRVlVQSU9uaVVMcjJiUXVtNThTQXdpQ1pjcnY4eW9UVnVqUXdROA?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 16:44",
+     "aid": "dfaa6f5a615a"
+    },
+    {
+     "title": "시큐브, AI 기반 안티랜섬웨어 솔루션 ‘rGRIFFIN 3.0’ 보안기능확인서 획득",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vZmdtb2pwSFV3T2dNdWFiNGM1cTRGYWhUZTJSaUFCVlBOQTJIa2otb0VtaFZna1FybXMyZDV4dUNsVVpxMWRydE1JTF9DNjdndkd1RlV0R0NTODRDdkJ6aXJvbXRfRExROHo5Mw?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 16:41",
+     "aid": "c7b97e6184f4"
+    },
+    {
+     "title": "시큐브, AI 안티랜섬웨어 ‘rGRIFFIN 3.0’ 보안기능확인서 획득",
+     "publisher": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KN0MxcUR3OUtjbUFqUHA2RjZpcG4tM1dJLTVQZkMxbzJ0V3JwNnNFamFsUW55V1ZGZmRFdktuc25BRGZrYWRvYkhBSWNSU3BvSVFfUlFfQkotV1RZLXotV0F5Y1luNXppUkpQdVBmS3lpTVBK?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 16:30",
+     "aid": "06e1f3ce3d6d"
+    },
+    {
+     "title": "[히트상품] 시큐브, 미끼 파일로 랜섬웨어 선제 탐지",
+     "publisher": "www.dt.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94VzdfYVJNVl9BYTI1ZDNDOFhJaWhDX1Z0aUNuTHFTeHNZaHJFT1dWYnBqUWphaWdLdEdOS2VZZkNHNFE3U3FQdnEyWTRadw?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 18:15",
+     "aid": "27be11a648bc"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "ransomware",
+   "pii": "none",
+   "occurred_date": "2026-12-21",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-21",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "시큐브, 독자 AI 기술로 '랜섬웨어 대응' 고도화…리눅스까지 확대",
+   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “시큐브, 독자 AI 기술로 '랜섬웨어 대응' 고도화…리눅스까지 확대” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-24"
+  },
+  {
    "id": "auto-2026-12-23-5b8053f8",
    "org_name": "한국신용카드결제",
    "org_subsector": null,
@@ -13622,82 +13766,6 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-23"
   },
   {
-   "id": "auto-2026-12-21-40060cf1",
-   "org_name": "시큐브",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-23 18:07",
-   "sources": [
-    {
-     "title": "시큐브, '알그리핀 3.0' 보안기능확인서 획득… AI 기반 랜섬웨어 대응 기술 적용",
-     "publisher": "MTN 머니투데이방송",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGdDNTNUkyYUxsejI4c1Y0RlpOWXBQeUlzTzYtUVRJb3VUc09GYjNiZXREcHBlNjI0OUZIT3FtdEUxa2ZyVklQSkp2YnZ2U3dyTUZfb3BhaEpCeGVVNFdZ?oc=5",
-     "published_date": "2026-12-23",
-     "published_at": "2026-12-23 18:07",
-     "aid": "5a309e5b82eb"
-    },
-    {
-     "title": "시큐브, AI 기반 랜섬웨어 대응 기술 적용 안티랜섬웨어 솔루션 rGRIFFIN 3.0 보안기능확인서 획득",
-     "publisher": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NMmhZU3NwSmc2RXJOYjBxSVljejcwbEtCX05MTUE0WllMbWc2WGFuZmZuNWp3cFg3eUk1YmRINms2NFJYb3Y5ZFh6TWFNUQ?oc=5",
-     "published_date": "2026-12-23",
-     "published_at": "2026-12-23 17:16",
-     "aid": "462842a95407"
-    },
-    {
-     "title": "시큐브, AI로 랜섬웨어 실시간 차단…윈도·리눅스 모두 지원",
-     "publisher": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeGlfS3ZTZ2xjbFQ2UWJJMUZPZEhxbGVWSnhzT1k1b3hfN0Y3UjJtR2lDTEFyemNtRWg1VVhnTG9QVFZROVJNTk9POWFJN2JoTk9RTHFPQVRFazVRVlVQSU9uaVVMcjJiUXVtNThTQXdpQ1pjcnY4eW9UVnVqUXdROA?oc=5",
-     "published_date": "2026-12-23",
-     "published_at": "2026-12-23 16:44",
-     "aid": "dfaa6f5a615a"
-    },
-    {
-     "title": "시큐브, AI 기반 안티랜섬웨어 솔루션 ‘rGRIFFIN 3.0’ 보안기능확인서 획득",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vZmdtb2pwSFV3T2dNdWFiNGM1cTRGYWhUZTJSaUFCVlBOQTJIa2otb0VtaFZna1FybXMyZDV4dUNsVVpxMWRydE1JTF9DNjdndkd1RlV0R0NTODRDdkJ6aXJvbXRfRExROHo5Mw?oc=5",
-     "published_date": "2026-12-23",
-     "published_at": "2026-12-23 16:41",
-     "aid": "c7b97e6184f4"
-    },
-    {
-     "title": "시큐브, AI 안티랜섬웨어 ‘rGRIFFIN 3.0’ 보안기능확인서 획득",
-     "publisher": "이투데이",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KN0MxcUR3OUtjbUFqUHA2RjZpcG4tM1dJLTVQZkMxbzJ0V3JwNnNFamFsUW55V1ZGZmRFdktuc25BRGZrYWRvYkhBSWNSU3BvSVFfUlFfQkotV1RZLXotV0F5Y1luNXppUkpQdVBmS3lpTVBK?oc=5",
-     "published_date": "2026-12-23",
-     "published_at": "2026-12-23 16:30",
-     "aid": "06e1f3ce3d6d"
-    },
-    {
-     "title": "[히트상품] 시큐브, 미끼 파일로 랜섬웨어 선제 탐지",
-     "publisher": "www.dt.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94VzdfYVJNVl9BYTI1ZDNDOFhJaWhDX1Z0aUNuTHFTeHNZaHJFT1dWYnBqUWphaWdLdEdOS2VZZkNHNFE3U3FQdnEyWTRadw?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 18:15",
-     "aid": "27be11a648bc"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "ransomware",
-   "pii": "none",
-   "occurred_date": "2026-12-21",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-21",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "시큐브, '알그리핀 3.0' 보안기능확인서 획득… AI 기반 랜섬웨어 대응 기술 적용",
-   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “시큐브, '알그리핀 3.0' 보안기능확인서 획득… AI 기반 랜섬웨어 대응 기술 적용” (MTN 머니투데이방송). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-23"
-  },
-  {
    "id": "auto-2026-12-23-424b4f70",
    "org_name": "연쇄",
    "org_subsector": null,
@@ -13862,6 +13930,14 @@ window.SIT_AUTO = {
      "aid": "e060b6abe1f3"
     },
     {
+     "title": "포스코이앤씨 '더샵' 회원 개인정보 유출…피해 규모 조사",
+     "publisher": "더팩트",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oUWRFRkVjaERRdTROM1NYaUlrdndRdDZPNjBpZFM0YlYwcW1sSU5KY09Ob3d5ZHI5OUU3Q1BXQy1GcVZIMlFqcmxmcldBZDlKa2czQVl4MERXUdIBVEFVX3lxTE9GclRmZUFkQjIwTHB3ZkFHVjNxREVUaXNBWlJ6THV2UjcxRXZ5R3pUZ21qWnFydHhfeGs5QTE3eGJuUXVDSEJkd2VfSklsZmI5QnB4MQ?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 17:47",
+     "aid": "97a011807ee0"
+    },
+    {
      "title": "포스코이앤씨 ‘더샵’ 회원 개인정보 유출…피해 규모 파악 중",
      "publisher": "데일리안",
      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPa2h4eTN4eEpBcWRoQkpqRWdicXRDcnNtMGMzTDc2UF9GWlAxRFgxbjQycDJmNnZndnJZSXZHSzZ5Wmtkd3JEcjJJZHJFLUJjdWhfMGplWWpSbjFwQUMyd3pDeGR6TVpHY01ubUJHNVlQMTlLdkF2UkhPbkZsbEQtbVlodUlMZWVneXhHa05MNl9idFRpXzRZS1VXQlRmajRwR1lIajJ5MTZSWUlvMVNlT3RvYjIwQTF2QWxnbmJnQml0dHVSMmVSVGpvcHU3NmRoenE2dEEzNVVCRFFUcERSY0hNUGlIWkhycml0c2JRWVh0dzlpZ3B1SWFlQ3d5MXIzbGZOVkw1bFFtOENTYXBIS0F0cW5jWDZQNjYzYXNwVlA3UQ?oc=5",
@@ -13918,7 +13994,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "포스코이앤씨 ‘더샵’ 고객 개인정보 털려…“홈페이지 통해 유출”",
-   "description": "구글 뉴스에서 자동 수집한 보도 11건을 하나의 사고로 묶었습니다. 최신 보도: “포스코이앤씨 ‘더샵’ 고객 개인정보 털려…“홈페이지 통해 유출”” (KBS 뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 12건을 하나의 사고로 묶었습니다. 최신 보도: “포스코이앤씨 ‘더샵’ 고객 개인정보 털려…“홈페이지 통해 유출”” (KBS 뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-23"
   },
   {
@@ -16050,7 +16126,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "이인섭 상상인플러스저축은행 대표, 한 달 만에 또 해킹",
-   "description": "구글 뉴스에서 자동 수집한 보도 54건을 하나의 사고로 묶었습니다. 최신 보도: “이인섭 상상인플러스저축은행 대표, 한 달 만에 또 해킹” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 53건을 하나의 사고로 묶었습니다. 최신 보도: “이인섭 상상인플러스저축은행 대표, 한 달 만에 또 해킹” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -17735,6 +17811,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "영어시험 '텝스' 홈페이지 회원 개인정보 유출‥이름·전화번호·생년월일 등",
    "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “영어시험 '텝스' 홈페이지 회원 개인정보 유출‥이름·전화번호·생년월일 등” (MBC 뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-19"
+  },
+  {
+   "id": "auto-2026-12-19-39afb6e1",
+   "org_name": "한국발명진흥회",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19 13:51",
+   "sources": [
+    {
+     "title": "한국발명진흥회, '아이디어로' 조사 끝···개인정보 유출 없었다",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42ajFSYTFXQjhta0ZJWXVUcURmemF2OGZhLWY5SGF4ZW01eGt0eTRmU29YTUtSVFFiZlRBUHpGSV96SWQtd180SXpjcXpKa2FPUVVvNUk1c0trMW02N2Z2QmpPTWEtTGpUU2o0?oc=5",
+     "published_date": "2026-12-19",
+     "published_at": "2026-12-19 13:51",
+     "aid": "2c8eb3219cf6"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "none",
+   "occurred_date": "2026-12-19",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-19",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "한국발명진흥회, '아이디어로' 조사 끝···개인정보 유출 없었다",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “한국발명진흥회, '아이디어로' 조사 끝···개인정보 유출 없었다” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-19"
   },
   {
@@ -34941,12 +35053,36 @@ window.SIT_AUTO = {
   ],
   "2026-11-kepco-kepcoon-srm": [
    {
+    "title": "한전 지난달 해킹 여파⋯비공개 군사자료 6건도 유출",
+    "publisher": "이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aUENkSE1yU1diSk1GSFlTeDlqMDB4WHU4ME1zVGxuZXdRRUtUamZ4dzVCdnpyYXpqYVBCdFhGZVZVYm56WlpWeEZyZVA3LWdhUnJ4cQ?oc=5",
+    "published_date": "2026-12-24",
+    "published_at": "2026-12-24 05:59",
+    "aid": "9e2894ec2ebb"
+   },
+   {
+    "title": "한전 \"지난달 해킹 사건때 비공개 군사정보 6건 유출\"",
+    "publisher": "JTBC",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51MmF6N0VOeTBVSkFxSTdxeFktU1h0SU1uSU5VSUZ6YW12QmJkSVQ0TXhkdnNEdUhncWU4aXVQSkVNU21NN1BWTlM5R0RyZnk5d1l5aw?oc=5",
+    "published_date": "2026-12-23",
+    "published_at": "2026-12-23 23:14",
+    "aid": "9b7b2ae7a4ea"
+   },
+   {
     "title": "한전 \"지난달 해킹으로 비공개 군사정보 6건 유출\"",
     "publisher": "연합뉴스",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZHdqN1l6UV9wbnk0NUdLeWdJVE1raldLYlhDQXRsYUlnUnZUS1FuMExVTGtRNEZTRDY4WDdDdmlVYk1yaUVmRzRqM1JlaDlDMWJ2cjVITk1taHfSAWBBVV95cUxNUjgwdFpYTGdvTE9yZmFBdGZtMUhfem5zVjRMeEg3eFFfLW1YOG5YMVVTanNFRGd0Zzk2Q0NHcFZ4ajlTQXdLUXFLbXNtVjdaSTlzbnF4S1Y3bmpEMUNaSko?oc=5",
     "published_date": "2026-12-23",
     "published_at": "2026-12-23 22:30",
     "aid": "47024e5cf22c"
+   },
+   {
+    "title": "AI 해킹에 뚫린 4대 은행·한전… ‘비공개 군사 자료’까지 털렸다",
+    "publisher": "논객닷컴",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VaDJiTDRWcjhiUk5rOHFuSWhMclktRlh5X3V0MWszSVlwWGV6X3R5cng3RWdYdHpISk5sQTJWekd6SWk5SDBqQTRiNnh2LUFvTWhkbHVQR0lNTG4zam5uNW1wTG9BUDjSAWtBVV95cUxPRng4eVZVUFR2R3hkOFNiUUVkbC1TMGxTNU9RTHptZlBEZXExZk5Ja2xWN05xdTU2MVdseXJ1WWIxcnJMNWw0OG1qSDBneTkxcUJsZ0xtM29qMWJaTk5JOHpEQ095SFZIeFZlMA?oc=5",
+    "published_date": "2026-12-23",
+    "published_at": "2026-12-23 17:01",
+    "aid": "878f932616d5"
    },
    {
     "title": "[단독] 한전 해킹에 ‘비공개 군사 자료’ 400여 건 탈취…부대 도면 포함",
@@ -35235,30 +35371,6 @@ window.SIT_AUTO = {
     "published_date": "2026-11-25",
     "published_at": "2026-11-25 21:09",
     "aid": "4226ac4985dc"
-   },
-   {
-    "title": "한전, 고객정보 유출 2차피해··· \"끝까지 막는다”",
-    "publisher": "일렉트릭파워",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LaGNBNkRiY1o2bVZYejNZOTJJRWJnaGVkWmpRMkdlRk9MNmlRU004clVLQ1NwV0ZiUGxOVVZYbGJHWmY1d2FELTNidEdWTjEza0VGQi1TeHJjWEwzb2l6NEFmNnRHdw?oc=5",
-    "published_date": "2026-11-25",
-    "published_at": "2026-11-25 18:28",
-    "aid": "6724622e6de6"
-   },
-   {
-    "title": "[단독]한전 개인정보 유출, 소송전 번지나…로펌, 원고 모집",
-    "publisher": "뉴시스",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aUjF1UjNmcW9jRWFmVWpZN1J5NG1MUHNIUHZaaDJPZ2VQMTdOSnVhNzR0RnR5aEs0aDl5UVVIeEh3R2lHcEt3N1RGMnBxbm5TUlpKdC14UHZFTVNzMi1FZdIBeEFVX3lxTFBEdFktbzJhdXhva2R2b1NrNG1weTJaeEp2bnlNcFNqdjhKc1IzOVh1TnFaSlg0VFgxb2J5ZlJfcl8xTFdXekw3R25iR1BCd202SVpzbzFHb2FvVEx3QjJBRWFYdFBNVy15NUdoWkE1VFM1VzNSOXFydw?oc=5",
-    "published_date": "2026-11-25",
-    "published_at": "2026-11-25 17:27",
-    "aid": "c4fb1fbeefff"
-   },
-   {
-    "title": "한전, 고객정보 유출 2차 피해 예방 3단계 대책...최대 1000만원 보상보험 제공",
-    "publisher": "코리아리포트",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5icmVOZjZReWFqSHVHWF91RTU4aVFsOGREMlNYN0lpRlJrcUNyS3hMMGRwVnF2azZzeDVtRlhYcW13UVBpY2EtaHdCS0FqZG5pYkd4N0lRc3ctYlJxejJ3c1ltR3Z4WURTdzhiVkxUWko?oc=5",
-    "published_date": "2026-11-25",
-    "published_at": "2026-11-25 17:17",
-    "aid": "5e46fcc87f41"
    }
   ],
   "2026-11-samsung-securities": [
