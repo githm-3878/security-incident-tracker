@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-25T19:16:50+09:00",
+ "generated_at": "2026-12-26T02:38:55+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -9,8 +9,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25 17:31",
+   "last_seen": "2026-12-25 22:07",
    "sources": [
+    {
+     "title": "관세청, 여행자 세관신고 웹 해킹…86만명 개인정보 유출",
+     "publisher": "지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BZTBDRkJiTnFjeXBjb0hiUnZVN3BUTlQySldvdENsRkstRGs2RlBibGU1cW1EX1dDZDVCSVczMkNLeWxJOS1JSVBBMmI3TmdHanBvV3pn?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 22:07",
+     "aid": "1736d64b0b25"
+    },
     {
      "title": "관세청 “세관신고 웹 AI 해킹…86만명 개인정보 유출 추정”",
      "publisher": "한겨레",
@@ -34,6 +42,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-25",
      "published_at": "2026-12-25 16:49",
      "aid": "e0398e42b0b2"
+    },
+    {
+     "title": "관세청, 세관신고 웹 AI 해킹 정황…86만명 개인정보 유출 추정",
+     "publisher": "매일신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6MmVHTU1xWGxGQW1haTc3TG1nUjVOX3VMVFNudmVOMFFGTzUtZkM1aHloWGExUEpjMHFJb01JSTE2UzlmY0pxckYtRjB1SGdnZ3A0UERkU0sycm40ZE13M1hB?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 15:20",
+     "aid": "abbc32e79734"
     },
     {
      "title": "[속보] 관세청 \"여행자 세관신고 웹 해킹…86만 명 정보 유출 추정\"",
@@ -64,11 +80,47 @@ window.SIT_AUTO = {
    "leak_count": 860000,
    "leak_unit": "명",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (한겨레 2026-12-25). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (지디넷코리아 2026-12-25). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "관세청 “세관신고 웹 AI 해킹…86만명 개인정보 유출 추정”",
-   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “관세청 “세관신고 웹 AI 해킹…86만명 개인정보 유출 추정”” (한겨레). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "관세청, 여행자 세관신고 웹 해킹…86만명 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “관세청, 여행자 세관신고 웹 해킹…86만명 개인정보 유출” (지디넷코리아). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-25"
+  },
+  {
+   "id": "auto-2026-12-25-42478c05",
+   "org_name": "여행자",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25 16:03",
+   "sources": [
+    {
+     "title": "여행자·승무원 86만명 개인정보 유출…관세청 세관신고 웹 해킹",
+     "publisher": "조세일보",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jMzBfX2xTM1N6R0lmRXhqUll6R2wxN0xyZ1QtZ24wWEUxM3lRdWY5ZzlzOXh6N0NRbDZHNERRNkxBNEZscDdVd3BKZms0WGUwZGJ6NlJaVHRCTmNWSEVn?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 16:03",
+     "aid": "f551f55f47ce"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-25",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-25",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 860000,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (조세일보 2026-12-25). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "여행자·승무원 86만명 개인정보 유출…관세청 세관신고 웹 해킹",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “여행자·승무원 86만명 개인정보 유출…관세청 세관신고 웹 해킹” (조세일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-25"
   },
   {
@@ -1420,6 +1472,14 @@ window.SIT_AUTO = {
      "aid": "a1e153f9eac2"
     },
     {
+     "title": "외교부 영사안전콜센터 사이버 공격으로 210명 정보 유출",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkYW5qVU4xRGdrZ2ZLTjUzVU9IMzBVa1NYM2xEakcySFc5bXlfdXhYdWJyV2Q0enlGVFktaTVVT3RyUTcyajVDb3Z6STZ1YUJTQlNqdlBrbTh3cTg?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 16:46",
+     "aid": "ddb0c63c63ed"
+    },
+    {
      "title": "외교부 영사안전콜센터 해킹…210여명 개인정보 유출",
      "publisher": "강원도민일보",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41UlJUNFFaVFRtSG8yWjFRX2ZxNkZGdXUxT3JTakZ4Ti1telZodHlmcS1HSHBmT3JVQWQycExUaDk4c2FHNlFOa3FhTnU5N1VrR3VhdU0zT1A2cm9IMFpMMjdwS2RNNGM?oc=5",
@@ -1452,7 +1512,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "외교부 영사안전콜센터 해킹…상담관 등 직원 210명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “외교부 영사안전콜센터 해킹…상담관 등 직원 210명 개인정보 유출” (동아일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 8건을 하나의 사고로 묶었습니다. 최신 보도: “외교부 영사안전콜센터 해킹…상담관 등 직원 210명 개인정보 유출” (동아일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-23"
   },
   {
@@ -2128,6 +2188,14 @@ window.SIT_AUTO = {
      "aid": "aa4b21144a97"
     },
     {
+     "title": "수자원공사도 고객과 직원 정보 유출",
+     "publisher": "뉴스엔톡",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uV2NvMDFZZ0lsNTBaaUx5ck94R1JhYlh6OXZzZmRKdXlUNjd3SzRlaDBKNWRDaDBxQTY4Tl96QW1UY2FwUmM2X2ZDYkJPQW4xVGFNdDdvQWlDLWxIeUtidTRXTmwyTFJoZlgwMQ?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 15:19",
+     "aid": "41931a8b9978"
+    },
+    {
      "title": "수자원공사 고객·직원 1만6602명 개인정보 유출…긴급 대응체계",
      "publisher": "뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Sc2ZkbnFvZVY3UmVaaDR1ckM1RGdnUDhnaHFZSDdGSzF0NFF0RGh6TkItcFpocGRVQ2FCNTR3dkZwcDE4M0hiQ3NQbTJEbVpBSWZ4WWw5WTJHZ2hZcmlKdw?oc=5",
@@ -2176,7 +2244,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "수자원公 고객·직원 1만6602명 개인정보 유출…추가 피해 방지",
-   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “수자원公 고객·직원 1만6602명 개인정보 유출…추가 피해 방지” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “수자원公 고객·직원 1만6602명 개인정보 유출…추가 피해 방지” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-23"
   },
   {
@@ -2560,7 +2628,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 71건을 하나의 사고로 묶었습니다. 최신 보도: “현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 70건을 하나의 사고로 묶었습니다. 최신 보도: “현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -13663,8 +13731,136 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-25 17:32",
+   "last_seen": "2026-12-26 01:39",
    "sources": [
+    {
+     "title": "네이버클라우드 해킹…민간·금융·공공 전체 고객 임시 인증키 무효화",
+     "publisher": "디일렉",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zMnFScWJlaGROcC1BalVLd3BEamxfdGFrMlQ5R3FoeWFSU0xRWXJkV2J3dFlPRWdKNHREZHZkLUJhVWp2WmpYeGJlLTVYb3lyS0QxLW5UUzF0WTh5R0FZS3pmM3hOUQ?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 01:39",
+     "aid": "917c176ab05c"
+    },
+    {
+     "title": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출",
+     "publisher": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyUTNqU2NjMDhEeGRUQlMwQl9lWGNqZm9XTmxOTjM0N2c4czN4bGd6TVVtU0JaSWJ4eDdXeS1kOWh6VTJqQzN5VG5EMmtQWDhYLXFaMDBhX0p0bDNLcEFVTA?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 01:35",
+     "aid": "486d4f932d16"
+    },
+    {
+     "title": "네이버클라우드 해킹 공격",
+     "publisher": "bnt뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vZVZ0ZmVzbjdadlJ0blVnZHRmSS1tUHNrU1lMTlJOVjgteXFjaUkweVBUeGI0aGE2aGJHMFpCd1NKWTZYRVhrdlFsb2xZblM5Q2RldWxfQnJnQVdOb1J4cDBGUzY?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 00:11",
+     "aid": "1184342c0e87"
+    },
+    {
+     "title": "네이버클라우드 해킹 피해…공공기관 관리자 이메일·전화번호 유출",
+     "publisher": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sR2xDZGhzeVczSDNCTHNrM1lhRUdNX19ZNkRYN3NSS3Z5czM5cWswRjVnR1d0NWtwcW03RE1LeUdNbTMxdXA2YWt0T3hfUQ?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 00:06",
+     "aid": "b730a4a47c0e"
+    },
+    {
+     "title": "네이버클라우드 해킹 정황…정보 유출 규모?",
+     "publisher": "톱스타뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxaFY1S2FnRVRKNW9venh4S1VqYUNfYmc2NkRmSlg3YUl4TjJfQ1liN2paUUMzSkkwR3VhWkJrbHVwbGJHV0VPVU5NeVNtOG1RRVZKU2VTSUFTUGN6SXU1cFZQdmVmNllwRWVKU0E0WkJEUQ?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 23:57",
+     "aid": "d3c1bea68d9b"
+    },
+    {
+     "title": "네이버클라우드 해킹, 관리자 정보 유출…NHN클라우드 이어 보안 비상",
+     "publisher": "톱스타뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJbkJXYkZJQ3BEN1lHbzFkc3FvTWFQRUtIZzNwVENIVkRoTktuM2hkVzRhUXdkOTJJdkRwT2t2aE5XZjllemxVTjB2MTFwMDBtQVRqdDdBb3U5cW93bTVzRWUwRjV3UHZjaG1oNExtWVFVUQ?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 23:31",
+     "aid": "da6945ff0f0d"
+    },
+    {
+     "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
+     "publisher": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zNVRkaXpHTkllOEdGOXVwbjlvRmxxTV9sVjBESXE5ZzB6QTB0Y1FpeklFSGkyNkFraVFXQnpESm9JZnBwZ2hLTF9faW5jb0x2VnlIVDk2eEprZktkNVpjd0ozNVZpYmxsYlpB?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 22:41",
+     "aid": "5118da8618bf"
+    },
+    {
+     "title": "네이버클라우드 공공기관 서비스 해킹... 관리자 이메일·전화번호 유출",
+     "publisher": "한국일보",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pc09FOFZzWDhJa1VnZEVMNHdYc1JWTjd0cW1KSENIY1RDaklQNmJWQ0lvT1dkdzVyZzZjdGxFbFN1VWdoZm1Pdk5lQzF2bHplQm1XZ2ljVzdEcWVKZHd0a1c4cm1WWWV2WkZnQnBGbnlGMzjSAXNBVV95cUxPaXNPRThWc1g4SWtVZ2RFTDR3WHNSVk43dHFtSkhDSGNUQ2pJUDZiVkNJb09XZHc1cmc2Y3RsRWxTdVVnaGZtT3ZOZUMxdmx6ZUJtV2dpY1c3RHFlSmR3dGtXOHJtVllldlpGZ0JwRm55RjM4?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 22:40",
+     "aid": "a9b4d5883f70"
+    },
+    {
+     "title": "네이버클라우드도 해킹 당해…공공기관용 서비스 관리자 정보 유출",
+     "publisher": "동아일보",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZTWN4SHp1Nld6WmdnNUFIY0p2X2ZVZmxKNlVjOEpvdE1OcjlqQzVCVk1xM3NOV1RYbXlha3V3Y2I5SmZpYUpId0pFN1FEcVNNQzBhdlRIQXY1RjFRRE5XeWs5SklYckZyZ01TZlEza1RJMndrenfSAWZBVV95cUxPUEN3SDI1Z1NnZVRDdi1ONVZGeUcwMW9xNlY1UnJBSWtRbEttbUN6bjdxQUNJdm1zWUdGN3gtN3pidDNDQnlXVFBiRlJGT1lleGZOQ0dsYXFHdnRZZW1oLXJNQ2prUHc?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 21:05",
+     "aid": "21d463f72c78"
+    },
+    {
+     "title": "네이버클라우드 해킹…공공기관용 서비스 정보 유출",
+     "publisher": "대전일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jOGRaYW9samh5RHJpYXdhMzlhNWluem4zeVRLYVo2N24xSmgxR1l5SEQxV2RMUXpHTUU2c1FwQWhDblpmSTJmd2g0T2hGMEFQQWI1NjhWYlNYVDZJSVZFSU1SVUpjNUptLWhyOW1mVdIBc0FVX3lxTE9LWWh6anp1Z0Q5ZEFvTE5NbWgwb2hjXzRFWm05eW4tRzZWaG1rR1dzX3ltYjZLTWlOcVhhYmI4ZWJUeHp3RVAxdUpMZ28yaG5rTVVJWk1fRXQwNHRIZVZQWWV1M3dUeDh1TnA3MmhQdTA1YjQ?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 21:04",
+     "aid": "87a42bf18adf"
+    },
+    {
+     "title": "네이버클라우드 공공기관용 서비스 해킹… 고객사 관리자 정보 유출",
+     "publisher": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qbmtWNzJ2cndsNVk2ZzdzckFBY0JRVGw5Qk5VeVBXVHEyWm5GdFVhZ0FsWDRvcWlGUm85MmtJU2E1WmxrMFFaZUN0eHJzZw?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 20:32",
+     "aid": "9bcfcdba0ec7"
+    },
+    {
+     "title": "[단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출",
+     "publisher": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMcXJGMi1mOFo0Z1Q1enVPUU5yNEZEb1VpMmM2b3RhMy1BTW4zSXk2bU5sWk4tZUF5MV9tQ0l3eldxT1lkcjZoUWV4N2YxMDF1SFhZQktCMVUycjVxSjVMSE9ydUZDNWhjZUd3S2ZUb0gwSnhYUERDQXpn0gF6QVVfeXFMTVFtTERNMktTYVpUV3o2SEgzc1hZdlZWRDRpTWdDQy1XOWtJanJPYVdLR29FQ0dJUU1Oa056V1dTdXdJWTRSRmctUGE4WWtCZ3Rrb1I2a2owNE4tTkozUnNiSVFlZThTUEtmUGRoYjRlb2xSaFFBSl9Ka1E?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 20:21",
+     "aid": "1254a2b5d7da"
+    },
+    {
+     "title": "네이버클라우드, 공공기관용 서비스 해킹… 관리자 정보 일부 유출",
+     "publisher": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1AxMWh5Q05XdkV6MUFXUVlMYmJvNGNCamN0aUYwQlJZU2ZnbUtMdmhLSkxibTVMQWVwZTZ4ZkF1OUI1MDFuY1FNN1JTUGRtOExxSm90dF8xVkU3d0ZsWGxDNjJtdWw3WHNRVFlVU3F2OU5JbVdITGxZNlpCaE1ZcnRHTjdtdjFTNmfSAZ4BQVVfeXFMUFBraHl0amVrMGJTU0pzc1NuVWVWTHNjb2F1Rk1JOVExUzdwU1g2S0FuaExrXzQ0TVoxNVlOZ1MzbV80X01MYUxXU2lQWFlrWGJ0MnVaZFlndzY3MVVCaDhsUVRCMFlETkNkMjJpSkh4TDF3elc3XzIydm5SRGtIT1Y5Z2lqTmRvMlBfbmRKcVVZNndNVjhhV3pDNmljYVE?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 20:09",
+     "aid": "59ffe33064e9"
+    },
+    {
+     "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 개인정보 유출",
+     "publisher": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Zc3hZTEQ5TUFjY0EzdV82bFNfckVfNDZORmtZZ3BMdEd6VElMTE45MUZrZHdRTGozVTBFc1h5djdidzJvM0c4bjRpLWVZdDZLNEZrNnl6N0xadw?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 20:06",
+     "aid": "9c30b4bf909b"
+    },
+    {
+     "title": "NHN 이어 네이버클라우드도 침해사고…공공용 관리자 정보 유출",
+     "publisher": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HeFF6b3FUZUFocF9RZ3VIWXJrRUJaQkFfTnltNXc4ZElyb1RRSGNXbmk2SGNfR01fd2dJOEplcmhTeDV6Mk5VbG5hemFSMWdVNnRnUUM5N25jdw?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 20:00",
+     "aid": "6a95bb23fe7e"
+    },
+    {
+     "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4YU5VeGNDcS1tRU9wVEotdDdnNmd3aUNnczRkUWpIam13bEllZGw1cWkxSmFxeTF5TldkQnpNdVd5VWxrV1otUTM1S3YwYkh5RXRvT1hZWDh2ZTA?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 19:48",
+     "aid": "646ab5d86387"
+    },
     {
      "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
      "publisher": "데일리시큐",
@@ -13697,8 +13893,60 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "네이버클라우드 해킹…민간·금융·공공 전체 고객 임시 인증키 무효화",
+   "description": "구글 뉴스에서 자동 수집한 보도 18건을 하나의 사고로 묶었습니다. 최신 보도: “네이버클라우드 해킹…민간·금융·공공 전체 고객 임시 인증키 무효화” (디일렉). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-26"
+  },
+  {
+   "id": "auto-2026-12-22-4b0e049d",
+   "org_name": "코인베이스",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-25 21:48",
+   "sources": [
+    {
+     "title": "코인베이스, 해킹 피해 인정…\"고객 자산은 안전\"",
+     "publisher": "블루밍비트",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BUGlkdDR4aGM1MS1RUUxQNXl3TWlCMEg2M2t2TUtpMHEwNEN5ZGpWRFlLTkNGczBOSTRhSUU3QlZIT1VFSGEyT1JwaWJsRjV4?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 21:48",
+     "aid": "884e1c393e1e"
+    },
+    {
+     "title": "코인베이스 고객 얼굴·신분증 털렸다…KYC 외주화의 덫",
+     "publisher": "디일렉",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93U043UEMzTnU1U3g4aVVZSGRHb1ZOYlFRYXhvWkV2N2lCc0M1eVZFZ21tTnBESG1HVV90TjkxM016WjBIY1FYTkc5cUYwd3BkSFduYmRRU1QwU194MkExOVVWZC1wUQ?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 13:15",
+     "aid": "1e065db4762a"
+    },
+    {
+     "title": "코인베이스 고객 신분증 정보 유출...외부 신원 확인 업체 해킹",
+     "publisher": "디지털투데이",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OaXRCN005ZWN3S05jSW9pc2JQeXFScXVjMlpSSFY1MlE0bEk1YnlHb2pjbm9yd2JXWTVHRjRhSmlWWTA5MkdpN1VVX2IwRmFTczhod2NzcVgzeVA1M3kyMkRLTXZpMThQVlpKSy0tYU9QX2M?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 06:23",
+     "aid": "acc734d10983"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-22",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-22",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "코인베이스, 해킹 피해 인정…\"고객 자산은 안전\"",
+   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “코인베이스, 해킹 피해 인정…\"고객 자산은 안전\"” (블루밍비트). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-25"
   },
   {
@@ -13815,6 +14063,82 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "커리어, 회원·이력서 정보 유출 확인…비밀번호 변경 당부",
    "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “커리어, 회원·이력서 정보 유출 확인…비밀번호 변경 당부” (비건뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-25"
+  },
+  {
+   "id": "auto-2026-12-24-ffb68798",
+   "org_name": "연세대",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-25 15:01",
+   "sources": [
+    {
+     "title": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’",
+     "publisher": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcVA5dDBBdHh3b1N6ZEppakE2NThvMlloRlV2XzRJN3FmRlVfSk1ZNERnMDBvMUhRQ3l3eVI3ZWNyZWtYNkFVY1QwU3kzaUFtQWVneTVzT2VlMWtNZFN0eTZqaTloYjExYV9n?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 15:01",
+     "aid": "3344fdae5841"
+    },
+    {
+     "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81aUN6dEJGaFd0NVhTRHRmdlliQ21sbXJHOW1COGNPRFNnYjc1bm9EZ1RyYkF0RnpBTlRkU090VkdaY2EtOHhsZERUV2pkTjh3c2xTUG81NlJ6TVFnYTVuZlk2M1FMWUxKME53Sg?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 14:24",
+     "aid": "8ed5035845ec"
+    },
+    {
+     "title": "연세대 해킹 신고 접수…\"랜섬웨어 공격 추정\"",
+     "publisher": "news.sbs.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTllZVVo4Wm9fX1czYzZ5NnA1bkNIakZFT3FvUWdhWkJsaG5iNWNmSlh6d1d4LTctMGxpSzZab0ZzMFNFU2EwRGxHZkwtY1p1c3NwU2tnbW5QUVEtaHlPV0hWT19zbTZjcHNSZzBIczBaLVhuWlR0VW9FNlFBSVpkQTRmUWkzMmxKVDBnZ1pubw?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 11:57",
+     "aid": "eca9c95a64b0"
+    },
+    {
+     "title": "연세대 ‘서버 해킹’ 신고 접수…경찰, 랜섬웨어 공격 여부 수사",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sUnZNX0ZNdmhlZFhXSURaby1wMjE5UnVBMGNLQXlQWnRiV1FNcGoyUTlmemtodUtGTEUweFg0VVowZ1R5azJPYk9nOHkydngxMTVaSDh5LXNkUW8?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 23:45",
+     "aid": "6eb95593bf46"
+    },
+    {
+     "title": "연세대, 랜섬웨어 공격 받았나…사이버수사대 현장 출동",
+     "publisher": "SBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RdDZkQnVMcTFrS2pUcU9zbl9yOGNXVkFiUnA0UXpZN0dnUVFETHhkQmQzRS1xa2pZUzlldkNUelpTcGx4UUhnVjhBaFROcmF4bThEWGV1QXRKLUlRdWlfcnVtZ2lYVm5PRmc?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 23:09",
+     "aid": "93b4752c3162"
+    },
+    {
+     "title": "[단독] 연세대 랜섬웨어 추정 공격…협박 연락에 사이버수사대 출동",
+     "publisher": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IYnlnWkR1OU1RQUlOY3I1c3R4eVFnd012UE0za1dQQXZFZHUwaVRDUUpXQjUwNy1JQlRuQWZHbzQ2UVFBdGdjWmphb0otb2JvQTdXTVdB?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 22:04",
+     "aid": "251558d983d1"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "ransomware",
+   "pii": "none",
+   "occurred_date": "2026-12-24",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-24",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’",
+   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-25"
   },
   {
@@ -14151,74 +14475,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "“서울대병원서 카드 긁었다면 확인하세요”…결제업체 뚫려 환자정보 유출, 12년 전 기록까지",
    "description": "구글 뉴스에서 자동 수집한 보도 22건을 하나의 사고로 묶었습니다. 최신 보도: ““서울대병원서 카드 긁었다면 확인하세요”…결제업체 뚫려 환자정보 유출, 12년 전 기록까지” (포커스타임즈). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-25"
-  },
-  {
-   "id": "auto-2026-12-24-ffb68798",
-   "org_name": "연세대",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25 14:24",
-   "sources": [
-    {
-     "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81aUN6dEJGaFd0NVhTRHRmdlliQ21sbXJHOW1COGNPRFNnYjc1bm9EZ1RyYkF0RnpBTlRkU090VkdaY2EtOHhsZERUV2pkTjh3c2xTUG81NlJ6TVFnYTVuZlk2M1FMWUxKME53Sg?oc=5",
-     "published_date": "2026-12-25",
-     "published_at": "2026-12-25 14:24",
-     "aid": "8ed5035845ec"
-    },
-    {
-     "title": "연세대 해킹 신고 접수…\"랜섬웨어 공격 추정\"",
-     "publisher": "news.sbs.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTllZVVo4Wm9fX1czYzZ5NnA1bkNIakZFT3FvUWdhWkJsaG5iNWNmSlh6d1d4LTctMGxpSzZab0ZzMFNFU2EwRGxHZkwtY1p1c3NwU2tnbW5QUVEtaHlPV0hWT19zbTZjcHNSZzBIczBaLVhuWlR0VW9FNlFBSVpkQTRmUWkzMmxKVDBnZ1pubw?oc=5",
-     "published_date": "2026-12-25",
-     "published_at": "2026-12-25 11:57",
-     "aid": "eca9c95a64b0"
-    },
-    {
-     "title": "연세대 ‘서버 해킹’ 신고 접수…경찰, 랜섬웨어 공격 여부 수사",
-     "publisher": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sUnZNX0ZNdmhlZFhXSURaby1wMjE5UnVBMGNLQXlQWnRiV1FNcGoyUTlmemtodUtGTEUweFg0VVowZ1R5azJPYk9nOHkydngxMTVaSDh5LXNkUW8?oc=5",
-     "published_date": "2026-12-24",
-     "published_at": "2026-12-24 23:45",
-     "aid": "6eb95593bf46"
-    },
-    {
-     "title": "연세대, 랜섬웨어 공격 받았나…사이버수사대 현장 출동",
-     "publisher": "SBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RdDZkQnVMcTFrS2pUcU9zbl9yOGNXVkFiUnA0UXpZN0dnUVFETHhkQmQzRS1xa2pZUzlldkNUelpTcGx4UUhnVjhBaFROcmF4bThEWGV1QXRKLUlRdWlfcnVtZ2lYVm5PRmc?oc=5",
-     "published_date": "2026-12-24",
-     "published_at": "2026-12-24 23:09",
-     "aid": "93b4752c3162"
-    },
-    {
-     "title": "[단독] 연세대 랜섬웨어 추정 공격…협박 연락에 사이버수사대 출동",
-     "publisher": "중앙일보",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IYnlnWkR1OU1RQUlOY3I1c3R4eVFnd012UE0za1dQQXZFZHUwaVRDUUpXQjUwNy1JQlRuQWZHbzQ2UVFBdGdjWmphb0otb2JvQTdXTVdB?oc=5",
-     "published_date": "2026-12-24",
-     "published_at": "2026-12-24 22:04",
-     "aid": "251558d983d1"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "ransomware",
-   "pii": "none",
-   "occurred_date": "2026-12-24",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-24",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
-   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-25"
   },
   {
@@ -15706,6 +15962,42 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-24"
   },
   {
+   "id": "auto-2026-12-24-48798cc0",
+   "org_name": "지슨",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24 14:51",
+   "sources": [
+    {
+     "title": "지슨, 무선백도어 해킹 탐지 시스템 나라장터 첫 등록…공공 보안시장 확대",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCVHVYSDd0UUtzQ3VObzdKUXJsWGgyVjZXanMyQTV5b3hDeklhYWM3d1podzgwMk9xMnhVcVAwN2dXeW5wc2c1ZTg3WDVHdUVhVDl0TnBJUzlrSmZBdHpKdEdUWVZlMHpLN01QVg?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 14:51",
+     "aid": "6a521b001f6f"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-24",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-24",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "지슨, 무선백도어 해킹 탐지 시스템 나라장터 첫 등록…공공 보안시장 확대",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “지슨, 무선백도어 해킹 탐지 시스템 나라장터 첫 등록…공공 보안시장 확대” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-24"
+  },
+  {
    "id": "auto-2026-11-29-dc7eb8a6",
    "org_name": "우리은행",
    "org_subsector": null,
@@ -16092,6 +16384,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-23",
      "published_at": "2026-12-23 16:53",
      "aid": "1801737c983c"
+    },
+    {
+     "title": "[단독] KT클라우드 고객정보 유출...비이용자도 영향권",
+     "publisher": "마이데일리",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SdDBMWnBEb2k4MWN2QmhhZ29WVVBNeVBMblRuY0lKY1dIMFRLOXROY3MtT0FaVmtwbXhKNk5JN0tzUFUxZkluQlE4TEs2dDBLaXhySHZvdFlMZGxsbUF5cw?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 11:23",
+     "aid": "9eda0676554e"
     }
    ],
    "org_sector": "enterprise",
@@ -16110,7 +16410,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "KT클라우드 비즈오피스 침해 사고에 고객 정보 유출 확인",
-   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “KT클라우드 비즈오피스 침해 사고에 고객 정보 유출 확인” (Traders Union). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “KT클라우드 비즈오피스 침해 사고에 고객 정보 유출 확인” (Traders Union). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-24"
   },
   {
@@ -16147,6 +16447,50 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "클루커스, 사내 업무시스템 해킹에 개인정보 유출…대상은 마케팅 연락처 파일",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “클루커스, 사내 업무시스템 해킹에 개인정보 유출…대상은 마케팅 연락처 파일” (디지털데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-24"
+  },
+  {
+   "id": "auto-2026-12-08-d47cc57b",
+   "org_name": "대웅제약",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-24 13:36",
+   "sources": [
+    {
+     "title": "대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력사 개인정보 유출 가능성",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xZVVRVDVNYk1fQVl6Y1U4b1gyWTRLdkRaRU9aa3pLTXVqeGI5VGgyRXFHbEF3bXNHYkU5Y1EzV056ZFlxQ1NhYS1wRWdFMGNTYWJyS0NQa19CVGNUcXpqN21ZX3czODdBM0xJTA?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 13:36",
+     "aid": "6eba1e0fb09a"
+    },
+    {
+     "title": "이창재 대웅제약 대표, 그룹 전산망 무단 접속…임직원·협력사 정보 유출 가능성 통지",
+     "publisher": "CEO저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0RTk5WWVMS0RYdkZLWFNSWjNDQjVtcHBJZ2JCRUhQQ3RpMXhMaXJaNjdxQWlxaFlMNEp2OHRXdDZkREFaQ2g3RExLcXJmbWl0cVp4dldfZURqRTJjNFV4TVdvZ012bDTSAWtBVV95cUxPakc1SzhhZWREWUU3eHJsZlc2b2ZoSzB0ZktJcE9rVFpuS0VacUlzNnY0akRNUk44d29FOW40QzYzNTE1bUNmWmk2M1pRWGFDT0ZCdnJTZXk3Z3VPQUk1WnJaR1dsQk96SzVMMA?oc=5",
+     "published_date": "2026-12-08",
+     "published_at": "2026-12-08 11:03",
+     "aid": "a7b2965c76a5"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-08",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-08",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력사 개인정보 유출 가능성",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력사 개인정보 유출 가능성” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-24"
   },
   {
@@ -16294,6 +16638,42 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-24"
   },
   {
+   "id": "auto-2026-12-24-2fe6ab13",
+   "org_name": "종합쇼핑몰",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24 09:27",
+   "sources": [
+    {
+     "title": "지슨, AI 해킹 시대 무선백도어 막는 제품 나라장터 종합쇼핑몰 '1호' 등록…공공시장 확대",
+     "publisher": "프라임경제",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mVDJ6aUtmTUM5N05OU3owMG1FZ2JDQWR3d1JoN0RJa2lpZFNRZ2FWVzhWNG9Fa1hiVWVVNDdkLV9HOFhKMkRWSFF2ZTM3TFNnSnFXLURaWjdaZkJxbXRBcy1OUQ?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 09:27",
+     "aid": "b011432ed5b8"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-24",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-24",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "지슨, AI 해킹 시대 무선백도어 막는 제품 나라장터 종합쇼핑몰 '1호' 등록…공공시장 확대",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “지슨, AI 해킹 시대 무선백도어 막는 제품 나라장터 종합쇼핑몰 '1호' 등록…공공시장 확대” (프라임경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-24"
+  },
+  {
    "id": "auto-2026-12-18-2a046a98",
    "org_name": "대기업",
    "org_subsector": null,
@@ -16380,6 +16760,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-20",
      "published_at": "2026-12-20 19:26",
      "aid": "afa7afa54ce0"
+    },
+    {
+     "title": "대기업 해킹 신고 9.7배 급증…AI 화이트해커 활동 제도화 추진",
+     "publisher": "동양일보",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwQXh1NEFkZFEyN25DNVZtNVBSNHg0SXBCbnpna2xselpBcmQtbnY2cWN1V0ZJSUs1TW9XVnpHdTM1VXFtUEd2ckhMVEgyQV80RzdfNThpY2E2azR2dkFVLVEzZlNxcnZ1ZlVn?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 17:00",
+     "aid": "1abb2995bfaf"
     },
     {
      "title": "대기업도 해킹 안전지대 아니었다…보름간 침해사고 신고 68건, 전년의 9.7배",
@@ -16470,7 +16858,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "대기업 침해사고 보름 새 68건…황정아 의원, AI 화이트해커 제도화 추진",
-   "description": "구글 뉴스에서 자동 수집한 보도 19건을 하나의 사고로 묶었습니다. 최신 보도: “대기업 침해사고 보름 새 68건…황정아 의원, AI 화이트해커 제도화 추진” (불탑뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 20건을 하나의 사고로 묶었습니다. 최신 보도: “대기업 침해사고 보름 새 68건…황정아 의원, AI 화이트해커 제도화 추진” (불탑뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-23"
   },
   {
@@ -17686,6 +18074,42 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-23"
   },
   {
+   "id": "auto-2026-12-23-e721a449",
+   "org_name": "카사",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23 08:15",
+   "sources": [
+    {
+     "title": "카사(Casa), 구독 시스템 해킹으로 고객 이메일 유출…“표적 피싱 각별히 주의”",
+     "publisher": "블록체인투데이",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qeVdBLVJWUWdVdG92UUpzbXRxZUVkd1RHUTNlV3NLSzNaOWJzdVJNSmdfbmNkQVlVM2hEb3dmLTUyQXZFanUtY21YaEVaVW0zcUUwSFJnd0VmaV8wVHhOSHRJeTZqdDB5SXcycFd2Y1c?oc=5",
+     "published_date": "2026-12-23",
+     "published_at": "2026-12-23 08:15",
+     "aid": "bd5920ab2dec"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-23",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-23",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "카사(Casa), 구독 시스템 해킹으로 고객 이메일 유출…“표적 피싱 각별히 주의”",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “카사(Casa), 구독 시스템 해킹으로 고객 이메일 유출…“표적 피싱 각별히 주의”” (블록체인투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-23"
+  },
+  {
    "id": "auto-2026-12-23-4c4521d9",
    "org_name": "앨버타주",
    "org_subsector": null,
@@ -18066,6 +18490,50 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-22"
   },
   {
+   "id": "auto-2026-12-22-d49bff29",
+   "org_name": "이민정책연구원",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22 15:54",
+   "sources": [
+    {
+     "title": "이민정책연구원, 이전 그룹웨어 사용자 개인정보 유출 가능성 안내",
+     "publisher": "비건뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRDQtdTVJZDF5OUJrUDNTbHp4Y0ZVcmRLZkN5MTBPbGc4TFN0SVZKUjRzZkRUTHk5SllUdEJ3dS1XUmwyREI5aVJ3RS1kVnZreWVnVDdiUXcyeXdiZzRWZnJQSVhhZw?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 15:54",
+     "aid": "70a5428be191"
+    },
+    {
+     "title": "이민정책연구원, 더존비즈온 그룹웨어 해킹 여파…개인정보 11개 항목 유출 가능성",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14S1VMaFZ4b1FsbVc0U0g4ZTMxMDJRLUV4UkRtSXBySDVNaEhOSDMyb3AtblV2VEVUWXpfYjIya0lMdjdUWUdCbTN6N1QySF83dk4xNHp0MFVWdFJVMExqQUZoNlV2UnYwMldYZg?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 09:59",
+     "aid": "c28036e620cd"
+    }
+   ],
+   "org_sector": "public",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-22",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-22",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "이민정책연구원, 이전 그룹웨어 사용자 개인정보 유출 가능성 안내",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “이민정책연구원, 이전 그룹웨어 사용자 개인정보 유출 가능성 안내” (비건뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-22"
+  },
+  {
    "id": "auto-2026-12-07-346a5370",
    "org_name": "LG전자",
    "org_subsector": null,
@@ -18251,50 +18719,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "국가안보실, 범정부 ‘해커 무력화 협의체’ 출범…해커 추적·검거부터 범죄수익 동결까지",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “국가안보실, 범정부 ‘해커 무력화 협의체’ 출범…해커 추적·검거부터 범죄수익 동결까지” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-22"
-  },
-  {
-   "id": "auto-2026-12-22-4b0e049d",
-   "org_name": "코인베이스",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22 13:15",
-   "sources": [
-    {
-     "title": "코인베이스 고객 얼굴·신분증 털렸다…KYC 외주화의 덫",
-     "publisher": "디일렉",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93U043UEMzTnU1U3g4aVVZSGRHb1ZOYlFRYXhvWkV2N2lCc0M1eVZFZ21tTnBESG1HVV90TjkxM016WjBIY1FYTkc5cUYwd3BkSFduYmRRU1QwU194MkExOVVWZC1wUQ?oc=5",
-     "published_date": "2026-12-22",
-     "published_at": "2026-12-22 13:15",
-     "aid": "1e065db4762a"
-    },
-    {
-     "title": "코인베이스 고객 신분증 정보 유출...외부 신원 확인 업체 해킹",
-     "publisher": "디지털투데이",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OaXRCN005ZWN3S05jSW9pc2JQeXFScXVjMlpSSFY1MlE0bEk1YnlHb2pjbm9yd2JXWTVHRjRhSmlWWTA5MkdpN1VVX2IwRmFTczhod2NzcVgzeVA1M3kyMkRLTXZpMThQVlpKSy0tYU9QX2M?oc=5",
-     "published_date": "2026-12-22",
-     "published_at": "2026-12-22 06:23",
-     "aid": "acc734d10983"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-22",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-22",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "코인베이스 고객 얼굴·신분증 털렸다…KYC 외주화의 덫",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “코인베이스 고객 얼굴·신분증 털렸다…KYC 외주화의 덫” (디일렉). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -18634,42 +19058,6 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-22"
   },
   {
-   "id": "auto-2026-12-22-d49bff29",
-   "org_name": "이민정책연구원",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22 09:59",
-   "sources": [
-    {
-     "title": "이민정책연구원, 더존비즈온 그룹웨어 해킹 여파…개인정보 11개 항목 유출 가능성",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14S1VMaFZ4b1FsbVc0U0g4ZTMxMDJRLUV4UkRtSXBySDVNaEhOSDMyb3AtblV2VEVUWXpfYjIya0lMdjdUWUdCbTN6N1QySF83dk4xNHp0MFVWdFJVMExqQUZoNlV2UnYwMldYZg?oc=5",
-     "published_date": "2026-12-22",
-     "published_at": "2026-12-22 09:59",
-     "aid": "c28036e620cd"
-    }
-   ],
-   "org_sector": "public",
-   "incident_type": "hacking",
-   "pii": "possible",
-   "occurred_date": "2026-12-22",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-22",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "이민정책연구원, 더존비즈온 그룹웨어 해킹 여파…개인정보 11개 항목 유출 가능성",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “이민정책연구원, 더존비즈온 그룹웨어 해킹 여파…개인정보 11개 항목 유출 가능성” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-22"
-  },
-  {
    "id": "auto-2026-12-22-0d3883b8",
    "org_name": "인도",
    "org_subsector": null,
@@ -18899,6 +19287,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "크릭앤리버엔터테인먼트서 개인정보 유출…비밀번호·주민번호 싹 털렸다",
    "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “크릭앤리버엔터테인먼트서 개인정보 유출…비밀번호·주민번호 싹 털렸다” (아이티데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-21"
+  },
+  {
+   "id": "auto-2026-12-21-d3ad7bf2",
+   "org_name": "반도체",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21 17:20",
+   "sources": [
+    {
+     "title": "반도체·배터리 등 79개 핵심기술 해킹 막는다…현장점검·기술지원 TF 출범",
+     "publisher": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZWnJhZkg3WVVYZVVqQUxzMWp0bzlwMnRtaUJWZHRUQ3FDMVZMRmZoLXJZSlhXRXlpYVNaRXkwbExtSUN5MEJGYlhxc1FhLWRMMi04eWxoT3U0NFpXam04MW1tTzZMbXNEby15d1VyWXgyUQ?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 17:20",
+     "aid": "acdeaacb336d"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-21",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-21",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "반도체·배터리 등 79개 핵심기술 해킹 막는다…현장점검·기술지원 TF 출범",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “반도체·배터리 등 79개 핵심기술 해킹 막는다…현장점검·기술지원 TF 출범” (한겨레). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-21"
   },
   {
@@ -19631,6 +20055,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "웅진씽크빅, 정보유출 16곳 확대 '아동정보·주민번호 노출'",
    "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “웅진씽크빅, 정보유출 16곳 확대 '아동정보·주민번호 노출'” (세이프머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-21"
+  },
+  {
+   "id": "auto-2026-12-21-74504a47",
+   "org_name": "협력사",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21 11:00",
+   "sources": [
+    {
+     "title": "협력사 해킹이 핵심기술 유출로…산업부, 기술유출 TF 출범",
+     "publisher": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xVHNaN2xHRkRtZ01TcnpBcWgwVjlFOWVXa1lZSmlxNVAtWDJiNm4xUEJIQXM0SjBDRDBhakJpOU5KdnY4OGxkcXQ3VUpWbm9WcDBvenhQaXNiVXBYTjRZYtIBeEFVX3lxTFByRmVsSG5Fem84N2hRb2FkTFZIY2k5LTJOcHN1RDlVOTQ2WFJDQ0cySjB2WWUwU29TREc3aDhpM3dtX2R3OHVWWWtvZDZRM0dVd1hCSlhTR2tzblpINlV2Yk9taldsMVBCYmNrRXRkTFFSWFdPenMzcQ?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 11:00",
+     "aid": "1fa072ff7d6c"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-21",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-21",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "협력사 해킹이 핵심기술 유출로…산업부, 기술유출 TF 출범",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “협력사 해킹이 핵심기술 유출로…산업부, 기술유출 TF 출범” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-21"
   },
   {
@@ -28463,42 +28923,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "티빙·LG에너지솔루션·대웅그룹 개인정보 유출 동시다발, 지금 어떤 상황이야? 🔐",
    "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “티빙·LG에너지솔루션·대웅그룹 개인정보 유출 동시다발, 지금 어떤 상황이야? 🔐” (뉴닉). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-08"
-  },
-  {
-   "id": "auto-2026-12-08-d47cc57b",
-   "org_name": "대웅제약",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08 11:03",
-   "sources": [
-    {
-     "title": "이창재 대웅제약 대표, 그룹 전산망 무단 접속…임직원·협력사 정보 유출 가능성 통지",
-     "publisher": "CEO저널",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0RTk5WWVMS0RYdkZLWFNSWjNDQjVtcHBJZ2JCRUhQQ3RpMXhMaXJaNjdxQWlxaFlMNEp2OHRXdDZkREFaQ2g3RExLcXJmbWl0cVp4dldfZURqRTJjNFV4TVdvZ012bDTSAWtBVV95cUxPakc1SzhhZWREWUU3eHJsZlc2b2ZoSzB0ZktJcE9rVFpuS0VacUlzNnY0akRNUk44d29FOW40QzYzNTE1bUNmWmk2M1pRWGFDT0ZCdnJTZXk3Z3VPQUk1WnJaR1dsQk96SzVMMA?oc=5",
-     "published_date": "2026-12-08",
-     "published_at": "2026-12-08 11:03",
-     "aid": "a7b2965c76a5"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
-   "pii": "possible",
-   "occurred_date": "2026-12-08",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-08",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "이창재 대웅제약 대표, 그룹 전산망 무단 접속…임직원·협력사 정보 유출 가능성 통지",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “이창재 대웅제약 대표, 그룹 전산망 무단 접속…임직원·협력사 정보 유출 가능성 통지” (CEO저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-08"
   },
   {
