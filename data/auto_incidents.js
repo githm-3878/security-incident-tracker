@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-26T02:38:55+09:00",
+ "generated_at": "2026-12-26T07:45:08+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -9,8 +9,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25 22:07",
+   "last_seen": "2026-12-26 06:52",
    "sources": [
+    {
+     "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
+     "publisher": "AI타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tSFJPZC1NYnpxN2FZOUFOWHBsTThIOVFJWXZrSjNpNFlmekpsbXdPcVNnZU5FcTNKeFRQZG1yTUtxTDNBcHlubDFEc2FFVmlqWW92b2M3LTlyaEF1ZWVuN1lrQmJCNU9xdWc?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 06:52",
+     "aid": "2c214acdb986"
+    },
     {
      "title": "관세청, 여행자 세관신고 웹 해킹…86만명 개인정보 유출",
      "publisher": "지디넷코리아",
@@ -52,6 +60,14 @@ window.SIT_AUTO = {
      "aid": "abbc32e79734"
     },
     {
+     "title": "관세청 \"여행자 세관 신고 웹 해킹..86만 명 정보 유출\"",
+     "publisher": "대전MBC",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HMmU4MWg3VXF5REpjbVpwdWpCcHlMUUtzRS1TQU5wcXllbTRVZ1pRT2hYUWZROC1VazhSV0hEZVBqMzJTUFE2aW9mM2l2eUE?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 15:07",
+     "aid": "e7363b16d73b"
+    },
+    {
      "title": "[속보] 관세청 \"여행자 세관신고 웹 해킹…86만 명 정보 유출 추정\"",
      "publisher": "연합뉴스TV",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14S19XaC15bWlkaGtsRkVJbHctdDJmYW9adWRSUEJHNEdpMk42eC1fUk5vSVFnMXNVSEViS1hoUUkyazhiNlgtVzZjYzNqVWVHRW5FY3FfRV9FdlBteEtiNjZRdmtySFU?oc=5",
@@ -80,12 +96,48 @@ window.SIT_AUTO = {
    "leak_count": 860000,
    "leak_unit": "명",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (지디넷코리아 2026-12-25). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (AI타임스 2026-12-26). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "관세청, 여행자 세관신고 웹 해킹…86만명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “관세청, 여행자 세관신고 웹 해킹…86만명 개인정보 유출” (지디넷코리아). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-25"
+   "summary": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 9건을 하나의 사고로 묶었습니다. 최신 보도: “관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출” (AI타임스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-26"
+  },
+  {
+   "id": "auto-2026-12-26-c5ea38e6",
+   "org_name": "KFC재팬",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26 03:38",
+   "sources": [
+    {
+     "title": "KFC재팬, 외부 클라우드 업체 해킹에 고객정보 최대 1,745만 건 유출 우려",
+     "publisher": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVV3cXJSdElaQ1U4ZkxmN1dpR2lFZ21RWVhHWnhDOUdoZVZaSjd0NllNR2MteHUwY1NwTHF5MHZCM1FKdkRLUkNlVDNscUlMcWZudDBOYTh0cmxzR3o5UmgxUjI0Z3ZHd1hQbjdlLUE3a181LU1LTTZzYjJnaUNRRnV1cjB2ZnpYbm9uSWF4N3pCSkhxNmJtSUx3aF9pb3hWWHpaVUFoa0M4eEE?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 03:38",
+     "aid": "7370b158ee61"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-26",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-26",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 17450000,
+   "leak_unit": "건",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (CEO Economy 2026-12-26). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "KFC재팬, 외부 클라우드 업체 해킹에 고객정보 최대 1,745만 건 유출 우려",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “KFC재팬, 외부 클라우드 업체 해킹에 고객정보 최대 1,745만 건 유출 우려” (CEO Economy). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-26"
   },
   {
    "id": "auto-2026-12-25-42478c05",
@@ -202,6 +254,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-24",
      "published_at": "2026-12-24 16:39",
      "aid": "74004dd8f2e5"
+    },
+    {
+     "title": "시중은행 이어 은행연합회도 해킹 피해…대출모집인 5만9000명 개인정보 유출",
+     "publisher": "더나은미래",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jY1VnTHUtZXJyTjMtcTU0NjFQYWNaTmRIZWVtM250UWg0LXNLcEZPT3lEbDJ3UDNFeFk2aWEwY3F0akkzRlNsWjk5eWZiS21ORXc?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 16:05",
+     "aid": "b3e3a1ee160d"
     },
     {
      "title": "은행연합회 해킹...대출모집인 6만 명 개인정보 유출",
@@ -380,6 +440,14 @@ window.SIT_AUTO = {
      "aid": "66c2ae3bb951"
     },
     {
+     "title": "은행연합회 해킹 유출 여부 어디서 조회하나",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3MkZuWFpHX0R1OHlDTkdaYkRoaFRESGNSZ3MyOTBjdHR5RXdiWTZEd2xCck4taHpGQmdTUEgtOC1DVEgtT1EzQkVWYw?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 12:18",
+     "aid": "22231384f941"
+    },
+    {
      "title": "은행연합회 해킹으로 대출모집인 5만9000여명 주민번호 등 유출",
      "publisher": "아이티데일리",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rNXVtdW9HRS1PTVIxTGNkSWlNdzJ3M0FZcWVlUUJJVU5QUzVDUEZERTBHVnY0NEFvUHJDV2hDX2JxRm1SLW1JVEFPOFNBUXZHc19RYm5GVXZTaThodWJxWEZYbV91emxk?oc=5",
@@ -434,22 +502,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-24",
      "published_at": "2026-12-24 11:42",
      "aid": "c72d17878155"
-    },
-    {
-     "title": "은행연합회, 해킹에 대출모집인 5만9000명 개인정보 유출",
-     "publisher": "인더스트리뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzVGZTVDdPaUJTQkVOSzBKRFlRZXhSeGtfXzEwa2JCbXRJTFJsaGo4Tk5tVHNDeFZhcXJlb2QtdS1mMW1QWS1qQl9CcVBtU0F5LXZpWExUaHFMZ0plalYwdXppc0ZJQmJKYTJrSmxzT2Vwdw?oc=5",
-     "published_date": "2026-12-24",
-     "published_at": "2026-12-24 11:41",
-     "aid": "b30515f162b6"
-    },
-    {
-     "title": "은행연합회도 해킹 사고…대출모집인 5만9천명 정보 유출",
-     "publisher": "뉴스토마토",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpbVJ4bUZWVUdwYndmQU9JTzVZZDhUb0d1enZRSHlMVnUwMWVVS0FDZklOb2szRjdoNFo1VnNaZUd1LW9BQVRzRTdickRYVVRBQWdmb3lLRXp4VE1CYjBPUA?oc=5",
-     "published_date": "2026-12-24",
-     "published_at": "2026-12-24 11:37",
-     "aid": "d0c813ed5c55"
     }
    ],
    "org_sector": "finance",
@@ -468,7 +520,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "은행연합회 해킹에 5만9000여명 개인정보 유출…금융권 보안사고 잇따라",
-   "description": "구글 뉴스에서 자동 수집한 보도 54건을 하나의 사고로 묶었습니다. 최신 보도: “은행연합회 해킹에 5만9000여명 개인정보 유출…금융권 보안사고 잇따라” (폴리뉴스 Polinews). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 56건을 하나의 사고로 묶었습니다. 최신 보도: “은행연합회 해킹에 5만9000여명 개인정보 유출…금융권 보안사고 잇따라” (폴리뉴스 Polinews). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-25"
   },
   {
@@ -2628,7 +2680,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 70건을 하나의 사고로 묶었습니다. 최신 보도: “현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 69건을 하나의 사고로 묶었습니다. 최신 보도: “현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -16599,6 +16651,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "이반티 해킹 여파 MS 365로 확산…AI 공격 도구 동원",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “이반티 해킹 여파 MS 365로 확산…AI 공격 도구 동원” (솔루션뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-24"
+  },
+  {
+   "id": "auto-2026-12-24-6404df31",
+   "org_name": "싱가포르",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24 10:21",
+   "sources": [
+    {
+     "title": "싱가포르, UOB케이히안·창이공항 해킹에 금융권 사이버 경계태세 격상",
+     "publisher": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSmxPT2ZLTHJqbkRKalo3dWhnU1lDUUF0UllHNm9TWFlLSXVkRXNSZ3dlUk4zQkYwb1hLVFdrT2FQSFF2RmRWMjhjNHJqYlFXVUF5NDZFZG51RFpUSy1jTVN4R1R2X0JCcVRGT0IzQmhySVI1WjBCOGdUbUhtdEduVzNxVGVhcUFuVzE3WlRULVlMT3pxUzlZVk1yWFp0YXE0aGZUZmZWT1VFQQ?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 10:21",
+     "aid": "2a4bbc8f9698"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-24",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-24",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "싱가포르, UOB케이히안·창이공항 해킹에 금융권 사이버 경계태세 격상",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “싱가포르, UOB케이히안·창이공항 해킹에 금융권 사이버 경계태세 격상” (CEO Economy). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-24"
   },
   {

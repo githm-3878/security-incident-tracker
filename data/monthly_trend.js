@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-26T02:40:32+09:00",
+ "generated_at": "2026-12-26T07:46:45+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5825,19 +5825,19 @@ window.SIT_TREND = {
   "2026-11": {
    "orgs": [
     {
-     "org": "G마켓",
-     "date": "2026-11-02",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "G마켓 “고객 개인정보 유출…당국 조사 중”",
-     "dup": false
-    },
-    {
      "org": "한국공인중개사협회",
      "date": "2026-11-02",
      "type": "hacking",
      "pii": "possible",
      "title": "[단독] 한국공인중개사협회 교육원 서버 해킹 당해…유출 범위 조사중",
+     "dup": false
+    },
+    {
+     "org": "G마켓",
+     "date": "2026-11-02",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "[단독] G마켓 \"개인정보 유출 고객 전원에 1만 원 지급\"…회원들은 \"난 못 받았다\"",
      "dup": false
     },
     {
@@ -5977,6 +5977,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "메타엠",
+     "date": "2026-11-14",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "메타엠 고객상담 시스템 해킹…전화번호·상담내용 유출 확인",
+     "dup": false
+    },
+    {
      "org": "한국조폐공사",
      "date": "2026-11-15",
      "type": "hacking",
@@ -6038,6 +6046,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "[단독] 강원대·대구한의대 산학협력단 동시 해킹…오전 6시 22분, 똑같은 침해 시각에 주목",
+     "dup": false
+    },
+    {
+     "org": "배재대",
+     "date": "2026-11-16",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "배재대 해킹으로 학생·교직원 개인정보 유출…LMS·학사시스템 동시 피해",
      "dup": false
     },
     {
@@ -6110,14 +6126,6 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "보이스루 ‘자메이크’, 비인가 접근으로 일부 회원정보 유출… 경로 차단·개별 통지",
-     "dup": false
-    },
-    {
-     "org": "한국정보통신",
-     "date": "2026-11-20",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "한국정보통신(KICC) 해킹당해…가맹점 서버 비인가 접근으로 사업자·판매자 정보 유출",
      "dup": false
     },
     {
@@ -6281,11 +6289,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "배재대",
+     "org": "전주대",
      "date": "2026-11-25",
      "type": "hacking",
-     "pii": "possible",
-     "title": "배재대, 같은 해커한테 두 번 당했다... 메일 계정 신청 정보 1만2050건 유출",
+     "pii": "confirmed",
+     "title": "전주대 해킹 피해 추가 확대…재학생·졸업생 주민번호부터 성적·강사 계좌번호까지 유출",
      "dup": false
     },
     {
@@ -6425,6 +6433,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "순창군립도서관",
+     "date": "2026-11-29",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "순창군립도서관 해킹으로 개인정보 유출…관리시스템 일시 중단",
+     "dup": false
+    },
+    {
      "org": "한국거래소",
      "date": "2026-11-30",
      "type": "hacking",
@@ -6473,8 +6489,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 71,
-   "pii": 48
+   "count": 73,
+   "pii": 50
   },
   "2026-12": {
    "orgs": [
@@ -6591,14 +6607,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "LG에너지솔루션",
-     "date": "2026-12-09",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "LG에너지솔루션, 사이버 공격에 멈춘 생산시설 13곳 정상화…핵심기술 유출 여부 조사",
-     "dup": false
-    },
-    {
      "org": "웅진프리드라이프",
      "date": "2026-12-09",
      "type": "hacking",
@@ -6699,7 +6707,7 @@ window.SIT_TREND = {
      "date": "2026-12-12",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합)",
+     "title": "풀무원, 고객 개인정보 유출... ‘공동현관 비밀번호’도",
      "dup": false
     },
     {
@@ -6775,19 +6783,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "다올투자증권",
-     "date": "2026-12-14",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "다올투자증권 홈페이지 해킹 시도…\"고객정보 유출은 없어\"",
-     "dup": false
-    },
-    {
      "org": "한미약품그룹",
      "date": "2026-12-14",
      "type": "hacking",
      "pii": "confirmed",
      "title": "한미약품그룹 해킹 사고 발생…이름·주민번호 등 고객정보 유출",
+     "dup": false
+    },
+    {
+     "org": "다올투자증권",
+     "date": "2026-12-14",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "다올투자증권 홈페이지 해킹 시도…\"고객정보 유출은 없어\"",
      "dup": false
     },
     {
@@ -6807,11 +6815,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "한미사이언스",
-     "date": "2026-12-14",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "한미사이언스 개인정보 유출…의사면허번호 포함",
+     "org": "KCC정보통신",
+     "date": "2026-12-15",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "KCC정보통신·한싹도 랜섬웨어 명단에…보안 솔루션 업체 피해 여부 촉각",
      "dup": false
     },
     {
@@ -6839,14 +6847,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "스마일게이트",
-     "date": "2026-12-16",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "스마일게이트, 이용자 개인정보 유출…이메일·회원번호",
-     "dup": false
-    },
-    {
      "org": "상상인플러스저축은행",
      "date": "2026-12-16",
      "type": "hacking",
@@ -6855,11 +6855,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "제주도시가스",
+     "org": "스마일게이트",
      "date": "2026-12-16",
-     "type": "ransomware",
-     "pii": "possible",
-     "title": "제주도시가스 랜섬웨어 공격 받아…\"고객 개인정보 유출 가능성\"",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "스마일게이트, 이용자 개인정보 유출…이메일·회원번호",
      "dup": false
     },
     {
@@ -6871,20 +6871,20 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "제주도시가스",
+     "date": "2026-12-16",
+     "type": "ransomware",
+     "pii": "possible",
+     "title": "제주도시가스 랜섬웨어 공격 받아…\"고객 개인정보 유출 가능성\"",
+     "dup": false
+    },
+    {
      "org": "LG전자",
      "date": "2026-12-17",
      "type": "ransomware",
      "pii": "possible",
      "title": "LG전자, 랜섬웨어에 복구용 백업까지 감염 정황…계열사 클라우드PC 전파 경로 지목",
      "dup": false
-    },
-    {
-     "org": "SK쉴더스",
-     "date": "2026-12-17",
-     "type": "hacking",
-     "pii": "none",
-     "title": "SK쉴더스 “올해 주요 침해사고, ‘공급망 해킹’ 가장 많아”",
-     "dup": true
     },
     {
      "org": "위탁업체",
@@ -6919,6 +6919,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "SK쉴더스",
+     "date": "2026-12-17",
+     "type": "hacking",
+     "pii": "none",
+     "title": "SK쉴더스 “올해 주요 침해사고, ‘공급망 해킹’ 가장 많아”",
+     "dup": true
+    },
+    {
      "org": "중대사고시",
      "date": "2026-12-18",
      "type": "hacking",
@@ -6948,14 +6956,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "약국도 사이버 침해사고 '주의보'…개인정보·전산 보안 강화 당부",
-     "dup": false
-    },
-    {
-     "org": "티머니모빌리티",
-     "date": "2026-12-18",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "티머니모빌리티 PG 서비스 개인정보 유출... 암호화된 데이터",
      "dup": false
     },
     {
@@ -7103,6 +7103,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "매트릭스",
+     "date": "2026-12-21",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "케르베르 이어 매트릭스 랜섬웨어도 귀환! 웹 통해 피해 확산",
+     "dup": false
+    },
+    {
      "org": "유로스타",
      "date": "2026-12-21",
      "type": "hacking",
@@ -7144,18 +7152,10 @@ window.SIT_TREND = {
     },
     {
      "org": "업스테이지",
-     "date": "2026-12-21",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "업스테이지도 해킹 피해…고객 결제 내역·카드번호 일부 유출",
-     "dup": false
-    },
-    {
-     "org": "SKT",
      "date": "2026-12-22",
      "type": "hacking",
-     "pii": "none",
-     "title": "SKT, 침해사고 후 신뢰 지표 64~90% 회복…\"지속성·진정성이 관건\"",
+     "pii": "confirmed",
+     "title": "업스테이지 해킹에 일부 고객정보 유출…\"민감정보는 없어\"",
      "dup": false
     },
     {
@@ -7164,6 +7164,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "소노스테이션, 해킹으로 회원 개인정보 유출…연락처·주소 포함",
+     "dup": false
+    },
+    {
+     "org": "SKT",
+     "date": "2026-12-22",
+     "type": "hacking",
+     "pii": "none",
+     "title": "\"침해사고 하락 폭 최대 90% 만회\" … SKT, 고객 신뢰 회복세 뚜렷",
      "dup": false
     },
     {
@@ -7375,14 +7383,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "글로우픽",
-     "date": "2026-12-24",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "글로우픽, 회원 계정 117만개 개인정보 유출⋯44일 만에 인지",
-     "dup": false
-    },
-    {
      "org": "서울대병원",
      "date": "2026-12-24",
      "type": "hacking",
@@ -7487,8 +7487,8 @@ window.SIT_TREND = {
      "dup": true
     }
    ],
-   "count": 117,
-   "pii": 78
+   "count": 115,
+   "pii": 75
   }
  }
 };
