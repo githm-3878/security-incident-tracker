@@ -1,7 +1,41 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2026-12-27T01:15:38+09:00",
+ "generated_at": "2026-12-27T05:47:24+09:00",
  "items": [
+  {
+   "id": "366429a2df10",
+   "title": "캐나다 Rogers Communications, 일부 인터넷·TV 고객 정보 유출 - Investing.com 한국어",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUYkxNeTJIUXlVMDNaQjdTLVBlZG5vOU5QaWtBM3g2Y2NCbHpuNnNYSFFGb0E2UkpoMEtybU80VjNNa1N3TzdMenhuc0gzY2JnaWYzQ1NubE9nQzl6QkU2WHZna19KSnZ6WVdycVhONVA?oc=5",
+   "source": "Investing.com 한국어",
+   "published": "2026-12-27 03:53",
+   "keywords": [
+    "유출"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "c6584dc474ef",
+   "title": "네이버 클라우드 사이버공격 받아 고객사 정보 유출 - 공정뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhNGFkQXJ4WkMwSkhvclE3WUpPZVVXakxWMUY0cEJvQkJxYXVyN0FMdjJRUHlqcENLVkhLSmR3dExYWlprVWVqWjF4UHJfUzFTdkFla3dRaHVBbnprelNEdkxqRlVLeXVl?oc=5",
+   "source": "공정뉴스",
+   "published": "2026-12-27 03:34",
+   "keywords": [
+    "유출"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "b7d3dec0c9c2",
+   "title": "개인정보 지킨다던 지키다(ZIKIDA)가 뚫렸다…이름·휴대전화번호 유출 - 내외경제TV",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sQlhRUVJYcU03RWdTZHpPaFhtajc1QjMxdlZ5THptX3hfSnJXQ2lfSkgtbk0yWlM4X2xHX2FnVU0yUVRWWUl3UHF6RXBvd2lPekhsODFGN05hNDRCSk5pbm5jNERyQ0JGV21N?oc=5",
+   "source": "내외경제TV",
+   "published": "2026-12-27 00:45",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "침해사고 신고"
+  },
   {
    "id": "7c438d086123",
    "title": "한국결제네트웍스발 사고, 서울대병원 고객 카드번호·유효기간 유출 - 내외경제TV",
@@ -57,6 +91,19 @@ window.SIT_CANDIDATES = {
     "금융"
    ],
    "query": "저축은행 해킹"
+  },
+  {
+   "id": "2e5ee67e3409",
+   "title": "관세청 세관신고 웹 AI 해킹…여행객 86만 명 개인정보 유출 추정 - https://www.sisaworld.kr/",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CbnJLWVJ3LXVOajVrbmVsRVNRdWczRmlBYkkxUmFma2l0eHU4MV93ZWUzekJqbkxZUHlUT0NZTnFTRTBZQ3FmNGdCXzBQWi1OUlhiOXhqNi1QODBKS3U3ZUoxb0hJMUlsNFE?oc=5",
+   "source": "https://www.sisaworld.kr/",
+   "published": "2026-12-26 22:24",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "개인정보 유출 해킹"
   },
   {
    "id": "90fbfa806876",
@@ -167,6 +214,17 @@ window.SIT_CANDIDATES = {
    "query": "개인정보 유출"
   },
   {
+   "id": "34ca2ded7f64",
+   "title": "대학 겨냥 랜섬웨어 공격 잇따라…교육부, 380개 대학에 보안 권고 - www.sejongmedia.com",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12Y0lXQ0haeFlZcjFpb25tZHNUc3dYcEZKOE11c0Q2Y0FDMmdDMDlHeWFnRl9CYnIxLTlqUmR2ZlJpckhzWjE1Y0FwR1NmQ2hvTWZ4cjctM1VMZGJwRHR1dDl6Q3BKRnJJcF9fWjlB?oc=5",
+   "source": "www.sejongmedia.com",
+   "published": "2026-12-26 17:48",
+   "keywords": [
+    "랜섬웨어"
+   ],
+   "query": "대학 개인정보 유출"
+  },
+  {
    "id": "85b6ca720f12",
    "title": "대학가 잇단 해킹…교육부, 전국 380여개 대학에 긴급 보안 권고 - 경향신문",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xcklrSWNzMDBfelY0QjRTN2loOHBRdHJMOWlFeE52d2llUDJENko5b19KSmpZMlFIN0NzOGhLeU9lV01vWTBDSFNrRkpOeW5WcWd6YkNmcmhHQQ?oc=5",
@@ -174,6 +232,30 @@ window.SIT_CANDIDATES = {
    "published": "2026-12-26 17:29",
    "keywords": [
     "해킹"
+   ],
+   "query": "대학 개인정보 유출"
+  },
+  {
+   "id": "d73ad1d43be3",
+   "title": "부산도시철도 앱 외부 침입 정황…개인정보 유출 여부 조사 - 아시아투데이",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yVUloaldnNllOdXdCNWRaTEtaMGd2SDFtZHNReDRjbDZxSDlDSlVWMUoxRHlicWN5VE04NmZJRWFDSzhRODY0R0RObVdfVGQ0Q1hPallwOE9fQ242NVBSUGZyQVF0cVR2OUFoUXRn?oc=5",
+   "source": "아시아투데이",
+   "published": "2026-12-26 17:25",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
+   "id": "4629f90416da",
+   "title": "[개인정보보호법]병원 관계자 개인정보유출 고소당했다면?#개인정보 - 로톡",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xV0VScnFrSkVnZEtpSmZsSEJZNk5kQ2xjRk9MbUdiX1M4VE1zZTFUa1d3WVl6SGNaS0JmazE5UVVXcW5jUGM2aHhyamhvTUE?oc=5",
+   "source": "로톡",
+   "published": "2026-12-26 17:21",
+   "keywords": [
+    "유출",
+    "개인정보"
    ],
    "query": "대학 개인정보 유출"
   },
@@ -248,6 +330,31 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "회원정보 유출"
+  },
+  {
+   "id": "685845ab588f",
+   "title": "넥시, 결제카드 해킹 확인…거래 4만2,000건서 CVV 코드 유출 - CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQldsdmFWUDdoNWlFWkJTVXJOdUt6MzVXUk9vVEQyWS0zVEF4Rm81bWpYZC1kd1gzd3lXUE1fMUJzcU5vZlRQLUliMWNuSEROcDVTaDBmdVBUbUNYSlFIXzI4R2I4VUVWOW5tZ25jb2NsZWQ4X1ZZNVNqQnBycGJHLTl1T2JSaUNvdjZqeWprTW1GZlo2emNVYmMwUktVNnUxRV9oOUxXWQ?oc=5",
+   "source": "CEO Economy",
+   "published": "2026-12-26 13:23",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "생명 해킹 개인정보 유출"
+  },
+  {
+   "id": "961564a79694",
+   "title": "연세대 서버 해킹 신고…경희대도 개인정보 유출 - 재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TR2wxYUNGVmlQNnJ6ZWo1V0VxLUo3aHlKdjRkYzRtcVk0bHFvV1V0VVBDM21RYnBrV3Q3bmh2OF9Yck5mcUNiTzlCUQ?oc=5",
+   "source": "재경일보",
+   "published": "2026-12-26 13:11",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "대학 개인정보 유출"
   },
   {
    "id": "e24cc41a2f23",
@@ -2273,111 +2380,6 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "병원 개인정보 유출"
-  },
-  {
-   "id": "c99783b2d01f",
-   "title": "AI 에이전트 투자 확산…해킹·무단매매 위험에 감독 공백 우려 - 더팩트",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mWEE1VVlpWFZpLVVqRWdyRk5wZEpUbkw3Q1FYTWtlNmo4bEFRdGZZTTBiQ0xhcllhcHU2cm5ZV1ZaLThmbnZFQnVLVHNGUkVoUThtbzBYZmx1d9IBVEFVX3lxTFBQV0VvdkRIYzVTN19vRVc4VE55c2xTQTd0em0yT2FOSDdZRTRyd19fNkVKXzVzMHRZb2tpNUxtYXZKNndQQnJ4aENNaUJRSW5PV0pKYQ?oc=5",
-   "source": "더팩트",
-   "published": "2026-12-25 00:00",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "증권사 해킹 유출"
-  },
-  {
-   "id": "de212d8c834f",
-   "title": "연세대 두 달 만에 또 해킹 정황…개인정보 유출 여부 확인 중 - 뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TODVlM2NfSkhfNFE0aFZxX2xieDlrS2REOXEtSVhMbTl5MWk1aWVZT2h3Vjk0WUJfcENqSTBSWUY2SWZfZzR4RTNfSUZJRWR5MGl1YXhQaFE0M3RiSWhaRXJweG8?oc=5",
-   "source": "뉴스1",
-   "published": "2026-12-25 00:00",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "공공기관 해킹 개인정보"
-  },
-  {
-   "id": "6eb95593bf46",
-   "title": "연세대 ‘서버 해킹’ 신고 접수…경찰, 랜섬웨어 공격 여부 수사 - KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sUnZNX0ZNdmhlZFhXSURaby1wMjE5UnVBMGNLQXlQWnRiV1FNcGoyUTlmemtodUtGTEUweFg0VVowZ1R5azJPYk9nOHkydngxMTVaSDh5LXNkUW8?oc=5",
-   "source": "KBS 뉴스",
-   "published": "2026-12-24 23:45",
-   "keywords": [
-    "해킹",
-    "랜섬웨어"
-   ],
-   "query": "랜섬웨어 공격 피해"
-  },
-  {
-   "id": "93b4752c3162",
-   "title": "연세대, 랜섬웨어 공격 받았나…사이버수사대 현장 출동 - SBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RdDZkQnVMcTFrS2pUcU9zbl9yOGNXVkFiUnA0UXpZN0dnUVFETHhkQmQzRS1xa2pZUzlldkNUelpTcGx4UUhnVjhBaFROcmF4bThEWGV1QXRKLUlRdWlfcnVtZ2lYVm5PRmc?oc=5",
-   "source": "SBS 뉴스",
-   "published": "2026-12-24 23:09",
-   "keywords": [
-    "랜섬웨어"
-   ],
-   "query": "랜섬웨어 공격 피해"
-  },
-  {
-   "id": "60327bb80654",
-   "title": "홈플러스, 임직원 8,700여 명 개인정보 유출 - 연합뉴스TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KQ1YyMFBwaUVOZVE2QVhCQmNSUVNJSnRqLVdYNmd3eHpnWkN5bVlhRnpGTFJFNUtkdHVKVW0zYTg5am8zY1JIVmtBVGV2Tjc2RDZwSXJUZTJJSU1NOWItUUJ6QWVEc2M?oc=5",
-   "source": "연합뉴스TV",
-   "published": "2026-12-24 23:01",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "538ff975b56c",
-   "title": "건질라게임즈, 해킹에 전 서비스 일시중단…건즈 블록체인도 멈춰 - 블루밍비트",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBucEwwejRfZjNhbGlIaE5Kc0pmZkc4X0VxUDYxZ0dyYTh3czhWMWI0UWxWblB0ZXZHRC1FcEw4RkZFc1NtbGhsSlZyMDVubmdE?oc=5",
-   "source": "블루밍비트",
-   "published": "2026-12-24 23:01",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "사이버 공격 서비스 장애 해킹"
-  },
-  {
-   "id": "476e7e32d319",
-   "title": "점점 늘어나는 해킹과 정보유출, 정말 AI 때문일까? - 브런치",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tUzNDOTlUQjhlV09VaXlNWllsQzhhUUh4TU5UZERWQnBpTGpqdVZkZEtBQkl2RTJSUEhBdzNJdHZVdnYzYWtWSw?oc=5",
-   "source": "브런치",
-   "published": "2026-12-24 23:00",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "b561f78d7986",
-   "title": "서울대병원 결제 대행사 해킹…환자 정보 일부 유출 - 재경일보",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84UEJBT3RyVkZRV1pNc3lHT0FZaFN3WjZiQWhBVEpXNE9VU2F3VUwyb1MyTHVrYVVnTjNQTzFGX0hqWTYxU0dBdEI2OA?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-24 22:13",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "카드사 개인정보 유출"
-  },
-  {
-   "id": "251558d983d1",
-   "title": "[단독] 연세대 랜섬웨어 추정 공격…협박 연락에 사이버수사대 출동 - 중앙일보",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IYnlnWkR1OU1RQUlOY3I1c3R4eVFnd012UE0za1dQQXZFZHUwaVRDUUpXQjUwNy1JQlRuQWZHbzQ2UVFBdGdjWmphb0otb2JvQTdXTVdB?oc=5",
-   "source": "중앙일보",
-   "published": "2026-12-24 22:04",
-   "keywords": [
-    "랜섬웨어"
-   ],
-   "query": "랜섬웨어 공격 피해"
   }
  ]
 };
