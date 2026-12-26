@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-26T11:55:58+09:00",
+ "generated_at": "2026-12-26T18:45:55+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6237,7 +6237,7 @@ window.SIT_TREND = {
      "date": "2026-11-24",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "하나저축은행도 해킹 피해…고객 552명 개인정보 유출",
+     "title": "하나저축은행도 ‘해킹’…고객 552명 개인정보 유출",
      "dup": false
     },
     {
@@ -6497,7 +6497,7 @@ window.SIT_TREND = {
     {
      "org": "NH투자증권",
      "date": "2026-12-04",
-     "type": "privacy_leak",
+     "type": "hacking",
      "pii": "possible",
      "title": "NH투자증권서 고객 2,800여 명 정보 추가 유출",
      "dup": true
@@ -6516,6 +6516,14 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
+     "dup": false
+    },
+    {
+     "org": "웅진씽크빅",
+     "date": "2026-12-05",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
      "dup": false
     },
     {
@@ -6538,7 +6546,7 @@ window.SIT_TREND = {
      "org": "NHN클라우드",
      "date": "2026-12-07",
      "type": "hacking",
-     "pii": "confirmed",
+     "pii": "none",
      "title": "NHN클라우드 해킹 피해…GPU 취약점 뚫려",
      "dup": false
     },
@@ -6655,14 +6663,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "울워스",
-     "date": "2026-12-11",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "울워스·호주포스트·버닝스 잇단 사이버공격… 수백만 건 정보 유출",
-     "dup": false
-    },
-    {
      "org": "삼성화재",
      "date": "2026-12-11",
      "type": "privacy_leak",
@@ -6695,6 +6695,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "울워스",
+     "date": "2026-12-11",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "울워스·호주포스트·버닝스 잇단 사이버공격… 수백만 건 정보 유출",
+     "dup": false
+    },
+    {
      "org": "풀무원",
      "date": "2026-12-12",
      "type": "hacking",
@@ -6716,14 +6724,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "주간 해킹·개인정보 유출 일지 [12월 5일~11일]",
-     "dup": false
-    },
-    {
-     "org": "믹스패널",
-     "date": "2026-12-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "에어프레미아, 메타엠 이어 믹스패널 해킹으로 개인정보 유출…잇단 공급망 보안사고",
      "dup": false
     },
     {
@@ -6863,14 +6863,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "상상인플러스저축은행",
-     "date": "2026-12-16",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 상상인플러스저축은행, 고객 개인신용정보 유출... 통장 비밀번호까지 털렸다",
-     "dup": false
-    },
-    {
      "org": "스마일게이트",
      "date": "2026-12-16",
      "type": "hacking",
@@ -6975,11 +6967,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "골프존카운티",
+     "org": "상상인플러스저축銀",
      "date": "2026-12-18",
      "type": "hacking",
-     "pii": "possible",
-     "title": "골프존카운티·골프존클라우드 잇따라 해킹…고객 연락처·라운드 일정·동반자 정보 유출 우려",
+     "pii": "confirmed",
+     "title": "상상인플러스저축銀, 해킹으로 고객 개인정보 유출",
      "dup": false
     },
     {
@@ -7039,22 +7031,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "동성제약",
-     "date": "2026-12-19",
-     "type": "ransomware",
-     "pii": "confirmed",
-     "title": "동성제약, 개인정보 유출... 랜섬웨어 감염 조사하다 8개월 전 유출도 확인",
-     "dup": false
-    },
-    {
-     "org": "한컴위드",
-     "date": "2026-12-19",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "한컴위드 해킹으로 개인정보 2만5,903건 유출…홈페이지·이메일 백업 서버 침해",
-     "dup": false
-    },
-    {
      "org": "영어시험",
      "date": "2026-12-19",
      "type": "privacy_leak",
@@ -7095,14 +7071,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "웅진씽크빅",
-     "date": "2026-12-20",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "웅진씽크빅 개인정보 유출 보름째 확대 … 피해 규모 '깜깜이'",
-     "dup": false
-    },
-    {
      "org": "준오헤어",
      "date": "2026-12-20",
      "type": "hacking",
@@ -7124,6 +7092,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
+     "dup": false
+    },
+    {
+     "org": "매트릭스",
+     "date": "2026-12-21",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "케르베르 이어 매트릭스 랜섬웨어도 귀환! 웹 통해 피해 확산",
      "dup": false
     },
     {
@@ -7207,20 +7183,20 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "′스마트카라′",
-     "date": "2026-12-22",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "코웨이 이어 ′스마트카라′도 개인정보 유출…이번엔 AS 고객 정보",
-     "dup": false
-    },
-    {
      "org": "한국로렉스",
      "date": "2026-12-22",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "한국로렉스, 고객 개인정보 유출…본사 위탁 IT시스템 무단 접근",
      "dup": false
+    },
+    {
+     "org": "한전",
+     "date": "2026-12-22",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "[단독] 한전 해킹에 ‘비공개 군사 자료’ 400여 건 탈취…부대 도면 포함",
+     "dup": true
     },
     {
      "org": "이케아",
@@ -7309,14 +7285,6 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "프랑스서 해킹 공격 계속…기자 3만5000명 개인정보 유출",
      "dup": false
-    },
-    {
-     "org": "한전",
-     "date": "2026-12-23",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "한전 \"지난달 해킹 사건때 비공개 군사정보 6건 유출\"",
-     "dup": true
     },
     {
      "org": "에버노드",
@@ -7483,7 +7451,7 @@ window.SIT_TREND = {
      "date": "2026-12-25",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+     "title": "[단독] 네이버클라우드, 12월 22일 사이버 침해사고 발생…KISA 조사 착수",
      "dup": false
     },
     {
@@ -7509,10 +7477,26 @@ window.SIT_TREND = {
      "pii": "confirmed",
      "title": "중원대학교, 외부 해킹으로 개인정보 유출 추정... 긴급 보안조치 착수",
      "dup": false
+    },
+    {
+     "org": "부산도시철",
+     "date": "2026-12-26",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "부산도시철도 모바일앱에서 개인정보 유출 의심돼 조사",
+     "dup": false
+    },
+    {
+     "org": "카카오 자회사",
+     "date": "2026-12-26",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "[단독] 카카오 자회사 디케이테크인 또 해킹…스마트민원행정·마을방송 관리자 비밀번호 유출",
+     "dup": false
     }
    ],
-   "count": 119,
-   "pii": 78
+   "count": 117,
+   "pii": 74
   }
  }
 };
