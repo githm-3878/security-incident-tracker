@@ -1,42 +1,218 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-28T04:37:58+09:00",
+ "generated_at": "2026-12-28T08:42:53+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
-   "id": "auto-2026-12-28-e737ecda",
-   "org_name": "광주과학기술원",
+   "id": "auto-2026-12-04-bbb02cb4",
+   "org_name": "삼성전자",
    "org_subsector": null,
    "auto": true,
-   "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28 00:11",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-28 08:27",
    "sources": [
     {
-     "title": "광주과학기술원, 30분 만에 탈퇴회원까지 329명 정보 유출",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XVXBzUVp4dnQ4T29PR0tibmtxZDlnMnl3ZlFDS2E0dHBRVlNWNkRJU2JUTUtnd0EyeWJCQU1oTHRVTjZkMkRWYWpYWmdzOHEwUGhLMFNnRWZ6VG1rQ1Q1d2ozUnlJZVdhYWg4?oc=5",
+     "title": "삼성전자 DS 임직원 개인정보 1600여건 유출…협력사 해킹 여파",
+     "publisher": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EUHRvc3Rfb0g4ZzN2SDdFYXBhRnl0VlVPOVduZGtKRjdmaUJqbG5aMjNoX2hQSlFybU1uYXZ2VFdFSEJVeFFfYU5BSDNyX1RpZ3dmYi12eE1obkt6V1RpbDl0Mjg?oc=5",
      "published_date": "2026-12-28",
-     "published_at": "2026-12-28 00:11",
-     "aid": "98cb2929fb77"
+     "published_at": "2026-12-28 08:27",
+     "aid": "cc73d0203c8b"
+    },
+    {
+     "title": "삼성전자 반도체 협력사 해킹에 임직원 개인정보 1,625건 유출…토스도 4,507명 피해",
+     "publisher": "톱뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hY1p0RUs2T3NabVpSc1ZkYWxvOE9KZG9Xc09TemZjdVpfLUxSc2NaMS1SU1ZqeEEtX25taS0zVUQzV0dqalZ3d2FJNjl5dHdkcE9wSWFfTlNZNHNnclkzb25kUTJMVzNMTTBsZ3dSZw?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 06:55",
+     "aid": "e00cb81c8164"
+    },
+    {
+     "title": "삼성전자, 협력사 보안 뚫려 임직원 개인정보 유출",
+     "publisher": "천지일보",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCVUI1X2xNVHprNFl5bGg3ZFRuRVNaRGRNZFo0cWllMXBwdXRNYXRXUEllN1JFUWZGZ0xjc1hHcnZmNWdBRnNCUlZxWExvUkdpZE9ORGM0X1BMRVBCRDhtLUZyY0dMNU1ZMGc?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 23:25",
+     "aid": "983acc00b78b"
+    },
+    {
+     "title": "삼성전자 협력사 해킹에 DS부문 임직원 정보 유출",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TTWplM0dOR2VEUkpzZHZucnRGZEo3RUtHWmZYQUF2MkhZS05zYU44ZHZWcHF1ZmI0U3g4ZXVHTGxEWGF5d0pkTUtUNA?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 23:03",
+     "aid": "944fd6016609"
+    },
+    {
+     "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
+     "publisher": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 22:14",
+     "aid": "b553d4b46d50"
+    },
+    {
+     "title": "삼성전자, 협력사 해킹으로 개인정보 1600건 이상 유출",
+     "publisher": "지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PdnlWV0U3VlUxNEJyWC1iZEdhWGQyUXFpWVRMamtOanhnYWpWZ3hNNmRMNGVuclFwWFdpaThwWXRZQndOdktKUHdOVTJxdkowOTNaNk9B?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 22:04",
+     "aid": "36bbe220a4ab"
+    },
+    {
+     "title": "삼성전자 협력사 해킹…임직원 개인정보 1600여건 유출",
+     "publisher": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVkVlZjNLX0IxSTZUaTNoUHpCQ2h1czNLa0JNUjdtdzBVVURWSU1admdoLUY4czlYM1pZeXFabXNHZlJBSll1Q2FFR1pXc1hPOHZRb3ZGRXVlWjV1Z0dvWXQ4MU1TTFQxSG5yeUxrVmhqZUZyTGNLUjBkYnlsd3pvMQ?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 22:02",
+     "aid": "40de8eadd15e"
+    },
+    {
+     "title": "삼성전자도 뚫렸다…제조 대기업 덮치는 해킹 공포",
+     "publisher": "포쓰저널",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yYURYNklUVlMyUlVldklkNkxIN3B5enJkZzlQbjRnaEtIQnhLX0RlSnRLeXpEcXRrZXVNRHQxRDk4MmlXcGVZTXQySGlKeUUtSktjS1k4c1NSa2dQd0pQeVh0SQ?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 21:55",
+     "aid": "711acc47763a"
+    },
+    {
+     "title": "삼성전자, 외부 협력사 해킹으로 개인정보 1600건 이상 유출",
+     "publisher": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CYW03bjA2ejVIS1Rjc3AyWWoxV3BDUjhMSVRMTFF0RVpUZjMyZ1pPbVhMdExhNTI5MUh2YnpmWFpSdjZ3UHd6ZnF4bjZ4NGdKR1k0WVlHU0V1dw?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 21:31",
+     "aid": "58c1d8b72f0e"
+    },
+    {
+     "title": "삼성전자도 털렸다… 협력사 해킹에 임직원 정보 유출",
+     "publisher": "한국일보",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLTzl4MHJzUkRVRi16eUhmVjl6T0F0NTlTeEJHSi14OVhnaE5CV0dLNlZobnZaS3c3aGk4dk5tTVIyTmZBSEF2bW5zN2djSjNtUTNiSDV6ZVRfa3YxR2FMVXE5ZENYdzUtY2xkZXE1Xy1LLWfSAXNBVV95cUxQS085eDByc1JEVUYtenlIZlY5ek9BdDU5U3hCR0oteDlYZ2hOQldHSzZWaG52Wkt3N2hpOHZObU1SMk5mQUhBdm1uczdnY0ozbVEzYkg1emVUX2t2MUdhTFVxOWRDWHc1LWNsZGVxNV8tSy1n?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 20:41",
+     "aid": "28fb5739a80f"
+    },
+    {
+     "title": "삼성전자, 협력사 해킹에 임직원 개인정보 1600여건 유출",
+     "publisher": "아시아투데이",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5taEtCQXczd0Rmd19xVEZvMjcyaVRzaDYxV3FkdWpiR3NKbEEtTUQ0T3FraDNKbEhKNS1LR2xoNmFpd05kWkZxQnpUOUtaN19JLWNaWlBKMUpyVld0S0hzV3g3d2VQRG53dXJUTllB?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 20:13",
+     "aid": "16b53eb8417f"
+    },
+    {
+     "title": "삼성전자 협력사 해킹에…반도체 부문 임직원 개인정보 유출",
+     "publisher": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pRTlIWHRfTjFBSmpNMHFLbWM2X3ZHVzl0TlFScGFWVWZNaFhSU2NZRlM1MXZKd3NNMGQwNmZTV0YxVWRaTUtFVjNiWG1UWUY0Y1HSAVNBVV95cUxONDZpblFGVkotbkVTaEFhVGlHU2ZXQVBZQ3dTWTljdF9IQkJNNFpOYVlqNUk1UXktRGtjbzhpRDdYWnJPNzhONXBFTHBsWVFLY3FoNA?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 20:04",
+     "aid": "f29c2e534d9a"
+    },
+    {
+     "title": "삼성전자 개인정보 1600건 유출...반도체 협력사 해킹 여파",
+     "publisher": "디일렉",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNaUM3eE1XTnFSQm1ZOGZCNnpubFBBaF81dE5JMk1fd0pyODNlajB3XzliQmw3eF84SUZfYnpaNWVJbFJvZF8tV21fZm5pYkFlb3k3LXpWNmh5LXNQSEtPZ1ZPTUFOZw?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 19:59",
+     "aid": "cd25f805a800"
+    },
+    {
+     "title": "삼성전자도 뚫렸다…협력사 해킹에 임직원 개인정보 유출",
+     "publisher": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOQjV0c0E0dnRBTFVtbGlwR0tOc05YSUJTb3VlZzZWdE9sQXl6MXJxRXNzaUJiZU91aExMQjA3UHkyc24wT3hKUk9sMjhaR3pvX1JKaGswQXEtQQ?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 19:42",
+     "aid": "f361ebe07a1a"
+    },
+    {
+     "title": "삼성전자 DS부문 임직원 개인정보 유출…협력사 해킹 여파",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWZEotYmdDa3p3aGUzdFctQldLLXU3MlE2d0lSYWpiVUZRaUV5NmV0VEpxZFNzaGFkaTctUFlhQkUwMVFFbnZZN3ZEdTVJaWRFLTF4QzMzdGJBNFdQZmN2M9IBYEFVX3lxTFBWZEotYmdDa3p3aGUzdFctQldLLXU3MlE2d0lSYWpiVUZRaUV5NmV0VEpxZFNzaGFkaTctUFlhQkUwMVFFbnZZN3ZEdTVJaWRFLTF4QzMzdGJBNFdQZmN2Mw?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 19:10",
+     "aid": "a275c12342a4"
+    },
+    {
+     "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수",
+     "publisher": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TMjI1YnV0ZkppU2V5UFZ0Rjd1UFB5MnBabTVNcTZ5MW1XNWV1YXB2MWVKUEw1bWVpSzRpOXdMb1c5dzlhX0xOX0VSckNPc2lTWllYNjRsNVdsQ2pBbmJuU2FaVjRnM3RpNkdv?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 18:49",
+     "aid": "e609aa0dab7e"
+    },
+    {
+     "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수",
+     "publisher": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BX0p1Y2dWVFZDdFhlTm5fRzlOMC0wMGNva0pSR0dESEl5RUdLMHFDd3ZxV3RvQVVCTThLVnRETHB4eG1lZkZsX2MtbXZkS0FjdzJkUlUxT0QzZ9IBX0FVX3lxTFBjNVR4ak5Fc3ZYVDBtaWhsU1k1cUFselFITFRVc01SVEZ6b1R5T3MxYl80VTN0cTNNUDE2aFFVUE9lLXo3SExnQTUwZkdhQmliekRpXzBQWFBSSUk4bWZB?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 17:49",
+     "aid": "14206069d027"
+    },
+    {
+     "title": "삼성전자 반도체마저 뚫렸다…협력사 해킹으로 1625건 개인정보 유출",
+     "publisher": "아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MR1dEbzh0WkFWaTRsU2p6OUFBMHdKZ0VvdEhYRVZqdGtMa0VBbFFYZGJsQXRTNEdRWkdMcnR5RHFEdjNpQVd3emxXSHozNHNjMEVNR0doR1l3Zw?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 17:40",
+     "aid": "e20097533060"
+    },
+    {
+     "title": "삼성전자 개인정보 1625건 유출···클라우드 어떻게 뚫렸나",
+     "publisher": "여성경제신문",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11cGJPeWpQdDdXc0phc0dhOXRuNzQ2YTIzV21FRnd0MlRGX0F3Z3RFMGI4bWJJVDN4TDdEOEdPeUQzX0RGZ3dqLWMxdjlxc3JSSzRMNklLVldoU3JWcmJkbmVNV0QzcklZZFp4Y1BTVHplUW_SAXdBVV95cUxONHM4MFVRY3NpWFRMZloweFpRRW13VmdMMVEwNUg4ODZOMThGS1lUb193MFpTU0t1aHJGMm5lbXNIQ3V4Z2N2LUJDWFI0bk9DWFNyMTR1VlkxNDdhREltczBlNVMtc1A5V2Q0TUNMbm1mUnRSSWJzcw?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 17:17",
+     "aid": "4797a2faa6e3"
+    },
+    {
+     "title": "삼성전자 반도체 협력사 해킹…개인정보 천6백여 건 유출",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IXzJoOWZoRzF5SlNsLVBVZW1HMDczSlJwNFdGanVreGpZNDFOM2VZbzNsTERmYl9Bd0dYZVdsWE5faTFBc3oxcVBjdkJuWDJIbGhEUlNtU0VOd3c?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 16:51",
+     "aid": "fbdd076dcf39"
+    },
+    {
+     "title": "삼성전자 협력사 해킹에…반도체 부문 임직원 개인정보 유…-증권플러스",
+     "publisher": "증권플러스",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FV1lfTkpZX2Utam5uS2loRUdZWVlaVVBTcHc1LUxCaTFTbkJ3RmtlZlRqcWZKTDM3dUdxb1ktQ1B2cTRiSHRoMnE0WDlZNlBHd2RpLThCaw?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 03:04",
+     "aid": "a204080b0de9"
+    },
+    {
+     "title": "삼성전자, 클라우드 협력사發 해킹 조사 착수… 8일간 국내 8개 기업 피해",
+     "publisher": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXlQWjRERVlxWTg3bjdsM0U2elVIOGx0MVo5MHlMZWMtQi1XTDBWNmRKZ2c0dFZkZWoyb25wR0ZMNTg3QUo4eU1oR05ZUE9BdGo2dGo4cnJtWEFicExZTHlfcUdkVXlzU3c5VkVHTlhmNmRzTXpMYlpReE44Uy15V19wQTlHX0N1dnBINVA0ZndHZEJVaVBOX1RJVVRWVGo2V0pOOGZRajhBQ0NS?oc=5",
+     "published_date": "2026-12-14",
+     "published_at": "2026-12-14 03:31",
+     "aid": "7e03acfc67a0"
+    },
+    {
+     "title": "[개인정보 유출 사건] ‘삼성전자 고객정보 유출’ 집단 소송 3라운드 본격적 시작",
+     "publisher": "sundayjournalusa",
+     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPYllOdmFLeWVHdzB3X21ucWM5NEZ2OHhTUHBLQWV0eC13YWotV05MV3g5MDJ5eDQyYnlGTXVOekZpSTVCbi1HZjM0Z2xxSnh1VnFLM29MLVBhR3pKTktrbC0xcUx6QjdvNDBkY3dra3NqeXNnNHU3VjZVYXMteTFWSHNCLXVhaGxEdThJZ3locDdfREYxOFh2NGJuQ0hWTE1BeDBQWWlpSmNhNEpmU3ZFNWd5bW1lLTRQRGpDYUZjcGZEWkR4RUpIVmpReHRDc0QybndlV1RFMzJhNGt1aWhHNzlKLXlhcGpmaVlaaExNUnA4NzA3TEtzb296MXBpY2NzaDE4U3otSFhFM1IwM1V5ZmJHVzBCZUhBbENFbVo0THM3eUd3d0pHRzN4TXg2SlhVMDUzMkNTbEVicVNMZC1B?oc=5",
+     "published_date": "2026-12-04",
+     "published_at": "2026-12-04 05:15",
+     "aid": "74df1b123978"
     }
    ],
    "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
+   "incident_type": "hacking",
    "pii": "confirmed",
-   "occurred_date": "2026-12-28",
+   "occurred_date": "2026-12-04",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-28",
+   "disclosed_date": "2026-12-04",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
-   "leak_count": 329,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (내외경제TV 2026-12-28). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_count": 1600,
+   "leak_unit": "건",
+   "leak_estimate": true,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (매일일보 2026-12-28). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "광주과학기술원, 30분 만에 탈퇴회원까지 329명 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “광주과학기술원, 30분 만에 탈퇴회원까지 329명 정보 유출” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "삼성전자 DS 임직원 개인정보 1600여건 유출…협력사 해킹 여파",
+   "description": "구글 뉴스에서 자동 수집한 보도 23건을 하나의 사고로 묶었습니다. 최신 보도: “삼성전자 DS 임직원 개인정보 1600여건 유출…협력사 해킹 여파” (매일일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-28"
   },
   {
@@ -45,8 +221,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27 23:26",
+   "last_seen": "2026-12-28 08:14",
    "sources": [
+    {
+     "title": "토스도 해킹 피해…임직원 4500여명 개인정보 유출",
+     "publisher": "PRESS9",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DU0tCSWF1ZjJpeko2ZnhwWnU0YUZvRFBvRzc5OTI5QmszdzAwVXp0Z1NvZ2lwenZOaUo1aFF5ZHkzdXhYZ3pZdjlTVGw0bDNNemtudW4ySVVUa0FsTUtXbFpTUHI3UQ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 08:14",
+     "aid": "0d4d63ed40c6"
+    },
     {
      "title": "토스·삼성전자 임직원 정보 유출…협력사 해킹에 뚫려",
      "publisher": "JTBC",
@@ -239,197 +423,97 @@ window.SIT_AUTO = {
    "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (재경일보 2026-12-27). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "토스·삼성전자 임직원 정보 유출…협력사 해킹에 뚫려",
-   "description": "구글 뉴스에서 자동 수집한 보도 22건을 하나의 사고로 묶었습니다. 최신 보도: “토스·삼성전자 임직원 정보 유출…협력사 해킹에 뚫려” (JTBC). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-27"
+   "summary": "토스도 해킹 피해…임직원 4500여명 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 23건을 하나의 사고로 묶었습니다. 최신 보도: “토스도 해킹 피해…임직원 4500여명 개인정보 유출” (PRESS9). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-28"
   },
   {
-   "id": "auto-2026-12-04-bbb02cb4",
-   "org_name": "삼성전자",
+   "id": "auto-2026-12-03-81cf1df2",
+   "org_name": "예가람저축은행",
    "org_subsector": null,
    "auto": true,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-27 23:25",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-28 05:00",
    "sources": [
     {
-     "title": "삼성전자, 협력사 보안 뚫려 임직원 개인정보 유출",
-     "publisher": "천지일보",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCVUI1X2xNVHprNFl5bGg3ZFRuRVNaRGRNZFo0cWllMXBwdXRNYXRXUEllN1JFUWZGZ0xjc1hHcnZmNWdBRnNCUlZxWExvUkdpZE9ORGM0X1BMRVBCRDhtLUZyY0dMNU1ZMGc?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 23:25",
-     "aid": "983acc00b78b"
-    },
-    {
-     "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
-     "publisher": "한겨레",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 22:14",
-     "aid": "b553d4b46d50"
-    },
-    {
-     "title": "삼성전자, 협력사 해킹으로 개인정보 1600건 이상 유출",
-     "publisher": "지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PdnlWV0U3VlUxNEJyWC1iZEdhWGQyUXFpWVRMamtOanhnYWpWZ3hNNmRMNGVuclFwWFdpaThwWXRZQndOdktKUHdOVTJxdkowOTNaNk9B?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 22:04",
-     "aid": "36bbe220a4ab"
-    },
-    {
-     "title": "삼성전자 협력사 해킹…임직원 개인정보 1600여건 유출",
-     "publisher": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVkVlZjNLX0IxSTZUaTNoUHpCQ2h1czNLa0JNUjdtdzBVVURWSU1admdoLUY4czlYM1pZeXFabXNHZlJBSll1Q2FFR1pXc1hPOHZRb3ZGRXVlWjV1Z0dvWXQ4MU1TTFQxSG5yeUxrVmhqZUZyTGNLUjBkYnlsd3pvMQ?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 22:02",
-     "aid": "40de8eadd15e"
-    },
-    {
-     "title": "삼성전자도 뚫렸다…제조 대기업 덮치는 해킹 공포",
-     "publisher": "포쓰저널",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yYURYNklUVlMyUlVldklkNkxIN3B5enJkZzlQbjRnaEtIQnhLX0RlSnRLeXpEcXRrZXVNRHQxRDk4MmlXcGVZTXQySGlKeUUtSktjS1k4c1NSa2dQd0pQeVh0SQ?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 21:55",
-     "aid": "711acc47763a"
-    },
-    {
-     "title": "삼성전자, 외부 협력사 해킹으로 개인정보 1600건 이상 유출",
+     "title": "예가람저축銀, 해킹 피해 고객에 금리 혜택 검토...금융권 보상책 고심",
      "publisher": "파이낸셜뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CYW03bjA2ejVIS1Rjc3AyWWoxV3BDUjhMSVRMTFF0RVpUZjMyZ1pPbVhMdExhNTI5MUh2YnpmWFpSdjZ3UHd6ZnF4bjZ4NGdKR1k0WVlHU0V1dw?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 21:31",
-     "aid": "58c1d8b72f0e"
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FVjZsN09GaTZiNjFWamxjamFNWWpSRTZkMGtsV1FRSkRqdVZnVDJ4d3Y2b2VOOC1xakk5VFdvM1MxSl83cXl0VEMxZTVTa0UwUXdId2hoUGNiQQ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 05:00",
+     "aid": "4e4f3e8faa93"
     },
     {
-     "title": "삼성전자도 털렸다… 협력사 해킹에 임직원 정보 유출",
-     "publisher": "한국일보",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLTzl4MHJzUkRVRi16eUhmVjl6T0F0NTlTeEJHSi14OVhnaE5CV0dLNlZobnZaS3c3aGk4dk5tTVIyTmZBSEF2bW5zN2djSjNtUTNiSDV6ZVRfa3YxR2FMVXE5ZENYdzUtY2xkZXE1Xy1LLWfSAXNBVV95cUxQS085eDByc1JEVUYtenlIZlY5ek9BdDU5U3hCR0oteDlYZ2hOQldHSzZWaG52Wkt3N2hpOHZObU1SMk5mQUhBdm1uczdnY0ozbVEzYkg1emVUX2t2MUdhTFVxOWRDWHc1LWNsZGVxNV8tSy1n?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 20:41",
-     "aid": "28fb5739a80f"
+     "title": "[금융권 해킹③] 한투·예가람저축은행서 13만명 유출...\"대응도 부실\"",
+     "publisher": "데일리브리프",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoOGhqNlJwaEk2SDJDSk9wSmo1SXhDZWl5ZDFzZ01nc3lkQ3AyZmlXUVJCTDJyaDFqOTUwSFVXbjNqbmZYdTdxcHZTUTNyeTRaZTJWQWJfRlRKYTN5NC0yYmQ5TlVUVEk4alFNZURR?oc=5",
+     "published_date": "2026-12-17",
+     "published_at": "2026-12-17 07:59",
+     "aid": "5bc200a5c491"
     },
     {
-     "title": "삼성전자, 협력사 해킹에 임직원 개인정보 1600여건 유출",
-     "publisher": "아시아투데이",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5taEtCQXczd0Rmd19xVEZvMjcyaVRzaDYxV3FkdWpiR3NKbEEtTUQ0T3FraDNKbEhKNS1LR2xoNmFpd05kWkZxQnpUOUtaN19JLWNaWlBKMUpyVld0S0hzV3g3d2VQRG53dXJUTllB?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 20:13",
-     "aid": "16b53eb8417f"
-    },
+     "title": "예가람저축은행 고객 개인정보 유출…2금융권서 해킹",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aS3l0dHFjNVdaSlFOTmM1a3UtVElCS0VHY1FCRGpaUWsyMXdMNWluUElVQ2JOY01Hb1dPRkZ0ZGxVUlg1a1hER18yaEVOM09zd2NzbVBNSy1FbXhWRnpTdEJwWHZRMHpr?oc=5",
+     "published_date": "2026-12-03",
+     "published_at": "2026-12-03 21:25",
+     "aid": "d3474d52f231"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-03",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-03",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 130000,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리브리프 2026-12-17). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "예가람저축銀, 해킹 피해 고객에 금리 혜택 검토...금융권 보상책 고심",
+   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “예가람저축銀, 해킹 피해 고객에 금리 혜택 검토...금융권 보상책 고심” (파이낸셜뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-28"
+  },
+  {
+   "id": "auto-2026-12-28-e737ecda",
+   "org_name": "광주과학기술원",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28 00:11",
+   "sources": [
     {
-     "title": "삼성전자 협력사 해킹에…반도체 부문 임직원 개인정보 유출",
-     "publisher": "서울경제",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pRTlIWHRfTjFBSmpNMHFLbWM2X3ZHVzl0TlFScGFWVWZNaFhSU2NZRlM1MXZKd3NNMGQwNmZTV0YxVWRaTUtFVjNiWG1UWUY0Y1HSAVNBVV95cUxONDZpblFGVkotbkVTaEFhVGlHU2ZXQVBZQ3dTWTljdF9IQkJNNFpOYVlqNUk1UXktRGtjbzhpRDdYWnJPNzhONXBFTHBsWVFLY3FoNA?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 20:04",
-     "aid": "f29c2e534d9a"
-    },
-    {
-     "title": "삼성전자 개인정보 1600건 유출...반도체 협력사 해킹 여파",
-     "publisher": "디일렉",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNaUM3eE1XTnFSQm1ZOGZCNnpubFBBaF81dE5JMk1fd0pyODNlajB3XzliQmw3eF84SUZfYnpaNWVJbFJvZF8tV21fZm5pYkFlb3k3LXpWNmh5LXNQSEtPZ1ZPTUFOZw?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 19:59",
-     "aid": "cd25f805a800"
-    },
-    {
-     "title": "삼성전자도 뚫렸다…협력사 해킹에 임직원 개인정보 유출",
-     "publisher": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOQjV0c0E0dnRBTFVtbGlwR0tOc05YSUJTb3VlZzZWdE9sQXl6MXJxRXNzaUJiZU91aExMQjA3UHkyc24wT3hKUk9sMjhaR3pvX1JKaGswQXEtQQ?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 19:42",
-     "aid": "f361ebe07a1a"
-    },
-    {
-     "title": "삼성전자 DS부문 임직원 개인정보 유출…협력사 해킹 여파",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWZEotYmdDa3p3aGUzdFctQldLLXU3MlE2d0lSYWpiVUZRaUV5NmV0VEpxZFNzaGFkaTctUFlhQkUwMVFFbnZZN3ZEdTVJaWRFLTF4QzMzdGJBNFdQZmN2M9IBYEFVX3lxTFBWZEotYmdDa3p3aGUzdFctQldLLXU3MlE2d0lSYWpiVUZRaUV5NmV0VEpxZFNzaGFkaTctUFlhQkUwMVFFbnZZN3ZEdTVJaWRFLTF4QzMzdGJBNFdQZmN2Mw?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 19:10",
-     "aid": "a275c12342a4"
-    },
-    {
-     "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수",
-     "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TMjI1YnV0ZkppU2V5UFZ0Rjd1UFB5MnBabTVNcTZ5MW1XNWV1YXB2MWVKUEw1bWVpSzRpOXdMb1c5dzlhX0xOX0VSckNPc2lTWllYNjRsNVdsQ2pBbmJuU2FaVjRnM3RpNkdv?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 18:49",
-     "aid": "e609aa0dab7e"
-    },
-    {
-     "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수",
-     "publisher": "경향신문",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BX0p1Y2dWVFZDdFhlTm5fRzlOMC0wMGNva0pSR0dESEl5RUdLMHFDd3ZxV3RvQVVCTThLVnRETHB4eG1lZkZsX2MtbXZkS0FjdzJkUlUxT0QzZ9IBX0FVX3lxTFBjNVR4ak5Fc3ZYVDBtaWhsU1k1cUFselFITFRVc01SVEZ6b1R5T3MxYl80VTN0cTNNUDE2aFFVUE9lLXo3SExnQTUwZkdhQmliekRpXzBQWFBSSUk4bWZB?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 17:49",
-     "aid": "14206069d027"
-    },
-    {
-     "title": "삼성전자 반도체마저 뚫렸다…협력사 해킹으로 1625건 개인정보 유출",
-     "publisher": "아주경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MR1dEbzh0WkFWaTRsU2p6OUFBMHdKZ0VvdEhYRVZqdGtMa0VBbFFYZGJsQXRTNEdRWkdMcnR5RHFEdjNpQVd3emxXSHozNHNjMEVNR0doR1l3Zw?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 17:40",
-     "aid": "e20097533060"
-    },
-    {
-     "title": "삼성전자 개인정보 1625건 유출···클라우드 어떻게 뚫렸나",
-     "publisher": "여성경제신문",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11cGJPeWpQdDdXc0phc0dhOXRuNzQ2YTIzV21FRnd0MlRGX0F3Z3RFMGI4bWJJVDN4TDdEOEdPeUQzX0RGZ3dqLWMxdjlxc3JSSzRMNklLVldoU3JWcmJkbmVNV0QzcklZZFp4Y1BTVHplUW_SAXdBVV95cUxONHM4MFVRY3NpWFRMZloweFpRRW13VmdMMVEwNUg4ODZOMThGS1lUb193MFpTU0t1aHJGMm5lbXNIQ3V4Z2N2LUJDWFI0bk9DWFNyMTR1VlkxNDdhREltczBlNVMtc1A5V2Q0TUNMbm1mUnRSSWJzcw?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 17:17",
-     "aid": "4797a2faa6e3"
-    },
-    {
-     "title": "삼성전자 반도체 협력사 해킹…개인정보 천6백여 건 유출",
-     "publisher": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IXzJoOWZoRzF5SlNsLVBVZW1HMDczSlJwNFdGanVreGpZNDFOM2VZbzNsTERmYl9Bd0dYZVdsWE5faTFBc3oxcVBjdkJuWDJIbGhEUlNtU0VOd3c?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 16:51",
-     "aid": "fbdd076dcf39"
-    },
-    {
-     "title": "삼성전자 협력사 해킹에…반도체 부문 임직원 개인정보 유…-증권플러스",
-     "publisher": "증권플러스",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FV1lfTkpZX2Utam5uS2loRUdZWVlaVVBTcHc1LUxCaTFTbkJ3RmtlZlRqcWZKTDM3dUdxb1ktQ1B2cTRiSHRoMnE0WDlZNlBHd2RpLThCaw?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 03:04",
-     "aid": "a204080b0de9"
-    },
-    {
-     "title": "삼성전자, 클라우드 협력사發 해킹 조사 착수… 8일간 국내 8개 기업 피해",
-     "publisher": "CEO Economy",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXlQWjRERVlxWTg3bjdsM0U2elVIOGx0MVo5MHlMZWMtQi1XTDBWNmRKZ2c0dFZkZWoyb25wR0ZMNTg3QUo4eU1oR05ZUE9BdGo2dGo4cnJtWEFicExZTHlfcUdkVXlzU3c5VkVHTlhmNmRzTXpMYlpReE44Uy15V19wQTlHX0N1dnBINVA0ZndHZEJVaVBOX1RJVVRWVGo2V0pOOGZRajhBQ0NS?oc=5",
-     "published_date": "2026-12-14",
-     "published_at": "2026-12-14 03:31",
-     "aid": "7e03acfc67a0"
-    },
-    {
-     "title": "[개인정보 유출 사건] ‘삼성전자 고객정보 유출’ 집단 소송 3라운드 본격적 시작",
-     "publisher": "sundayjournalusa",
-     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPYllOdmFLeWVHdzB3X21ucWM5NEZ2OHhTUHBLQWV0eC13YWotV05MV3g5MDJ5eDQyYnlGTXVOekZpSTVCbi1HZjM0Z2xxSnh1VnFLM29MLVBhR3pKTktrbC0xcUx6QjdvNDBkY3dra3NqeXNnNHU3VjZVYXMteTFWSHNCLXVhaGxEdThJZ3locDdfREYxOFh2NGJuQ0hWTE1BeDBQWWlpSmNhNEpmU3ZFNWd5bW1lLTRQRGpDYUZjcGZEWkR4RUpIVmpReHRDc0QybndlV1RFMzJhNGt1aWhHNzlKLXlhcGpmaVlaaExNUnA4NzA3TEtzb296MXBpY2NzaDE4U3otSFhFM1IwM1V5ZmJHVzBCZUhBbENFbVo0THM3eUd3d0pHRzN4TXg2SlhVMDUzMkNTbEVicVNMZC1B?oc=5",
-     "published_date": "2026-12-04",
-     "published_at": "2026-12-04 05:15",
-     "aid": "74df1b123978"
+     "title": "광주과학기술원, 30분 만에 탈퇴회원까지 329명 정보 유출",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XVXBzUVp4dnQ4T29PR0tibmtxZDlnMnl3ZlFDS2E0dHBRVlNWNkRJU2JUTUtnd0EyeWJCQU1oTHRVTjZkMkRWYWpYWmdzOHEwUGhLMFNnRWZ6VG1rQ1Q1d2ozUnlJZVdhYWg4?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 00:11",
+     "aid": "98cb2929fb77"
     }
    ],
    "org_sector": "enterprise",
-   "incident_type": "hacking",
+   "incident_type": "privacy_leak",
    "pii": "confirmed",
-   "occurred_date": "2026-12-04",
+   "occurred_date": "2026-12-28",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-04",
+   "disclosed_date": "2026-12-28",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
-   "leak_count": 1600,
-   "leak_unit": "건",
+   "leak_count": 329,
+   "leak_unit": "명",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (지디넷코리아 2026-12-27). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (내외경제TV 2026-12-28). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "삼성전자, 협력사 보안 뚫려 임직원 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 20건을 하나의 사고로 묶었습니다. 최신 보도: “삼성전자, 협력사 보안 뚫려 임직원 개인정보 유출” (천지일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-27"
+   "summary": "광주과학기술원, 30분 만에 탈퇴회원까지 329명 정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “광주과학기술원, 30분 만에 탈퇴회원까지 329명 정보 유출” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-28"
   },
   {
    "id": "auto-2026-12-27-040a225c",
@@ -5609,50 +5693,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "롯데온, 개인정보 유출 책임론 확산…집단소송 움직임, 고객 신뢰 회복 과제",
    "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “롯데온, 개인정보 유출 책임론 확산…집단소송 움직임, 고객 신뢰 회복 과제” (스포츠조선). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-17"
-  },
-  {
-   "id": "auto-2026-12-03-81cf1df2",
-   "org_name": "예가람저축은행",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17 07:59",
-   "sources": [
-    {
-     "title": "[금융권 해킹③] 한투·예가람저축은행서 13만명 유출...\"대응도 부실\"",
-     "publisher": "데일리브리프",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoOGhqNlJwaEk2SDJDSk9wSmo1SXhDZWl5ZDFzZ01nc3lkQ3AyZmlXUVJCTDJyaDFqOTUwSFVXbjNqbmZYdTdxcHZTUTNyeTRaZTJWQWJfRlRKYTN5NC0yYmQ5TlVUVEk4alFNZURR?oc=5",
-     "published_date": "2026-12-17",
-     "published_at": "2026-12-17 07:59",
-     "aid": "5bc200a5c491"
-    },
-    {
-     "title": "예가람저축은행 고객 개인정보 유출…2금융권서 해킹",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aS3l0dHFjNVdaSlFOTmM1a3UtVElCS0VHY1FCRGpaUWsyMXdMNWluUElVQ2JOY01Hb1dPRkZ0ZGxVUlg1a1hER18yaEVOM09zd2NzbVBNSy1FbXhWRnpTdEJwWHZRMHpr?oc=5",
-     "published_date": "2026-12-03",
-     "published_at": "2026-12-03 21:25",
-     "aid": "d3474d52f231"
-    }
-   ],
-   "org_sector": "finance",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-03",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-03",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 130000,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리브리프 2026-12-17). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "[금융권 해킹③] 한투·예가람저축은행서 13만명 유출...\"대응도 부실\"",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “[금융권 해킹③] 한투·예가람저축은행서 13만명 유출...\"대응도 부실\"” (데일리브리프). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-17"
   },
   {
@@ -14558,129 +14598,21 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
-   "id": "auto-2026-12-28-1693d25c",
-   "org_name": "위라이드",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28 01:26",
-   "sources": [
-    {
-     "title": "위라이드, 서울전차 연락처·주소 등 개인정보 유출 우려",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaOUZCdFBLaThVZzA1amlhZkk1X282T2FoOTFmaXMyLVNNNTY2dUFoTjI4Z0dHNFZDaWdSSGJEZGg0MVlwRWd2SnpTZW5VVFdoNkhHdjU2MlJKSFhtMW1TRHNDR1IxOW95Z2dB?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 01:26",
-     "aid": "6126ab5db498"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
-   "pii": "possible",
-   "occurred_date": "2026-12-28",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-28",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "위라이드, 서울전차 연락처·주소 등 개인정보 유출 우려",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “위라이드, 서울전차 연락처·주소 등 개인정보 유출 우려” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-28"
-  },
-  {
-   "id": "auto-2026-12-27-b4d2ca9e",
-   "org_name": "티맥스소프트",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27 22:04",
-   "sources": [
-    {
-     "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Fc1plbG15aHh0YTYyM1JJTFBFNGpoYUNaczlUbmw0VmRSUDFjYjY5a3dwSGpOY0lNQ3c3b3RvWEdOdmdFbDVPbW5Bc1pucnpOV0xINlU3S003S0cyQlcwSU5aLW9fU0JGdHg2cw?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 22:04",
-     "aid": "72a390913928"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "possible",
-   "occurred_date": "2026-12-27",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-27",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-27"
-  },
-  {
-   "id": "auto-2026-12-26-658d3eb1",
-   "org_name": "카카오 자회사",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-27 21:55",
-   "sources": [
-    {
-     "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yUlpOQjVGX0lQSUdrdEJiZkhoU3o0THpYWmxwTDlaRFJXYU5qRlZrWmJxZU1uUEg4NHBJRDBrekhVekNHQU5CeUVwczlaTWltWlBhYnlHb1pSdXFjR0JiTVlaMmhpMmdhbjdfWg?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 21:55",
-     "aid": "bcdda4115a32"
-    },
-    {
-     "title": "[단독] 카카오 자회사 디케이테크인 또 해킹…스마트민원행정·마을방송 관리자 비밀번호 유출",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBncllwakpOS3pIbkI0Rm9sTl9PUm80Qk1xT0c4QUxaOTc5WThkSFN0NmhyREpsZmVfd2QtNC1rdDNNZ0hxX2ZHNk55WTN5TDMxOWxzaGhFelJCaXRLb3F1bUlhTkFVSlQxQ1N6Sg?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 17:54",
-     "aid": "a87c8aea2f89"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "possible",
-   "occurred_date": "2026-12-26",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-26",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-27"
-  },
-  {
    "id": "auto-2026-12-27-8183d8ba",
    "org_name": "투썸플레이스",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27 20:53",
+   "last_seen": "2026-12-28 08:31",
    "sources": [
+    {
+     "title": "투썸플레이스·오리온 개인정보 유출…임직원·협력사 정보까지 뚫려",
+     "publisher": "뉴시안",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NcmJPbGltQlZWVG04QWF0RDRzcFhuWm9CVnB2bVhkNVJNU2dhWWdSZWdMYl83anY2cVVBcW1aVHJaNEkwQlpGTkxSWDBNc21FQ2YwQ2d6emN4YU1MaWVkSzRzX1NLQVBadFRGSA?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 08:31",
+     "aid": "5f029a039ee3"
+    },
     {
      "title": "투썸플레이스, 전·현직 임직원 개인정보 유출…LG CNS 시스템 뚫려",
      "publisher": "이데일리",
@@ -14705,9 +14637,45 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "투썸플레이스, 전·현직 임직원 개인정보 유출…LG CNS 시스템 뚫려",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “투썸플레이스, 전·현직 임직원 개인정보 유출…LG CNS 시스템 뚫려” (이데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-27"
+   "summary": "투썸플레이스·오리온 개인정보 유출…임직원·협력사 정보까지 뚫려",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “투썸플레이스·오리온 개인정보 유출…임직원·협력사 정보까지 뚫려” (뉴시안). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-28"
+  },
+  {
+   "id": "auto-2026-12-28-e6cc255f",
+   "org_name": "영화",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28 06:19",
+   "sources": [
+    {
+     "title": "영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yemNpS1JkT1dkV1EwZ2N6M05YQjRQcGZkazFmajAwYnZpQlJ0ak1YRk1qX0lodFNoUTFyMnpaTnF4NE1ab1UwOGFtZHlROXgwaTVrTHk3Yy16YUpMSG52bE1mNHVFZ2FhLXRRcw?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 06:19",
+     "aid": "7731530bc049"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-28",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-28",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-28"
   },
   {
    "id": "auto-2026-12-14-4c2122fb",
@@ -14715,8 +14683,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-27 20:26",
+   "last_seen": "2026-12-28 04:30",
    "sources": [
+    {
+     "title": "네이버클라우드 해킹, 공공기관 200곳 영향권",
+     "publisher": "동아일보",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56U3dXWUVWRmRKUFctdE94anhTRWpnSVpMZnUzX3RXRmNNTTJoVWx4V2dZUUpIeDRydWlBenVnaXNzMlNRUjB1RGpzWXBXRHliSGZQMl9rN3g2Q3NoNkdBTFBMYzhqVXdoUHI3T2IzdUlYY2VIclHSAWZBVV95cUxOTjBQMzRiRmdZRi1CQThweW5NMkhsczBDVEFZTjY1YW95TEtpOGViOU03QUM4TUJpMTRxbk84cGFpQ2s4VDAyQU1aYXdlaFJXcGFhZzRybjRFWS1EaVZGd2dYTFJhUlE?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 04:30",
+     "aid": "b44855af4268"
+    },
     {
      "title": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성",
      "publisher": "데일리시큐",
@@ -15028,14 +15004,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-25",
      "published_at": "2026-12-25 17:32",
      "aid": "fb482f1cc339"
-    },
-    {
-     "title": "개인정보 유출 신고 벌써 지난해 2.3배…네이버 최수연 \"보호 투자에 세제 지원을\"",
-     "publisher": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HR1dUMjhpV0cyVTBmeW13MkRTVHVpTGtfdXlsUkZWMEhMMEZaSEZibUd3M1I1NUllNEZUdFlpSFhMSHRkMVJ6MVo2UlBEZS1jaElXWV9Vc255b1hEVnBGU2kyMjF5UVHSAWxBVV95cUxOOHJUaUs3YU43clpaWUhIMmxpWUhhVmVBSHlqWnQzdFh6ZW5aQmJ3eDJyYWVkMXNoeTE0aXpuQ3MwSmhKQS1VN19UM1JBUmhYa0VwOU1ELUlJcHB3czNaaklZUFN3WFA3Vzl5cXI?oc=5",
-     "published_date": "2026-12-14",
-     "published_at": "2026-12-14 10:30",
-     "aid": "87a77fb64463"
     }
    ],
    "org_sector": "enterprise",
@@ -15053,8 +15021,124 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성",
-   "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "네이버클라우드 해킹, 공공기관 200곳 영향권",
+   "description": "구글 뉴스에서 자동 수집한 보도 41건을 하나의 사고로 묶었습니다. 최신 보도: “네이버클라우드 해킹, 공공기관 200곳 영향권” (동아일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-28"
+  },
+  {
+   "id": "auto-2026-12-28-1693d25c",
+   "org_name": "위라이드",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28 01:26",
+   "sources": [
+    {
+     "title": "위라이드, 서울전차 연락처·주소 등 개인정보 유출 우려",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaOUZCdFBLaThVZzA1amlhZkk1X282T2FoOTFmaXMyLVNNNTY2dUFoTjI4Z0dHNFZDaWdSSGJEZGg0MVlwRWd2SnpTZW5VVFdoNkhHdjU2MlJKSFhtMW1TRHNDR1IxOW95Z2dB?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 01:26",
+     "aid": "6126ab5db498"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "possible",
+   "occurred_date": "2026-12-28",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-28",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "위라이드, 서울전차 연락처·주소 등 개인정보 유출 우려",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “위라이드, 서울전차 연락처·주소 등 개인정보 유출 우려” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-28"
+  },
+  {
+   "id": "auto-2026-12-27-b4d2ca9e",
+   "org_name": "티맥스소프트",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27 22:04",
+   "sources": [
+    {
+     "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Fc1plbG15aHh0YTYyM1JJTFBFNGpoYUNaczlUbmw0VmRSUDFjYjY5a3dwSGpOY0lNQ3c3b3RvWEdOdmdFbDVPbW5Bc1pucnpOV0xINlU3S003S0cyQlcwSU5aLW9fU0JGdHg2cw?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 22:04",
+     "aid": "72a390913928"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-27",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-27",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-27"
+  },
+  {
+   "id": "auto-2026-12-26-658d3eb1",
+   "org_name": "카카오 자회사",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-27 21:55",
+   "sources": [
+    {
+     "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yUlpOQjVGX0lQSUdrdEJiZkhoU3o0THpYWmxwTDlaRFJXYU5qRlZrWmJxZU1uUEg4NHBJRDBrekhVekNHQU5CeUVwczlaTWltWlBhYnlHb1pSdXFjR0JiTVlaMmhpMmdhbjdfWg?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 21:55",
+     "aid": "bcdda4115a32"
+    },
+    {
+     "title": "[단독] 카카오 자회사 디케이테크인 또 해킹…스마트민원행정·마을방송 관리자 비밀번호 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBncllwakpOS3pIbkI0Rm9sTl9PUm80Qk1xT0c4QUxaOTc5WThkSFN0NmhyREpsZmVfd2QtNC1rdDNNZ0hxX2ZHNk55WTN5TDMxOWxzaGhFelJCaXRLb3F1bUlhTkFVSlQxQ1N6Sg?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 17:54",
+     "aid": "a87c8aea2f89"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-26",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-26",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-27"
   },
   {
@@ -15247,6 +15331,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-27"
+  },
+  {
+   "id": "auto-2026-12-27-8c6720de",
+   "org_name": "중수청",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27 17:52",
+   "sources": [
+    {
+     "title": "중수청, 법무부·한국거래소 등 5개 기관 해킹 사건 수사 착수",
+     "publisher": "미주중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xVXNNdmY1dzUtZXJPV2ZxUmtOU0lTSjdSc01fQV91T2lucnNPc1VUc0d5Mm5hdXlGejNScW9qbWJGV1ZMSVAxWHIxcUJmeUVCdmFTYURERkw2Vmg1NkpncFRB?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 17:52",
+     "aid": "48df51d3ea0d"
+    }
+   ],
+   "org_sector": "public",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-27",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-27",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "중수청, 법무부·한국거래소 등 5개 기관 해킹 사건 수사 착수",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “중수청, 법무부·한국거래소 등 5개 기관 해킹 사건 수사 착수” (미주중앙일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-27"
   },
   {
