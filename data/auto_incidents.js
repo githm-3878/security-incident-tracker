@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-27T05:47:24+09:00",
+ "generated_at": "2026-12-27T09:36:09+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -94,15 +94,23 @@ window.SIT_AUTO = {
      "published_date": "2026-12-26",
      "published_at": "2026-12-26 13:23",
      "aid": "685845ab588f"
+    },
+    {
+     "title": "디지서트, 이번엔 결제카드 정보 탈취 당해",
+     "publisher": "디일렉",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zajhTRTJMTUk3bTJjZEdORWZDY0dSTEI0NnhjX1JOMTRhM0RkYnBzbEN2dXBRN3N0cngzdmFYNklwMWllZDZLbkNDeTdDT0oxVHh3NW4xd2xrWmlzWVlpdHBXaV9GQQ?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 17:04",
+     "aid": "ea53ce71a63f"
     }
    ],
    "org_sector": "finance",
    "incident_type": "hacking",
    "pii": "possible",
-   "occurred_date": "2026-12-26",
+   "occurred_date": "2026-12-24",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-26",
+   "disclosed_date": "2026-12-24",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": 42000,
@@ -112,7 +120,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "넥시, 결제카드 해킹 확인…거래 4만2,000건서 CVV 코드 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “넥시, 결제카드 해킹 확인…거래 4만2,000건서 CVV 코드 유출” (CEO Economy). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “넥시, 결제카드 해킹 확인…거래 4만2,000건서 CVV 코드 유출” (CEO Economy). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-26"
   },
   {
@@ -2784,7 +2792,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함",
-   "description": "구글 뉴스에서 자동 수집한 보도 61건을 하나의 사고로 묶었습니다. 최신 보도: “현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 69건을 하나의 사고로 묶었습니다. 최신 보도: “현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-22"
   },
   {
@@ -13930,6 +13938,14 @@ window.SIT_AUTO = {
      "aid": "bf748992c48c"
     },
     {
+     "title": "네이버클라우드 공공용 NKS 뚫렸다…관리자 정보 유출에 경로 규명 주목",
+     "publisher": "파이낸셜포스트",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51aGNacGxqdE5IWmM5OHYyUm5EZDdhSHZDblI1YjVmRVhtS0doUjdLaXZ1WVVvekc1MmJOclJPNnpQRTNLQ1kzVDA5a0hrbXFMZjdaZ2JhNFV2UElqN1hGWFRiMDVsYmIxTThEY2lXRWVYNFhx?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 03:10",
+     "aid": "40d5214f22cd"
+    },
+    {
      "title": "네이버클라우드 해킹…민간·금융·공공 전체 고객 임시 인증키 무효화",
      "publisher": "디일렉",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zMnFScWJlaGROcC1BalVLd3BEamxfdGFrMlQ5R3FoeWFSU0xRWXJkV2J3dFlPRWdKNHREZHZkLUJhVWp2WmpYeGJlLTVYb3lyS0QxLW5UUzF0WTh5R0FZS3pmM3hOUQ?oc=5",
@@ -14114,7 +14130,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "네이버 클라우드 사이버공격 받아 고객사 정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 26건을 하나의 사고로 묶었습니다. 최신 보도: “네이버 클라우드 사이버공격 받아 고객사 정보 유출” (공정뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 27건을 하나의 사고로 묶었습니다. 최신 보도: “네이버 클라우드 사이버공격 받아 고객사 정보 유출” (공정뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-27"
   },
   {

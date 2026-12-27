@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-27T05:48:44+09:00",
+ "generated_at": "2026-12-27T09:37:28+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -5890,19 +5890,11 @@ window.SIT_TREND = {
     },
     {
      "org": "에브리존",
-     "date": "2026-11-07",
+     "date": "2026-11-06",
      "type": "ransomware",
      "pii": "none",
-     "title": "에브리존, AIS 2026서 ‘화이트디펜더’ 소개…랜섬웨어 실시간 차단부터 파일 복원까지",
+     "title": "에브리존, 리눅스 서버용 랜섬웨어 대응 솔루션 GS인증 1등급 획득",
      "dup": true
-    },
-    {
-     "org": "현대건설",
-     "date": "2026-11-07",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "[단독] 랜섬웨어 조직 메타인크립터, 현대건설·우신시스템 등 한국 기업 4곳 데이터 탈취 주장...조사 필요",
-     "dup": false
     },
     {
      "org": "대한치과위생사협회",
@@ -6142,14 +6134,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "JP모건·비자·마스터카드 협력업체 해킹…\"고객정보 일부 유출\"",
-     "dup": false
-    },
-    {
-     "org": "에이비엘바이오",
-     "date": "2026-11-21",
-     "type": "ransomware",
-     "pii": "possible",
-     "title": "[단독] 랜섬웨어 조직 에베레스트, 에이비엘바이오 해킹 주장…실제 유출 여부 조사해야",
      "dup": false
     },
     {
@@ -6489,7 +6473,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 73,
+   "count": 71,
    "pii": 50
   },
   "2026-12": {
@@ -6524,6 +6508,14 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
+     "dup": false
+    },
+    {
+     "org": "웅진씽크빅",
+     "date": "2026-12-05",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
      "dup": false
     },
     {
@@ -6659,7 +6651,7 @@ window.SIT_TREND = {
      "date": "2026-12-10",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "코웨이 해킹으로 고객 7만 8,000명 개인정보 유출…모바일 주문 시스템 인증 취약점 악용",
+     "title": "코웨이 고객 7만8천명 정보 유출…\"경로 즉각 차단·피해 예방\"",
      "dup": false
     },
     {
@@ -6791,14 +6783,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "엠로클라우드",
-     "date": "2026-12-14",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "[단독] 엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단”",
-     "dup": false
-    },
-    {
      "org": "본아이에프",
      "date": "2026-12-14",
      "type": "ransomware",
@@ -6927,14 +6911,6 @@ window.SIT_TREND = {
      "dup": true
     },
     {
-     "org": "중대사고시",
-     "date": "2026-12-18",
-     "type": "hacking",
-     "pii": "none",
-     "title": "중대사고시 '해커 무력화 협의체' 구성…해킹범죄 법정형 2배로",
-     "dup": false
-    },
-    {
      "org": "사이버보험",
      "date": "2026-12-18",
      "type": "hacking",
@@ -7015,6 +6991,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "중대사고시",
+     "date": "2026-12-18",
+     "type": "hacking",
+     "pii": "none",
+     "title": "중대사고시 '해커 무력화 협의체' 구성…해킹범죄 법정형 2배로",
+     "dup": false
+    },
+    {
      "org": "범정부",
      "date": "2026-12-18",
      "type": "hacking",
@@ -7031,19 +7015,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "지오이스트",
-     "date": "2026-12-18",
-     "type": "hacking",
-     "pii": "none",
-     "title": "[2026년 하반기 혁신상품 대상]지오이스트, AI 기반 침해사고 대응 솔루션 'ABSR V1.0'",
-     "dup": false
-    },
-    {
      "org": "영어시험",
      "date": "2026-12-19",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "영어시험 '텝스' 홈페이지 회원 개인정보 유출‥이름·전화번호·생년월일 등",
+     "dup": false
+    },
+    {
+     "org": "한컴위드",
+     "date": "2026-12-19",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
      "dup": false
     },
     {
@@ -7084,14 +7068,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "준오헤어, 고객 개인정보 유출…이름·연락처·주소 등 포함",
-     "dup": false
-    },
-    {
-     "org": "웅진씽크빅",
-     "date": "2026-12-20",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "웅진씽크빅, 또 개인정보 유출‥주민번호·아동 정보 등",
      "dup": false
     },
     {
@@ -7199,12 +7175,28 @@ window.SIT_TREND = {
      "dup": true
     },
     {
+     "org": "′스마트카라′",
+     "date": "2026-12-22",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "코웨이 이어 ′스마트카라′도 개인정보 유출…이번엔 AS 고객 정보",
+     "dup": false
+    },
+    {
      "org": "한국로렉스",
      "date": "2026-12-22",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "한국로렉스, 고객 개인정보 유출…본사 위탁 IT시스템 무단 접근",
      "dup": false
+    },
+    {
+     "org": "한전",
+     "date": "2026-12-22",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "[단독] 한전 해킹에 ‘비공개 군사 자료’ 400여 건 탈취…부대 도면 포함",
+     "dup": true
     },
     {
      "org": "이케아",
@@ -7287,14 +7279,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "한전",
-     "date": "2026-12-23",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "한전 \"지난달 해킹으로 비공개 군사정보 6건 유출\"",
-     "dup": true
-    },
-    {
      "org": "국방정보통신협회",
      "date": "2026-12-24",
      "type": "hacking",
@@ -7319,14 +7303,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "왓챠",
-     "date": "2026-12-24",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "왓챠, 694명 개인정보 유출... ‘크리덴셜 스터핑’에 회원 계정 무단 접속도",
-     "dup": false
-    },
-    {
      "org": "케이씨",
      "date": "2026-12-24",
      "type": "ransomware",
@@ -7340,6 +7316,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "possible",
      "title": "대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력사 개인정보 유출 가능성",
+     "dup": false
+    },
+    {
+     "org": "왓챠",
+     "date": "2026-12-24",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "왓챠, 외부 공격에 개인정보 유출…회원 695명 피해",
      "dup": false
     },
     {
@@ -7479,14 +7463,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "부산도시철",
-     "date": "2026-12-26",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "부산도시철도 모바일앱에서 개인정보 유출 의심돼 조사",
-     "dup": false
-    },
-    {
      "org": "카카오 자회사",
      "date": "2026-12-26",
      "type": "hacking",
@@ -7495,7 +7471,7 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 116,
+   "count": 115,
    "pii": 74
   }
  }
