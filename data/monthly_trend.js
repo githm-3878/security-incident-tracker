@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2026-12-27T23:28:35+09:00",
+ "generated_at": "2026-12-28T04:39:22+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -6433,19 +6433,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "계명대",
-     "date": "2026-11-30",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "계명대 서버 해킹…2만여 명 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "에프앤가이드",
      "date": "2026-11-30",
      "type": "hacking",
      "pii": "confirmed",
      "title": "에프앤가이드도 해킹 피해 정황…회원사 정보 유출 조사 중",
+     "dup": false
+    },
+    {
+     "org": "계명대",
+     "date": "2026-11-30",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "계명대 서버 해킹…2만여 명 개인정보 유출",
      "dup": false
     },
     {
@@ -6500,14 +6500,6 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
-     "dup": false
-    },
-    {
-     "org": "웅진씽크빅",
-     "date": "2026-12-05",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
      "dup": false
     },
     {
@@ -6635,7 +6627,7 @@ window.SIT_TREND = {
      "date": "2026-12-10",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "코웨이 고객 7만8천명 정보 유출…\"경로 즉각 차단·피해 예방\"",
+     "title": "코웨이 해킹으로 고객 7만 8,000명 개인정보 유출…모바일 주문 시스템 인증 취약점 악용",
      "dup": false
     },
     {
@@ -6687,19 +6679,19 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "풀무원",
-     "date": "2026-12-12",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "풀무원, 고객 개인정보 유출... ‘공동현관 비밀번호’도",
-     "dup": false
-    },
-    {
      "org": "소개팅",
      "date": "2026-12-12",
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "소개팅 앱 아만다, 가입한 적 없는 비회원 개인정보까지 유출 확인",
+     "dup": false
+    },
+    {
+     "org": "풀무원",
+     "date": "2026-12-12",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "풀무원, 고객 개인정보 유출... ‘공동현관 비밀번호’도",
      "dup": false
     },
     {
@@ -6796,14 +6788,6 @@ window.SIT_TREND = {
      "type": "privacy_leak",
      "pii": "confirmed",
      "title": "한미사이언스 개인정보 유출…의사면허번호 포함",
-     "dup": false
-    },
-    {
-     "org": "KCC정보통신",
-     "date": "2026-12-15",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "KCC정보통신·한싹도 랜섬웨어 명단에…보안 솔루션 업체 피해 여부 촉각",
      "dup": false
     },
     {
@@ -6911,14 +6895,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "상상인플러스저축銀",
-     "date": "2026-12-18",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "상상인플러스저축銀, 해킹으로 고객 개인정보 유출",
-     "dup": false
-    },
-    {
      "org": "골프존클라우드",
      "date": "2026-12-18",
      "type": "hacking",
@@ -6927,9 +6903,17 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "상상인플러스저축은행",
+     "date": "2026-12-18",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "상상인플러스저축은행, 또 개인정보 유출…통장 비밀번호까지",
+     "dup": false
+    },
+    {
      "org": "포스코이앤씨",
      "date": "2026-12-18",
-     "type": "privacy_leak",
+     "type": "hacking",
      "pii": "confirmed",
      "title": "[단독] 포스코이앤씨 개인정보 유출... ‘더샵’ 홈페이지 접속 불가",
      "dup": false
@@ -7033,7 +7017,7 @@ window.SIT_TREND = {
     {
      "org": "준오헤어",
      "date": "2026-12-20",
-     "type": "privacy_leak",
+     "type": "hacking",
      "pii": "confirmed",
      "title": "준오헤어, 고객 개인정보 유출…이름·연락처·주소 등 포함",
      "dup": false
@@ -7060,6 +7044,14 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "케르베르 이어 매트릭스 랜섬웨어도 귀환! 웹 통해 피해 확산",
+     "dup": false
+    },
+    {
+     "org": "웅진씽크빅",
+     "date": "2026-12-21",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "웅진씽크빅 해킹 피해 확산…개인정보 유출 시스템 10곳 추가",
      "dup": false
     },
     {
@@ -7143,6 +7135,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "한전",
+     "date": "2026-12-22",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "[단독] 한전 해킹에 ‘비공개 군사 자료’ 400여 건 탈취…부대 도면 포함",
+     "dup": true
+    },
+    {
      "org": "국립국제교육원",
      "date": "2026-12-22",
      "type": "hacking",
@@ -7172,14 +7172,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "[밴쿠버 조선일보]앨버타주, 사이버 공격으로 수십만 명 개인 정보 유출 | 밴쿠버 뉴스",
-     "dup": false
-    },
-    {
-     "org": "캔자스주",
-     "date": "2026-12-23",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "캔자스주, AI發 사이버공격에 실업급여 시스템 뚫려… 비상사태 선포",
      "dup": false
     },
     {
@@ -7231,20 +7223,12 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "프랑스",
+     "org": "캔자스",
      "date": "2026-12-23",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "프랑스서 해킹 공격 계속…기자 3만5000명 개인정보 유출",
+     "title": "캔자스, AI 사이버공격에 재난사태 선포…실업수당 신청자 정보 유출",
      "dup": false
-    },
-    {
-     "org": "한전",
-     "date": "2026-12-23",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "한전 \"지난달 해킹으로 비공개 군사정보 6건 유출\"",
-     "dup": true
     },
     {
      "org": "에버노드",
@@ -7275,7 +7259,7 @@ window.SIT_TREND = {
      "date": "2026-12-24",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "은행연합회도 해킹 피해…대출모집인 5만9000여명 개인정보 유출",
+     "title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출",
      "dup": false
     },
     {
@@ -7284,14 +7268,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "왓챠, 694명 개인정보 유출... ‘크리덴셜 스터핑’에 회원 계정 무단 접속도",
-     "dup": false
-    },
-    {
-     "org": "케이씨",
-     "date": "2026-12-24",
-     "type": "ransomware",
-     "pii": "possible",
-     "title": "케이씨, 업무 시스템 랜섬웨어 감염···로그인 ID·비밀번호 등 유출",
      "dup": false
     },
     {
@@ -7431,6 +7407,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "부산도시철",
+     "date": "2026-12-26",
+     "type": "misconfig",
+     "pii": "confirmed",
+     "title": "부산도시철도 모바일앱에서 개인정보 유출 의심돼 조사",
+     "dup": false
+    },
+    {
      "org": "카카오 자회사",
      "date": "2026-12-26",
      "type": "hacking",
@@ -7444,14 +7428,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "오리온, 외부 공격에 협력사ㆍ임직원 개인정보 2440건 유출",
-     "dup": false
-    },
-    {
-     "org": "부산도시철",
-     "date": "2026-12-27",
-     "type": "misconfig",
-     "pii": "confirmed",
-     "title": "부산도시철도 앱 개인정보 유출 의심... 이름·전화번호 등 노출 가능성",
      "dup": false
     },
     {
@@ -7495,8 +7471,8 @@ window.SIT_TREND = {
      "dup": false
     }
    ],
-   "count": 119,
-   "pii": 84
+   "count": 116,
+   "pii": 83
   }
  }
 };
