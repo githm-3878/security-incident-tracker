@@ -1,8 +1,444 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-30T23:05:01+09:00",
+ "generated_at": "2026-12-31T05:43:30+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
+  {
+   "id": "auto-2026-12-24-f442fa46",
+   "org_name": "글로우픽",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-31 03:50",
+   "sources": [
+    {
+     "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMDZhSGNPWnViSTdSeWYxS0NKRjNCdlBIclJfWlptUV81S0JUTTQ1WEdZVERIWVF1ZDhkdm1PSmNveU1JQjJDck9wVUFxUDJ1M2V3NXl3RGU4NzA1Mm9iNXZMSHdneTZYM0xLZA?oc=5",
+     "published_date": "2026-12-31",
+     "published_at": "2026-12-31 03:50",
+     "aid": "2f0279cb44ea"
+    },
+    {
+     "title": "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jTDRSOWtkeHdLZXI2N0Fub29qUGVuZTNFNEgyR1JEdDZad0dxUFdSTElMZ01sQVVGSGNKQ09QNm53bDN4SG9UMUhDOXJfV01nbjZTdWs5NnV3NVRCQWdWNEE4LVYxcVYwektXbw?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 20:25",
+     "aid": "cab05ae5c5a0"
+    },
+    {
+     "title": "글로우픽, 회원 계정 117만개 개인정보 유출⋯44일 만에 인지",
+     "publisher": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mQVVQdFZod0diNW0zMEk4dzJFaEtlTUxDQ0JrRUowLUNNWjdsMERKdjFlMFdzeEhteTlaRWJDOHJ5VkpOZUxsSzVKaGppdHlJdkI1dQ?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 19:49",
+     "aid": "8397cdd3d567"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-24",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-24",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 134000,
+   "leak_unit": "명",
+   "leak_estimate": true,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-31). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
+   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-31"
+  },
+  {
+   "id": "auto-2026-12-28-f5fbc407",
+   "org_name": "교보증권",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-30 21:29",
+   "sources": [
+    {
+     "title": "교보증권, 외부 IP 비정상 접근으로 고객 992명 정보 유출",
+     "publisher": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CQXh3NXFFOFZCQndrV29YZVRGU2R6NVBzcDc1aWJlQUVsMEZjWk5rSXVuamd0R1dGQVlaQ3pkRk51X09SX2tqbUVxaDh6ck1FVVZmTnFuQjF6SG1WYWZlVHYzSHdNT0FvOHZz?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 21:29",
+     "aid": "f94d55930ebe"
+    },
+    {
+     "title": "교보증권도 해킹 뚫렸다…고객·임직원 992명 정보유출",
+     "publisher": "대한경제",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXFkZzMtNmdITVFIYUtYRGtYcFN0VUJlRHBWTW9aS3BvNVlKMGNQUXcwRnp5UFlnaGFpZFRsTmhVb3hmWFBtSVJxN0k5dm5kM2I4Vkhzd09KVmtPWWlsdmhpNWdlN3dpM1hRUGJQTGxhVld4aGxaRHFISjd5MXU0dkJSR21jUQ?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 16:45",
+     "aid": "9169d179c6a9"
+    },
+    {
+     "title": "교보증권까지 뚫린 ‘도미노 해킹’…AI 서비스 경쟁 혈안 속 보안은 '뒷전'",
+     "publisher": "센트럴경제",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5UW5fb0xNa2pHQzR6bHIzSHdGQlVYOXJHb1c1YjNJMWlZLXlKVlFRdEJzakpJOWNkNGdCaXJpeUp1ZEN5OVF2R0pRV2E2SktMWFMzQzlUSHFHenBJSExHcjhpTE01OEXSAWpBVV95cUxNSFptUEM3bDV6aXhTNnlwbGNpV3hkbUQ0dmFtM2dPWmZaTUxaaWEzcE9obXg4MWQtVW1vZkZYWFE0Sk50eHBrZHVHM2hlT3hrTkZ6Ujg3V0kwSk4yRWN2TE9yX1RCdEg4Z1dB?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 14:44",
+     "aid": "3418c34e1f8b"
+    },
+    {
+     "title": "교보증권, 해킹피해…고객·임직원 992명 개인정보 유출",
+     "publisher": "딜사이트",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EdDQ1eU1fd3RmUTVCd0ZaSmFqRmx1bEhibEJSVno2LXlHZWlRR1BNcHZPOHNvVDMyT0FnN3FMV0pZZ3Nja0xBUGthMnBPa1U?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 14:02",
+     "aid": "812bd6a29e03"
+    },
+    {
+     "title": "교보증권, 해킹 당해 고객·임직원 992명 개인정보 유출…14시간여 만에 인지",
+     "publisher": "뉴스워커",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ncHJqTExFMVJZSG1jU3hQZk83YU1tQlF5S2FnQXFEYnNYQnZadFNtVDB4WDlvZ1JYcEVyUHFrYms1RnJSY2FQNlNxblpKUWFaX0tSUy02N215MFAxdzVNQ0ZJOGpLeFNJa3I3SWhJdEnSAXRBVV95cUxNMGJZRlJrTnh6WmFHRXFTSkhNaElLRWRYaFNaaEVxTy1QOXBjUjI1OXVVQTlid3kxRXVvZkNvRnZQa09raHpqMTBZYWZUSkNUSWN1cks2b3Jlbm1aVjUyQ2ROc0NpM3AwTlgwTmN6NXd0VDNCUQ?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 11:08",
+     "aid": "b1e1a6281f3b"
+    },
+    {
+     "title": "“해킹 발생 14시간30분 뒤에야 인지”…교보증권, 고객·임직원 992명 정보 유출",
+     "publisher": "디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LV21uckJweXBpcFVpa1hzMjluU19kSXFUMlAzTFhXWEtxaUpoR3VlVC1LQlI2UTVuUmtWMU9zZUtpTUJxenpTLWl6aE9qd1BHZWxEQzVRNDRQRnZuWjdLMzlHNXU?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 10:31",
+     "aid": "905e04e4df81"
+    },
+    {
+     "title": "이석기 교보증권 대표, 고객 857명·임직원 135명 정보 유출",
+     "publisher": "CEO저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BMG9UaWFkeXBpYWVBZ2JnQUxvSk11RGUyQmpnbmhKb2NZZ0ZUOG03RU5qdldjelhXZ1RZQTFwd1JGNDdKRlNQMVQ0OTg0ZlBVRjd1VUFqTTU5NDFHOUZMbGdXMWFyYknSAWtBVV95cUxQX1ZsMkFxZkZOMkFIb1ZqYzlUSFZfVWdwaFA0cDM4NUFjRnNKbVFucWlHeUhXdW5ITmh1aUozRU9jMDlZRTMtaS1WY1J5N3M4dDNneXNMZm81RlVISmhUTGtlNkNVZVpTTngzUQ?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 10:21",
+     "aid": "53622a989b5b"
+    },
+    {
+     "title": "교보증권도 해킹 사고···고객·임직원 개인정보 유출",
+     "publisher": "증권경제신문",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BRHVua0Q1aW45QWlram9FX1VkbGt4bVFFV1dQbENkV0t0QWpqaERHa1lHeGpnSjI5ZnR2Vmg2a3dhRDAzSkNxdTBlVEp5Uk1FdnlZQWVNejktYll0WDVUZEFaODZwN1JnT2IteVdJb2ZVUDTSAXZBVV95cUxQangyZlVEUXJtXzRCaVU2bzZxQlRQQ3BOQ19CM1Ywc3lhRWhXS1d5eTFjZFdiWEplLVphelVqQnJ5aDhyU0oxTUdjZndCekZPSFVacHM2RlNxQjUteXFRTlBUaVJKeUpyd3lDSFUwYzZUS2wxR0pn?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 08:58",
+     "aid": "320c9b7487d1"
+    },
+    {
+     "title": "증권가로 확산하는 해킹 피해… 교보증권도 992명 개인정보 유출",
+     "publisher": "비즈트리뷴",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZSFpmazU3ZTJsU292M19vQzRSa0FPbHpwRmVqRGNhWmpEVFZUWGtYeVlub2tiTV9sQUUxQ05mTVBJaExGandiaW1ybTBUYjFOWFQyNE0xSVRNcDBFRHN3amxRZy00dmt1cjh0WE1RVnY?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 08:51",
+     "aid": "00a5f880f333"
+    },
+    {
+     "title": "교보증권도 해킹 피해…고객 857명 개인정보 유출",
+     "publisher": "한스경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4NWgtVnRoX002N2c4SUtiTTR0Q1Z5XzVlVVdmNUVfM2Rfem5CVUV3dlh1bTlyQk5QRFZydXM5d2FISVRka2JEaU5DZ0pWV2dfRDZtek0ta2FGM2N0eTNOU0NKQ3lzOTdoaGsw0gFvQVVfeXFMT3I3eTFwUUVIZDlkZG9VTjVibEhnZzRKeFpPSDRjTmV0RDlEeE92emhHM25xUkJoOGF3WWpFdnpRR1NqdmFNYWVvLTJFUjdrMmRRUkRkcDczSzI4NTQ5blU1QlhlRXpSeEx0TExwOEM4?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 23:25",
+     "aid": "6b2bdfcde5bb"
+    },
+    {
+     "title": "교보증권, 992명 개인정보 유출",
+     "publisher": "톱스타뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CbVgycXphWURHNUxoTFNGc2FEQ3MxME84SWRaN1ZNYS1LdldCak9ZU1JoNVhKaHJVUUh1N1VPRTk1clZSQlkzQ3JDNUZsMjJjbUhTWmZ1aVRnVU52ellhV21IMWtHTlpKRkw4alZmMGlaZw?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 22:36",
+     "aid": "14733273a9db"
+    },
+    {
+     "title": "교보증권도 개인정보 유출…고객·임직원 992명",
+     "publisher": "코리아리포트",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PSnlPcDFoUkFhR1Q4b01oNUlSdEx0Z21DaldsQ1AtTXE4SmM1N3Jybi1jVGxza0ZXZFB1bWt2bTR0MnNxNktpeFN0OURlRDFjNWhFRWhfVGVKaXYwR2o3WjNmV195ZGEzdUQzMXk4Z2E?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 21:24",
+     "aid": "67ec4190607f"
+    },
+    {
+     "title": "교보증권 해킹으로 고객·임직원 992명 개인정보 유출… 비로그인 조회 서비스 뚫려",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1Q2t4QzhTazFBbjFmMXNodkV0NzhKTGdzQzI0NXY2ME40eHZGTTRBWlUzblZqZVBlbDVROTZwZWF6TEhwNi1DZklycFd4TEZSeWJtdW1PMDJ6YmZ6VWdZcjRwR2k1eGxfQUVV?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 20:31",
+     "aid": "c3cf6f7c540c"
+    },
+    {
+     "title": "교보증권도 뚫렸다… 고객·임직원 992명 개인정보 유출",
+     "publisher": "S저널",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FLWplM3h1cDFXcTNLYmdzNXU3dW1VTHh3QUs0UHFQS19xaTdLYk42X2hITEhLNERIbXNyMWhRMEJMQml3NlFEUkphOVpaSWdxMDF4U0dMZUkzZ25QN29PdU5Zc0RZTS1Bamh1dDFn?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 19:44",
+     "aid": "6fb5d03115f1"
+    },
+    {
+     "title": "교보증권 고객 857명 정보 유출…비로그인 서비스 외부 접근 확인",
+     "publisher": "뉴시안",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjZmJuTmp2cE5HZ1FIS0U1LUVfNG1pV2t4bmF6YWlua19QeHVkalFhNkJtY0NkblRLeHdrQm9ISEs3Z2JOV1F5bndBekFoREFaLVNmVnJPdXN0WG1jZG9MTWhlMWtfLWpCV2E4eQ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 19:22",
+     "aid": "5b2ad81ed5f1"
+    },
+    {
+     "title": "교보증권도 개인정보 유출...고객·임직원 992명 피해",
+     "publisher": "디지털투데이",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2TFhaclBvOWtEanh2MXhLaUdvUjlhMU9ISW9fbENvRmNDZEtoaUJFQ2ZRMVlWbWJHRTQ1SmhCWElHV1p3YVNhOVhtVEVTQVZjUlo5SlRZMEdkaTVLOFN5SmhKVjN2ZHM2eWVEeGI0MTBIb0U?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 19:14",
+     "aid": "689ae7d5a835"
+    },
+    {
+     "title": "교보증권도 해킹…비로그인 조회 서비스 통해 고객·임직원 992명 개인정보 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1veEFEWmFZTF9oT29VVWRVT2p0c3JzV0VsOFJXMXhfTU5ZZGM3ZG5wRFZmaEFkYWVXdXY0YlpiNkQwVXNwNlpfRUFFZFJXWTczMExqME5ma1VBRUpOZEpkcDBOa2I2eDNNR1VucA?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 18:23",
+     "aid": "6ddddf4a6f68"
+    },
+    {
+     "title": "교보증권도 해킹 사고…고객·임직원 992명 개인정보 유출",
+     "publisher": "청년일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wZFVHcld6WEFoSVhGeE5MU0djLVdfZWZkck00V3BEa202QXY0WVRxcTU3QVUzX1VLb1luTXFDNzF4Smp2dnBkNzhvMFFsWk81S2hjM1dKOEFWaWlVWlpybUJoNFJENzA?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 18:20",
+     "aid": "28c8dd1259bd"
+    },
+    {
+     "title": "교보증권도 뚫렸다…고객 857명 개인정보 유출",
+     "publisher": "메디컬투데이",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vcTZOYTRJbUR6MVpiZ0pZV0trYVlwZFRrN2IwQVpEVjhqWGNaSkEyYlV1YlI5MkY3QVJ5ck5uVG10NFpVSWdkZnpudV9abFc2cUtTeTVFbFRablluNVpESHhnV2JmTzh1ZGJqVw?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 18:16",
+     "aid": "ad7d5e5f5348"
+    },
+    {
+     "title": "교보증권 해킹 발생…\"고객·임직원 992명 정보 유출\"",
+     "publisher": "한국금융신문",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vek9NRl9vWEZISjZmRmxucTd4bnhkNE5FZGJmWnZ6OU54OUNDbVJLTWE5VG5aNFVzbDJHTU1VUnNJYTl4MWdtWV9YVF9hY0NsdUVCUVRDb1RmYng5YWFOVWNUNW4zTVIzUmFVNnR2OTRzN0x2aVdUM1lLeU4?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 17:56",
+     "aid": "ae6547233c52"
+    },
+    {
+     "title": "교보증권도 해킹에 고객·임직원 992명 정보 유출...금융업계 피해 확산",
+     "publisher": "더퍼블릭",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoU1JQLTFTMGduWVJQSGFoYS0xOWR5VDhuRWUwT0JsUXNaS2d5a2x3VVZnSGtwOUtQZXJsSU8zZ1FnN3JEcWFZZnBxT0ZKTGhQZ2FTMXVRc3hYVHV6cm81TDloTEgzYldGdXlv0gFvQVVfeXFMUHplRWJTOFlFOExza1A3SnNnRno5NjBHenZTOERhQ1VrVEFLLXRqRUlnRzdSc3YtTGxDNmhURHJFY2UyUHpPRmFNSzl6TzFLSmRSdm5VTVJwT0twM2x4UFFlcmpTN1QtMFZFdDVmN0tv?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 17:48",
+     "aid": "172d4f7242b5"
+    },
+    {
+     "title": "교보증권도 해킹에 뚫렸다···고객·임직원 992명 정보 유출",
+     "publisher": "뉴스웨이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GU2JHd3pUOW03NDV6bnk0YlJRS2NrYmpFMC1YODRCcTNxNG1oVG4wWVpsZmFoc2VMcnhDVmU2RDN0eXBXeXpWNWxxZGI4TzNmUzVRYXFmbHNkQmFHTW1xS3lVRFByYjc5eHc?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 17:45",
+     "aid": "90adbd195d17"
+    },
+    {
+     "title": "교보증권도 해킹 공격으로 고객·임직원 992명 정보 유출",
+     "publisher": "금융소비자뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YdnItcWtfcUFqYkJ2NXA2cThDa3ZkeS1yd1hCckE2bEVYVllNV1BTZFc3YURKNEJOSFRhRmJSbjVtWUhDdERjbkpURmNOOVo2STduMG1JeTl3eXdrQThDOURnVWd3MzQxSFE?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 17:42",
+     "aid": "d0faca540322"
+    },
+    {
+     "title": "교보증권 홈페이지 해킹…고객·임직원 992명 개인정보 유출",
+     "publisher": "인더스트리뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rNmgya294cjA1Wk1kaU9IbGpWRnU0MXBLZmU3V2Jrcm9kaVVnSUJkdVBzbWFJMG5DWTBReFJuVWhSaFdpM1lQaEl4aUxqQlRWbzdFZ3lvVlp6emNVUVhIQnNCZkJSTU9TdXpaUkQwaTRjQQ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 17:41",
+     "aid": "260a9cd8d978"
+    },
+    {
+     "title": "교보증권도 해킹에 고객·임직원 992명 정보 유출…증권가 보안 우려",
+     "publisher": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWVV5MUJtQjVpRjlVblJTRm5vbUtKb2hZUTVlSzVvZzBwREhUWU4ySEM1R3BKQmhuRnRyWFV6aGc2TzhWM2UwQ2NIdllwdG5UbGc4SDFWMXFRYmJhbzZHTDJ3MmtlNzl5S3otcWs4ejl5bTBlMWxyZ3pySzFEa1FvNw?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 17:35",
+     "aid": "d04473133eeb"
+    },
+    {
+     "title": "교보증권도 해킹 피해…고객·임직원 992명 개인정보 유출",
+     "publisher": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSndtMEh1ZlozSXBJT1RhcDdFU3lmT3NNaF93bmtmdXJReVNKSnZUSnpPRWgwZWRaTVJkMzVfU3I5blliTG9WLXlGdkVHbkVUWU81aXg5dzJmRXhyZ2lQY1FQdXRNZXVCelU2ZU1EN0xVaUs5MWZ5VDRob2ItMmxzX2ktVFBtWVls0gGcAUFVX3lxTE5aTGRhYUZ4akdxSDhYM244RGJ4V2lSa2FScFh3M0hIdm16cEtWUnZtNm5OY2szQ2F4ck81RHB1dVBOVDdCelEzd253V1FWUnc4OFJONWZCZ0NoTnhIdjJuamxVZXFDb1l1WVRILW9SbXZrWDdGbXVBckVwUi00YTVEZHc3R3RvQmI5b3FhTW91M21CRlhzRVJidkpXXw?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 17:31",
+     "aid": "3fbdcad8fbc7"
+    },
+    {
+     "title": "금융권 해킹 피해 또 터졌다…교보증권 고객·임직원 992명 개인정보 유출",
+     "publisher": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jRXNaOTdYTEhlcEs1VWF1VkVkS2xhNC0zRGZfUGU3QXJtQlFrY2NLLUdtLVdpNzJwVEJnMVZIekI3LUV0WFpxQzFzMGk2VmRkMEhYLUpn?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 17:29",
+     "aid": "8c4bf02d5043"
+    },
+    {
+     "title": "교보증권, 해킹 피해⋯고객·임직원 992명 정보 유출",
+     "publisher": "아이뉴스24",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NNUNzWWJ3V2dNR3pyRnlQRnFtS1AxQUY3UjI5RzZXbGhvQk9ac1BuNndXd0ZFSGdvcUo0cXh3RHBLdGEwQk43RHFITQ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 17:25",
+     "aid": "842868896538"
+    },
+    {
+     "title": "교보증권, 성탄절 해킹 피해…고객·임직원 992명 정보 유출",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ySUI3cy01b1ZnRjZ4eWpkUC1vRHIwc1YzN3VCN0FEeWMxbFNka09BZHlmbnQ2T0Z6NXR0S3Jkb1JsXzk5TW5qOTdyUmxvM1ZIaXd1YWRVZ3E2LVBNbmF2QkNheFI2clk?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 17:19",
+     "aid": "216aa4c98d80"
+    },
+    {
+     "title": "교보증권도 해킹 피해…고객·임직원 992명 정보 유출",
+     "publisher": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44NWRHV0ZwS0xjTjdmZWJYZGdpWmwyZEhpekRabTUxT3U5VTdHa2pUdmpQSHNfSXliZ1F1ZGdETDBia1hRRGtfVXJtXzZNQQ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 17:02",
+     "aid": "0ea454928f9c"
+    },
+    {
+     "title": "교보증권 개인정보 유출…고객·임직원 992명 피해",
+     "publisher": "뉴스저널리즘",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RaEZ4WWkxR19nS085OGxERXJEYmNPX3JEaWxBSm5hMHVDN3BuMklBZGhwbDNsRFp5a3c3Szh4aUlXZ0R3cVU2NTFadUhlNG80VmZKUWswRFctblVsZUUtUXFLdzVLUkNFbnNJ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 17:02",
+     "aid": "c3b198e4de5c"
+    },
+    {
+     "title": "교보증권서 고객·임직원 992명 정보 유출...외부 IP 공격",
+     "publisher": "이지경제",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yWmFMRk5fY0NCQUxMWjRCcy1jQjhLZEpHcEl4RnZTNGxJUmJvbmFPM2VpZW5xaXdqc0xvcHlZZ0RjODZQZkZQVmVpVkt0Vk82cGpCTmFPaXBFUDI5dUZmUG9lRGdDOThaWWF6UXpR?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 16:48",
+     "aid": "2f6592886441"
+    },
+    {
+     "title": "교보증권, 홈페이지 비로그인 조회 서비스 통해 992명 개인정보 유출",
+     "publisher": "메트로신문",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZeEhhWllqRkhSNWdlcXhHYmhOOXlIN2FKbHd3MDFJQU1XcWlaNzlqak1xRlRRVXZEYW1tNTRleC1QTmUyVVRpUndhMk9halBBMnNfTkRDb1J2RnIwM2E1QQ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 16:47",
+     "aid": "8c0d03650ab5"
+    },
+    {
+     "title": "교보증권, 고객·임직원 992명 개인정보 유출",
+     "publisher": "PRESS9",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DbzA1UjIxWXN0RThwYkloTlBlWmFwdEJwZ0I3cEoyM3oyZmFQbG1hWEZNMkNyVTY5bjg3TU13UmU3dTlOTmJhVGNBaE5Oa2RaamRNY3djOFR5MGRDMkxQZ09DTzRldw?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 16:44",
+     "aid": "3ee1412ec647"
+    },
+    {
+     "title": "교보증권, 외부 비정상 접속에 개인정보 유출…고객 857명·임직원 135명",
+     "publisher": "FETV",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZZnNWWEU2dUZraW9PTW0tVU40NHd1NnNVd193UzJURWh6WjY5dzRkY3VYTUxtbG10czYxYWd0bkVrX1JOX21CSGI3SDhlNkozSllnZEdoRE8xWWF1aVJmcU54M2lOUDlZ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 16:41",
+     "aid": "7cf451bd9c3b"
+    },
+    {
+     "title": "교보증권, 크리스마스에 해킹침해사고..992명 정보 유출",
+     "publisher": "스마트투데이",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CU3hRQWRsYjJYMnZmLWFhZ0FGcG5SZ2tkNjNlSmpiaW1JT29LT2NHcWVETWpBZHAyNVNqTUNyWDl4ZHNxcGMxNFhGZE93WGlnWVBGRElma0JxaS1nRjE4?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 16:40",
+     "aid": "cefc26363a24"
+    },
+    {
+     "title": "교보증권도 해킹 피해, 992명 정보 유출···'비로그인 조회' 뚫려",
+     "publisher": "서울파이낸스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BZzRkYVFqOGQxV3FrSU83YTJPMHk1UlM1djBPNVFrWDNJdENBMFpWT2h5aXA5QWdRbFBFM1BGbDRoc0RfTGdfbHJCMm1zQ19nT19vcllPMnZSVUR2VFNaTkpoWFpRSGlJLVE?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 16:37",
+     "aid": "3c02c7ef195b"
+    },
+    {
+     "title": "금융투자업계 잇단 해킹…교보증권서 992명 정보 유출",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnYk55bnVfdTRyRF9nSFJ6VV9DNmJFRzVvR0YzaS1jdVBMWlp3U2d5Nk1UZXIzdXp3VTlNbXdNRUhOTlg1WWRiUVVGcw?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 16:37",
+     "aid": "9a45d39d96fa"
+    },
+    {
+     "title": "교보증권도 해킹...고객·임직원 992명 정보 유출",
+     "publisher": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWVVhRi1ha1h2SG50V1JMdHlScVB2bnkzQ3duXzlYb1dhaXAtWHREb2p3ODk5SnRzX2w0Q3FTZHFMaHFkdVJfWk5yYV8zMXpYVHpqOV9kZmw1MnlPQldsSHN5Vlk5aUI4SEFsQ0k1bHZ1Rmhnb0w5Nng3VnhIT1A4Y0w0M2hRMzBjUEtCNDJn?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 16:29",
+     "aid": "647c9f6f4fcc"
+    },
+    {
+     "title": "교보증권, 비로그인 조회 서비스서 해킹 피해…992명 정보 유출",
+     "publisher": "https://www.ppss.kr/",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80WjlWUFctRG1zVFozVm1DSDdRWE82cWpPS0Jmc2xpb0xla1E1Zy1haG5na1pkM3VSWnYxMTM5Z25iOFVaaE5VRzMxSFpPV1ZiOEoxVGVsWVU2UUFIQXhEeFNSc0Y?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 16:29",
+     "aid": "f74c797f018d"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-28",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-28",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 992,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (보안뉴스 2026-12-30). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "교보증권, 외부 IP 비정상 접근으로 고객 992명 정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 48건을 하나의 사고로 묶었습니다. 최신 보도: “교보증권, 외부 IP 비정상 접근으로 고객 992명 정보 유출” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-30-c825752a",
+   "org_name": "출입국",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30 18:54",
+   "sources": [
+    {
+     "title": "출입국 홈페이지 사이버공격…개인정보 39만8천건 유출 추정",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ibmFaMHRIbTZOajNQaTNjUW9EMEdMN0NkcVFyQXc5VkFhUVpsTEdBWnhjUWtod0kwZGVKeS0xMkluUVNveFQ3aEJZNA?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 18:54",
+     "aid": "c7d790464ee1"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 398000,
+   "leak_unit": "건",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (재경일보 2026-12-30). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "출입국 홈페이지 사이버공격…개인정보 39만8천건 유출 추정",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “출입국 홈페이지 사이버공격…개인정보 39만8천건 유출 추정” (재경일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
   {
    "id": "auto-2026-12-30-0c4d7932",
    "org_name": "네오위즈",
@@ -604,7 +1040,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "“해킹 징후 감지하고도 뚫렸다”…우리은행, 서비스 중단까지 무려 7시간",
-   "description": "구글 뉴스에서 자동 수집한 보도 43건을 하나의 사고로 묶었습니다. 최신 보도: ““해킹 징후 감지하고도 뚫렸다”…우리은행, 서비스 중단까지 무려 7시간” (디지털데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: ““해킹 징후 감지하고도 뚫렸다”…우리은행, 서비스 중단까지 무려 7시간” (디지털데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-30"
   },
   {
@@ -1284,50 +1720,6 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-29"
   },
   {
-   "id": "auto-2026-12-24-f442fa46",
-   "org_name": "글로우픽",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29 20:25",
-   "sources": [
-    {
-     "title": "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jTDRSOWtkeHdLZXI2N0Fub29qUGVuZTNFNEgyR1JEdDZad0dxUFdSTElMZ01sQVVGSGNKQ09QNm53bDN4SG9UMUhDOXJfV01nbjZTdWs5NnV3NVRCQWdWNEE4LVYxcVYwektXbw?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 20:25",
-     "aid": "cab05ae5c5a0"
-    },
-    {
-     "title": "글로우픽, 회원 계정 117만개 개인정보 유출⋯44일 만에 인지",
-     "publisher": "이투데이",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mQVVQdFZod0diNW0zMEk4dzJFaEtlTUxDQ0JrRUowLUNNWjdsMERKdjFlMFdzeEhteTlaRWJDOHJ5VkpOZUxsSzVKaGppdHlJdkI1dQ?oc=5",
-     "published_date": "2026-12-24",
-     "published_at": "2026-12-24 19:49",
-     "aid": "8397cdd3d567"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-24",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-24",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 83858,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-29). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-29"
-  },
-  {
    "id": "auto-2026-12-29-cba3612b",
    "org_name": "여권번호",
    "org_subsector": null,
@@ -1485,354 +1877,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "동원·오뚜기·팔도·매일유업·삼양사…콜센터 위탁사 해킹에 고객정보 유출(종합)",
    "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “동원·오뚜기·팔도·매일유업·삼양사…콜센터 위탁사 해킹에 고객정보 유출(종합)” (뉴시스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-29"
-  },
-  {
-   "id": "auto-2026-12-28-f5fbc407",
-   "org_name": "교보증권",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29 16:45",
-   "sources": [
-    {
-     "title": "교보증권도 해킹 뚫렸다…고객·임직원 992명 정보유출",
-     "publisher": "대한경제",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXFkZzMtNmdITVFIYUtYRGtYcFN0VUJlRHBWTW9aS3BvNVlKMGNQUXcwRnp5UFlnaGFpZFRsTmhVb3hmWFBtSVJxN0k5dm5kM2I4Vkhzd09KVmtPWWlsdmhpNWdlN3dpM1hRUGJQTGxhVld4aGxaRHFISjd5MXU0dkJSR21jUQ?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 16:45",
-     "aid": "9169d179c6a9"
-    },
-    {
-     "title": "교보증권까지 뚫린 ‘도미노 해킹’…AI 서비스 경쟁 혈안 속 보안은 '뒷전'",
-     "publisher": "센트럴경제",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5UW5fb0xNa2pHQzR6bHIzSHdGQlVYOXJHb1c1YjNJMWlZLXlKVlFRdEJzakpJOWNkNGdCaXJpeUp1ZEN5OVF2R0pRV2E2SktMWFMzQzlUSHFHenBJSExHcjhpTE01OEXSAWpBVV95cUxNSFptUEM3bDV6aXhTNnlwbGNpV3hkbUQ0dmFtM2dPWmZaTUxaaWEzcE9obXg4MWQtVW1vZkZYWFE0Sk50eHBrZHVHM2hlT3hrTkZ6Ujg3V0kwSk4yRWN2TE9yX1RCdEg4Z1dB?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 14:44",
-     "aid": "3418c34e1f8b"
-    },
-    {
-     "title": "교보증권, 해킹피해…고객·임직원 992명 개인정보 유출",
-     "publisher": "딜사이트",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EdDQ1eU1fd3RmUTVCd0ZaSmFqRmx1bEhibEJSVno2LXlHZWlRR1BNcHZPOHNvVDMyT0FnN3FMV0pZZ3Nja0xBUGthMnBPa1U?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 14:02",
-     "aid": "812bd6a29e03"
-    },
-    {
-     "title": "교보증권, 해킹 당해 고객·임직원 992명 개인정보 유출…14시간여 만에 인지",
-     "publisher": "뉴스워커",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ncHJqTExFMVJZSG1jU3hQZk83YU1tQlF5S2FnQXFEYnNYQnZadFNtVDB4WDlvZ1JYcEVyUHFrYms1RnJSY2FQNlNxblpKUWFaX0tSUy02N215MFAxdzVNQ0ZJOGpLeFNJa3I3SWhJdEnSAXRBVV95cUxNMGJZRlJrTnh6WmFHRXFTSkhNaElLRWRYaFNaaEVxTy1QOXBjUjI1OXVVQTlid3kxRXVvZkNvRnZQa09raHpqMTBZYWZUSkNUSWN1cks2b3Jlbm1aVjUyQ2ROc0NpM3AwTlgwTmN6NXd0VDNCUQ?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 11:08",
-     "aid": "b1e1a6281f3b"
-    },
-    {
-     "title": "“해킹 발생 14시간30분 뒤에야 인지”…교보증권, 고객·임직원 992명 정보 유출",
-     "publisher": "디지털데일리",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LV21uckJweXBpcFVpa1hzMjluU19kSXFUMlAzTFhXWEtxaUpoR3VlVC1LQlI2UTVuUmtWMU9zZUtpTUJxenpTLWl6aE9qd1BHZWxEQzVRNDRQRnZuWjdLMzlHNXU?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 10:31",
-     "aid": "905e04e4df81"
-    },
-    {
-     "title": "이석기 교보증권 대표, 고객 857명·임직원 135명 정보 유출",
-     "publisher": "CEO저널",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BMG9UaWFkeXBpYWVBZ2JnQUxvSk11RGUyQmpnbmhKb2NZZ0ZUOG03RU5qdldjelhXZ1RZQTFwd1JGNDdKRlNQMVQ0OTg0ZlBVRjd1VUFqTTU5NDFHOUZMbGdXMWFyYknSAWtBVV95cUxQX1ZsMkFxZkZOMkFIb1ZqYzlUSFZfVWdwaFA0cDM4NUFjRnNKbVFucWlHeUhXdW5ITmh1aUozRU9jMDlZRTMtaS1WY1J5N3M4dDNneXNMZm81RlVISmhUTGtlNkNVZVpTTngzUQ?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 10:21",
-     "aid": "53622a989b5b"
-    },
-    {
-     "title": "교보증권도 해킹 사고···고객·임직원 개인정보 유출",
-     "publisher": "증권경제신문",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BRHVua0Q1aW45QWlram9FX1VkbGt4bVFFV1dQbENkV0t0QWpqaERHa1lHeGpnSjI5ZnR2Vmg2a3dhRDAzSkNxdTBlVEp5Uk1FdnlZQWVNejktYll0WDVUZEFaODZwN1JnT2IteVdJb2ZVUDTSAXZBVV95cUxQangyZlVEUXJtXzRCaVU2bzZxQlRQQ3BOQ19CM1Ywc3lhRWhXS1d5eTFjZFdiWEplLVphelVqQnJ5aDhyU0oxTUdjZndCekZPSFVacHM2RlNxQjUteXFRTlBUaVJKeUpyd3lDSFUwYzZUS2wxR0pn?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 08:58",
-     "aid": "320c9b7487d1"
-    },
-    {
-     "title": "증권가로 확산하는 해킹 피해… 교보증권도 992명 개인정보 유출",
-     "publisher": "비즈트리뷴",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZSFpmazU3ZTJsU292M19vQzRSa0FPbHpwRmVqRGNhWmpEVFZUWGtYeVlub2tiTV9sQUUxQ05mTVBJaExGandiaW1ybTBUYjFOWFQyNE0xSVRNcDBFRHN3amxRZy00dmt1cjh0WE1RVnY?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 08:51",
-     "aid": "00a5f880f333"
-    },
-    {
-     "title": "교보증권도 해킹 피해…고객 857명 개인정보 유출",
-     "publisher": "한스경제",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4NWgtVnRoX002N2c4SUtiTTR0Q1Z5XzVlVVdmNUVfM2Rfem5CVUV3dlh1bTlyQk5QRFZydXM5d2FISVRka2JEaU5DZ0pWV2dfRDZtek0ta2FGM2N0eTNOU0NKQ3lzOTdoaGsw0gFvQVVfeXFMT3I3eTFwUUVIZDlkZG9VTjVibEhnZzRKeFpPSDRjTmV0RDlEeE92emhHM25xUkJoOGF3WWpFdnpRR1NqdmFNYWVvLTJFUjdrMmRRUkRkcDczSzI4NTQ5blU1QlhlRXpSeEx0TExwOEM4?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 23:25",
-     "aid": "6b2bdfcde5bb"
-    },
-    {
-     "title": "교보증권, 992명 개인정보 유출",
-     "publisher": "톱스타뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CbVgycXphWURHNUxoTFNGc2FEQ3MxME84SWRaN1ZNYS1LdldCak9ZU1JoNVhKaHJVUUh1N1VPRTk1clZSQlkzQ3JDNUZsMjJjbUhTWmZ1aVRnVU52ellhV21IMWtHTlpKRkw4alZmMGlaZw?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 22:36",
-     "aid": "14733273a9db"
-    },
-    {
-     "title": "교보증권도 개인정보 유출…고객·임직원 992명",
-     "publisher": "코리아리포트",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PSnlPcDFoUkFhR1Q4b01oNUlSdEx0Z21DaldsQ1AtTXE4SmM1N3Jybi1jVGxza0ZXZFB1bWt2bTR0MnNxNktpeFN0OURlRDFjNWhFRWhfVGVKaXYwR2o3WjNmV195ZGEzdUQzMXk4Z2E?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 21:24",
-     "aid": "67ec4190607f"
-    },
-    {
-     "title": "교보증권 해킹으로 고객·임직원 992명 개인정보 유출… 비로그인 조회 서비스 뚫려",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1Q2t4QzhTazFBbjFmMXNodkV0NzhKTGdzQzI0NXY2ME40eHZGTTRBWlUzblZqZVBlbDVROTZwZWF6TEhwNi1DZklycFd4TEZSeWJtdW1PMDJ6YmZ6VWdZcjRwR2k1eGxfQUVV?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 20:31",
-     "aid": "c3cf6f7c540c"
-    },
-    {
-     "title": "교보증권도 뚫렸다… 고객·임직원 992명 개인정보 유출",
-     "publisher": "S저널",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FLWplM3h1cDFXcTNLYmdzNXU3dW1VTHh3QUs0UHFQS19xaTdLYk42X2hITEhLNERIbXNyMWhRMEJMQml3NlFEUkphOVpaSWdxMDF4U0dMZUkzZ25QN29PdU5Zc0RZTS1Bamh1dDFn?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 19:44",
-     "aid": "6fb5d03115f1"
-    },
-    {
-     "title": "교보증권 고객 857명 정보 유출…비로그인 서비스 외부 접근 확인",
-     "publisher": "뉴시안",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjZmJuTmp2cE5HZ1FIS0U1LUVfNG1pV2t4bmF6YWlua19QeHVkalFhNkJtY0NkblRLeHdrQm9ISEs3Z2JOV1F5bndBekFoREFaLVNmVnJPdXN0WG1jZG9MTWhlMWtfLWpCV2E4eQ?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 19:22",
-     "aid": "5b2ad81ed5f1"
-    },
-    {
-     "title": "교보증권도 개인정보 유출...고객·임직원 992명 피해",
-     "publisher": "디지털투데이",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2TFhaclBvOWtEanh2MXhLaUdvUjlhMU9ISW9fbENvRmNDZEtoaUJFQ2ZRMVlWbWJHRTQ1SmhCWElHV1p3YVNhOVhtVEVTQVZjUlo5SlRZMEdkaTVLOFN5SmhKVjN2ZHM2eWVEeGI0MTBIb0U?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 19:14",
-     "aid": "689ae7d5a835"
-    },
-    {
-     "title": "교보증권도 해킹…비로그인 조회 서비스 통해 고객·임직원 992명 개인정보 유출",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1veEFEWmFZTF9oT29VVWRVT2p0c3JzV0VsOFJXMXhfTU5ZZGM3ZG5wRFZmaEFkYWVXdXY0YlpiNkQwVXNwNlpfRUFFZFJXWTczMExqME5ma1VBRUpOZEpkcDBOa2I2eDNNR1VucA?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 18:23",
-     "aid": "6ddddf4a6f68"
-    },
-    {
-     "title": "교보증권도 해킹 사고…고객·임직원 992명 개인정보 유출",
-     "publisher": "청년일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wZFVHcld6WEFoSVhGeE5MU0djLVdfZWZkck00V3BEa202QXY0WVRxcTU3QVUzX1VLb1luTXFDNzF4Smp2dnBkNzhvMFFsWk81S2hjM1dKOEFWaWlVWlpybUJoNFJENzA?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 18:20",
-     "aid": "28c8dd1259bd"
-    },
-    {
-     "title": "교보증권도 뚫렸다…고객 857명 개인정보 유출",
-     "publisher": "메디컬투데이",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vcTZOYTRJbUR6MVpiZ0pZV0trYVlwZFRrN2IwQVpEVjhqWGNaSkEyYlV1YlI5MkY3QVJ5ck5uVG10NFpVSWdkZnpudV9abFc2cUtTeTVFbFRablluNVpESHhnV2JmTzh1ZGJqVw?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 18:16",
-     "aid": "ad7d5e5f5348"
-    },
-    {
-     "title": "교보증권 해킹 발생…\"고객·임직원 992명 정보 유출\"",
-     "publisher": "한국금융신문",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vek9NRl9vWEZISjZmRmxucTd4bnhkNE5FZGJmWnZ6OU54OUNDbVJLTWE5VG5aNFVzbDJHTU1VUnNJYTl4MWdtWV9YVF9hY0NsdUVCUVRDb1RmYng5YWFOVWNUNW4zTVIzUmFVNnR2OTRzN0x2aVdUM1lLeU4?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 17:56",
-     "aid": "ae6547233c52"
-    },
-    {
-     "title": "교보증권도 해킹에 고객·임직원 992명 정보 유출...금융업계 피해 확산",
-     "publisher": "더퍼블릭",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoU1JQLTFTMGduWVJQSGFoYS0xOWR5VDhuRWUwT0JsUXNaS2d5a2x3VVZnSGtwOUtQZXJsSU8zZ1FnN3JEcWFZZnBxT0ZKTGhQZ2FTMXVRc3hYVHV6cm81TDloTEgzYldGdXlv0gFvQVVfeXFMUHplRWJTOFlFOExza1A3SnNnRno5NjBHenZTOERhQ1VrVEFLLXRqRUlnRzdSc3YtTGxDNmhURHJFY2UyUHpPRmFNSzl6TzFLSmRSdm5VTVJwT0twM2x4UFFlcmpTN1QtMFZFdDVmN0tv?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 17:48",
-     "aid": "172d4f7242b5"
-    },
-    {
-     "title": "교보증권도 해킹에 뚫렸다···고객·임직원 992명 정보 유출",
-     "publisher": "뉴스웨이",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GU2JHd3pUOW03NDV6bnk0YlJRS2NrYmpFMC1YODRCcTNxNG1oVG4wWVpsZmFoc2VMcnhDVmU2RDN0eXBXeXpWNWxxZGI4TzNmUzVRYXFmbHNkQmFHTW1xS3lVRFByYjc5eHc?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 17:45",
-     "aid": "90adbd195d17"
-    },
-    {
-     "title": "교보증권도 해킹 공격으로 고객·임직원 992명 정보 유출",
-     "publisher": "금융소비자뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YdnItcWtfcUFqYkJ2NXA2cThDa3ZkeS1yd1hCckE2bEVYVllNV1BTZFc3YURKNEJOSFRhRmJSbjVtWUhDdERjbkpURmNOOVo2STduMG1JeTl3eXdrQThDOURnVWd3MzQxSFE?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 17:42",
-     "aid": "d0faca540322"
-    },
-    {
-     "title": "교보증권 홈페이지 해킹…고객·임직원 992명 개인정보 유출",
-     "publisher": "인더스트리뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rNmgya294cjA1Wk1kaU9IbGpWRnU0MXBLZmU3V2Jrcm9kaVVnSUJkdVBzbWFJMG5DWTBReFJuVWhSaFdpM1lQaEl4aUxqQlRWbzdFZ3lvVlp6emNVUVhIQnNCZkJSTU9TdXpaUkQwaTRjQQ?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 17:41",
-     "aid": "260a9cd8d978"
-    },
-    {
-     "title": "교보증권도 해킹에 고객·임직원 992명 정보 유출…증권가 보안 우려",
-     "publisher": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWVV5MUJtQjVpRjlVblJTRm5vbUtKb2hZUTVlSzVvZzBwREhUWU4ySEM1R3BKQmhuRnRyWFV6aGc2TzhWM2UwQ2NIdllwdG5UbGc4SDFWMXFRYmJhbzZHTDJ3MmtlNzl5S3otcWs4ejl5bTBlMWxyZ3pySzFEa1FvNw?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 17:35",
-     "aid": "d04473133eeb"
-    },
-    {
-     "title": "교보증권도 해킹 피해…고객·임직원 992명 개인정보 유출",
-     "publisher": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSndtMEh1ZlozSXBJT1RhcDdFU3lmT3NNaF93bmtmdXJReVNKSnZUSnpPRWgwZWRaTVJkMzVfU3I5blliTG9WLXlGdkVHbkVUWU81aXg5dzJmRXhyZ2lQY1FQdXRNZXVCelU2ZU1EN0xVaUs5MWZ5VDRob2ItMmxzX2ktVFBtWVls0gGcAUFVX3lxTE5aTGRhYUZ4akdxSDhYM244RGJ4V2lSa2FScFh3M0hIdm16cEtWUnZtNm5OY2szQ2F4ck81RHB1dVBOVDdCelEzd253V1FWUnc4OFJONWZCZ0NoTnhIdjJuamxVZXFDb1l1WVRILW9SbXZrWDdGbXVBckVwUi00YTVEZHc3R3RvQmI5b3FhTW91M21CRlhzRVJidkpXXw?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 17:31",
-     "aid": "3fbdcad8fbc7"
-    },
-    {
-     "title": "금융권 해킹 피해 또 터졌다…교보증권 고객·임직원 992명 개인정보 유출",
-     "publisher": "중앙일보",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jRXNaOTdYTEhlcEs1VWF1VkVkS2xhNC0zRGZfUGU3QXJtQlFrY2NLLUdtLVdpNzJwVEJnMVZIekI3LUV0WFpxQzFzMGk2VmRkMEhYLUpn?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 17:29",
-     "aid": "8c4bf02d5043"
-    },
-    {
-     "title": "교보증권, 해킹 피해⋯고객·임직원 992명 정보 유출",
-     "publisher": "아이뉴스24",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NNUNzWWJ3V2dNR3pyRnlQRnFtS1AxQUY3UjI5RzZXbGhvQk9ac1BuNndXd0ZFSGdvcUo0cXh3RHBLdGEwQk43RHFITQ?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 17:25",
-     "aid": "842868896538"
-    },
-    {
-     "title": "교보증권, 성탄절 해킹 피해…고객·임직원 992명 정보 유출",
-     "publisher": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ySUI3cy01b1ZnRjZ4eWpkUC1vRHIwc1YzN3VCN0FEeWMxbFNka09BZHlmbnQ2T0Z6NXR0S3Jkb1JsXzk5TW5qOTdyUmxvM1ZIaXd1YWRVZ3E2LVBNbmF2QkNheFI2clk?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 17:19",
-     "aid": "216aa4c98d80"
-    },
-    {
-     "title": "교보증권도 해킹 피해…고객·임직원 992명 정보 유출",
-     "publisher": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44NWRHV0ZwS0xjTjdmZWJYZGdpWmwyZEhpekRabTUxT3U5VTdHa2pUdmpQSHNfSXliZ1F1ZGdETDBia1hRRGtfVXJtXzZNQQ?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 17:02",
-     "aid": "0ea454928f9c"
-    },
-    {
-     "title": "교보증권 개인정보 유출…고객·임직원 992명 피해",
-     "publisher": "뉴스저널리즘",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RaEZ4WWkxR19nS085OGxERXJEYmNPX3JEaWxBSm5hMHVDN3BuMklBZGhwbDNsRFp5a3c3Szh4aUlXZ0R3cVU2NTFadUhlNG80VmZKUWswRFctblVsZUUtUXFLdzVLUkNFbnNJ?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 17:02",
-     "aid": "c3b198e4de5c"
-    },
-    {
-     "title": "교보증권서 고객·임직원 992명 정보 유출...외부 IP 공격",
-     "publisher": "이지경제",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yWmFMRk5fY0NCQUxMWjRCcy1jQjhLZEpHcEl4RnZTNGxJUmJvbmFPM2VpZW5xaXdqc0xvcHlZZ0RjODZQZkZQVmVpVkt0Vk82cGpCTmFPaXBFUDI5dUZmUG9lRGdDOThaWWF6UXpR?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 16:48",
-     "aid": "2f6592886441"
-    },
-    {
-     "title": "교보증권, 홈페이지 비로그인 조회 서비스 통해 992명 개인정보 유출",
-     "publisher": "메트로신문",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZeEhhWllqRkhSNWdlcXhHYmhOOXlIN2FKbHd3MDFJQU1XcWlaNzlqak1xRlRRVXZEYW1tNTRleC1QTmUyVVRpUndhMk9halBBMnNfTkRDb1J2RnIwM2E1QQ?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 16:47",
-     "aid": "8c0d03650ab5"
-    },
-    {
-     "title": "교보증권, 고객·임직원 992명 개인정보 유출",
-     "publisher": "PRESS9",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DbzA1UjIxWXN0RThwYkloTlBlWmFwdEJwZ0I3cEoyM3oyZmFQbG1hWEZNMkNyVTY5bjg3TU13UmU3dTlOTmJhVGNBaE5Oa2RaamRNY3djOFR5MGRDMkxQZ09DTzRldw?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 16:44",
-     "aid": "3ee1412ec647"
-    },
-    {
-     "title": "교보증권, 외부 비정상 접속에 개인정보 유출…고객 857명·임직원 135명",
-     "publisher": "FETV",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZZnNWWEU2dUZraW9PTW0tVU40NHd1NnNVd193UzJURWh6WjY5dzRkY3VYTUxtbG10czYxYWd0bkVrX1JOX21CSGI3SDhlNkozSllnZEdoRE8xWWF1aVJmcU54M2lOUDlZ?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 16:41",
-     "aid": "7cf451bd9c3b"
-    },
-    {
-     "title": "교보증권, 크리스마스에 해킹침해사고..992명 정보 유출",
-     "publisher": "스마트투데이",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CU3hRQWRsYjJYMnZmLWFhZ0FGcG5SZ2tkNjNlSmpiaW1JT29LT2NHcWVETWpBZHAyNVNqTUNyWDl4ZHNxcGMxNFhGZE93WGlnWVBGRElma0JxaS1nRjE4?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 16:40",
-     "aid": "cefc26363a24"
-    },
-    {
-     "title": "교보증권도 해킹 피해, 992명 정보 유출···'비로그인 조회' 뚫려",
-     "publisher": "서울파이낸스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BZzRkYVFqOGQxV3FrSU83YTJPMHk1UlM1djBPNVFrWDNJdENBMFpWT2h5aXA5QWdRbFBFM1BGbDRoc0RfTGdfbHJCMm1zQ19nT19vcllPMnZSVUR2VFNaTkpoWFpRSGlJLVE?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 16:37",
-     "aid": "3c02c7ef195b"
-    },
-    {
-     "title": "금융투자업계 잇단 해킹…교보증권서 992명 정보 유출",
-     "publisher": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnYk55bnVfdTRyRF9nSFJ6VV9DNmJFRzVvR0YzaS1jdVBMWlp3U2d5Nk1UZXIzdXp3VTlNbXdNRUhOTlg1WWRiUVVGcw?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 16:37",
-     "aid": "9a45d39d96fa"
-    },
-    {
-     "title": "교보증권도 해킹...고객·임직원 992명 정보 유출",
-     "publisher": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWVVhRi1ha1h2SG50V1JMdHlScVB2bnkzQ3duXzlYb1dhaXAtWHREb2p3ODk5SnRzX2w0Q3FTZHFMaHFkdVJfWk5yYV8zMXpYVHpqOV9kZmw1MnlPQldsSHN5Vlk5aUI4SEFsQ0k1bHZ1Rmhnb0w5Nng3VnhIT1A4Y0w0M2hRMzBjUEtCNDJn?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 16:29",
-     "aid": "647c9f6f4fcc"
-    },
-    {
-     "title": "교보증권, 비로그인 조회 서비스서 해킹 피해…992명 정보 유출",
-     "publisher": "https://www.ppss.kr/",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80WjlWUFctRG1zVFozVm1DSDdRWE82cWpPS0Jmc2xpb0xla1E1Zy1haG5na1pkM3VSWnYxMTM5Z25iOFVaaE5VRzMxSFpPV1ZiOEoxVGVsWVU2UUFIQXhEeFNSc0Y?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 16:29",
-     "aid": "f74c797f018d"
-    },
-    {
-     "title": "교보증권, 고객·임직원 992명 정보 유출…긴급 보안 조치",
-     "publisher": "뉴스투데이",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xckh1cTVtT19wZV9sY1dDMEhVVkpVYnNISkNKUGdidk5UaHBtU2F6aEV5RVdkQ2Q2TG9Vem92c1pZZDEtbVFlTjVzYzV1T3I2UjU2Z3dkRGpBeS1HSEE?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 16:27",
-     "aid": "ae3bb1aa6844"
-    }
-   ],
-   "org_sector": "finance",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-28",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-28",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 992,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (대한경제 2026-12-29). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "교보증권도 해킹 뚫렸다…고객·임직원 992명 정보유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 48건을 하나의 사고로 묶었습니다. 최신 보도: “교보증권도 해킹 뚫렸다…고객·임직원 992명 정보유출” (대한경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-29"
   },
   {
@@ -2288,6 +2332,14 @@ window.SIT_AUTO = {
      "aid": "eeca9883d701"
     },
     {
+     "title": "동원F&B, 외부업체 해킹으로 고객 개인정보 유출",
+     "publisher": "세계비즈",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90VnFxbU82dXM0eDQ4RUUzM3FDenpxa2NNbmc4ak4yNTQ2RGRaeUt6alRZamRESU5xM1R6cmNzbFZGRzZDTWRuMEROVDhraW9wN3dybnpSVmhpMjBm?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 17:09",
+     "aid": "3fad1ec5c40f"
+    },
+    {
      "title": "동원F&B, 외부 업체 서버 해킹으로 일부 고객 개인정보 유출",
      "publisher": "식품저널 foodnews",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JLXpDbjJ3YXZrQW1kc3c0LWgwSmItNUI3aUhoc0ZLYnhqX3NwNGx2RXlJXzNyUUlhQzlCaW9KSVJDNWpxVGZsTTRFd0w2MkF5ZlFlYVFKU0VMcFNMZGVYandJdHF1b2VsSUtpdG53?oc=5",
@@ -2336,7 +2388,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "동원F&B·오뚜기 고객정보 6789건 유출…콜센터 업체 해킹에 보안 관리 비상",
-   "description": "구글 뉴스에서 자동 수집한 보도 16건을 하나의 사고로 묶었습니다. 최신 보도: “동원F&B·오뚜기 고객정보 6789건 유출…콜센터 업체 해킹에 보안 관리 비상” (이지경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 17건을 하나의 사고로 묶었습니다. 최신 보도: “동원F&B·오뚜기 고객정보 6789건 유출…콜센터 업체 해킹에 보안 관리 비상” (이지경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-29"
   },
   {
@@ -3632,6 +3684,14 @@ window.SIT_AUTO = {
      "aid": "75d97eac97aa"
     },
     {
+     "title": "오리온, 외부 해킹에 개인정보 2440건 유출…협력사·임직원 정보 포함",
+     "publisher": "스마트경제",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKVWNMYkVTd3VnVGliakFSSVBhanRVdjBuSFhta2hLcVdmQmpaOER4V1Q0eUVNTjJXRXlDTTR5SmZJR3NRYmlVX0RVTGNXSldfNEtaQlJKYVF0anM3LWFIQ0p4NG9pNFpNUkFkMWQ2R3M?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 09:40",
+     "aid": "9418572324f4"
+    },
+    {
      "title": "오리온, 협력사 포털 해킹으로 개인정보 2440건 유출",
      "publisher": "서울경제TV",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PMXBkX0Q1TXFURHNVb29GVy13ZEJQWDd0MmJtNFdjQjh0QkJUcjBWREtNRG1KanN4ZXJtbV9oVVhlcGxlWmlKWHpiamY5b21EUEgzcE5abTVIb3IwRUhnbG1EQWE?oc=5",
@@ -3656,7 +3716,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "오리온·투썸도 개인정보 유출…식품업계 보안 관리 비상",
-   "description": "구글 뉴스에서 자동 수집한 보도 16건을 하나의 사고로 묶었습니다. 최신 보도: “오리온·투썸도 개인정보 유출…식품업계 보안 관리 비상” (서울경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 17건을 하나의 사고로 묶었습니다. 최신 보도: “오리온·투썸도 개인정보 유출…식품업계 보안 관리 비상” (서울경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-28"
   },
   {
@@ -4004,7 +4064,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "시중은행 이어 은행연합회까지 해킹 명단에 올랐다",
-   "description": "구글 뉴스에서 자동 수집한 보도 54건을 하나의 사고로 묶었습니다. 최신 보도: “시중은행 이어 은행연합회까지 해킹 명단에 올랐다” (세이프머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 53건을 하나의 사고로 묶었습니다. 최신 보도: “시중은행 이어 은행연합회까지 해킹 명단에 올랐다” (세이프머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-28"
   },
   {
@@ -17127,8 +17187,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30 20:53",
+   "last_seen": "2026-12-30 21:31",
    "sources": [
+    {
+     "title": "하나은행 인도네시아 법인서 14억 원대 비정상 자금이체 사고 발생… “해킹 가능성 정밀 조사 중”",
+     "publisher": "한인포스트",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUSm52RlVUM09NMDkwVllnTFY4Ui1qSjlKUU8zZjIwMUg2dElTTWpHYjdsLWh5UnZualFxaWNfcHFNREhNSEJtaWIzODFMdw?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 21:31",
+     "aid": "a97e942225fc"
+    },
     {
      "title": "하나은행 인니지점서 14억 비정상 자금이체…해킹 가능성",
      "publisher": "중앙일보",
@@ -17136,6 +17204,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-30",
      "published_at": "2026-12-30 20:53",
      "aid": "c64c9f185797"
+    },
+    {
+     "title": "하나은행 인니법인서 14억원 비정상 자금이체 정황…해킹 여부 조사",
+     "publisher": "아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11bWZMcENtRFh2NVU5eW9rVEdZYlB3bmFSdDhHdGhIeHZQbEF2dGotTnctNy1pOW44SGVBcndZNTZfLTFwSUlZT2h3OUJqeDBnZWRqM0I5STZhdw?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 19:37",
+     "aid": "3063b4967136"
     },
     {
      "title": "하나은행 인니법인서 14억 비정상이체…해킹 가능성 조사",
@@ -17152,6 +17228,22 @@ window.SIT_AUTO = {
      "published_date": "2026-12-30",
      "published_at": "2026-12-30 19:22",
      "aid": "0bb8031cea53"
+    },
+    {
+     "title": "하나은행 인니법인서 14억 규모 비정상 자금이체…해킹 가능성 조사",
+     "publisher": "www.dt.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zZU55ZmJNNzBHa3lPdHN3NmxrN3F1OXNJckpmZ3JCenpWaFQwMmRtTFlQb1h1SE0wdlVDVGpZYXlwc1FlaHZsc3RkNWlwZw?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 19:22",
+     "aid": "67dfc48b56e3"
+    },
+    {
+     "title": "하나은행 인니 14억원 금융사고…외부 해킹 가능성",
+     "publisher": "포쓰저널",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94dllpMEYzSDVVZlVNVndUWHlHbkZDT1pnUmdac0pwUEZKMk9ETFF3d2FfanRiZkR5ZWFHc3FrV0JSUWZrTG1IaXRVVm4xMjVuanhGSGJiTFQwOEhGb0dUVTZXMlE?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 19:19",
+     "aid": "731f854f8a16"
     },
     {
      "title": "하나은행 인니법인서 14억원 규모 비정상 자금이체...해킹 가능성 조사",
@@ -17193,8 +17285,8 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "하나은행 인니지점서 14억 비정상 자금이체…해킹 가능성",
-   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “하나은행 인니지점서 14억 비정상 자금이체…해킹 가능성” (중앙일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "하나은행 인도네시아 법인서 14억 원대 비정상 자금이체 사고 발생… “해킹 가능성 정밀 조사 중”",
+   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “하나은행 인도네시아 법인서 14억 원대 비정상 자금이체 사고 발생… “해킹 가능성 정밀 조사 중”” (한인포스트). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-30"
   },
   {
@@ -18463,6 +18555,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "의협 홈페이지도 해킹… 의사 면허 정보까지 유출",
    "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “의협 홈페이지도 해킹… 의사 면허 정보까지 유출” (트루스데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-30-ac9ea15e",
+   "org_name": "로저스",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30 01:13",
+   "sources": [
+    {
+     "title": "로저스 고객정보 유출 가능성",
+     "publisher": "캐나다 한국일보",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UbUNCSzBpcldMY2FCR1hmS01MNXVBZkhyUmtxUDhaczBBUDJYb2tFMXNPblBtSkdlNWs3MGVEUjRIeE1Vc0pmSDhydDNWOEJCVDcw?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 01:13",
+     "aid": "02b0a09e245b"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "possible",
+   "occurred_date": "2026-12-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "로저스 고객정보 유출 가능성",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “로저스 고객정보 유출 가능성” (캐나다 한국일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-30"
   },
   {
