@@ -1,67 +1,543 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2026-12-30T08:27:19+09:00",
+ "generated_at": "2026-12-30T15:00:29+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
-   "id": "auto-2026-12-14-71fff3db",
-   "org_name": "공식몰",
+   "id": "auto-2026-11-29-dc7eb8a6",
+   "org_name": "우리은행",
    "org_subsector": null,
    "auto": true,
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29 23:08",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-30 14:30",
    "sources": [
     {
-     "title": "에이피알, 메디큐브 등 6개 공식몰 개인정보 유출 가능성",
-     "publisher": "아이뉴스24",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jNlprOWwtQ0FxYUhaTUp6ajljTkUzTm5hRXhDelk5Uk9HSmhfejh2ZnZjems2Yy1zZTYwTDE1UnkxMVJhZE9Xc2RmSQ?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 23:08",
-     "aid": "ef2c69e0cb21"
+     "title": "우리은행, 해킹 사전 탐지에도 정보 유출…임종룡의 우리금융, 사고 8일 만에 정진완에 은행장직 다시 맡겨",
+     "publisher": "뉴스필드",
+     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPVmZKTkxzdDBpTExjeGtWRjZEeS1MLUttZ2lraTJfVlJneDY3bGRCMVFTTmYtcUR5cllFTUJoSFdEQkxXeVZRQmFocEtoZ3NfNFotamNyaUZGaEpwbFNIVVpfVTg0Z2pjTkVMbFNfc3dtRVZvOFRRWWhGazFlM0ZYLUFyLWFpVUlSNjNLMHRCRzdUUTlRcVoyYkZzZzVScjI2YU9McTVnT3U2Z3FrSVYtTl9xNTM2X2FMcHFUMDFhU3FULTNEWDdNWU0zSjJsWEhoMFoxQlRlZklEMklfZXVKRE9YSW1OV0d4TFdDYXd3Tlp1SUxXbkROTHBJZERhZll0SHdCOTJkS3hNSDVEMVZ1UXNoVVMzVDdnM0N4Z2tQR004OHR2UElST2E1Z2I1MVlSVEE?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 14:30",
+     "aid": "3d7a5b63b24e"
     },
     {
-     "title": "에이피알, 4개 공식몰 개인정보 유출 가능성 조사",
+     "title": "공격 징후 포착하고도 1만4175명 정보 유출…우리은행 보안체계 도마",
+     "publisher": "뉴스저널리즘",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlc0FfQzkyWUxORXRoakJDX3pGeE43MlBUWkFkX0dUQTFLWmo4dkNBWlpiOHdvekUyZXNEVlA3Q0tmWC1JQjNCR0ItZXg1SG5mUnZ1NmhrSmF2cnp5YzhOTS1nQUVjbWYzVnFj?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 11:10",
+     "aid": "278b78f2de39"
+    },
+    {
+     "title": "우리은행, 해킹 징후 알고도 뚫렸다…서비스 차단까지 40시간 \"늑장 대응 논란\"",
+     "publisher": "Queen 이코노미퀸",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FdjhLWlR3T1lDWEVaXy02TWRFNWZHUmhIU1ZWLXB4U19OU0NDWG9obk9sZXNnX3UxVHhxenNTOXk1RXlGVW8zRnFiLUhTdmFLNkM5R3llOEJkSXdYNHg0ck1RZVNvSnZG?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 10:51",
+     "aid": "691c7ce0acf5"
+    },
+    {
+     "title": "우리은행, 해킹 12시간 전 공격 탐지하고도 개인정보 유출… 서비스 중단까지 40시간",
+     "publisher": "현대경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zb2VwZmFlbmxaQUZDRTd2Wlh2eENiSzE0a2E1dzJxT193d09KSkdfSFVwUGplQnkwa3d3bzFwUEJKWmpqa2ZSOFlRVEoxZHdpai1SVllRNlBuV3BHY09UdFJxWVVSbWZZNlJR?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 10:30",
+     "aid": "0fdd15406119"
+    },
+    {
+     "title": "[금융, 안전지대는 없다] ③'이상 없다'던 우리은행, 두 달 만에 뚫렸다",
+     "publisher": "뷰어스",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JY0VSSmd4MjhXVTY4X3dOZXJ0QjRKMjR2MkkxbFdibXpqY0dhWVB0Uy1IQ0x2SVdzQmQ0VlNHV0RMWTl1b1V3NGlPSFdRVGp6QnVVQk1CUmk?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 07:01",
+     "aid": "834cf6c8e697"
+    },
+    {
+     "title": "[단독] 12시간 전 알고도 해킹당한 우리은행… 서비스 중단까지 40시간",
+     "publisher": "서울신문",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83VFdyT3FZbjIxRzV0Tk03a1B0UGx6bzJ4aTBWeU1HTnRET3UwQ0paS0hycksycU1fZjNYaDNCanE5UWY0WTgyQndza2J0cWtkellsZS1IbEtoU0Y2ZG1icnJXdjNMbk5jcWQ5RnZKTUtybDNVdmpTTTVR?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 00:30",
+     "aid": "2c77601b068b"
+    },
+    {
+     "title": "우리은행 올해 두 차례 개인정보 유출… 보안 인력·예산 줄인 탓?",
+     "publisher": "비즈한국",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44RFRYMDlMMFpMQ0JUYU5uVTNYeEg4NVFCVWlfN1BFanRfSlZGeUVHazZnbzJZbWF1V0h5RVF1Y3hYU1pVaVp6ZGFPaXpDNVRYcHZfd18tUnZ5SkQ1dW9DNjY3dkxLU1lGQUR0WENBY1k4WHZvLWdSYnh5RFk?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 14:46",
+     "aid": "191dab4bfd32"
+    },
+    {
+     "title": "[리포트] 해킹 사과한 정진완 행장…우리은행, AI로 업무 재편·임원 평가도 바꾼다",
+     "publisher": "팍스경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oSGdYdjJ4clNjN0tPaDhFZ2FaYmFxdFhuWlpVZkFaWTZHNEJsX1VyZ1k1eC12d1ZKdGM5R1UybUEtektiTGZrSVpWNWw5djVQRWF6bU5wbURfWHJlblFCR2p3WlFyNm9f?oc=5",
+     "published_date": "2026-12-22",
+     "published_at": "2026-12-22 17:17",
+     "aid": "51c9b5b802c8"
+    },
+    {
+     "title": "[S-현장] 해킹 악재에도 ‘AI 네이티브 뱅크’로 대전환… 우리은행 “연 70만 업무 시간 줄일 것”",
+     "publisher": "S저널",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ELXBiT3AtbzZxQ0R1dkFISkVnQUg2YXd3U3JZUG9EcUxWNEJXNkU3Y0w1RXF5VFBIVmtsd1FhYm5iZHgyV3NZQUJjWjZ0bld0UTdLbU5jcTFUSEFlYng2eDZDSE16NUc5UEo4dzFn?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 20:13",
+     "aid": "73c080cd9f6c"
+    },
+    {
+     "title": "[현장] 우리은행 해킹사고 고개 숙인 정진완, 그래도 은행의 미래는 AI에 있다",
+     "publisher": "비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3NEYwSHJYR3kxY0NTR0lfZ0FqTnhoQkdRMTl6MVNCc2JwXzBmaEsweWs2ZjdNb1JoOGRmeS1XaDZnWkZoVlBWV1BGUkN2djJVdXd5Q2JyQnpOR1JVenhDOWhDX3hRNkE4bEJjZWVFSDVnaE0?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 16:19",
+     "aid": "9aede8d0d40b"
+    },
+    {
+     "title": "해킹 악재 속 ‘AI 승부수’ 던진 우리은행…“직원 대신 AI가 일한다”",
+     "publisher": "아시아투데이",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82djJDUlpYa1dlcWlHWTM5WFdkRm9RejVsQXpuTzRJMm1rVkc3YWphak9qTmZQMzdKUlJHQkhoOXdZWG8zcmRQQzZfa191RkZfbUdsUHNqQ0liLThpTUVSNWNuSXdSbWktNHhPZG5n?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 15:52",
+     "aid": "073ab98af69f"
+    },
+    {
+     "title": "우리은행, AI 전환 본격화…정진완 행장, 해킹 사태 재차 사과",
+     "publisher": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBndWRkTk5DYmExWVZ1LXpBc0dwVjRhdElLQjgtY2ZLSjV0aXhWZUU4bzFfd0NWMHhjUkNLaUlkZ1lVdFBWWUxHZ1l5RlUyYmVuYzVnc1hZM3hKcmxqRmViNjRlYVM?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 15:44",
+     "aid": "8a269e2feef3"
+    },
+    {
+     "title": "우리은행장 \"AX로 고객 금융혜택 확대\"…해킹에는 거듭 사과",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DZjRkM1VnNmJkbFdKVEU2WnRLQ0pTaHJNV19Uemg2Q2JWcE5YNHNqX3hOTE9PZWZxY24xa2hBSzJra3I1MWtSQkVMNExCRmxqZUZyNGdqbWo2bkHSAWBBVV95cUxQUG9OV2hPcGZBYTVaV3BDSk8zb0RSYWJKRzd3UWtWMW9zeGcwazVwX2N1bnhyMWVBN0g3THlqNnlXYUJTUWV4SC1CMjBMeTI2S0cxckdrSUF5Slp0aW03TWc?oc=5",
+     "published_date": "2026-12-21",
+     "published_at": "2026-12-21 15:21",
+     "aid": "1942b6aa54c2"
+    },
+    {
+     "title": "보안 투자 줄인 우리은행… 10월엔 막았던 해킹, 12월엔 뚫려",
+     "publisher": "뉴스피릿",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85Um9uYnZxbXVEZnk0Rl8waW5wNjVfcmRYUkUwSnZDUDAzZ3JHV3E5d0kwVEkxNERRZEZkWFh1S0pQZFRrUEFWS0NfR29pQ1lJMjVFMWJRWjk5TUxCcWhKbmRWZVlTVE5uZkRB?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 19:43",
+     "aid": "fab4fb13e92f"
+    },
+    {
+     "title": "우리은행 노조, 직원 정보 유출에 행장실 앞 농성…담당 임원 인사 요구",
+     "publisher": "알티케이뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pUnJkdTZNMTF3cjg5Zl9rMGgzaGlmeGpxbW9ocmV3TEVvOUZyTE15anQxVWhaZnNLTDROWUJqX1UyTWhXb1pGM3NGRnZpM2l1OFh4YkNLRFJJei13TXNBTV9zcjh4U05Uc0FiQQ?oc=5",
+     "published_date": "2026-12-20",
+     "published_at": "2026-12-20 15:04",
+     "aid": "af221be74bdf"
+    },
+    {
+     "title": "우리은행·SC제일은행 정보 유출…금융당국 보안 전수점검 실효성 도마",
+     "publisher": "토요경제",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GMDRKdlUxOUxVZ1pHeUtRMDRhWEZ4UlZmZ2RTYlVkeHBRZU1FYktVUUZzazhiMVB6a2UxRk1DeXRGb0MwZTEtaWZpSmlyQm9GNnhJbUNIb0pHaEVvNjEyQ9IBb0FVX3lxTE1nVnFwQTg4NWlzdjBObWhpWFdOaHVoWWtFbWRWellqQjVfRVBXNG1PSHdCYUlXNVBCenlrT3d2eDVjM3g4eUowLVpkTWlmeGl5T3M5dWItTXFtbEEwcWtUM2d1aFcwdDFOdXVRZFJoVQ?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 22:51",
+     "aid": "cb1fb8c48de7"
+    },
+    {
+     "title": "4대 은행 모두 AI 해킹 피해…우리은행 직원 정보 1.4만 건 유출, 금융권 보안 비상 🔐",
+     "publisher": "뉴닉",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbmhGMjF0Wk5ZWXlISDBYVkhSbkdKa0FFSklFcVoyWEh5U1h2RExaQVVXbGNPTWNFUW5DUUVzUzlkcnFTR0ZFenozZFlqMUtHRzkw?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 17:55",
+     "aid": "92bc774efa48"
+    },
+    {
+     "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+     "publisher": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU1RKUFBNeGltc1g0SnpCRU1ZbHBXeG5OeXRyWkhZTDFoS3htMl9XQ1R0cGtrYnFIMHp4V0RZSEhoeHI4Vk1QcWZaWUNnMFlvVW9oejBKRFVRSjRZRWNxWlhzYVVGSzd0czhN?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 17:47",
+     "aid": "6fd9ae10430b"
+    },
+    {
+     "title": "[A 주간 서머리] 경제·산업계 \"우리은행 개인정보 유출...삼성전자 DX부문 임원 내년 연봉 동결\"",
+     "publisher": "아시아에이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8za0tzaHBwNmc4ZWtpTk1WVXlTRUo5ZVFtalZkbThJejJoMzN5c3hBTENxMTFnaG5wSXQ2OTVzblBTQ0xWeTlaczNiUjFyNjBmR1hvdXk5bjdMXy1XQXB3UGNfUXljdkZ1N0HSAW5BVV95cUxOc2VBZDdTT1Mxc01wY2xFMG91a0ZJV1YtWGlRTWRKdXBQTkJZRnpJeW9GVHBqVUdLZWI2YlVWMVRPWWFvOElXQUpDNjZBbVdGSFV5cnNDLVJkeGd1RXRoenRwMkxtNnpCVXc3ekRqdw?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 17:00",
+     "aid": "5d010902471b"
+    },
+    {
+     "title": "결국 우리은행마저 뚫렸다…4대 은행 모두 AI 해킹 피해",
+     "publisher": "이지경제",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12dDZNSjNqR3B1VXlESjVaSFFXQ2phMHhDZjJzck9EdWZCWEIxaHFUWGJxZEZfd0NfZWZHNXBwSU0zY21Sb0N6WGZMejJ6aG1kcEZVOGlxVDczVDdqUExuRWFCZk5tc01zWDQ1UG5R?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 17:00",
+     "aid": "76ec8c068225"
+    },
+    {
+     "title": "전수점검한다더니···금융당국, 우리은행 해킹에 보안대책 도마",
+     "publisher": "서울파이낸스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHbDEwaHozcll6Z1ZudE9ZMVltNl9QbWZ1MFJKODlLWjhEbkR5aUNQNDc0VURkaWhqVnhtTnVwRVpBT3RnR2RZM016NDJ2ZW1MelNwRXBLUkN6eFhaZ0c5eVpKaHdFaUVndnc?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 15:42",
+     "aid": "c62911546374"
+    },
+    {
+     "title": "우리은행, 보안 전수점검 기간에 또 정보 유출",
+     "publisher": "뉴스포스트",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zM0JueXcyS0JWUUtyZEpCanh5TXhSRVhTRVp0Vk1CWm8tcWMwYlhUNXJKZ1dXUDlGNWpyWDJoVVpyM3lHOTJmeFllNDQ1aThBN3JJU3JRMTY3OWdoU3p4Z1ZIUFZjUG56LUE?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 15:22",
+     "aid": "edb76f09d8ab"
+    },
+    {
+     "title": "우리은행 1만4175명 정보 유출⋯해커가 노린 곳은 '제휴서비스 신청란'",
+     "publisher": "포커스온경제",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRzZwM2tsWGZkdk95amVSM1JfMTREaXhtRUZsQ0FZQjQ4Z2hQUVp4LWluQk5ZQWh1TWtyNEtYWWY4RUpEWFJkV3ZxMUpvOC00WnpRT0J5alF3UFJ2c3lN?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 15:20",
+     "aid": "bd6eabc265f3"
+    },
+    {
+     "title": "[임종룡 2기 우리금융①] 정보보호 예산 21.7% 줄인 우리은행, 올해만 개인정보 두 차례 유출",
+     "publisher": "더트래커",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UVERhZWU3SG9xdXd6YXp4S3RBd2hyaE1wYUk3TDdQUko1Z0c4MmdNcmQtZzM0clJuT2JPME92RHdLMEtpTkg2MENIbXMtQXJTazlTVUE0WDU?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 13:00",
+     "aid": "ed1ce9353fef"
+    },
+    {
+     "title": "[금융사 해킹 쇼크] 우리은행, 25개 부서 머리 맞댔는데…왜 뚫렸나",
+     "publisher": "블로터",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCZEdIUV92LXdUZEYya1d2VjNweDBtZElIX0lleVg3NjVzY2pRYVpudFJBT1YxV0JpckFOMExyblpBU0E3VW52QlpFWkJTalhrWkZlc3JmTUJuMWx0NTI5dU1qeDlqLTRj0gFsQVVfeXFMUDRwX05oanhTbS03WnlMUWw2ckRjYVFzcXR4Vk5wb2s1akpfM3QtbGFLMVFSdk5CUkVLRUt3eWpaaHZjbTdweTlqREJhbV9JRXRoel9pRFg4NG4zdGRDc1hNTTVvazhGU2hmamI1?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 12:51",
+     "aid": "3f7ed9c474c8"
+    },
+    {
+     "title": "우리은행‧SC제일은행 개인정보 유출…은행권 보안 비상",
+     "publisher": "일요주간",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrdjR6NEZjSDVlS3V4d2tMUkVaQWJWWDRXcEwwM3RlMlBUZERpeHR5a2Y4SF8tSU9ySklfaEJvZ3lKNjVXVTlNMU9pZXFxTmNqdlA2SUhnblRLTnJxZGphalNXMTM3bmNDT0xiSktzZVdBQdIBckFVX3lxTFBrdjR6NEZjSDVlS3V4d2tMUkVaQWJWWDRXcEwwM3RlMlBUZERpeHR5a2Y4SF8tSU9ySklfaEJvZ3lKNjVXVTlNMU9pZXFxTmNqdlA2SUhnblRLTnJxZGphalNXMTM3bmNDT0xiSktzZVdBQQ?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 11:07",
+     "aid": "2062669b11aa"
+    },
+    {
+     "title": "우리은행 1만4천건·SC제일銀 236건 유출…보안 비상",
      "publisher": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTQldmUzduVTZqX1QtRFM1WEwxMmRlR0dILTBoMXZWQm5lSU9xUy1FNlFGeHBuYVhtWFYyQzUtWml2cUlGNVJxTkxsYw?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 17:52",
-     "aid": "8a44325bdec3"
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02cFVXdUt0WjhmcnNsU29nN1VMWFdPclJWYnBYcE96T1lGNjM5T1ZHNjc2UFM2UzRkaWFfMkJPU0R2MmdNZGd5YmYzdw?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 10:48",
+     "aid": "b66be1014fbc"
     },
     {
-     "title": "에이피알, 공식몰 4곳 개인정보 유출 가능성… 접근 기록 조사",
-     "publisher": "브릿지경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JSlljLVEzQ1MtS19iaEtLRHE0RWNKb3EzcDl5Nm9CMUdRdEgtMnZZRTU5WG5Xbzdtci10UE5xQzhZTlNvU2Uza0J3QTNCeXVWVHA0a3RBQ185Zw?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 17:19",
-     "aid": "cf608f760abb"
+     "title": "“AI가 뚫었다” 우리은행 1만4000건 유출…금융권 해킹 8곳 확산",
+     "publisher": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YemhJNGstVzZjVHRHYkFsbE9nN2VjQ1pKTVlqSy1VODZDNFl3Ykh5YTNOLTdZa0NvazdXWl91Z0l4dXFWREJNaTc1emVvaDR0b3fSAVNBVV95cUxNNXhidUJOVWp6eHgtQ2Rfd2JheXRtQjVVcW5NM2c0N3phVVZiMnB5WVBrX3NyNkxzUk5BYzBiVDlzUkczVDhadUplT2RVUzZxRS1ETQ?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 09:57",
+     "aid": "2839ca0341d8"
     },
     {
-     "title": "풀무원 공식몰 ‘샵풀무원’ 고객 57만 명 개인정보 유출…공동현관 비밀번호까지 노출",
-     "publisher": "데일리시사닷컴",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WazBOWnRJamdOWnJUT3VDR0pzYXg1U1E0NGNzTEdLZ2lUREFBYThsWEsyS2w5ako2ZnV1VWdWVzFSQ0JHbGk0MlBqREt3Mm5GVTdWWmw5Y0NNZVBacVRqYVlrRGxQUjdGbktF?oc=5",
-     "published_date": "2026-12-14",
-     "published_at": "2026-12-14 09:56",
-     "aid": "c5075ab2e44c"
+     "title": "우리은행 올해만 두 번째 유출…해킹에 직원정보 1만4천건",
+     "publisher": "일간투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2bFduUWJwZ0ZfVV9hai10N2NETGxlNGpvZlRTV29UUXNxMDhXNVBPSnpYZ0Q3aEZULTM0a3BUUldsUC1vejlqYUxfRWYzQjczZW10ZXdTdWRxcHBJSXZhYV9CMWtjV19MaVN3?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 08:47",
+     "aid": "8386561c8302"
+    },
+    {
+     "title": "[뉴스픽] 우리은행도 뚫렸다‥4대 은행 모두 해킹 피해",
+     "publisher": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sdXBTWHAtWXJwZW1OcUNySy10MkZMR2l2LXJ5NzMyazNlVXd1MWJ0QVNzZEFGR01UNlF2WDJOWEJ1Yk9IS2V2NkVmUVBieHhPRmwyUFlQYWFieXNHOEpObk5xZkdrZHQ4eHFHdUgzQzlRbDl1aDBDRWtsUdIBe0FVX3lxTE9OR0M4V0tRamVKXzBCc2R4VFpJVlN1azU1eXlnbFdIeE1pWFdEV2huS0tkZERsZXNoNmlMcXRERGE5cGVKd29MOF9GQ1I0N0RPSy10R3FvNEF5OExSRFQ1dlRvRXQ2ak1qMHdROG5PRmVSMnBaekxrWUFhaw?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 06:59",
+     "aid": "b3a6850231e3"
+    },
+    {
+     "title": "우리은행마저 뚫렸다…AI해킹에 개인정보 1만4000여건 유출",
+     "publisher": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3bUZlTGJNQUMyWVJmNVRqZXN4Q3lVR2ZIejI4dEFBNUFDdjNhc2FqU09SdTZ3Zy1nTGV0SWpIbFdaZkZKTC1MSVFSUV9oTGpoQ1BtbXVGc3lPdG4tY3E4T19DRkhSUzdPOUJJ0gFwQVVfeXFMTTdubnVRMGdXZjIwY3FjYWdaZExqYzk4MmJ3UGVyY2t1Nlh4YjktNmVjMmhoZUNrNVlYZ0pEUTdMN05Vc1htRUwyTXN5dTh6Z2wzdDZKYUZ1bGo5ZHVFeHJBc2xwZ0M3dlUwUzdoLWUyQg?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 06:21",
+     "aid": "8df55d52c4de"
+    },
+    {
+     "title": "우리은행·SC제일은행서 해킹으로 정보 유출",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zUFp3RmlKN1RDUUpmalBpZ3k2djhzMkJidjBHQXZLZER6dkV1X0sxeGFUQlA3el9zcmQ3eW1OSENKRXFWdV9ubzIxY2pwdDJ3c19GdVROOHdSR2M2RGFya2xNYzAtLUk?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 05:46",
+     "aid": "b4d3fc7cda1c"
+    },
+    {
+     "title": "우리은행, 직원 정보 1만 3437건 유출…금융권 내부망 침투 우려↑",
+     "publisher": "잡포스트",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIVjNNc2xoeTBhTjdvRGNXTG9HNDJFMEZsRjUyOW5sRW4yazEwTTBPQ1hKcXo3M3M0RWU0OHBLSlNpWHNsOGR6b2FCb2p1NUVFU2tEc2pzRFFNVV9RLTR4azFrRDVtaUhRS016ODh30gFyQVVfeXFMTXZCSEp1ZjVvaUhnaUg3TldLdGctYlBRYkhGR3NCVHBCTlc5c1FEY083YlpIMnRPQVQzdlo3SjY3TTJTMG5qZTRJMmhQbWdxcnVHbV9RblFqTW5uUnpOOTNDeTZCNWZLNjZ0TWtpTVFhNFNn?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 03:26",
+     "aid": "0b8535349dcf"
+    },
+    {
+     "title": "우리은행도 AI 해킹당해… 직원 등 개인정보 1만4175건 유출",
+     "publisher": "미디어오늘",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xQklFMlFMVWhuV2JQM05qeU1ZSFFvRTBRUTBjRzZXaUhFZXNweUNnY1QwQm92aFhsdHJhZmlxUnVJTmxhTG1IaGNubjBwVHdVRjFqZmZ1ZDlaQVR6eTh0YS0zclpjNkFVdnI0RVY0WWw?oc=5",
+     "published_date": "2026-12-18",
+     "published_at": "2026-12-18 03:03",
+     "aid": "774ad57aeded"
+    },
+    {
+     "title": "한국 4대 은행 결국 다 뚫렸다…우리은행마저 해킹, 개인정보 1만4175건 유출",
+     "publisher": "시애틀코리안데일리",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtOXNqVzZDRkJJRFdnbzBONGFYZXZRR1ZDeERPRVQxMHV5WC1GS0gzYS0tQ204dXBwb21nOGNxclk2QUJhOTRyNlZrNVF1Y0UtSXJIcko0dU52Q0ZwNEVaWkJKVHZRSEtpZnAtNjd4dnnSAXNBVV95cUxNM09Ua25idzZwVXp0OHJZTnJRVnNNUnZsQVhDZE9kNFZGblBFMF9VSlVBeHJ3V1l0NHdzY1czNjhpeDg0WFZrY0ZwdlVSUW9iYXcyZnM1MGxXRXhhbXotellYSzhwb0x1bnFzWDBJbEE0S3hn?oc=5",
+     "published_date": "2026-12-17",
+     "published_at": "2026-12-17 23:59",
+     "aid": "9eada2a9f5b0"
+    },
+    {
+     "title": "KB·신한·하나·우리은행 모두 뚫렸다…AI 공격에 금융권 보안 비상",
+     "publisher": "공감신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wamM0M2kzTUIyTHYtZmFQWVNERF80SWlXY1BBRlk5SlEwU1EwQ25WZ1NLcUx3aFhFY0d3Q1ZCblRyNUs2VVladDUwb0s1b2NRT0ctdWFpOGZZUzY3NlpydVlkVEhTSEdM?oc=5",
+     "published_date": "2026-12-17",
+     "published_at": "2026-12-17 23:57",
+     "aid": "30a7e983a8c9"
+    },
+    {
+     "title": "우리은행까지 뚫렸다…4대 은행 모두 해킹 피해, 금융 보안 신뢰 흔들",
+     "publisher": "뉴스21 통신",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81OWhBSTM0S0RBeDhsUVdTdTBEaHkwTDBtc0pqUGplT2RTYVFpdURLSTRVWlltY3JNSWFvQVZVSEFPaVNtSFpDUHZkcEZ2RG9PQlVCbS13?oc=5",
+     "published_date": "2026-12-17",
+     "published_at": "2026-12-17 21:07",
+     "aid": "5e4b8dbc5e81"
+    },
+    {
+     "title": "우리은행 해킹으로 1만4175건 유출…금융위, 22일 비공개회의",
+     "publisher": "AMEET MEDIA",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oU0VXQ3ljU2Zvc194N180d0wydVNKaTBfZ1ZDdFRTVkxFcFVUWUhkYWxiQmFvN1JtSFo5RzVpSGg3alA2WUdVT1hlUThnY0x1alRXRUNaUWdoNnlIY050TUxYQm1qSEpHRVdfVDBwN3ZIVHNLQ3d3?oc=5",
+     "published_date": "2026-12-17",
+     "published_at": "2026-12-17 20:27",
+     "aid": "697f0b330081"
+    },
+    {
+     "title": "우리은행마저 해킹…금융위, 5대 금융 소집해 보안대책 점검",
+     "publisher": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yX3JaaVJVam54MDZhYkxwc0g3Y0NYYWx5Ml9pX0VzeTRDUlJHLWdYWmFRNU01YTgwbzBBQVVDRzBLWHBZZms2ODNHMlByWVF3M2FnMWI3d0xES0JHTXlQelpn?oc=5",
+     "published_date": "2026-12-17",
+     "published_at": "2026-12-17 19:56",
+     "aid": "047f1ec07157"
+    },
+    {
+     "title": "우리은행까지 정보 유출…결국 4대 시중銀 모두 뚫렸다",
+     "publisher": "국제신문",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcy1pb2N1WUM5Z3lzVVg5dzB0Uk01NS05VVgzVENxYXhQNUZjMU1xM0RmQ3FDR2p2cWE4T1FGVlZITUV3OWNUcTdaXzFWbnYzYzQwZkRpUHJ5dmJ4SmpGb1lRSXZIaEE2OVJnT2dFVWRyQVN4YUYyNmtMemdIUmlNUUk3RGVIcVh6SXBDY2dR?oc=5",
+     "published_date": "2026-12-17",
+     "published_at": "2026-12-17 19:10",
+     "aid": "aca5a17b4398"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-17",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-17",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 14175,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (뉴스저널리즘 2026-12-30). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "우리은행, 해킹 사전 탐지에도 정보 유출…임종룡의 우리금융, 사고 8일 만에 정진완에 은행장직 다시 맡겨",
+   "description": "구글 뉴스에서 자동 수집한 보도 44건을 하나의 사고로 묶었습니다. 최신 보도: “우리은행, 해킹 사전 탐지에도 정보 유출…임종룡의 우리금융, 사고 8일 만에 정진완에 은행장직 다시 맡겨” (뉴스필드). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-30-0c4d7932",
+   "org_name": "네오위즈",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30 14:20",
+   "sources": [
+    {
+     "title": "네오위즈 '피망' 개인정보 5만6926명 유출…18일 만에 공지",
+     "publisher": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82OVdRalFsQjZ6X19wMHZUa1hEZExuRUZZc0JxR2J0MkViODRELWwxMl9uNUlyT1RlOGNMNHYxSFF4VnoyOHNSWjc0RERFaDRfZHNsYW9fVHpBZnY1?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 14:20",
+     "aid": "c82dc83aa1b8"
+    },
+    {
+     "title": "네오위즈 ‘피망’ 해킹으로 회원 5만7000명 개인정보 유출",
+     "publisher": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX2R4VjZNQUxfeHBDcGdLbFp5WE82TDNaVEZhNnlmV05hZG1acWRVTkZoNEthbm1mb05vUTNDYkNSbEJOQWNvc2M3ck5NYU9iSnQ1bkdGeWpjd0VDZlpFZ1l0T2lSQ2JQcU5hWHA2aHBEay1MSFpEVDFZeVBLZHp1ZnV30gGWAUFVX3lxTE10cnRLTW5aNDdaZVROUDRHdEcxVTEzMUZMdnlMbVdaSURiTE5Pd05ybkthT0I5dXJmTXNCakZKLUVJVHAwVk9ITm9VZ2hlRG83WjIwTGZ0aXJZXzZKTXhDY2hvQzF2dFoyS1V6aF90ekJHbDJfTGRnZWhGcFpweVZieWFuWWZJNDFLeHF0QVNrNUtGeG9IQQ?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 14:02",
+     "aid": "a26edc0898dc"
+    },
+    {
+     "title": "네오위즈 ‘피망’ 회원 5만 7천 명 정보 유출…“신고 지연”",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByQ3ZveFNJb0VNT1hWMkNxMzFERmhTNjRLOTFjd0ROT0dhbHJMU05NdEF3STRMT0tnQXVkVnlpZG9qdVp6Qjl0OVJkTE9oeDA5a0RHb2FBSldOOU0?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 11:56",
+     "aid": "0b91ed109515"
+    },
+    {
+     "title": "네오위즈 '피망', 해킹으로 회원정보 5.7만명 유출",
+     "publisher": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWNjUEhWN1pGZzZ3M19zMEljRm1vaUg3Q1Rnb1ZBdGxDVHdHX09UUTlQREl4OTZDZkpsbHNKeWFGelQ5YVc1bGFrenZlUjdqWVc1Z3lQaU1SeVVwZ0hjbnJUN3MwdWdrYmYyeU5IZEJJc3hlNHcxX2xWNk5oWmdJMw?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 11:24",
+     "aid": "e9dc74b53a7d"
+    },
+    {
+     "title": "네오위즈 ‘피망’ 해킹 피해…회원 5만7000명 정보 유출",
+     "publisher": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJcDdpckRWOGRiY0FGWG5UbUJhMDZBa3hLOWNUQkVCZXZKNE9hOUd5Y2hQTHg0b1NIdGVLbnVhUmJ4Nm53R041VGU1T1N5TjhnUENlUXNrMnFZODNfSkVUVnM5a0E?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 10:18",
+     "aid": "815cdf807cb7"
+    },
+    {
+     "title": "네오위즈 '피망' 회원번호·연계정보 등 유출…5만7천명 규모(종합)",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqTDNYZXRaMUFrLVM5Tmdoc1FWdmpDVUtZMkdkZEFLN043Z3Y3cEc5c3BhWTZQLUhFWm8zY2tBZ3R5RlNBNDlnWlJlTmVva0htNTdINmJOOUVNZGvSAWBBVV95cUxQbDJtQUpYcjNYSjJmRzN1ZFZrZHFtQVdNb1F1RXhTZmtvRk9hSjNOZldCTEVmcHFnVW5Dc1ZPemg4Sl9HS2l1V0wtOWZId290dk12UlFWY2J0Q0NDMzd5X1o?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 09:42",
+     "aid": "541efd3b8cb0"
+    },
+    {
+     "title": "네오위즈 ‘피망’ 회원정보 유출...당국 신고 18일 뒤 이용자 공지",
+     "publisher": "CWN",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DV1N6Rjc4b3dWaHBpUlZieXh4Ty1PX2hvNlMxNF9sbUZ6eF95VlE1WnJQMFpaMXpfLUlXbmpDVnZzN0hWQ3pzUlh4Z09CQW0wXzFSVDR1UDBGZUZESFZlTEt3?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 09:33",
+     "aid": "4ecae5e4b789"
+    },
+    {
+     "title": "네오위즈 '피망' 이용자 개인정보 유출…탈퇴 회원도 포함 가능성",
+     "publisher": "디지털투데이",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3ZHpCNW5SR0pWOUZRall1SkNIVkpnQzFwc1VXbkc4aEZZQmc1cjdqYy1GUVg3UFdaTXZXZ0ZaSXkzcUMtUnpXXzc2bDdwcEZRVkJJZFAtbEpqM0l4YlV3NHlHVVdlZVZsdWIyalhWUjFDTkU?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 09:19",
+     "aid": "b36427570100"
+    },
+    {
+     "title": "네오위즈 '피망' 회원번호·연계정보 등 유출…신고 18일뒤 공지",
+     "publisher": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mY25kWTdHMDRQc1dSNm1SWlZoUHhIVzVxNThadXI2NUEzOXpMalBBbjBVVl9fQ1lMb0l0VjJ2dzdhT0c3c01uX1BzNEtCajRCdWc?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 09:01",
+     "aid": "588fdbbaa012"
+    },
+    {
+     "title": "네오위즈 '피망' 개인정보 유출…접근 차단 18일 만에 공지",
+     "publisher": "파이낸셜포스트",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjdy1WZXFVSGtXZmN1R2ZoRFVrOEE5ZTdCb05HbWVJSnRlUkN0TzJ4RkU3Y2s3N3YxOXhQMkhGQ3hRNWdmS3VYX3ZQYUd5S1FTRVBlTWp2LTFjVHlpTDRMS3Rmc0JrNDZuQTZxM21VME55eHk0?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 08:21",
+     "aid": "9daf559c965f"
     }
    ],
    "org_sector": "enterprise",
-   "incident_type": "misconfig",
-   "pii": "possible",
-   "occurred_date": "2026-12-14",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-30",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-14",
+   "disclosed_date": "2026-12-30",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
-   "leak_count": 570000,
+   "leak_count": 57000,
    "leak_unit": "명",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시사닷컴 2026-12-14). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (Chosunbiz 2026-12-30). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "에이피알, 메디큐브 등 6개 공식몰 개인정보 유출 가능성",
-   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “에이피알, 메디큐브 등 6개 공식몰 개인정보 유출 가능성” (아이뉴스24). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-29"
+   "summary": "네오위즈 '피망' 개인정보 5만6926명 유출…18일 만에 공지",
+   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “네오위즈 '피망' 개인정보 5만6926명 유출…18일 만에 공지” (뉴스핌). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-29-df47aaea",
+   "org_name": "매트릭스클라우드",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-30 12:28",
+   "sources": [
+    {
+     "title": "매트릭스클라우드 해킹 피해 펀딩 플랫폼으로 확대…와디즈도 고객 개인정보 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iamZQaFFUR0g3a203NTZOM3FubTZ2b0xkX2dieTFacEhvbkd5eVVneTR2Z20wLW9ud3pXeFJSMlM1V0xnMklxckZGZkN3SU00LWFIZzRTMll0V3pDOWw3WHNLWkw0cEdfQmN6Tw?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 12:28",
+     "aid": "36ec4e1df58d"
+    },
+    {
+     "title": "매트릭스클라우드 해킹, 오뚜기로 번졌다... 고객 개인정보 1621건 유출",
+     "publisher": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oQ2stNzhGeDc2NTRHeXY1R1p3RWhKY19Mc1l1UWFTVzhMT3FKOG5JWHZ1d2hBVTViTFQ4TkROTkJmTC1KS2ZnbS1VU3lRdWNfV19XRVA5NVoza1VqQm94dHpFMFRaR0Zwc3Fv?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 15:15",
+     "aid": "de2dc1239a7d"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-29",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-29",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 1621,
+   "leak_unit": "건",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (보안뉴스 2026-12-29). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "매트릭스클라우드 해킹 피해 펀딩 플랫폼으로 확대…와디즈도 고객 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “매트릭스클라우드 해킹 피해 펀딩 플랫폼으로 확대…와디즈도 고객 개인정보 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-30-575bd62f",
+   "org_name": "메디스태프",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30 11:26",
+   "sources": [
+    {
+     "title": "메디스태프, '6만 4,984명' 개인정보 유출…성함·휴대폰·면허번호·이메일 등",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85WllTUmVCSy10d0JhWDFadlZUM1ctZjRXQjVwMVdEZHNJSmpTZGlCMkUtdVc4X3NtZjZlQjhVVFlLR1UxSlpGa3N1VWhIc1dDUDVDSWJHVmtBRTcwODZlYlp0RXJBUWxzaktN?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 11:26",
+     "aid": "fd81642a476b"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 64984,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (내외경제TV 2026-12-30). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "메디스태프, '6만 4,984명' 개인정보 유출…성함·휴대폰·면허번호·이메일 등",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “메디스태프, '6만 4,984명' 개인정보 유출…성함·휴대폰·면허번호·이메일 등” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
   },
   {
    "id": "auto-2026-12-29-9d3cfab5",
@@ -69,8 +545,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29 21:35",
+   "last_seen": "2026-12-30 10:15",
    "sources": [
+    {
+     "title": "오뚜기·매일유업 등 식품업계 연이은 해킹…동일 콜센터 업체 통해 개인정보 유출",
+     "publisher": "씬짜오베트남",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoTE1KelRFRTBia0lBUTQzdzBwa3ZndlBNcGF5OExRRmlGVWgtM05EZG1rd194RnNkcXlYbG1PLVlndXNkb09pdg?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 10:15",
+     "aid": "fc36f4796500"
+    },
     {
      "title": "오뚜기·삼양사 등 콜센터 솔루션 해킹…고객정보 2만4천건 유출",
      "publisher": "재경일보",
@@ -110,6 +594,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-29",
      "published_at": "2026-12-29 15:32",
      "aid": "a9ff4bdb4fac"
+    },
+    {
+     "title": "오뚜기 고객정보 1621건 샜다…외부 협력사 해킹",
+     "publisher": "www.ebn.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zcUNMMHdFUUdabk9kMXZ2azV3NWZBYk5EV3BTY0VUNng1WU5jRFlndW4yTTBaOTAtbVJZc01VMFI0VG1VUnkyck1FODJ3VEw0d0lfa0tVckRSQ0tTcnczU3VaQnhvTHg2?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 15:10",
+     "aid": "ebdf9a66440b"
     },
     {
      "title": "오뚜기 고객정보 1621건 유출…같은 콜센터 업체서 동원F&B까지 6789건",
@@ -343,145 +835,9 @@ window.SIT_AUTO = {
    "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (중앙뉴스 2026-12-29). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "오뚜기·삼양사 등 콜센터 솔루션 해킹…고객정보 2만4천건 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 32건을 하나의 사고로 묶었습니다. 최신 보도: “오뚜기·삼양사 등 콜센터 솔루션 해킹…고객정보 2만4천건 유출” (재경일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-29"
-  },
-  {
-   "id": "auto-2026-12-24-f442fa46",
-   "org_name": "글로우픽",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29 20:25",
-   "sources": [
-    {
-     "title": "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jTDRSOWtkeHdLZXI2N0Fub29qUGVuZTNFNEgyR1JEdDZad0dxUFdSTElMZ01sQVVGSGNKQ09QNm53bDN4SG9UMUhDOXJfV01nbjZTdWs5NnV3NVRCQWdWNEE4LVYxcVYwektXbw?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 20:25",
-     "aid": "cab05ae5c5a0"
-    },
-    {
-     "title": "글로우픽, 회원 계정 117만개 개인정보 유출⋯44일 만에 인지",
-     "publisher": "이투데이",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mQVVQdFZod0diNW0zMEk4dzJFaEtlTUxDQ0JrRUowLUNNWjdsMERKdjFlMFdzeEhteTlaRWJDOHJ5VkpOZUxsSzVKaGppdHlJdkI1dQ?oc=5",
-     "published_date": "2026-12-24",
-     "published_at": "2026-12-24 19:49",
-     "aid": "8397cdd3d567"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-24",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-24",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 83858,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-29). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-29"
-  },
-  {
-   "id": "auto-2026-12-28-2c0669f6",
-   "org_name": "대한의사협회",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29 20:21",
-   "sources": [
-    {
-     "title": "대한의사협회, 홈페이지 해킹으로 회원 개인정보 유출",
-     "publisher": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zZDU2eEpDMHJ4YkE1ZlpKemR2SUVIazItdmNkc1BzVXg3Zi1hNEFWUWp3bkZpbnBkb1QtVzBYOVFUQXJLVDhoUGNRUkxpOE0zQ0dpN00tT0sxZXB6dThWNFk2QW1xR1k?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 20:21",
-     "aid": "e2bbc3b15b00"
-    },
-    {
-     "title": "대한의사협회 홈페이지 해킹…회원 이름·면허번호 등 유출",
-     "publisher": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tU01Kb1RtcG0yQVRkLWl4Qmk1M1MxcE83QTByVjA2NVlUYVdHUlVBMzZFRzZoelhtdUd4WW9wMkZDcXFtd1lzc2JPcTFwVF92Z2dTSzJpaUtIRVE?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 19:56",
-     "aid": "1863b4740e9c"
-    },
-    {
-     "title": "대한의사협회 홈페이지 해킹…회원 면허·학력·근무 정보 등 유출",
-     "publisher": "데일리안",
-     "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOT3o5RnNDRndzNjZaT1dNOGlUY2kwREdhcElRaVUwVW9PVUEwVG8tT01ZZXVIdmpvZ0kwSEw1SkNvRUhXNG41ck4wemttc25hcnk2YkRyY1hETVRpNjRSZ004dGhpNzY5b0tDaU1nVWEtRnZkeEtWeFRsb3I4ZDRBX3lEZkQ0SzNfVVZGZ0RzeDBzMklidmxNZDNIUkJkWjJPSVYwT3daMDNab3dnR2tTaktReHlxSUFURFlZYmdqVm1PY0tUeDlGNmp5ODlsNHZoSjByZk5RUGtyZFNvT1d3cmNleDJEN0RJTTh4eDlyVmlnT3dpc0lOazFLQ0pNcEt1TGMtMy1fOXVPeTZDcGloY3RnN0tPLUlpYUJmSzlWZUJWQmo4eGt5NjJ1VFhXVkY0OUI2U3NCOA?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 13:15",
-     "aid": "ada4ac56e677"
-    },
-    {
-     "title": "[사이버 보안] 대한의사협회 해킹에 의료인 개인정보 유출…면허번호·자택주소까지 털렸다",
-     "publisher": "전국뉴스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLUnNtS2k0ZFE1VnNrMGxvZjNvRVE2SU9NR1VlNGRtZWdIQnFlRFZGUWtoOUVPUGRRLTZ3aVBmRGpKU00xQU9mQjJtZURucUIyNWhsajRuQzdWQ0pYSDJtUktFQUJvU2pzNkhWQzR1Vjc?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 21:34",
-     "aid": "8416de51a2d2"
-    },
-    {
-     "title": "의사 14만 명 개인정보 새어나갔나… 대한의사협회, 해커에 뚫렸다",
-     "publisher": "한국일보",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQLTgzMXRieDlXVUczYU5iMlBqQ0Nya1ZwQ1NBRHp3RjY2VVV5TDQwMmtpQndvV2FuUWx5R3h6VVNqOXBMTWIzMkJIMVo5Wk01SWlodFlxQlNKbVlEeHhCOGI0Y01TNWdWY0s5OUpn0gFzQVVfeXFMTXNMWmM0UUFNdks2Q2tHN3Y1V1JCdm5yd29taXZMN1lrdi0zTEt6QWFlUnVJQnVHLVpoV3UtVUpMWWhhb1BlbUNmd2ZuQzZEc2gyWjZ0YzNpV0xEbTFYYklhZ29ySXAwUWhyZGl3NFprX001RQ?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 21:17",
-     "aid": "6b91a16818e1"
-    },
-    {
-     "title": "대한의사협회 홈페이지 해킹…“면허·주소·출신의대까지 털렸다”",
-     "publisher": "경기일보",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLMEpJel9jOG9lbENzT191LUZvdm5wN3o1aUFEVml3aFAxbDhwak5zcDVoWGlnTkdJZzBWTW5nMmhfdGgzaE5BdGFTV09JMEdKeGR3UDFB?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 21:07",
-     "aid": "399e1915bc59"
-    },
-    {
-     "title": "대한민국 의사 개인정보 털렸다…의사협회·메디스태프 잇단 해킹 피해",
-     "publisher": "의사신문",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tSE1faHFuVTUtcnRRYTF3WDJDbmR4b0ttX3BaS0pOOE9sQW5wQmw4TVI2Wjd3RmdFSmxrUmhMTFJmX3ZDcDZoazYxbV9qZE9wdkx4N3QySjJQZUt3TmtrUTBJMDBvaFFxaDBwdk80TQ?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 19:35",
-     "aid": "9ed50a63a6a5"
-    },
-    {
-     "title": "[단독] 대한의사협회 개인정보 유출…성명·면허번호·출신 의대 등 털렸다",
-     "publisher": "미주중앙일보",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PUjRDeHVoRUZDYWlfY1FWaDFDeHFYanJlZEN5TVI3S0hBVUwwanlYV1QxX0hCdGZFZmVwQ2Fwd3l3U2M4QlA2QjNwZ1FkREpkTzUzVFJvX3lzbzZodjMyVnRB?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 18:55",
-     "aid": "bf999b7c3705"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-28",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-28",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 140000,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (한국일보 2026-12-28). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "대한의사협회, 홈페이지 해킹으로 회원 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 8건을 하나의 사고로 묶었습니다. 최신 보도: “대한의사협회, 홈페이지 해킹으로 회원 개인정보 유출” (연합뉴스TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-29"
+   "summary": "오뚜기·매일유업 등 식품업계 연이은 해킹…동일 콜센터 업체 통해 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 34건을 하나의 사고로 묶었습니다. 최신 보도: “오뚜기·매일유업 등 식품업계 연이은 해킹…동일 콜센터 업체 통해 개인정보 유출” (씬짜오베트남). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
   },
   {
    "id": "auto-2026-12-24-2652bbef",
@@ -489,8 +845,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29 19:42",
+   "last_seen": "2026-12-30 09:04",
    "sources": [
+    {
+     "title": "토스증권도 해킹 피해…개인정보 997명 유출",
+     "publisher": "한스경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzRV9XTE9uVjY4Z3RsbmpoR1ZkN2gzVkJMLTR6dk55ZGNWQnFZb2trYU9WOXNhMlhRbnZLdzVNdUFlaURqeDk0WHo3VmxWdHhHNGw5Y0dNaWNpX0JxNEF1SHBiOFlYamRXWlFr0gFvQVVfeXFMT3FfLW1wNTZuZDBmWGxfNHlhU0hZSWZYaUE1RlFOWmtuVFo1VGNsby1rdmRIWnBHRjNxaDhpN2E4cnhOazBhcmNQTkJYZGcxemhjdmpLNFJJU3N5Y2xONk1meUhYbFp0SG9QNmt6Z0tZ?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 09:04",
+     "aid": "3c99714907e9"
+    },
     {
      "title": "토스증권도 해킹 사고…임직원 등 997명 개인정보 유출",
      "publisher": "www.dt.co.kr",
@@ -506,6 +870,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-29",
      "published_at": "2026-12-29 18:35",
      "aid": "0f617e1de4a4"
+    },
+    {
+     "title": "토스증권, 임직원 등 997명 개인정보 유출",
+     "publisher": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjUEVNc3RaRXhPMjRzcFo5S2tzcV9xX1Q5XzRSQ0d3OUt6QmQ0N291Qm9zMzNjeGhFRDZ0NWQwWnBPemhLVFJvc25fdldKU3h2NDNHNDhQcTdxUlhybTBrZ0l0VEhjRDM2dVdJ?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 17:29",
+     "aid": "60264f093186"
     },
     {
      "title": "토스증권, 사내 업무용 시스템서 개인정보 유출…\"임직원 등 997명\"",
@@ -576,11 +948,267 @@ window.SIT_AUTO = {
    "leak_count": 997,
    "leak_unit": "명",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (www.dt.co.kr 2026-12-29). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (한스경제 2026-12-30). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "토스증권도 해킹 사고…임직원 등 997명 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 9건을 하나의 사고로 묶었습니다. 최신 보도: “토스증권도 해킹 사고…임직원 등 997명 개인정보 유출” (www.dt.co.kr). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "토스증권도 해킹 피해…개인정보 997명 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 11건을 하나의 사고로 묶었습니다. 최신 보도: “토스증권도 해킹 피해…개인정보 997명 유출” (한스경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-28-2c0669f6",
+   "org_name": "대한의사협회",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-30 08:52",
+   "sources": [
+    {
+     "title": "의사 개인정보 잇단 유출…대한의사협회·메디스태프 해킹",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fWGEtVm8xOEZULUJqZFRfSTZTSXRHekNYZDdkbGxvRDczZnBwY1MtMlBCMVo1MUpPVHBIX09UWVZvaHAyTlIxRE8yVQ?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 08:52",
+     "aid": "2a52eda125cf"
+    },
+    {
+     "title": "대한의사협회, 홈페이지 해킹으로 회원 개인정보 유출",
+     "publisher": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zZDU2eEpDMHJ4YkE1ZlpKemR2SUVIazItdmNkc1BzVXg3Zi1hNEFWUWp3bkZpbnBkb1QtVzBYOVFUQXJLVDhoUGNRUkxpOE0zQ0dpN00tT0sxZXB6dThWNFk2QW1xR1k?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 20:21",
+     "aid": "e2bbc3b15b00"
+    },
+    {
+     "title": "대한의사협회 홈페이지 해킹…회원 이름·면허번호 등 유출",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tU01Kb1RtcG0yQVRkLWl4Qmk1M1MxcE83QTByVjA2NVlUYVdHUlVBMzZFRzZoelhtdUd4WW9wMkZDcXFtd1lzc2JPcTFwVF92Z2dTSzJpaUtIRVE?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 19:56",
+     "aid": "1863b4740e9c"
+    },
+    {
+     "title": "대한의사협회, 홈페이지 해킹으로 회원 이름·면허번호 등 유출",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jeXlFV2FQVlhreWp3bjRDelhObWRJTGlzeFpSQ0hJbWxVdXc3V2VSU1dYOGZPT1Q2ejVVX1VIb3ZvNXF0SnhyZEdLX21BX1pIdS1yLURrSXNTTDTSAWBBVV95cUxOYlJUNjNRWExSUGJrUHQtTENPd3RyYVJJX0ZuQmVjbVBnWWxwWGx1R3RjcmV4bV96MUNPSlRrSEg3Z0RlR2F2UjFpQ2Z4WFZZMmZZQXRBWjZmUlhvQm9URHQ?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 19:37",
+     "aid": "905ba2d5e9c0"
+    },
+    {
+     "title": "대한의사협회 홈페이지 해킹…회원 면허·학력·근무 정보 등 유출",
+     "publisher": "데일리안",
+     "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOT3o5RnNDRndzNjZaT1dNOGlUY2kwREdhcElRaVUwVW9PVUEwVG8tT01ZZXVIdmpvZ0kwSEw1SkNvRUhXNG41ck4wemttc25hcnk2YkRyY1hETVRpNjRSZ004dGhpNzY5b0tDaU1nVWEtRnZkeEtWeFRsb3I4ZDRBX3lEZkQ0SzNfVVZGZ0RzeDBzMklidmxNZDNIUkJkWjJPSVYwT3daMDNab3dnR2tTaktReHlxSUFURFlZYmdqVm1PY0tUeDlGNmp5ODlsNHZoSjByZk5RUGtyZFNvT1d3cmNleDJEN0RJTTh4eDlyVmlnT3dpc0lOazFLQ0pNcEt1TGMtMy1fOXVPeTZDcGloY3RnN0tPLUlpYUJmSzlWZUJWQmo4eGt5NjJ1VFhXVkY0OUI2U3NCOA?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 13:15",
+     "aid": "ada4ac56e677"
+    },
+    {
+     "title": "[사이버 보안] 대한의사협회 해킹에 의료인 개인정보 유출…면허번호·자택주소까지 털렸다",
+     "publisher": "전국뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLUnNtS2k0ZFE1VnNrMGxvZjNvRVE2SU9NR1VlNGRtZWdIQnFlRFZGUWtoOUVPUGRRLTZ3aVBmRGpKU00xQU9mQjJtZURucUIyNWhsajRuQzdWQ0pYSDJtUktFQUJvU2pzNkhWQzR1Vjc?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 21:34",
+     "aid": "8416de51a2d2"
+    },
+    {
+     "title": "의사 14만 명 개인정보 새어나갔나… 대한의사협회, 해커에 뚫렸다",
+     "publisher": "한국일보",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQLTgzMXRieDlXVUczYU5iMlBqQ0Nya1ZwQ1NBRHp3RjY2VVV5TDQwMmtpQndvV2FuUWx5R3h6VVNqOXBMTWIzMkJIMVo5Wk01SWlodFlxQlNKbVlEeHhCOGI0Y01TNWdWY0s5OUpn0gFzQVVfeXFMTXNMWmM0UUFNdks2Q2tHN3Y1V1JCdm5yd29taXZMN1lrdi0zTEt6QWFlUnVJQnVHLVpoV3UtVUpMWWhhb1BlbUNmd2ZuQzZEc2gyWjZ0YzNpV0xEbTFYYklhZ29ySXAwUWhyZGl3NFprX001RQ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 21:17",
+     "aid": "6b91a16818e1"
+    },
+    {
+     "title": "대한의사협회 홈페이지 해킹…“면허·주소·출신의대까지 털렸다”",
+     "publisher": "경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLMEpJel9jOG9lbENzT191LUZvdm5wN3o1aUFEVml3aFAxbDhwak5zcDVoWGlnTkdJZzBWTW5nMmhfdGgzaE5BdGFTV09JMEdKeGR3UDFB?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 21:07",
+     "aid": "399e1915bc59"
+    },
+    {
+     "title": "대한민국 의사 개인정보 털렸다…의사협회·메디스태프 잇단 해킹 피해",
+     "publisher": "의사신문",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tSE1faHFuVTUtcnRRYTF3WDJDbmR4b0ttX3BaS0pOOE9sQW5wQmw4TVI2Wjd3RmdFSmxrUmhMTFJmX3ZDcDZoazYxbV9qZE9wdkx4N3QySjJQZUt3TmtrUTBJMDBvaFFxaDBwdk80TQ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 19:35",
+     "aid": "9ed50a63a6a5"
+    },
+    {
+     "title": "[단독] 대한의사협회 개인정보 유출…성명·면허번호·출신 의대 등 털렸다",
+     "publisher": "미주중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PUjRDeHVoRUZDYWlfY1FWaDFDeHFYanJlZEN5TVI3S0hBVUwwanlYV1QxX0hCdGZFZmVwQ2Fwd3l3U2M4QlA2QjNwZ1FkREpkTzUzVFJvX3lzbzZodjMyVnRB?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 18:55",
+     "aid": "bf999b7c3705"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-28",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-28",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 140000,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (한국일보 2026-12-28). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "의사 개인정보 잇단 유출…대한의사협회·메디스태프 해킹",
+   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “의사 개인정보 잇단 유출…대한의사협회·메디스태프 해킹” (재경일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-14-71fff3db",
+   "org_name": "공식몰",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-29 23:08",
+   "sources": [
+    {
+     "title": "에이피알, 메디큐브 등 6개 공식몰 개인정보 유출 가능성",
+     "publisher": "아이뉴스24",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jNlprOWwtQ0FxYUhaTUp6ajljTkUzTm5hRXhDelk5Uk9HSmhfejh2ZnZjems2Yy1zZTYwTDE1UnkxMVJhZE9Xc2RmSQ?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 23:08",
+     "aid": "ef2c69e0cb21"
+    },
+    {
+     "title": "에이피알, 4개 공식몰 개인정보 유출 가능성 조사",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTQldmUzduVTZqX1QtRFM1WEwxMmRlR0dILTBoMXZWQm5lSU9xUy1FNlFGeHBuYVhtWFYyQzUtWml2cUlGNVJxTkxsYw?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 17:52",
+     "aid": "8a44325bdec3"
+    },
+    {
+     "title": "에이피알, 공식몰 4곳 개인정보 유출 가능성… 접근 기록 조사",
+     "publisher": "브릿지경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JSlljLVEzQ1MtS19iaEtLRHE0RWNKb3EzcDl5Nm9CMUdRdEgtMnZZRTU5WG5Xbzdtci10UE5xQzhZTlNvU2Uza0J3QTNCeXVWVHA0a3RBQ185Zw?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 17:19",
+     "aid": "cf608f760abb"
+    },
+    {
+     "title": "풀무원 공식몰 ‘샵풀무원’ 고객 57만 명 개인정보 유출…공동현관 비밀번호까지 노출",
+     "publisher": "데일리시사닷컴",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WazBOWnRJamdOWnJUT3VDR0pzYXg1U1E0NGNzTEdLZ2lUREFBYThsWEsyS2w5ako2ZnV1VWdWVzFSQ0JHbGk0MlBqREt3Mm5GVTdWWmw5Y0NNZVBacVRqYVlrRGxQUjdGbktF?oc=5",
+     "published_date": "2026-12-14",
+     "published_at": "2026-12-14 09:56",
+     "aid": "c5075ab2e44c"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "misconfig",
+   "pii": "possible",
+   "occurred_date": "2026-12-14",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-14",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 570000,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시사닷컴 2026-12-14). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "에이피알, 메디큐브 등 6개 공식몰 개인정보 유출 가능성",
+   "description": "구글 뉴스에서 자동 수집한 보도 4건을 하나의 사고로 묶었습니다. 최신 보도: “에이피알, 메디큐브 등 6개 공식몰 개인정보 유출 가능성” (아이뉴스24). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-29"
+  },
+  {
+   "id": "auto-2026-12-29-362a2cb1",
+   "org_name": "하이코리아",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29 20:29",
+   "sources": [
+    {
+     "title": "법무부 K-ETA·비자포털·하이코리아 잇단 해킹…외국인 개인정보 39만8000건 유출 추정",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xOWpJNjl2MndkVFRQc2FWRGt3RHVIaG9SMk1HQ1IydHBLbEpQSzQ2MWhpWTdBc0toTWZwbzRmQ2NiYUlxVVZ3U0pwLTVCUlpzd3NoZlMtSUNKV3VZdXR2RzRlN1FNdmN1enJLdw?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 20:29",
+     "aid": "cf7d51e3d0f9"
+    },
+    {
+     "title": "[단독]여권번호에 체류자격까지 탈탈···외국인 종합포털 ‘하이코리아’ 또 개인정보 유출",
+     "publisher": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54V25FUHVuRnFRN3p0LTdGNU0yYlF6MWltSnV5ZXMyN254ZGVZTHJlMU93a1NBRUxrRktnNk42RzAyR2xnMko4d01lNm1INXR6aTlGaEN2SDJvd9IBX0FVX3lxTE1BTVVJUEt6Q1ZlZnh5U05zdU14UUFGMWc5Y2hSRnZUSldvVGlHQkltSVRfbE5nZUh3dDB2bkZHQ0FaRlV6eWRZZWtZR3FDbzM5WFlNbzE0QjZ4N3hLY1Vv?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 18:00",
+     "aid": "93e83fc09768"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-29",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-29",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 398000,
+   "leak_unit": "건",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-29). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "법무부 K-ETA·비자포털·하이코리아 잇단 해킹…외국인 개인정보 39만8000건 유출 추정",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “법무부 K-ETA·비자포털·하이코리아 잇단 해킹…외국인 개인정보 39만8000건 유출 추정” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-29"
+  },
+  {
+   "id": "auto-2026-12-24-f442fa46",
+   "org_name": "글로우픽",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-29 20:25",
+   "sources": [
+    {
+     "title": "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jTDRSOWtkeHdLZXI2N0Fub29qUGVuZTNFNEgyR1JEdDZad0dxUFdSTElMZ01sQVVGSGNKQ09QNm53bDN4SG9UMUhDOXJfV01nbjZTdWs5NnV3NVRCQWdWNEE4LVYxcVYwektXbw?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 20:25",
+     "aid": "cab05ae5c5a0"
+    },
+    {
+     "title": "글로우픽, 회원 계정 117만개 개인정보 유출⋯44일 만에 인지",
+     "publisher": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mQVVQdFZod0diNW0zMEk4dzJFaEtlTUxDQ0JrRUowLUNNWjdsMERKdjFlMFdzeEhteTlaRWJDOHJ5VkpOZUxsSzVKaGppdHlJdkI1dQ?oc=5",
+     "published_date": "2026-12-24",
+     "published_at": "2026-12-24 19:49",
+     "aid": "8397cdd3d567"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-24",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-24",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 83858,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (데일리시큐 2026-12-29). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-29"
   },
   {
@@ -1396,42 +2024,6 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-29"
   },
   {
-   "id": "auto-2026-12-29-df47aaea",
-   "org_name": "매트릭스클라우드",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29 15:15",
-   "sources": [
-    {
-     "title": "매트릭스클라우드 해킹, 오뚜기로 번졌다... 고객 개인정보 1621건 유출",
-     "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oQ2stNzhGeDc2NTRHeXY1R1p3RWhKY19Mc1l1UWFTVzhMT3FKOG5JWHZ1d2hBVTViTFQ4TkROTkJmTC1KS2ZnbS1VU3lRdWNfV19XRVA5NVoza1VqQm94dHpFMFRaR0Zwc3Fv?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 15:15",
-     "aid": "de2dc1239a7d"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-29",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-29",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 1621,
-   "leak_unit": "건",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (보안뉴스 2026-12-29). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "매트릭스클라우드 해킹, 오뚜기로 번졌다... 고객 개인정보 1621건 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “매트릭스클라우드 해킹, 오뚜기로 번졌다... 고객 개인정보 1621건 유출” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-29"
-  },
-  {
    "id": "auto-2026-12-28-bf27ce41",
    "org_name": "동원F&B",
    "org_subsector": null,
@@ -1987,10 +2579,10 @@ window.SIT_AUTO = {
    "org_sector": "enterprise",
    "incident_type": "hacking",
    "pii": "confirmed",
-   "occurred_date": "2026-12-14",
+   "occurred_date": "2026-12-26",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-14",
+   "disclosed_date": "2026-12-26",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": 1600,
@@ -2000,7 +2592,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "삼성전자 내부 클라우드 해킹, 협력사 인증서 탈취가 원인",
-   "description": "구글 뉴스에서 자동 수집한 보도 41건을 하나의 사고로 묶었습니다. 최신 보도: “삼성전자 내부 클라우드 해킹, 협력사 인증서 탈취가 원인” (디지털포커스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “삼성전자 내부 클라우드 해킹, 협력사 인증서 탈취가 원인” (디지털포커스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-29"
   },
   {
@@ -3252,7 +3844,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "시중은행 이어 은행연합회까지 해킹 명단에 올랐다",
-   "description": "구글 뉴스에서 자동 수집한 보도 59건을 하나의 사고로 묶었습니다. 최신 보도: “시중은행 이어 은행연합회까지 해킹 명단에 올랐다” (세이프머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 57건을 하나의 사고로 묶었습니다. 최신 보도: “시중은행 이어 은행연합회까지 해킹 명단에 올랐다” (세이프머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-28"
   },
   {
@@ -16326,20 +16918,20 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
-   "id": "auto-2026-12-30-ca08d9f3",
-   "org_name": "어드밴텍",
+   "id": "auto-2026-12-30-19a0e4a4",
+   "org_name": "골마켓",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30 08:00",
+   "last_seen": "2026-12-30 14:32",
    "sources": [
     {
-     "title": "어드밴텍, 3개월 새 두 차례 해킹 표적…韓 고객정보 유출에 늑장 대응까지",
-     "publisher": "테크월드",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QUEQwRUhPTXhNSHZ2WDN2cXJENkFHZDhsYjdDemZGVlByN1pmNFRIbU5Ba2pWSU41X0JId0dSRzhrNUNpZkEwVVNiLXVfWjI1anBIdmRRYzVDRC1FM1Iwc0drdWN1YlBk?oc=5",
+     "title": "골프 전문 플랫폼 골마켓 해킹…회원 아이디·비밀번호 등 개인정보 유출",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nOFRwY0EzOWVFR0dLNmhJSHhQcXpmUmtSZXdkMjlBTl9rMWVrMV9Ma3FrUmt6WFJSNVQxbld2MWVLYVhZV0o3eGk2R09rbXNxc2Jsd294VHRreHJEd0Y2NGhCQnBzUXd2Sjg4TQ?oc=5",
      "published_date": "2026-12-30",
-     "published_at": "2026-12-30 08:00",
-     "aid": "9ee80a6534b1"
+     "published_at": "2026-12-30 14:32",
+     "aid": "9ce855ed7be5"
     }
    ],
    "org_sector": "enterprise",
@@ -16357,490 +16949,346 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "어드밴텍, 3개월 새 두 차례 해킹 표적…韓 고객정보 유출에 늑장 대응까지",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “어드밴텍, 3개월 새 두 차례 해킹 표적…韓 고객정보 유출에 늑장 대응까지” (테크월드). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "골프 전문 플랫폼 골마켓 해킹…회원 아이디·비밀번호 등 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “골프 전문 플랫폼 골마켓 해킹…회원 아이디·비밀번호 등 개인정보 유출” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-30"
   },
   {
-   "id": "auto-2026-12-30-c137bc98",
-   "org_name": "뉴욕증시",
+   "id": "auto-2026-12-14-4c2122fb",
+   "org_name": "네이버",
    "org_subsector": null,
    "auto": true,
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30 07:15",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-30 13:54",
    "sources": [
     {
-     "title": "뉴욕증시, 국채금리 상승·제미나이 코드 해킹에 연이틀 하락",
+     "title": "네이버 클라우드 침해 불똥, 고려대 멀티LLM '당분간 이용 자제'",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kZ1hZSFRmcHJmT29TUlFBZF82b01jOFRFMzE2NDV6bnIyazJwZHV0V19jWWd0MVNFV2E0VzcxN0JyUGZXN20zbHZBU2xPOHdWLWlHZ1YyTDlhTmFMczNFcGtXUVM1dGszNzFV?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 13:54",
+     "aid": "9dccf4f6fcdc"
+    },
+    {
+     "title": "공정위 “네이버·카카오·구글, 고객 정보유출 관련 불공정약관 시정”",
      "publisher": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGt6Skw4bG9tOE02UlhvalRMWEtXd3ZaelBiTF8yZkNvVTMtaUJPa0pjTWN1WDkwMzZkdzhZRzJ3UzQzSEJRTVFuTmhLWGZXY2VaU2JDWW9SVEdsOVdQSlhIZWhpMzUzRzNTaVlhdjFSek5FYS1yVjVoanVqTTFfYU85VDlVbVpCa2U0WTdjNEVrdEU1Tm9TVEpzLTQxQdIBsgFBVV95cUxOS3lTTWlka2pGaTE5di1HVnlvSk52MW9jTjhFcHZ1R2RGM3BkYXNnVnJESndJRnI2WURKODdEamUwQk1iVDRISXVxNlRmUDdYUlh4Y2pyUExvcGwxSUFQQ2JfYkRaaTk2blZ2VWx2ZVpLYXJxZzlfa2FheHpmNjEyN1J3LVRkakt5RkNUX1JKcHd6eUV3cFh2ZTZYY0NQQ29xNnQyNjNYUHk2Z1Brb2JYR1Bn?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTHROQ2dLMk1xOHhDc3NPZEYzU3BUTzZzbFhzNVcyTEZmTWFrMUpGRGZseEM3Mzh5ZkpXSEdMRWlIaUxpeWZfWTNERkV2REpYd1VYVHNnQjVuaDJ6ZG5aTEVNdE9rbUZaQlZ3UG5MT0F1SDhBTWI0VWtyUVh6bHg3M0RDcVJuUdIBmgFBVV95cUxQajhOY01YdG44aXpGNXVRX0dKZ1podkllTXNoYWV2OXR2b2RhNHZQajlTSFRLN1RfYTNyc3JyanJPU1duejlzcW8zT0JlTUlEc3dEd3JVMG5jMlI3bWpBQVJndzA3eUVvVmRON0hUaWJFN3hfVFdnYUtJd2RJMzUzZ2tiOVNTQ1hSYWNWX01KTEV3dGJldzZNbjZ3?oc=5",
      "published_date": "2026-12-30",
-     "published_at": "2026-12-30 07:15",
-     "aid": "377a8970136d"
+     "published_at": "2026-12-30 12:03",
+     "aid": "f184943b860b"
     },
     {
-     "title": "뉴욕증시, 국채금리 상승·구글 해킹에 하락 마감...나스닥 0.6%↓",
-     "publisher": "증권일보",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1USXFaajhHYmtRSWFlcHkwbi1pVzlkemdrWjNnSDIxNEFSMlBCUjVpSFRZc1dxOTU2UVlTMm41bjJxNEJuSms1Vjg1MVRfSUZGaDNjSzZKRWpESjJRc3dxTw?oc=5",
+     "title": "[현장]네이버·카카오·NHN ‘클라우드 3사’ 보안망 줄줄이 뚫렸다…고객사 연쇄 피해 비상",
+     "publisher": "알파경제",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zeTNGd0N0V05FU0VvLXpBZmxXbjJtdWNkdWZyZU5ScS10X3BGUnJyNTBYUUp0X3ZDOS1VLVlyU0RjdE5VeHJxbFpMb1FXWmFmSTJheFJXaF92UTRTdVU4QXptSUltdU5sZXB6Uk9R?oc=5",
      "published_date": "2026-12-30",
-     "published_at": "2026-12-30 06:59",
-     "aid": "6a2363a60ddc"
-    }
-   ],
-   "org_sector": "public",
-   "incident_type": "hacking",
-   "pii": "none",
-   "occurred_date": "2026-12-30",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-30",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "뉴욕증시, 국채금리 상승·제미나이 코드 해킹에 연이틀 하락",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “뉴욕증시, 국채금리 상승·제미나이 코드 해킹에 연이틀 하락” (Chosunbiz). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-30"
-  },
-  {
-   "id": "auto-2026-11-29-dc7eb8a6",
-   "org_name": "우리은행",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-30 07:01",
-   "sources": [
-    {
-     "title": "[금융, 안전지대는 없다] ③'이상 없다'던 우리은행, 두 달 만에 뚫렸다",
-     "publisher": "뷰어스",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JY0VSSmd4MjhXVTY4X3dOZXJ0QjRKMjR2MkkxbFdibXpqY0dhWVB0Uy1IQ0x2SVdzQmQ0VlNHV0RMWTl1b1V3NGlPSFdRVGp6QnVVQk1CUmk?oc=5",
-     "published_date": "2026-12-30",
-     "published_at": "2026-12-30 07:01",
-     "aid": "834cf6c8e697"
+     "published_at": "2026-12-30 08:24",
+     "aid": "c5302a83571f"
     },
     {
-     "title": "[단독] 12시간 전 알고도 해킹당한 우리은행… 서비스 중단까지 40시간",
-     "publisher": "서울신문",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83VFdyT3FZbjIxRzV0Tk03a1B0UGx6bzJ4aTBWeU1HTnRET3UwQ0paS0hycksycU1fZjNYaDNCanE5UWY0WTgyQndza2J0cWtkellsZS1IbEtoU0Y2ZG1icnJXdjNMbk5jcWQ5RnZKTUtybDNVdmpTTTVR?oc=5",
-     "published_date": "2026-12-30",
-     "published_at": "2026-12-30 00:30",
-     "aid": "2c77601b068b"
+     "title": "‘NHN 570만·네이버 200곳·카카오·RISS 55만’…클라우드 해킹 연쇄, 정부 긴급소집",
+     "publisher": "얼리어답터뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wekUyNkJ4TDBmNjRZSV8wWnZOUlRPNlV2MXotR09MVVdwX2FhU2FCOExVYzExSnZyRjhuVE0yeHlaRTVta3VmR1B3?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 16:17",
+     "aid": "ba20a632b556"
     },
     {
-     "title": "우리은행 올해 두 차례 개인정보 유출… 보안 인력·예산 줄인 탓?",
-     "publisher": "비즈한국",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44RFRYMDlMMFpMQ0JUYU5uVTNYeEg4NVFCVWlfN1BFanRfSlZGeUVHazZnbzJZbWF1V0h5RVF1Y3hYU1pVaVp6ZGFPaXpDNVRYcHZfd18tUnZ5SkQ1dW9DNjY3dkxLU1lGQUR0WENBY1k4WHZvLWdSYnh5RFk?oc=5",
-     "published_date": "2026-12-24",
-     "published_at": "2026-12-24 14:46",
-     "aid": "191dab4bfd32"
+     "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rakNRSDN0ZjMyZjJlaW45ZEdMU1NnY1NLYUExRmpnMkFPb1pJdmoxV0c1OGV0b0sxV3JoNFFlYUtCUURFVG5tTW5nUjcyN09sYkVLQmFOWTlLVW1qWXp5amo3ek1JZzV3a2N5dA?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 17:33",
+     "aid": "1c0fc42e8e44"
     },
     {
-     "title": "[리포트] 해킹 사과한 정진완 행장…우리은행, AI로 업무 재편·임원 평가도 바꾼다",
-     "publisher": "팍스경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oSGdYdjJ4clNjN0tPaDhFZ2FaYmFxdFhuWlpVZkFaWTZHNEJsX1VyZ1k1eC12d1ZKdGM5R1UybUEtektiTGZrSVpWNWw5djVQRWF6bU5wbURfWHJlblFCR2p3WlFyNm9f?oc=5",
-     "published_date": "2026-12-22",
-     "published_at": "2026-12-22 17:17",
-     "aid": "51c9b5b802c8"
+     "title": "네이버·NHN·LG CNS 잇단 해킹…'고객의 고객'까지 뚫렸다",
+     "publisher": "Daum",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9JalNhLXNUYXJiWG5MU0dKZ2F1UDFYRXBvLVZVTWN2SWlMOGF0dTlPSkF6eUFfMlJYdWVZMGhFMmNNQW9pekE?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 09:45",
+     "aid": "133a1457ac11"
     },
     {
-     "title": "[S-현장] 해킹 악재에도 ‘AI 네이티브 뱅크’로 대전환… 우리은행 “연 70만 업무 시간 줄일 것”",
-     "publisher": "S저널",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ELXBiT3AtbzZxQ0R1dkFISkVnQUg2YXd3U3JZUG9EcUxWNEJXNkU3Y0w1RXF5VFBIVmtsd1FhYm5iZHgyV3NZQUJjWjZ0bld0UTdLbU5jcTFUSEFlYng2eDZDSE16NUc5UEo4dzFn?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 20:13",
-     "aid": "73c080cd9f6c"
+     "title": "네이버클라우드·관세청 잇단 해킹…공공망 보안 비상",
+     "publisher": "kmjournal",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nYm50SF9NeTByeUo2TFo3eXljM0lCanV2M1dJMXp1bEJGdlZVcWcyR0pWRllJRU5pYWU4NlJvQnFoZ1F2NlVvZm1mMUFtcnd5bDhTMFJ3LWF0aVJOV0pQYTU1V0lVdzFDMWxz?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 09:40",
+     "aid": "20ccaa706bab"
     },
     {
-     "title": "[현장] 우리은행 해킹사고 고개 숙인 정진완, 그래도 은행의 미래는 AI에 있다",
-     "publisher": "비즈니스포스트",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3NEYwSHJYR3kxY0NTR0lfZ0FqTnhoQkdRMTl6MVNCc2JwXzBmaEsweWs2ZjdNb1JoOGRmeS1XaDZnWkZoVlBWV1BGUkN2djJVdXd5Q2JyQnpOR1JVenhDOWhDX3hRNkE4bEJjZWVFSDVnaE0?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 16:19",
-     "aid": "9aede8d0d40b"
+     "title": "'네이버클라우드 해킹' 공공기관 200여 곳 여파…형사고소 추진",
+     "publisher": "노컷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xM3FqRHBnVER6RkxfcVpfZ3NibVNsaHBCY1dkUEszbFFpUXpjNmNrd3JhcmM1Q2Y4WW11cTdsM1VzT3pFOTNFTUIzdWxWaFY0WW1wXzV1S0Ezd19hbk9yeERn?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 09:09",
+     "aid": "609ae43dd211"
     },
     {
-     "title": "해킹 악재 속 ‘AI 승부수’ 던진 우리은행…“직원 대신 AI가 일한다”",
-     "publisher": "아시아투데이",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82djJDUlpYa1dlcWlHWTM5WFdkRm9RejVsQXpuTzRJMm1rVkc3YWphak9qTmZQMzdKUlJHQkhoOXdZWG8zcmRQQzZfa191RkZfbUdsUHNqQ0liLThpTUVSNWNuSXdSbWktNHhPZG5n?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 15:52",
-     "aid": "073ab98af69f"
+     "title": "투썸·오리온·네이버도 뚫렸다…기업 보안 사각지대 확산",
+     "publisher": "스트레이트뉴스",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OTXI1UFVSN3JsaUJxWHJOYllIbDl6UTl3NlZPaC16a2MwU1Q2Zm1IMzJHekc2TVVvdWNVTUdJREliTGE4X2pwa0c4U09hSHdpcGpCVjh0T0NsNzItdzkyaWpDMzIxZFVGdGJ3dTF0TVN0WkHSAXdBVV95cUxNakFQSndzb2N3dlhyalZnQjFGU1VidUJfcHlFc01BRldjSXJCSklzNkFtY3BUQ1dSRW5TSEVyUzFVTVNGeU9QeG9mdmV4R3RLemJvbURqVmlSRmF4b0lZdFVhVlVVNFp6LWwtM2VTY1FTZUptR2dPcw?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 08:33",
+     "aid": "af5cb918e3c1"
     },
     {
-     "title": "우리은행, AI 전환 본격화…정진완 행장, 해킹 사태 재차 사과",
-     "publisher": "서울경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBndWRkTk5DYmExWVZ1LXpBc0dwVjRhdElLQjgtY2ZLSjV0aXhWZUU4bzFfd0NWMHhjUkNLaUlkZ1lVdFBWWUxHZ1l5RlUyYmVuYzVnc1hZM3hKcmxqRmViNjRlYVM?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 15:44",
-     "aid": "8a269e2feef3"
+     "title": "네이버클라우드 해킹, 공공기관 200곳 영향권",
+     "publisher": "동아일보",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56U3dXWUVWRmRKUFctdE94anhTRWpnSVpMZnUzX3RXRmNNTTJoVWx4V2dZUUpIeDRydWlBenVnaXNzMlNRUjB1RGpzWXBXRHliSGZQMl9rN3g2Q3NoNkdBTFBMYzhqVXdoUHI3T2IzdUlYY2VIclHSAWZBVV95cUxOTjBQMzRiRmdZRi1CQThweW5NMkhsczBDVEFZTjY1YW95TEtpOGViOU03QUM4TUJpMTRxbk84cGFpQ2s4VDAyQU1aYXdlaFJXcGFhZzRybjRFWS1EaVZGd2dYTFJhUlE?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 04:30",
+     "aid": "b44855af4268"
     },
     {
-     "title": "우리은행장 \"AX로 고객 금융혜택 확대\"…해킹에는 거듭 사과",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DZjRkM1VnNmJkbFdKVEU2WnRLQ0pTaHJNV19Uemg2Q2JWcE5YNHNqX3hOTE9PZWZxY24xa2hBSzJra3I1MWtSQkVMNExCRmxqZUZyNGdqbWo2bkHSAWBBVV95cUxQUG9OV2hPcGZBYTVaV3BDSk8zb0RSYWJKRzd3UWtWMW9zeGcwazVwX2N1bnhyMWVBN0g3THlqNnlXYUJTUWV4SC1CMjBMeTI2S0cxckdrSUF5Slp0aW03TWc?oc=5",
-     "published_date": "2026-12-21",
-     "published_at": "2026-12-21 15:21",
-     "aid": "1942b6aa54c2"
+     "title": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfU0lqQ3VHRDR1cGpJZnRtQmZDa2ZEZUpEVENqemxSWWhQaFhONmF6UmFma3JDTEg1RlBFY3RIZ05YeHhReVFyczFHNmFyUzBGWU0xMmkxazByOS1TVGVUelpydklUcTBWVHotLQ?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 20:26",
+     "aid": "695646bf2c41"
     },
     {
-     "title": "보안 투자 줄인 우리은행… 10월엔 막았던 해킹, 12월엔 뚫려",
-     "publisher": "뉴스피릿",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85Um9uYnZxbXVEZnk0Rl8waW5wNjVfcmRYUkUwSnZDUDAzZ3JHV3E5d0kwVEkxNERRZEZkWFh1S0pQZFRrUEFWS0NfR29pQ1lJMjVFMWJRWjk5TUxCcWhKbmRWZVlTVE5uZkRB?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 19:43",
-     "aid": "fab4fb13e92f"
+     "title": "네이버클라우드 해킹에 고객사 정보 유출… 공공기관용 서비스 200여곳 영향권",
+     "publisher": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlB0WnJfTDhETzNsdGxxdEtIeVdpS1pnZUZ1aW1RSnVhWXlSMkRKRU9FM28zZXNvcm1SekdDaEVVUmFXRFVFanVwWUo2VkJpSkRfV0NJNmRjVFN1TW1uRC1SMzg3aEoxSFVHUkQzazJZSXpKeGNiUFI4TTJiTUNyamRLOA?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 16:26",
+     "aid": "daa3a809f4af"
     },
     {
-     "title": "우리은행 노조, 직원 정보 유출에 행장실 앞 농성…담당 임원 인사 요구",
-     "publisher": "알티케이뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pUnJkdTZNMTF3cjg5Zl9rMGgzaGlmeGpxbW9ocmV3TEVvOUZyTE15anQxVWhaZnNLTDROWUJqX1UyTWhXb1pGM3NGRnZpM2l1OFh4YkNLRFJJei13TXNBTV9zcjh4U05Uc0FiQQ?oc=5",
-     "published_date": "2026-12-20",
-     "published_at": "2026-12-20 15:04",
-     "aid": "af221be74bdf"
+     "title": "네이버클라우드도 뚫렸다… 공공 고객사 200여곳 정보유출 사정권",
+     "publisher": "www.dt.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqOXdIOXZnTzYxR19yQzFyOGpkZVlxV2FVMml0YUMtei1KZ1BGX3hQa1lYWmoyam8xSmRYSENhdXdmejBhVHI0NTRtNVJRZw?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 15:27",
+     "aid": "f75dace9b8cf"
     },
     {
-     "title": "우리은행·SC제일은행 정보 유출…금융당국 보안 전수점검 실효성 도마",
-     "publisher": "토요경제",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GMDRKdlUxOUxVZ1pHeUtRMDRhWEZ4UlZmZ2RTYlVkeHBRZU1FYktVUUZzazhiMVB6a2UxRk1DeXRGb0MwZTEtaWZpSmlyQm9GNnhJbUNIb0pHaEVvNjEyQ9IBb0FVX3lxTE1nVnFwQTg4NWlzdjBObWhpWFdOaHVoWWtFbWRWellqQjVfRVBXNG1PSHdCYUlXNVBCenlrT3d2eDVjM3g4eUowLVpkTWlmeGl5T3M5dWItTXFtbEEwcWtUM2d1aFcwdDFOdXVRZFJoVQ?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 22:51",
-     "aid": "cb1fb8c48de7"
-    },
-    {
-     "title": "4대 은행 모두 AI 해킹 피해…우리은행 직원 정보 1.4만 건 유출, 금융권 보안 비상 🔐",
-     "publisher": "뉴닉",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbmhGMjF0Wk5ZWXlISDBYVkhSbkdKa0FFSklFcVoyWEh5U1h2RExaQVVXbGNPTWNFUW5DUUVzUzlkcnFTR0ZFenozZFlqMUtHRzkw?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 17:55",
-     "aid": "92bc774efa48"
-    },
-    {
-     "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
-     "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vU1RKUFBNeGltc1g0SnpCRU1ZbHBXeG5OeXRyWkhZTDFoS3htMl9XQ1R0cGtrYnFIMHp4V0RZSEhoeHI4Vk1QcWZaWUNnMFlvVW9oejBKRFVRSjRZRWNxWlhzYVVGSzd0czhN?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 17:47",
-     "aid": "6fd9ae10430b"
-    },
-    {
-     "title": "[A 주간 서머리] 경제·산업계 \"우리은행 개인정보 유출...삼성전자 DX부문 임원 내년 연봉 동결\"",
-     "publisher": "아시아에이",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8za0tzaHBwNmc4ZWtpTk1WVXlTRUo5ZVFtalZkbThJejJoMzN5c3hBTENxMTFnaG5wSXQ2OTVzblBTQ0xWeTlaczNiUjFyNjBmR1hvdXk5bjdMXy1XQXB3UGNfUXljdkZ1N0HSAW5BVV95cUxOc2VBZDdTT1Mxc01wY2xFMG91a0ZJV1YtWGlRTWRKdXBQTkJZRnpJeW9GVHBqVUdLZWI2YlVWMVRPWWFvOElXQUpDNjZBbVdGSFV5cnNDLVJkeGd1RXRoenRwMkxtNnpCVXc3ekRqdw?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 17:00",
-     "aid": "5d010902471b"
-    },
-    {
-     "title": "결국 우리은행마저 뚫렸다…4대 은행 모두 AI 해킹 피해",
-     "publisher": "이지경제",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12dDZNSjNqR3B1VXlESjVaSFFXQ2phMHhDZjJzck9EdWZCWEIxaHFUWGJxZEZfd0NfZWZHNXBwSU0zY21Sb0N6WGZMejJ6aG1kcEZVOGlxVDczVDdqUExuRWFCZk5tc01zWDQ1UG5R?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 17:00",
-     "aid": "76ec8c068225"
-    },
-    {
-     "title": "전수점검한다더니···금융당국, 우리은행 해킹에 보안대책 도마",
-     "publisher": "서울파이낸스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHbDEwaHozcll6Z1ZudE9ZMVltNl9QbWZ1MFJKODlLWjhEbkR5aUNQNDc0VURkaWhqVnhtTnVwRVpBT3RnR2RZM016NDJ2ZW1MelNwRXBLUkN6eFhaZ0c5eVpKaHdFaUVndnc?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 15:42",
-     "aid": "c62911546374"
-    },
-    {
-     "title": "우리은행, 보안 전수점검 기간에 또 정보 유출",
-     "publisher": "뉴스포스트",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zM0JueXcyS0JWUUtyZEpCanh5TXhSRVhTRVp0Vk1CWm8tcWMwYlhUNXJKZ1dXUDlGNWpyWDJoVVpyM3lHOTJmeFllNDQ1aThBN3JJU3JRMTY3OWdoU3p4Z1ZIUFZjUG56LUE?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 15:22",
-     "aid": "edb76f09d8ab"
-    },
-    {
-     "title": "우리은행 1만4175명 정보 유출⋯해커가 노린 곳은 '제휴서비스 신청란'",
-     "publisher": "포커스온경제",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WRzZwM2tsWGZkdk95amVSM1JfMTREaXhtRUZsQ0FZQjQ4Z2hQUVp4LWluQk5ZQWh1TWtyNEtYWWY4RUpEWFJkV3ZxMUpvOC00WnpRT0J5alF3UFJ2c3lN?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 15:20",
-     "aid": "bd6eabc265f3"
-    },
-    {
-     "title": "[임종룡 2기 우리금융①] 정보보호 예산 21.7% 줄인 우리은행, 올해만 개인정보 두 차례 유출",
-     "publisher": "더트래커",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UVERhZWU3SG9xdXd6YXp4S3RBd2hyaE1wYUk3TDdQUko1Z0c4MmdNcmQtZzM0clJuT2JPME92RHdLMEtpTkg2MENIbXMtQXJTazlTVUE0WDU?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 13:00",
-     "aid": "ed1ce9353fef"
-    },
-    {
-     "title": "[금융사 해킹 쇼크] 우리은행, 25개 부서 머리 맞댔는데…왜 뚫렸나",
-     "publisher": "블로터",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCZEdIUV92LXdUZEYya1d2VjNweDBtZElIX0lleVg3NjVzY2pRYVpudFJBT1YxV0JpckFOMExyblpBU0E3VW52QlpFWkJTalhrWkZlc3JmTUJuMWx0NTI5dU1qeDlqLTRj0gFsQVVfeXFMUDRwX05oanhTbS03WnlMUWw2ckRjYVFzcXR4Vk5wb2s1akpfM3QtbGFLMVFSdk5CUkVLRUt3eWpaaHZjbTdweTlqREJhbV9JRXRoel9pRFg4NG4zdGRDc1hNTTVvazhGU2hmamI1?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 12:51",
-     "aid": "3f7ed9c474c8"
-    },
-    {
-     "title": "우리은행‧SC제일은행 개인정보 유출…은행권 보안 비상",
-     "publisher": "일요주간",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrdjR6NEZjSDVlS3V4d2tMUkVaQWJWWDRXcEwwM3RlMlBUZERpeHR5a2Y4SF8tSU9ySklfaEJvZ3lKNjVXVTlNMU9pZXFxTmNqdlA2SUhnblRLTnJxZGphalNXMTM3bmNDT0xiSktzZVdBQdIBckFVX3lxTFBrdjR6NEZjSDVlS3V4d2tMUkVaQWJWWDRXcEwwM3RlMlBUZERpeHR5a2Y4SF8tSU9ySklfaEJvZ3lKNjVXVTlNMU9pZXFxTmNqdlA2SUhnblRLTnJxZGphalNXMTM3bmNDT0xiSktzZVdBQQ?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 11:07",
-     "aid": "2062669b11aa"
-    },
-    {
-     "title": "우리은행 1만4천건·SC제일銀 236건 유출…보안 비상",
-     "publisher": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02cFVXdUt0WjhmcnNsU29nN1VMWFdPclJWYnBYcE96T1lGNjM5T1ZHNjc2UFM2UzRkaWFfMkJPU0R2MmdNZGd5YmYzdw?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 10:48",
-     "aid": "b66be1014fbc"
-    },
-    {
-     "title": "“AI가 뚫었다” 우리은행 1만4000건 유출…금융권 해킹 8곳 확산",
-     "publisher": "서울경제",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YemhJNGstVzZjVHRHYkFsbE9nN2VjQ1pKTVlqSy1VODZDNFl3Ykh5YTNOLTdZa0NvazdXWl91Z0l4dXFWREJNaTc1emVvaDR0b3fSAVNBVV95cUxNNXhidUJOVWp6eHgtQ2Rfd2JheXRtQjVVcW5NM2c0N3phVVZiMnB5WVBrX3NyNkxzUk5BYzBiVDlzUkczVDhadUplT2RVUzZxRS1ETQ?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 09:57",
-     "aid": "2839ca0341d8"
-    },
-    {
-     "title": "우리은행 올해만 두 번째 유출…해킹에 직원정보 1만4천건",
-     "publisher": "일간투데이",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2bFduUWJwZ0ZfVV9hai10N2NETGxlNGpvZlRTV29UUXNxMDhXNVBPSnpYZ0Q3aEZULTM0a3BUUldsUC1vejlqYUxfRWYzQjczZW10ZXdTdWRxcHBJSXZhYV9CMWtjV19MaVN3?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 08:47",
-     "aid": "8386561c8302"
-    },
-    {
-     "title": "[뉴스픽] 우리은행도 뚫렸다‥4대 은행 모두 해킹 피해",
-     "publisher": "MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sdXBTWHAtWXJwZW1OcUNySy10MkZMR2l2LXJ5NzMyazNlVXd1MWJ0QVNzZEFGR01UNlF2WDJOWEJ1Yk9IS2V2NkVmUVBieHhPRmwyUFlQYWFieXNHOEpObk5xZkdrZHQ4eHFHdUgzQzlRbDl1aDBDRWtsUdIBe0FVX3lxTE9OR0M4V0tRamVKXzBCc2R4VFpJVlN1azU1eXlnbFdIeE1pWFdEV2huS0tkZERsZXNoNmlMcXRERGE5cGVKd29MOF9GQ1I0N0RPSy10R3FvNEF5OExSRFQ1dlRvRXQ2ak1qMHdROG5PRmVSMnBaekxrWUFhaw?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 06:59",
-     "aid": "b3a6850231e3"
-    },
-    {
-     "title": "우리은행마저 뚫렸다…AI해킹에 개인정보 1만4000여건 유출",
-     "publisher": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3bUZlTGJNQUMyWVJmNVRqZXN4Q3lVR2ZIejI4dEFBNUFDdjNhc2FqU09SdTZ3Zy1nTGV0SWpIbFdaZkZKTC1MSVFSUV9oTGpoQ1BtbXVGc3lPdG4tY3E4T19DRkhSUzdPOUJJ0gFwQVVfeXFMTTdubnVRMGdXZjIwY3FjYWdaZExqYzk4MmJ3UGVyY2t1Nlh4YjktNmVjMmhoZUNrNVlYZ0pEUTdMN05Vc1htRUwyTXN5dTh6Z2wzdDZKYUZ1bGo5ZHVFeHJBc2xwZ0M3dlUwUzdoLWUyQg?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 06:21",
-     "aid": "8df55d52c4de"
-    },
-    {
-     "title": "우리은행·SC제일은행서 해킹으로 정보 유출",
-     "publisher": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zUFp3RmlKN1RDUUpmalBpZ3k2djhzMkJidjBHQXZLZER6dkV1X0sxeGFUQlA3el9zcmQ3eW1OSENKRXFWdV9ubzIxY2pwdDJ3c19GdVROOHdSR2M2RGFya2xNYzAtLUk?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 05:46",
-     "aid": "b4d3fc7cda1c"
-    },
-    {
-     "title": "우리은행, 직원 정보 1만 3437건 유출…금융권 내부망 침투 우려↑",
-     "publisher": "잡포스트",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIVjNNc2xoeTBhTjdvRGNXTG9HNDJFMEZsRjUyOW5sRW4yazEwTTBPQ1hKcXo3M3M0RWU0OHBLSlNpWHNsOGR6b2FCb2p1NUVFU2tEc2pzRFFNVV9RLTR4azFrRDVtaUhRS016ODh30gFyQVVfeXFMTXZCSEp1ZjVvaUhnaUg3TldLdGctYlBRYkhGR3NCVHBCTlc5c1FEY083YlpIMnRPQVQzdlo3SjY3TTJTMG5qZTRJMmhQbWdxcnVHbV9RblFqTW5uUnpOOTNDeTZCNWZLNjZ0TWtpTVFhNFNn?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 03:26",
-     "aid": "0b8535349dcf"
-    },
-    {
-     "title": "우리은행도 AI 해킹당해… 직원 등 개인정보 1만4175건 유출",
-     "publisher": "미디어오늘",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xQklFMlFMVWhuV2JQM05qeU1ZSFFvRTBRUTBjRzZXaUhFZXNweUNnY1QwQm92aFhsdHJhZmlxUnVJTmxhTG1IaGNubjBwVHdVRjFqZmZ1ZDlaQVR6eTh0YS0zclpjNkFVdnI0RVY0WWw?oc=5",
-     "published_date": "2026-12-18",
-     "published_at": "2026-12-18 03:03",
-     "aid": "774ad57aeded"
-    },
-    {
-     "title": "한국 4대 은행 결국 다 뚫렸다…우리은행마저 해킹, 개인정보 1만4175건 유출",
-     "publisher": "시애틀코리안데일리",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtOXNqVzZDRkJJRFdnbzBONGFYZXZRR1ZDeERPRVQxMHV5WC1GS0gzYS0tQ204dXBwb21nOGNxclk2QUJhOTRyNlZrNVF1Y0UtSXJIcko0dU52Q0ZwNEVaWkJKVHZRSEtpZnAtNjd4dnnSAXNBVV95cUxNM09Ua25idzZwVXp0OHJZTnJRVnNNUnZsQVhDZE9kNFZGblBFMF9VSlVBeHJ3V1l0NHdzY1czNjhpeDg0WFZrY0ZwdlVSUW9iYXcyZnM1MGxXRXhhbXotellYSzhwb0x1bnFzWDBJbEE0S3hn?oc=5",
-     "published_date": "2026-12-17",
-     "published_at": "2026-12-17 23:59",
-     "aid": "9eada2a9f5b0"
-    },
-    {
-     "title": "KB·신한·하나·우리은행 모두 뚫렸다…AI 공격에 금융권 보안 비상",
-     "publisher": "공감신문",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wamM0M2kzTUIyTHYtZmFQWVNERF80SWlXY1BBRlk5SlEwU1EwQ25WZ1NLcUx3aFhFY0d3Q1ZCblRyNUs2VVladDUwb0s1b2NRT0ctdWFpOGZZUzY3NlpydVlkVEhTSEdM?oc=5",
-     "published_date": "2026-12-17",
-     "published_at": "2026-12-17 23:57",
-     "aid": "30a7e983a8c9"
-    },
-    {
-     "title": "우리은행까지 뚫렸다…4대 은행 모두 해킹 피해, 금융 보안 신뢰 흔들",
-     "publisher": "뉴스21 통신",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81OWhBSTM0S0RBeDhsUVdTdTBEaHkwTDBtc0pqUGplT2RTYVFpdURLSTRVWlltY3JNSWFvQVZVSEFPaVNtSFpDUHZkcEZ2RG9PQlVCbS13?oc=5",
-     "published_date": "2026-12-17",
-     "published_at": "2026-12-17 21:07",
-     "aid": "5e4b8dbc5e81"
-    },
-    {
-     "title": "우리은행 해킹으로 1만4175건 유출…금융위, 22일 비공개회의",
+     "title": "네이버클라우드 관리자 계정 200여 곳 침해 확인",
      "publisher": "AMEET MEDIA",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oU0VXQ3ljU2Zvc194N180d0wydVNKaTBfZ1ZDdFRTVkxFcFVUWUhkYWxiQmFvN1JtSFo5RzVpSGg3alA2WUdVT1hlUThnY0x1alRXRUNaUWdoNnlIY050TUxYQm1qSEpHRVdfVDBwN3ZIVHNLQ3d3?oc=5",
-     "published_date": "2026-12-17",
-     "published_at": "2026-12-17 20:27",
-     "aid": "697f0b330081"
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wYTd3UUJfMmpaUEJMMWkwQktzWXQwVzM1NE8wX3pYSDQxc1ZKbE52TW9STVJ3ZmU0YjFqNWliVTd6VnlRZ1JsLXV0VVRvODhlZzEtWDlsNDBFRFZFUElpLWNGbUFNNmxTNHItVWFtR191Z1g4RG9N?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 15:00",
+     "aid": "443ed21070df"
     },
     {
-     "title": "우리은행마저 해킹…금융위, 5대 금융 소집해 보안대책 점검",
-     "publisher": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yX3JaaVJVam54MDZhYkxwc0g3Y0NYYWx5Ml9pX0VzeTRDUlJHLWdYWmFRNU01YTgwbzBBQVVDRzBLWHBZZms2ODNHMlByWVF3M2FnMWI3d0xES0JHTXlQelpn?oc=5",
-     "published_date": "2026-12-17",
-     "published_at": "2026-12-17 19:56",
-     "aid": "047f1ec07157"
+     "title": "네이버클라우드 침해사고, 공공 고객사 200여 곳 영향권…전체 고객 기능 제한",
+     "publisher": "veritas.kr",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5FVnhDQzR5b0NyZGFzbDl1N0p6QnkzU3V0cWlXTHhoU0tkNUdaZHNGYWNEQmxiVjNJeERpRmlLOF9vUWc?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 14:38",
+     "aid": "09bb92e2bd84"
     },
     {
-     "title": "우리은행까지 정보 유출…결국 4대 시중銀 모두 뚫렸다",
-     "publisher": "국제신문",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcy1pb2N1WUM5Z3lzVVg5dzB0Uk01NS05VVgzVENxYXhQNUZjMU1xM0RmQ3FDR2p2cWE4T1FGVlZITUV3OWNUcTdaXzFWbnYzYzQwZkRpUHJ5dmJ4SmpGb1lRSXZIaEE2OVJnT2dFVWRyQVN4YUYyNmtMemdIUmlNUUk3RGVIcVh6SXBDY2dR?oc=5",
-     "published_date": "2026-12-17",
-     "published_at": "2026-12-17 19:10",
-     "aid": "aca5a17b4398"
+     "title": "네이버클라우드 해킹에 공공기관 2백여 곳 영향…“공격자 형사 고소”",
+     "publisher": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fVEI1SmYzR080QldBNVlFTHJSRlZYWVd4ZjdSVzFNZjhVRld4dHRya2pNTWIxMjJWUEJIN0ZkbVdhemtDT2FmVUtwd2FMUFo5X1JHUVBCZUtpdXM?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 14:18",
+     "aid": "05d912976774"
     },
     {
-     "title": "우리은행도 AI 해킹에 뚫렸다… ‘외곽망’ 제휴서비스서 개인정보 1만4,175건 유출",
-     "publisher": "테크데일리",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rXzd3TWFkcllRamdIRHEwd1NBdEFCX2JtUHoyMmlncVNBbTYyR1k4TFdnNDBFTHBiVzVfN20zakVad2dVRjVyamtDOFFYRUVVc1NpSTRQTVZFNEozcjlhTG04bVlYejJiV1o4MXpR0gFyQVVfeXFMUG1iMV9QaURnX2hXa3E2aGcxWmpTLXpXY1lXSkUyVTRxb0twaWkybFl3YXROUzczSXhBWXVXWHJlSHR2NFVuOHBxbFJtQzFSSklCUVVaMXpLRGY3aFZqbjVRMFJaRmJUaEtDZHR2MVNZX3Z3?oc=5",
-     "published_date": "2026-12-17",
-     "published_at": "2026-12-17 19:00",
-     "aid": "ea8137a1b26e"
-    },
-    {
-     "title": "우리은행 제휴 서비스 신청 시스템 해킹‥직원 등 개인정보 1만 4천여 건 유출",
-     "publisher": "MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DZ205dHVXQjhsUFF3X1RFLVRjTG5zNTV0b0lfMlZRM0lPNzJrdFV6Z3FTV3d3eUlJeVgzU182VlJHX2JsZURsUHVBeEx6QjNla2xXVEcxV2pQa3FsZ0lFeHN5WmJQREYwUGpvLVh3MVd1WGFObXfSAXZBVV95cUxQNHBXbkpFRldsTUxyYTRua0Y2ekJ2dUZfSEJFUmVyZ1VWUndvaEJVTjIwMF9pMW1uNXdiUzZoSjBqX1FZREV3SnQzc3dOUDVmcE5WNzNsYzF0Wl9haWhJdlB2TW11NEFtQ0pLM0tqX1pPRmJZdWZn?oc=5",
-     "published_date": "2026-12-17",
-     "published_at": "2026-12-17 18:39",
-     "aid": "0ad3b1549036"
-    },
-    {
-     "title": "은행권 해킹 잇따라…금융보안원, 우리은행 현장 점검",
+     "title": "네이버클라우드 해킹 발생…공공 고객사 200여곳 영향",
      "publisher": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QTkJiQlN6S0lfakh6Z3V5aFQwRzlyYm5uUUYxcHdXUTJubVdLODNSY2tmdUhoM3NKRnBOaDY1ekhqRnh2azlyTmJrOA?oc=5",
-     "published_date": "2026-12-17",
-     "published_at": "2026-12-17 18:11",
-     "aid": "2554c6575c3c"
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnLWNSeVk1eVNod2ZRVEU5bFdTdl9yRkt4dUFFd2JUaVBfNGg5bmROQzh2VHBYbnRIY1ZWaXVRNEZhZWU0MnRrQkZfTQ?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 14:00",
+     "aid": "21da4412148b"
     },
     {
-     "title": "우리은행·SC제일은행도 뚫렸다…은행권 잇단 개인정보 유출(종합)",
-     "publisher": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUVLVFBjTElfT0J1TnRmT2NGOV9TTUdvc3ZqcXpITmlJVldES1hROUhzRGZxRFYtanNsQ2VTb05IbUNiLVU3RUxpVldkZTRFdnFvZUJUWERsbW40MHowQ3lCRUY2ajR0UElvalZITnR1SjA5d2VyV3hsVFNzTk5hbA?oc=5",
-     "published_date": "2026-12-17",
-     "published_at": "2026-12-17 18:10",
-     "aid": "b1063947fa13"
-    }
-   ],
-   "org_sector": "finance",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-17",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-17",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "[금융, 안전지대는 없다] ③'이상 없다'던 우리은행, 두 달 만에 뚫렸다",
-   "description": "구글 뉴스에서 자동 수집한 보도 42건을 하나의 사고로 묶었습니다. 최신 보도: “[금융, 안전지대는 없다] ③'이상 없다'던 우리은행, 두 달 만에 뚫렸다” (뷰어스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-30"
-  },
-  {
-   "id": "auto-2026-12-28-840f6702",
-   "org_name": "의협",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30 05:53",
-   "sources": [
-    {
-     "title": "의협 홈페이지도 해킹… 의사 면허 정보까지 유출",
-     "publisher": "트루스데일리",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Zb0ltQ0xVU1ZheUpXNnh0emFtSGhqZ0FVVVQyX0hRdWpmcUpKT2c0aHdGY0NodEVQN3k5RGFDV3hJakFWRzFOOU51djQ1NHBLdXVaNFZNYzdhaDZhTXhIN1Q3T3JHb0Z2dE1zTzNB?oc=5",
-     "published_date": "2026-12-30",
-     "published_at": "2026-12-30 05:53",
-     "aid": "b516496a9f96"
+     "title": "네이버클라우드 해킹 여파, 공공 200여 곳 관리자 정보 유출",
+     "publisher": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DTlRIVGQ2QUI3bEVhWVBVZFlKb1NOZ21kSy1NaWRKdTNiY3BMYW93dFQwVWdIR2lQOVBpXzR4aGpDNDhNckNUTkd1YUJIeEJwY0VkM01hQi05MjRjYXBFdzJwaTc?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 13:15",
+     "aid": "37a5f5e0ebd0"
     },
     {
-     "title": "의협·의료 플랫폼 3곳 해킹 회원정보 유출 의료계 '비상'",
-     "publisher": "전남일보|진일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13Rkd4WFRqbDEzbHNlX01PX1RyS0QyUWN5TWk5T3J4blU4QUM1OVhqeEhkdENZeW9KQnRaUGRydnpsQWFaN191cXJqSWc3VEczWVZMYks1TkVWVkJiT1lsbktYUG94dkoxZkVDM3BUOA?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 21:33",
-     "aid": "f9f0a235985f"
+     "title": "네이버클라우드 침해사고 “외부 접근 차단·인증 수단 파기”",
+     "publisher": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyMEUxdTRFVGNkUDEyN3VaUFh0OHE2dVN3ODkyRXppRURUbHFFeE9zci1GWWhmTjMzQVRkT1dPZmlrUWRRMUp3enduZw?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 12:34",
+     "aid": "3c43f19b0538"
     },
     {
-     "title": "의협 홈페이지 해킹… 회원 개인정보 유출",
-     "publisher": "대전일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PR1VBOUUzVXNUZnVDT3Z6THd0VXRPaUdqU0t1eWFCcFJKRkthLVVjbExBd1AyQVBURmJaYThiaXY4b2tjbWNiN1hPbDNvNUtsY0JuRDlKTE9KR3BPTExUNExwLUtNb2VHbHJONkFKRdIBc0FVX3lxTE4yaDdlTjFQQjZGQjl0bHpJOU1vd2JfNWpvV0E2d2RscWNZdzZfV2ZRelRmMzBiQURmRW1tMWIyV3ZtMnoxOUE2MEpNZE8tR3JLdEJQSTFfaldNanlYSk14WW42T1htRGU4QTVJQnZJbWh5U0E?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 20:27",
-     "aid": "b985e421601b"
+     "title": "네이버 클라우드 사이버공격 받아 고객사 정보 유출",
+     "publisher": "공정뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhNGFkQXJ4WkMwSkhvclE3WUpPZVVXakxWMUY0cEJvQkJxYXVyN0FMdjJRUHlqcENLVkhLSmR3dExYWlprVWVqWjF4UHJfUzFTdkFla3dRaHVBbnprelNEdkxqRlVLeXVl?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 03:34",
+     "aid": "c6584dc474ef"
     },
     {
-     "title": "의협 홈페이지 해킹으로 의사 개인정보 유출…면허번호·근무처도 포함",
-     "publisher": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQekVGVDFTVGRRcXFna3dCUVV5WXQzdDZTVUthamRxbVk3dDhpN1J5TUM0Y1B1WFdPbDJZVVhxdGh6dm9PWXh1X3dUQTdOcXVXUHNxMzhqc1AwQmVMX1E0ckVUMWtaMldGSC04dEdNSENxZkNfVk9JSGtNMk1ubWc2TkVIbS1pWE10WkHSAZ4BQVVfeXFMTmhfM3NLRnp1akxtX29KdC15U2NaRFFpdmVoWkl6TE9la3lqcW9zeGlrYU1IRFlBWVBFSnY2TzR1azZ3ZlpRV1dWM1k3SS1tVGJhODdCXzJ5VmtUNkVLdnR1UEtYUDVSc213aUxpMmlTSHZKYzVxVHBEaTlHYUZNZGVheVFvamlBNkhPdHJiYlRPb3dhVko1bXJYeHZuSnc?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 20:22",
-     "aid": "5e9e91ce265b"
+     "title": "네이버클라우드, 공공기관 서비스 해킹…고객사 ‘이메일·전화번호’ 유출",
+     "publisher": "아이티데일리",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xRTNnc1BkSmVuckc3SVJ2WXBUWFMzd1pfZ0lUUjZ0TzJtTloxelltY1llYV9ETmhaS0VucGFuN09KbENKSlVDOGJ0M1h3SF9OYmNxVG1HQnA3eTJVWTNmbU9wMkFrS2NH?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 18:36",
+     "aid": "21f53b2a9492"
     },
     {
-     "title": "의협, 홈페이지 해킹에 협회원 개인정보 유출",
+     "title": "[단독] 네이버클라우드, 12월 22일 사이버 침해사고 발생…KISA 조사 착수",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92OHRFcXNIdHgtX1JJZ0oxb2IxbUowYUZRMlRMVVJocXc4Qk1iTHJSSnJIQUFSZWxXNFI5aVFGcDlfWE5tZG92cGE3OEM3WGRlYy1vWVE4Y3lYRTN5bjRBSklQSG1qczVJeFQtRA?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 17:00",
+     "aid": "fb482f1cc339"
+    },
+    {
+     "title": "네이버클라우드 공공기관용 서비스 해킹, 관리자 이메일·전화번호 유출",
+     "publisher": "뉴닉",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4V3Vic1RKN1VqcVUwbHh2MjZLcGt4UDdMUDlOcm82M1FNMlFlTF9UaXdjbHhrLVEwQmlQcVNqNnVON3dQc2lVYXBjRmxaUDZvdzNz?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 14:20",
+     "aid": "d1faa257e098"
+    },
+    {
+     "title": "[단독 후속-2] 네이버클라우드 해킹 이후 연세대도 침해사고…대학 90여 곳 LMS 구축, 기간계 클라우드 보안 실태 조사 시급",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxWElkdW5heG1MUFRMR1NCNGE0eW9MU2hnOEdqVFdfcGpWcmJZYUxGYkRYbGFINkhXcGIyNHRrNjNOYnZNQ3YxZUhvTXQzZG45bV9vaE1fUUhiN2o1OXFuN1l6bU00M3BOUUNhaw?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 13:49",
+     "aid": "d838e926f359"
+    },
+    {
+     "title": "[초점] NHN·KT 이어 네이버클라우드까지 뚫렸다…공공 클라우드 보안 허점",
+     "publisher": "알파경제",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUanh4TzZhaUY1MXl0UXhRWjBoT3d0MjBsSW1hXy1GOFZ5SGdrcFlWWTJnM0x5dU5KaEZLTTlXb0ViMEFsVTRCQnR0SEFobkZRNU91QXljX2c0LS1IdjIxdkU5N0NGUmFFTEY4UUNB?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 12:39",
+     "aid": "e24cc41a2f23"
+    },
+    {
+     "title": "[단독 후속-1] 네이버클라우드 해킹 이후 민간·금융·공공 전체 고객 임시 인증키 비활성화…계정관리 API 긴급 제한",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vaExMcS14ZGxDWmhIY3ZKVkd3OGxZRGJxMXliNVhZdzZNN243U2F5YW45cWZtM3E4eHBEY2UyNmwxelVXYjNkZk8wczRYeDNaZ1RNNDFkdGx4TWtCeWNWVmNFaE0yTXFCTnNLZQ?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 12:16",
+     "aid": "a4c731dfa5a7"
+    },
+    {
+     "title": "네이버클라우드도 뚫렸다…공공 디지털 인프라 보안 비상",
+     "publisher": "포쓰저널",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SaFAwLVFFblFsamowQTBodktSR0JFVjlMd2VyUFVQZGpQb01EbUJ5ODVkYVFPemRVYTROTEM3cVEzMkJSeDJmZGRoQkRSUDV4QVR2NkVtb3hoVm9kc1FEblU0MA?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 09:49",
+     "aid": "5f50b77af797"
+    },
+    {
+     "title": "네이버 클라우드도 뚫렸다‥고객사 정보 유출",
+     "publisher": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LZTZrRjk0bFhoNVZsRHhZQjAzY2NMY3k3bldQV0s4d0d1RDc1VGdsZ05taTV4NGw5TEh4N1pkeTJuNkgyVGhHdXFBbWJwcTVHdWQxM3Rtb3NwRmhnc3o4bkpNTGVoOTVWX01mM0hieHBmYktzSkN0T0drZ9IBe0FVX3lxTE12R3NXMHdYQXMtZUZVZW5ueTlWeHF0T0hIeFppZ09pOUF4R2cySTVqa0pVVndoQTNYWTIzSEZYdGtuTWFHTUZaWm9jbE9aeVRScDN6SXBrYklybkJHeWY0WVYzT3RCMGlPZUlnMVpXMGJRYUdBWjhpZXAzSQ?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 07:16",
+     "aid": "bf748992c48c"
+    },
+    {
+     "title": "네이버클라우드 공공용 NKS 뚫렸다…관리자 정보 유출에 경로 규명 주목",
+     "publisher": "파이낸셜포스트",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51aGNacGxqdE5IWmM5OHYyUm5EZDdhSHZDblI1YjVmRVhtS0doUjdLaXZ1WVVvekc1MmJOclJPNnpQRTNLQ1kzVDA5a0hrbXFMZjdaZ2JhNFV2UElqN1hGWFRiMDVsYmIxTThEY2lXRWVYNFhx?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 03:10",
+     "aid": "40d5214f22cd"
+    },
+    {
+     "title": "네이버클라우드 해킹…민간·금융·공공 전체 고객 임시 인증키 무효화",
+     "publisher": "디일렉",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zMnFScWJlaGROcC1BalVLd3BEamxfdGFrMlQ5R3FoeWFSU0xRWXJkV2J3dFlPRWdKNHREZHZkLUJhVWp2WmpYeGJlLTVYb3lyS0QxLW5UUzF0WTh5R0FZS3pmM3hOUQ?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 01:39",
+     "aid": "917c176ab05c"
+    },
+    {
+     "title": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출",
+     "publisher": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyUTNqU2NjMDhEeGRUQlMwQl9lWGNqZm9XTmxOTjM0N2c4czN4bGd6TVVtU0JaSWJ4eDdXeS1kOWh6VTJqQzN5VG5EMmtQWDhYLXFaMDBhX0p0bDNLcEFVTA?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 01:35",
+     "aid": "486d4f932d16"
+    },
+    {
+     "title": "네이버클라우드 해킹 공격",
+     "publisher": "bnt뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vZVZ0ZmVzbjdadlJ0blVnZHRmSS1tUHNrU1lMTlJOVjgteXFjaUkweVBUeGI0aGE2aGJHMFpCd1NKWTZYRVhrdlFsb2xZblM5Q2RldWxfQnJnQVdOb1J4cDBGUzY?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 00:11",
+     "aid": "1184342c0e87"
+    },
+    {
+     "title": "네이버클라우드 해킹 피해…공공기관 관리자 이메일·전화번호 유출",
+     "publisher": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sR2xDZGhzeVczSDNCTHNrM1lhRUdNX19ZNkRYN3NSS3Z5czM5cWswRjVnR1d0NWtwcW03RE1LeUdNbTMxdXA2YWt0T3hfUQ?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 00:06",
+     "aid": "b730a4a47c0e"
+    },
+    {
+     "title": "네이버클라우드 해킹 정황…정보 유출 규모?",
+     "publisher": "톱스타뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxaFY1S2FnRVRKNW9venh4S1VqYUNfYmc2NkRmSlg3YUl4TjJfQ1liN2paUUMzSkkwR3VhWkJrbHVwbGJHV0VPVU5NeVNtOG1RRVZKU2VTSUFTUGN6SXU1cFZQdmVmNllwRWVKU0E0WkJEUQ?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 23:57",
+     "aid": "d3c1bea68d9b"
+    },
+    {
+     "title": "네이버클라우드 해킹, 관리자 정보 유출…NHN클라우드 이어 보안 비상",
+     "publisher": "톱스타뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJbkJXYkZJQ3BEN1lHbzFkc3FvTWFQRUtIZzNwVENIVkRoTktuM2hkVzRhUXdkOTJJdkRwT2t2aE5XZjllemxVTjB2MTFwMDBtQVRqdDdBb3U5cW93bTVzRWUwRjV3UHZjaG1oNExtWVFVUQ?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 23:31",
+     "aid": "da6945ff0f0d"
+    },
+    {
+     "title": "네이버클라우드도 정보 유출..공공기관용 서비스 해킹",
+     "publisher": "뉴스에듀신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XZ0hYMm8teWRVRW1VZV9lUlNhNkFsZGFXLU9IVkMwT1FVejlwcXBrdlhEaTIzeTh0TU9tUVBUcmhEMTMzZnlIY3Z6Mk9xcWRTV2R5a3ZPbU1UV1lGVnd5a3ladjQtMlJfZFRKedIBcEFVX3lxTFBHUVp2bFVEN2ZEdkZnaHlURG9HS0gtX3VXVFJheFhBY0RUQ0IxTU9hWHI1TTNrS0tSLWFHZm8wekZLMk1sc2dEWmYweVJFYnpCck9JNDVVSk12SzNEM29BUUlIbk00Qnp2ckJHZjVKWW8?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 23:24",
+     "aid": "cfda3c380725"
+    },
+    {
+     "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
      "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HME13VGUtUUFIQk5jYXRvTy1oemJKeXhOb3hMSUthM0k4elFLeHdYRXlRV0xsdVFRc3oyWi1NTXVSTmR4Q3ZSZUlMV1RONXZQeDl5ak45aUlnUmtoRjZKVnhUVWpNY0Y5ZXdZ?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 14:28",
-     "aid": "fa375907c307"
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zNVRkaXpHTkllOEdGOXVwbjlvRmxxTV9sVjBESXE5ZzB6QTB0Y1FpeklFSGkyNkFraVFXQnpESm9JZnBwZ2hLTF9faW5jb0x2VnlIVDk2eEprZktkNVpjd0ozNVZpYmxsYlpB?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 22:41",
+     "aid": "5118da8618bf"
     },
     {
-     "title": "의협·메디스태프 잇단 해킹…의사 개인정보 보호 '비상'",
-     "publisher": "청년의사",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QWkN4VDhQM19QbGpxaUVTb0JKQ1ZVbndPVXFLZzM2Ulk0UjI3eW9LVDY3VktHcEdpU1pfaGh5WDZGa1VtbTBpSkxadkdOWDNKRG9tYzQtcW9iOExoZGE3d1VzQmR5bURJRFVTT25RVkTSAXRBVV95cUxQeGpObGRPRUZqSXRvaEFTQks1S19Fa3AyUjRzY0x5dXJ4a0FyS3doZEhRcmNjSUdKdFVGRWZHNkExR05BZVlpRTNsTHdaOTRuYm1nSUQ1WFE0Z2ZFd0N4ekNRWFdtQzFCRkhnV2F2RWxNYzBWaw?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 11:09",
-     "aid": "21ecb03f100f"
+     "title": "네이버클라우드 공공기관 서비스 해킹... 관리자 이메일·전화번호 유출",
+     "publisher": "한국일보",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pc09FOFZzWDhJa1VnZEVMNHdYc1JWTjd0cW1KSENIY1RDaklQNmJWQ0lvT1dkdzVyZzZjdGxFbFN1VWdoZm1Pdk5lQzF2bHplQm1XZ2ljVzdEcWVKZHd0a1c4cm1WWWV2WkZnQnBGbnlGMzjSAXNBVV95cUxPaXNPRThWc1g4SWtVZ2RFTDR3WHNSVk43dHFtSkhDSGNUQ2pJUDZiVkNJb09XZHc1cmc2Y3RsRWxTdVVnaGZtT3ZOZUMxdmx6ZUJtV2dpY1c3RHFlSmR3dGtXOHJtVllldlpGZ0JwRm55RjM4?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 22:40",
+     "aid": "a9b4d5883f70"
     },
     {
-     "title": "의협 홈페이지 해킹…근무처·출신 의대 등 개인정보 유출",
-     "publisher": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aVlh5b05yMFpnNklyMmdJdnZwWnBrWnVySmRsdGJTcDNxZFp6TEx5bFFacWpFUlJBMzVweGRUbm0yTlVSVHFQazkwZllTZkNTX0RseDRfYUtHQQ?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 22:52",
-     "aid": "09b7922d2557"
+     "title": "네이버클라우드 해킹…고객사 관리자 정보 유출",
+     "publisher": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52RUZuQ2pFbGw3MExJZXRyNVUzRFhma2FuOWQyN0c0M3E5LU9YUnpqdnFXX1pZVG05NHRKQUpUbzVRUW9pcTFHMlYwbV9SZTBSdFdaQ29LRExXZUVhV19XQWlZMlhCSDFvRHh0LTBVd2rSAXRBVV95cUxNWnM4dnNOTmNKTmpBMEZ2aUUtV2JGTExYT05ZZTBJSURod21SZjNJZHhwYmdrb0MwX0hBTUt2cC04elJyMF9XZ1RnYnIzQjExNEVpQm1WOEJ5QThtLTFsODE3aFpHREZONzJmNHZBU3dMNFFGSg?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 22:29",
+     "aid": "d7355eb3592c"
     },
     {
-     "title": "의협 홈페이지, 사이버 공격으로 개인정보 유출",
-     "publisher": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04QzVRU0tIcGZUSFA0NFNzOWdWUHlfYXcwaFBheHlHVDQ3c3FVY096YTZFV3JuTHhhOWZFODlCUEZVUWZnOEEyRWdXcGdveTd3NkhHM2tuWTRvZnFMajEtTE1RblBMNEZYVWw00gFwQVVfeXFMTnVXM0VXb1pqcXd0NWZ4T0E5YXdTcDZuVGZQNWk0ak4ya094SFA0Mm9LSmNJVGQwVHMyUURKaDRCbDRLVmJEQTFTVFZDM1RfSW9tYk43emtvNWpzU2E4UnNlOWpTRzN3WDlnWTg5RzhfLQ?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 22:20",
-     "aid": "62096a0d12e7"
-    },
-    {
-     "title": "의협, 해킹으로 회원정보 유출…성명·연락처·출신의대 털려",
-     "publisher": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoMktxYWFlaGJvRVQteDFWak1PcTdFblB4U1ljRE54UjFKcVB5VnJyMnZsS2JDZTVqMnpzNHFhQVBGRm40TEhpN09uVW1FVjZ0dE1Ca3g5VmVtNDlO?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 20:17",
-     "aid": "9d105267b1da"
+     "title": "네이버클라우드 공공기관 서비스 해킹… 관리자 정보 유출",
+     "publisher": "천지일보",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oeVhRb0V1ZVBiTC00ZWVYSEJGNTFsVmItUXhxTHJ5ODk2TFpsU3BCSjluc283OEZnWm0tZldXZC1MRWV3VE11OE9KeHBCb3dreFpqSVFJSjNIUzcybE9XaGVrZ1czMkl6Z3c?oc=5",
+     "published_date": "2026-12-25",
+     "published_at": "2026-12-25 22:29",
+     "aid": "e2a04a766b55"
     }
    ],
    "org_sector": "enterprise",
    "incident_type": "hacking",
    "pii": "confirmed",
-   "occurred_date": "2026-12-28",
+   "occurred_date": "2026-12-25",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-28",
+   "disclosed_date": "2026-12-25",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": null,
@@ -16849,8 +17297,52 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "의협 홈페이지도 해킹… 의사 면허 정보까지 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 9건을 하나의 사고로 묶었습니다. 최신 보도: “의협 홈페이지도 해킹… 의사 면허 정보까지 유출” (트루스데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "네이버 클라우드 침해 불똥, 고려대 멀티LLM '당분간 이용 자제'",
+   "description": "구글 뉴스에서 자동 수집한 보도 48건을 하나의 사고로 묶었습니다. 최신 보도: “네이버 클라우드 침해 불똥, 고려대 멀티LLM '당분간 이용 자제'” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-29-55ae0762",
+   "org_name": "리테일테크",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-30 12:41",
+   "sources": [
+    {
+     "title": "리테일테크 랜섬웨어 감염…운영 중단된 업무시스템 2곳 데이터베이스 암호화",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RYUJ5NGxJRFllSkdfaWNSU3ZPcWVzQnZ0VV9UT2lzQjlpVXNibnp3YXFIbWR1WldxbzFWMHNEQnd2ZmpQMkZUZ0JBVjZKanRTdnQ5Tll3VUY1SG1xUzFBNlVjY0owX1ZuWnVsdQ?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 12:41",
+     "aid": "ae0cb902c68e"
+    },
+    {
+     "title": "리테일테크, 랜섬웨어 감염···이름·휴대전화·이메일·주소 노출 우려",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83Z0dDY3RiNEJxYmNwcWZ3MTZQaTJiYWR1RjVyZVJyYjRkR296OG5Ha19XN293ZUtOaEV5MEhNV0ZaMWlWYS1Fd1lsYTZBR2hsRFdTUGkzSVpndUtyY0NNaWFTdEs2STBVUkdz?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 00:50",
+     "aid": "46649fd5d2ac"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "ransomware",
+   "pii": "possible",
+   "occurred_date": "2026-12-29",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-29",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "리테일테크 랜섬웨어 감염…운영 중단된 업무시스템 2곳 데이터베이스 암호화",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “리테일테크 랜섬웨어 감염…운영 중단된 업무시스템 2곳 데이터베이스 암호화” (데일리시큐). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-30"
   },
   {
@@ -16859,8 +17351,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29 23:19",
+   "last_seen": "2026-12-30 11:37",
    "sources": [
+    {
+     "title": "에이피알, 4개 브랜드 개인정보 유출 가능성···긴급 조사",
+     "publisher": "현대경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IRWlmSmhtQ05sN19zeE5GYlVTOFJsNklqU0hPOUI5VWlrME9VUkNKc0h1WE5lWXlNekUxeTR1dW0yeVJQQkJTakk2OXQ3T2Fhc3d3bmFjT2lOVl93b3F6ZExBLWwzeXNW0gFrQVVfeXFMT3VXbGRHcHdZSThnMm5nSEwyZnJzbTVzZVdQOXpwWjZCemdLbnphcXFCMXBaZUQ0NHZWMlJHN2xjLUdCVXUxSm1UckF5blZwTXcxVzNlMEUtRWlSYnNaVFNTM0MyYjZIZGlrM00?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 11:37",
+     "aid": "c92687677fb1"
+    },
     {
      "title": "에이피알 고객상담망 뚫려…6개 브랜드 정보유출 우려",
      "publisher": "포쓰저널",
@@ -17013,9 +17513,81 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "에이피알 고객상담망 뚫려…6개 브랜드 정보유출 우려",
-   "description": "구글 뉴스에서 자동 수집한 보도 17건을 하나의 사고로 묶었습니다. 최신 보도: “에이피알 고객상담망 뚫려…6개 브랜드 정보유출 우려” (포쓰저널). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-29"
+   "summary": "에이피알, 4개 브랜드 개인정보 유출 가능성···긴급 조사",
+   "description": "구글 뉴스에서 자동 수집한 보도 18건을 하나의 사고로 묶었습니다. 최신 보도: “에이피알, 4개 브랜드 개인정보 유출 가능성···긴급 조사” (현대경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-30-a6fec1a8",
+   "org_name": "위협⋯BC카드",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30 11:18",
+   "sources": [
+    {
+     "title": "카드업계 잇단 해킹 위협⋯BC카드도 외부 침입 시도 확인 [종합]",
+     "publisher": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uc0JRdkI3YjhxOG9FRGpBZGt3SVJSQkJON242LTd4NDltUWpHRmNvSXllN2VxSnZDeWVSZ0tSRGhfcC1Ec09QbFktQlRqdEVnSTlaNA?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 11:18",
+     "aid": "7986cbcffbec"
+    }
+   ],
+   "org_sector": "finance",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "카드업계 잇단 해킹 위협⋯BC카드도 외부 침입 시도 확인 [종합]",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “카드업계 잇단 해킹 위협⋯BC카드도 외부 침입 시도 확인 [종합]” (이투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-30-17ed726e",
+   "org_name": "조인철",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30 10:41",
+   "sources": [
+    {
+     "title": "조인철 \"자동차 해킹은 생명 위협\"",
+     "publisher": "국제뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XNjRkM1MtbGpTZFUzWkZ6X25CdTl1QmFpQWxlVGZESnIzLU41VGRXTVpveTUxa2RwaFNDRHRlRlF3MW1MVEtSUmEwUGdFdDctaWNQZ2MxX0NadjA4dWpROVI4QVozZ1dOTTF6MjhR?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 10:41",
+     "aid": "0753b2b9e174"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "조인철 \"자동차 해킹은 생명 위협\"",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “조인철 \"자동차 해킹은 생명 위협\"” (국제뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
   },
   {
    "id": "auto-2026-12-29-dec319e8",
@@ -17023,8 +17595,16 @@ window.SIT_AUTO = {
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29 20:22",
+   "last_seen": "2026-12-30 10:12",
    "sources": [
+    {
+     "title": "팔도·매일유업·삼양사 등 고객정보 줄줄이 유출…동일 콜센터 해킹",
+     "publisher": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fNlJSSXUxeGFXNmhSZXl1TU94R0M0RlJSUkRtRW9ySWZvaVh1MzFLNlJtTkdKZW91Snp6c1l5RG5wUEFLZnEzMm1ZeTlfZmx1eFlSM1dBN0xNN2lPZUdNVkt6RTY?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 10:12",
+     "aid": "5dc41f938a62"
+    },
     {
      "title": "팔도·매일유업도 개인정보 유출…콜센터 위탁사 해킹 피해 확산",
      "publisher": "한국금융신문",
@@ -17042,12 +17622,28 @@ window.SIT_AUTO = {
      "aid": "0d9c0a037516"
     },
     {
+     "title": "팔도·매일유업도 개인정보 유출…콜센터 외주업체 해킹 여파 확산",
+     "publisher": "쿠키뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ORDMzR2hKUk1VTExoWENRQjc2aW1aMFhtNkFuWE02bG5GbUpsMllGb3BfVlZ2UUdhMG5Qa2haeUpfY1NXU1FrQnBMdDVoQ2RlZnJDT01fYmZGVDNWeUxHVWdfMA?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 17:48",
+     "aid": "99484c07d9aa"
+    },
+    {
      "title": "팔도·매일유업 고객 정보 유출…고객센터 위탁업체 해킹",
      "publisher": "이투데이",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jYlE3RmkzQ0hKRERKZ0c3SVVaQk83amlBREl4MHhDOXFFdHY1dEQ3X0RwVmJLbzFoMHJrWW9zTTlyLVFXMDdsTUZnNUR3QW1pWktSdw?oc=5",
      "published_date": "2026-12-29",
      "published_at": "2026-12-29 16:05",
      "aid": "4b8ff00092a1"
+    },
+    {
+     "title": "팔도 고객센터 외부 서버 해킹…전화번호 225개 유출",
+     "publisher": "데일리안",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOUG1ydUtTcUxhUDdsWTZfeVFMRjNqOW0zSmE0U2gyM19aZTRrTFZrYTVIZG1qZm9PeXhqbklQOG1Od0RKQ085RWIweWM0bUV0amNkSHpldEtacXBVX2FYcjh4Z0VDeUM0MVVMRXM4aGxsZEN2eENCNENoaWE0V0xJVEtsTEpTcXA4Q0dRZ3ZUOURpR2FxczNEamttVExoamdFUTdCZlpJV1dYcVVnUlZGdFFxa2RBTWd0Y3M0WGJQdF83MFNUaG1oV2xzNTJNLWFCZ3JmUlZfRzhJWkRaTnFwSlV3cTBmYThfSXdSeVhzM3RGbDZxdVpLTGlHUFR4SGJLWjhTanhZTXJub1BMaVZWTGFSVjROS3NPMHotXzZLZXlPMzQ?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 15:59",
+     "aid": "2f0fb3fc2347"
     }
    ],
    "org_sector": "public",
@@ -17065,9 +17661,241 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "팔도·매일유업도 개인정보 유출…콜센터 위탁사 해킹 피해 확산",
-   "description": "구글 뉴스에서 자동 수집한 보도 3건을 하나의 사고로 묶었습니다. 최신 보도: “팔도·매일유업도 개인정보 유출…콜센터 위탁사 해킹 피해 확산” (한국금융신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-29"
+   "summary": "팔도·매일유업·삼양사 등 고객정보 줄줄이 유출…동일 콜센터 해킹",
+   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “팔도·매일유업·삼양사 등 고객정보 줄줄이 유출…동일 콜센터 해킹” (서울경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-30-80fa14fb",
+   "org_name": "탈퇴",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30 09:02",
+   "sources": [
+    {
+     "title": "탈퇴 회원 정보도 유출 가능성…게임포털 피망, 해킹 차단 18일 만에 공지",
+     "publisher": "콕스뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xWHp1ODh0SXlDelFXSlFaSFdFV3UzMERKZlhYN2NoOXVlT3dhNWhNMF82M21WSVU2eTFkSWcteVpya2hlWnBvUkNYVThlRzNWRlI1cjdaZEUzZFJlekJwX0pPaExmcW54dXc?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 09:02",
+     "aid": "cf48a903e273"
+    },
+    {
+     "title": "탈퇴 회원 정보까지 털렸다... 네오위즈 ‘피망’ 개인정보 유출",
+     "publisher": "인사이트",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KSXdnNVhrc19ySWUtMHA4eXRMUWhwRXFoU3NaQ1JsOGJFamRETTFEY0VxS1ZtV0o3ZGwxTHVBZy0tOVFCZ29SWW5MWEg3Zw?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 08:53",
+     "aid": "12d360b43d43"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "탈퇴 회원 정보도 유출 가능성…게임포털 피망, 해킹 차단 18일 만에 공지",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “탈퇴 회원 정보도 유출 가능성…게임포털 피망, 해킹 차단 18일 만에 공지” (콕스뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-30-ca08d9f3",
+   "org_name": "어드밴텍",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30 08:00",
+   "sources": [
+    {
+     "title": "어드밴텍, 3개월 새 두 차례 해킹 표적…韓 고객정보 유출에 늑장 대응까지",
+     "publisher": "테크월드",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QUEQwRUhPTXhNSHZ2WDN2cXJENkFHZDhsYjdDemZGVlByN1pmNFRIbU5Ba2pWSU41X0JId0dSRzhrNUNpZkEwVVNiLXVfWjI1anBIdmRRYzVDRC1FM1Iwc0drdWN1YlBk?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 08:00",
+     "aid": "9ee80a6534b1"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "어드밴텍, 3개월 새 두 차례 해킹 표적…韓 고객정보 유출에 늑장 대응까지",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “어드밴텍, 3개월 새 두 차례 해킹 표적…韓 고객정보 유출에 늑장 대응까지” (테크월드). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-30-c137bc98",
+   "org_name": "뉴욕증시",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30 07:15",
+   "sources": [
+    {
+     "title": "뉴욕증시, 국채금리 상승·제미나이 코드 해킹에 연이틀 하락",
+     "publisher": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGt6Skw4bG9tOE02UlhvalRMWEtXd3ZaelBiTF8yZkNvVTMtaUJPa0pjTWN1WDkwMzZkdzhZRzJ3UzQzSEJRTVFuTmhLWGZXY2VaU2JDWW9SVEdsOVdQSlhIZWhpMzUzRzNTaVlhdjFSek5FYS1yVjVoanVqTTFfYU85VDlVbVpCa2U0WTdjNEVrdEU1Tm9TVEpzLTQxQdIBsgFBVV95cUxOS3lTTWlka2pGaTE5di1HVnlvSk52MW9jTjhFcHZ1R2RGM3BkYXNnVnJESndJRnI2WURKODdEamUwQk1iVDRISXVxNlRmUDdYUlh4Y2pyUExvcGwxSUFQQ2JfYkRaaTk2blZ2VWx2ZVpLYXJxZzlfa2FheHpmNjEyN1J3LVRkakt5RkNUX1JKcHd6eUV3cFh2ZTZYY0NQQ29xNnQyNjNYUHk2Z1Brb2JYR1Bn?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 07:15",
+     "aid": "377a8970136d"
+    },
+    {
+     "title": "뉴욕증시, 국채금리 상승·구글 해킹에 하락 마감...나스닥 0.6%↓",
+     "publisher": "증권일보",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1USXFaajhHYmtRSWFlcHkwbi1pVzlkemdrWjNnSDIxNEFSMlBCUjVpSFRZc1dxOTU2UVlTMm41bjJxNEJuSms1Vjg1MVRfSUZGaDNjSzZKRWpESjJRc3dxTw?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 06:59",
+     "aid": "6a2363a60ddc"
+    }
+   ],
+   "org_sector": "public",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "뉴욕증시, 국채금리 상승·제미나이 코드 해킹에 연이틀 하락",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “뉴욕증시, 국채금리 상승·제미나이 코드 해킹에 연이틀 하락” (Chosunbiz). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-28-840f6702",
+   "org_name": "의협",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-30 05:53",
+   "sources": [
+    {
+     "title": "의협 홈페이지도 해킹… 의사 면허 정보까지 유출",
+     "publisher": "트루스데일리",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Zb0ltQ0xVU1ZheUpXNnh0emFtSGhqZ0FVVVQyX0hRdWpmcUpKT2c0aHdGY0NodEVQN3k5RGFDV3hJakFWRzFOOU51djQ1NHBLdXVaNFZNYzdhaDZhTXhIN1Q3T3JHb0Z2dE1zTzNB?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 05:53",
+     "aid": "b516496a9f96"
+    },
+    {
+     "title": "의협·의료 플랫폼 3곳 해킹 회원정보 유출 의료계 '비상'",
+     "publisher": "전남일보|진일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13Rkd4WFRqbDEzbHNlX01PX1RyS0QyUWN5TWk5T3J4blU4QUM1OVhqeEhkdENZeW9KQnRaUGRydnpsQWFaN191cXJqSWc3VEczWVZMYks1TkVWVkJiT1lsbktYUG94dkoxZkVDM3BUOA?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 21:33",
+     "aid": "f9f0a235985f"
+    },
+    {
+     "title": "의협 홈페이지 해킹… 회원 개인정보 유출",
+     "publisher": "대전일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PR1VBOUUzVXNUZnVDT3Z6THd0VXRPaUdqU0t1eWFCcFJKRkthLVVjbExBd1AyQVBURmJaYThiaXY4b2tjbWNiN1hPbDNvNUtsY0JuRDlKTE9KR3BPTExUNExwLUtNb2VHbHJONkFKRdIBc0FVX3lxTE4yaDdlTjFQQjZGQjl0bHpJOU1vd2JfNWpvV0E2d2RscWNZdzZfV2ZRelRmMzBiQURmRW1tMWIyV3ZtMnoxOUE2MEpNZE8tR3JLdEJQSTFfaldNanlYSk14WW42T1htRGU4QTVJQnZJbWh5U0E?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 20:27",
+     "aid": "b985e421601b"
+    },
+    {
+     "title": "의협 홈페이지 해킹으로 의사 개인정보 유출…면허번호·근무처도 포함",
+     "publisher": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQekVGVDFTVGRRcXFna3dCUVV5WXQzdDZTVUthamRxbVk3dDhpN1J5TUM0Y1B1WFdPbDJZVVhxdGh6dm9PWXh1X3dUQTdOcXVXUHNxMzhqc1AwQmVMX1E0ckVUMWtaMldGSC04dEdNSENxZkNfVk9JSGtNMk1ubWc2TkVIbS1pWE10WkHSAZ4BQVVfeXFMTmhfM3NLRnp1akxtX29KdC15U2NaRFFpdmVoWkl6TE9la3lqcW9zeGlrYU1IRFlBWVBFSnY2TzR1azZ3ZlpRV1dWM1k3SS1tVGJhODdCXzJ5VmtUNkVLdnR1UEtYUDVSc213aUxpMmlTSHZKYzVxVHBEaTlHYUZNZGVheVFvamlBNkhPdHJiYlRPb3dhVko1bXJYeHZuSnc?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 20:22",
+     "aid": "5e9e91ce265b"
+    },
+    {
+     "title": "의협 홈페이지 해킹 면허번호 등 유출",
+     "publisher": "의약일보",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40U05FUGFnbWxUQTdFR0p6ZlQzdTJYZktJdGpqTzFLbm9jX1M3RXQ2MjZlUXJnckdOVHJaczVTWXVoaHJscXdoN2pkT3Zjd0JFeW44Tw?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 20:00",
+     "aid": "46c41d97fe9b"
+    },
+    {
+     "title": "의협, 홈페이지 해킹에 협회원 개인정보 유출",
+     "publisher": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HME13VGUtUUFIQk5jYXRvTy1oemJKeXhOb3hMSUthM0k4elFLeHdYRXlRV0xsdVFRc3oyWi1NTXVSTmR4Q3ZSZUlMV1RONXZQeDl5ak45aUlnUmtoRjZKVnhUVWpNY0Y5ZXdZ?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 14:28",
+     "aid": "fa375907c307"
+    },
+    {
+     "title": "의협·메디스태프 잇단 해킹…의사 개인정보 보호 '비상'",
+     "publisher": "청년의사",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QWkN4VDhQM19QbGpxaUVTb0JKQ1ZVbndPVXFLZzM2Ulk0UjI3eW9LVDY3VktHcEdpU1pfaGh5WDZGa1VtbTBpSkxadkdOWDNKRG9tYzQtcW9iOExoZGE3d1VzQmR5bURJRFVTT25RVkTSAXRBVV95cUxQeGpObGRPRUZqSXRvaEFTQks1S19Fa3AyUjRzY0x5dXJ4a0FyS3doZEhRcmNjSUdKdFVGRWZHNkExR05BZVlpRTNsTHdaOTRuYm1nSUQ1WFE0Z2ZFd0N4ekNRWFdtQzFCRkhnV2F2RWxNYzBWaw?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 11:09",
+     "aid": "21ecb03f100f"
+    },
+    {
+     "title": "의협 홈페이지 해킹…근무처·출신 의대 등 개인정보 유출",
+     "publisher": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aVlh5b05yMFpnNklyMmdJdnZwWnBrWnVySmRsdGJTcDNxZFp6TEx5bFFacWpFUlJBMzVweGRUbm0yTlVSVHFQazkwZllTZkNTX0RseDRfYUtHQQ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 22:52",
+     "aid": "09b7922d2557"
+    },
+    {
+     "title": "의협 홈페이지, 사이버 공격으로 개인정보 유출",
+     "publisher": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04QzVRU0tIcGZUSFA0NFNzOWdWUHlfYXcwaFBheHlHVDQ3c3FVY096YTZFV3JuTHhhOWZFODlCUEZVUWZnOEEyRWdXcGdveTd3NkhHM2tuWTRvZnFMajEtTE1RblBMNEZYVWw00gFwQVVfeXFMTnVXM0VXb1pqcXd0NWZ4T0E5YXdTcDZuVGZQNWk0ak4ya094SFA0Mm9LSmNJVGQwVHMyUURKaDRCbDRLVmJEQTFTVFZDM1RfSW9tYk43emtvNWpzU2E4UnNlOWpTRzN3WDlnWTg5RzhfLQ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 22:20",
+     "aid": "62096a0d12e7"
+    },
+    {
+     "title": "의협, 해킹으로 회원정보 유출…성명·연락처·출신의대 털려",
+     "publisher": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoMktxYWFlaGJvRVQteDFWak1PcTdFblB4U1ljRE54UjFKcVB5VnJyMnZsS2JDZTVqMnpzNHFhQVBGRm40TEhpN09uVW1FVjZ0dE1Ca3g5VmVtNDlO?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 20:17",
+     "aid": "9d105267b1da"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-28",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-28",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "의협 홈페이지도 해킹… 의사 면허 정보까지 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “의협 홈페이지도 해킹… 의사 면허 정보까지 유출” (트루스데일리). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
   },
   {
    "id": "auto-2026-12-29-1653d137",
@@ -17502,42 +18330,6 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-29"
   },
   {
-   "id": "auto-2026-12-29-362a2cb1",
-   "org_name": "하이코리아",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29 18:00",
-   "sources": [
-    {
-     "title": "[단독]여권번호에 체류자격까지 탈탈···외국인 종합포털 ‘하이코리아’ 또 개인정보 유출",
-     "publisher": "경향신문",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54V25FUHVuRnFRN3p0LTdGNU0yYlF6MWltSnV5ZXMyN254ZGVZTHJlMU93a1NBRUxrRktnNk42RzAyR2xnMko4d01lNm1INXR6aTlGaEN2SDJvd9IBX0FVX3lxTE1BTVVJUEt6Q1ZlZnh5U05zdU14UUFGMWc5Y2hSRnZUSldvVGlHQkltSVRfbE5nZUh3dDB2bkZHQ0FaRlV6eWRZZWtZR3FDbzM5WFlNbzE0QjZ4N3hLY1Vv?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 18:00",
-     "aid": "93e83fc09768"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-29",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-29",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "[단독]여권번호에 체류자격까지 탈탈···외국인 종합포털 ‘하이코리아’ 또 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독]여권번호에 체류자격까지 탈탈···외국인 종합포털 ‘하이코리아’ 또 개인정보 유출” (경향신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-29"
-  },
-  {
    "id": "auto-2026-12-11-a48d7b40",
    "org_name": "원주시",
    "org_subsector": null,
@@ -17659,354 +18451,6 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "포토그레이까지 해킹 공격…에이피알, 개인정보 유출 가능성",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “포토그레이까지 해킹 공격…에이피알, 개인정보 유출 가능성” (연합뉴스TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-29"
-  },
-  {
-   "id": "auto-2026-12-14-4c2122fb",
-   "org_name": "네이버",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29 16:17",
-   "sources": [
-    {
-     "title": "‘NHN 570만·네이버 200곳·카카오·RISS 55만’…클라우드 해킹 연쇄, 정부 긴급소집",
-     "publisher": "얼리어답터뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wekUyNkJ4TDBmNjRZSV8wWnZOUlRPNlV2MXotR09MVVdwX2FhU2FCOExVYzExSnZyRjhuVE0yeHlaRTVta3VmR1B3?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 16:17",
-     "aid": "ba20a632b556"
-    },
-    {
-     "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rakNRSDN0ZjMyZjJlaW45ZEdMU1NnY1NLYUExRmpnMkFPb1pJdmoxV0c1OGV0b0sxV3JoNFFlYUtCUURFVG5tTW5nUjcyN09sYkVLQmFOWTlLVW1qWXp5amo3ek1JZzV3a2N5dA?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 17:33",
-     "aid": "1c0fc42e8e44"
-    },
-    {
-     "title": "네이버·NHN·LG CNS 잇단 해킹…'고객의 고객'까지 뚫렸다",
-     "publisher": "Daum",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9JalNhLXNUYXJiWG5MU0dKZ2F1UDFYRXBvLVZVTWN2SWlMOGF0dTlPSkF6eUFfMlJYdWVZMGhFMmNNQW9pekE?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 09:45",
-     "aid": "133a1457ac11"
-    },
-    {
-     "title": "네이버클라우드·관세청 잇단 해킹…공공망 보안 비상",
-     "publisher": "kmjournal",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nYm50SF9NeTByeUo2TFo3eXljM0lCanV2M1dJMXp1bEJGdlZVcWcyR0pWRllJRU5pYWU4NlJvQnFoZ1F2NlVvZm1mMUFtcnd5bDhTMFJ3LWF0aVJOV0pQYTU1V0lVdzFDMWxz?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 09:40",
-     "aid": "20ccaa706bab"
-    },
-    {
-     "title": "'네이버클라우드 해킹' 공공기관 200여 곳 여파…형사고소 추진",
-     "publisher": "노컷뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xM3FqRHBnVER6RkxfcVpfZ3NibVNsaHBCY1dkUEszbFFpUXpjNmNrd3JhcmM1Q2Y4WW11cTdsM1VzT3pFOTNFTUIzdWxWaFY0WW1wXzV1S0Ezd19hbk9yeERn?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 09:09",
-     "aid": "609ae43dd211"
-    },
-    {
-     "title": "투썸·오리온·네이버도 뚫렸다…기업 보안 사각지대 확산",
-     "publisher": "스트레이트뉴스",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OTXI1UFVSN3JsaUJxWHJOYllIbDl6UTl3NlZPaC16a2MwU1Q2Zm1IMzJHekc2TVVvdWNVTUdJREliTGE4X2pwa0c4U09hSHdpcGpCVjh0T0NsNzItdzkyaWpDMzIxZFVGdGJ3dTF0TVN0WkHSAXdBVV95cUxNakFQSndzb2N3dlhyalZnQjFGU1VidUJfcHlFc01BRldjSXJCSklzNkFtY3BUQ1dSRW5TSEVyUzFVTVNGeU9QeG9mdmV4R3RLemJvbURqVmlSRmF4b0lZdFVhVlVVNFp6LWwtM2VTY1FTZUptR2dPcw?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 08:33",
-     "aid": "af5cb918e3c1"
-    },
-    {
-     "title": "네이버클라우드 해킹, 공공기관 200곳 영향권",
-     "publisher": "동아일보",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56U3dXWUVWRmRKUFctdE94anhTRWpnSVpMZnUzX3RXRmNNTTJoVWx4V2dZUUpIeDRydWlBenVnaXNzMlNRUjB1RGpzWXBXRHliSGZQMl9rN3g2Q3NoNkdBTFBMYzhqVXdoUHI3T2IzdUlYY2VIclHSAWZBVV95cUxOTjBQMzRiRmdZRi1CQThweW5NMkhsczBDVEFZTjY1YW95TEtpOGViOU03QUM4TUJpMTRxbk84cGFpQ2s4VDAyQU1aYXdlaFJXcGFhZzRybjRFWS1EaVZGd2dYTFJhUlE?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 04:30",
-     "aid": "b44855af4268"
-    },
-    {
-     "title": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfU0lqQ3VHRDR1cGpJZnRtQmZDa2ZEZUpEVENqemxSWWhQaFhONmF6UmFma3JDTEg1RlBFY3RIZ05YeHhReVFyczFHNmFyUzBGWU0xMmkxazByOS1TVGVUelpydklUcTBWVHotLQ?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 20:26",
-     "aid": "695646bf2c41"
-    },
-    {
-     "title": "네이버클라우드 해킹에 고객사 정보 유출… 공공기관용 서비스 200여곳 영향권",
-     "publisher": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlB0WnJfTDhETzNsdGxxdEtIeVdpS1pnZUZ1aW1RSnVhWXlSMkRKRU9FM28zZXNvcm1SekdDaEVVUmFXRFVFanVwWUo2VkJpSkRfV0NJNmRjVFN1TW1uRC1SMzg3aEoxSFVHUkQzazJZSXpKeGNiUFI4TTJiTUNyamRLOA?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 16:26",
-     "aid": "daa3a809f4af"
-    },
-    {
-     "title": "네이버클라우드도 뚫렸다… 공공 고객사 200여곳 정보유출 사정권",
-     "publisher": "www.dt.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqOXdIOXZnTzYxR19yQzFyOGpkZVlxV2FVMml0YUMtei1KZ1BGX3hQa1lYWmoyam8xSmRYSENhdXdmejBhVHI0NTRtNVJRZw?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 15:27",
-     "aid": "f75dace9b8cf"
-    },
-    {
-     "title": "네이버클라우드 관리자 계정 200여 곳 침해 확인",
-     "publisher": "AMEET MEDIA",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wYTd3UUJfMmpaUEJMMWkwQktzWXQwVzM1NE8wX3pYSDQxc1ZKbE52TW9STVJ3ZmU0YjFqNWliVTd6VnlRZ1JsLXV0VVRvODhlZzEtWDlsNDBFRFZFUElpLWNGbUFNNmxTNHItVWFtR191Z1g4RG9N?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 15:00",
-     "aid": "443ed21070df"
-    },
-    {
-     "title": "네이버클라우드 침해사고, 공공 고객사 200여 곳 영향권…전체 고객 기능 제한",
-     "publisher": "veritas.kr",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5FVnhDQzR5b0NyZGFzbDl1N0p6QnkzU3V0cWlXTHhoU0tkNUdaZHNGYWNEQmxiVjNJeERpRmlLOF9vUWc?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 14:38",
-     "aid": "09bb92e2bd84"
-    },
-    {
-     "title": "네이버클라우드 해킹에 공공기관 2백여 곳 영향…“공격자 형사 고소”",
-     "publisher": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fVEI1SmYzR080QldBNVlFTHJSRlZYWVd4ZjdSVzFNZjhVRld4dHRya2pNTWIxMjJWUEJIN0ZkbVdhemtDT2FmVUtwd2FMUFo5X1JHUVBCZUtpdXM?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 14:18",
-     "aid": "05d912976774"
-    },
-    {
-     "title": "네이버클라우드 해킹 발생…공공 고객사 200여곳 영향",
-     "publisher": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnLWNSeVk1eVNod2ZRVEU5bFdTdl9yRkt4dUFFd2JUaVBfNGg5bmROQzh2VHBYbnRIY1ZWaXVRNEZhZWU0MnRrQkZfTQ?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 14:00",
-     "aid": "21da4412148b"
-    },
-    {
-     "title": "네이버클라우드 해킹 여파, 공공 200여 곳 관리자 정보 유출",
-     "publisher": "매일일보",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DTlRIVGQ2QUI3bEVhWVBVZFlKb1NOZ21kSy1NaWRKdTNiY3BMYW93dFQwVWdIR2lQOVBpXzR4aGpDNDhNckNUTkd1YUJIeEJwY0VkM01hQi05MjRjYXBFdzJwaTc?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 13:15",
-     "aid": "37a5f5e0ebd0"
-    },
-    {
-     "title": "네이버클라우드 침해사고 “외부 접근 차단·인증 수단 파기”",
-     "publisher": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyMEUxdTRFVGNkUDEyN3VaUFh0OHE2dVN3ODkyRXppRURUbHFFeE9zci1GWWhmTjMzQVRkT1dPZmlrUWRRMUp3enduZw?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 12:34",
-     "aid": "3c43f19b0538"
-    },
-    {
-     "title": "네이버 클라우드 사이버공격 받아 고객사 정보 유출",
-     "publisher": "공정뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhNGFkQXJ4WkMwSkhvclE3WUpPZVVXakxWMUY0cEJvQkJxYXVyN0FMdjJRUHlqcENLVkhLSmR3dExYWlprVWVqWjF4UHJfUzFTdkFla3dRaHVBbnprelNEdkxqRlVLeXVl?oc=5",
-     "published_date": "2026-12-27",
-     "published_at": "2026-12-27 03:34",
-     "aid": "c6584dc474ef"
-    },
-    {
-     "title": "네이버클라우드, 공공기관 서비스 해킹…고객사 ‘이메일·전화번호’ 유출",
-     "publisher": "아이티데일리",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xRTNnc1BkSmVuckc3SVJ2WXBUWFMzd1pfZ0lUUjZ0TzJtTloxelltY1llYV9ETmhaS0VucGFuN09KbENKSlVDOGJ0M1h3SF9OYmNxVG1HQnA3eTJVWTNmbU9wMkFrS2NH?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 18:36",
-     "aid": "21f53b2a9492"
-    },
-    {
-     "title": "[단독] 네이버클라우드, 12월 22일 사이버 침해사고 발생…KISA 조사 착수",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92OHRFcXNIdHgtX1JJZ0oxb2IxbUowYUZRMlRMVVJocXc4Qk1iTHJSSnJIQUFSZWxXNFI5aVFGcDlfWE5tZG92cGE3OEM3WGRlYy1vWVE4Y3lYRTN5bjRBSklQSG1qczVJeFQtRA?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 17:00",
-     "aid": "fb482f1cc339"
-    },
-    {
-     "title": "네이버클라우드 공공기관용 서비스 해킹, 관리자 이메일·전화번호 유출",
-     "publisher": "뉴닉",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4V3Vic1RKN1VqcVUwbHh2MjZLcGt4UDdMUDlOcm82M1FNMlFlTF9UaXdjbHhrLVEwQmlQcVNqNnVON3dQc2lVYXBjRmxaUDZvdzNz?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 14:20",
-     "aid": "d1faa257e098"
-    },
-    {
-     "title": "[단독 후속-2] 네이버클라우드 해킹 이후 연세대도 침해사고…대학 90여 곳 LMS 구축, 기간계 클라우드 보안 실태 조사 시급",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxWElkdW5heG1MUFRMR1NCNGE0eW9MU2hnOEdqVFdfcGpWcmJZYUxGYkRYbGFINkhXcGIyNHRrNjNOYnZNQ3YxZUhvTXQzZG45bV9vaE1fUUhiN2o1OXFuN1l6bU00M3BOUUNhaw?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 13:49",
-     "aid": "d838e926f359"
-    },
-    {
-     "title": "[초점] NHN·KT 이어 네이버클라우드까지 뚫렸다…공공 클라우드 보안 허점",
-     "publisher": "알파경제",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUanh4TzZhaUY1MXl0UXhRWjBoT3d0MjBsSW1hXy1GOFZ5SGdrcFlWWTJnM0x5dU5KaEZLTTlXb0ViMEFsVTRCQnR0SEFobkZRNU91QXljX2c0LS1IdjIxdkU5N0NGUmFFTEY4UUNB?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 12:39",
-     "aid": "e24cc41a2f23"
-    },
-    {
-     "title": "[단독 후속-1] 네이버클라우드 해킹 이후 민간·금융·공공 전체 고객 임시 인증키 비활성화…계정관리 API 긴급 제한",
-     "publisher": "데일리시큐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vaExMcS14ZGxDWmhIY3ZKVkd3OGxZRGJxMXliNVhZdzZNN243U2F5YW45cWZtM3E4eHBEY2UyNmwxelVXYjNkZk8wczRYeDNaZ1RNNDFkdGx4TWtCeWNWVmNFaE0yTXFCTnNLZQ?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 12:16",
-     "aid": "a4c731dfa5a7"
-    },
-    {
-     "title": "네이버클라우드도 뚫렸다…공공 디지털 인프라 보안 비상",
-     "publisher": "포쓰저널",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SaFAwLVFFblFsamowQTBodktSR0JFVjlMd2VyUFVQZGpQb01EbUJ5ODVkYVFPemRVYTROTEM3cVEzMkJSeDJmZGRoQkRSUDV4QVR2NkVtb3hoVm9kc1FEblU0MA?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 09:49",
-     "aid": "5f50b77af797"
-    },
-    {
-     "title": "네이버 클라우드도 뚫렸다‥고객사 정보 유출",
-     "publisher": "MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LZTZrRjk0bFhoNVZsRHhZQjAzY2NMY3k3bldQV0s4d0d1RDc1VGdsZ05taTV4NGw5TEh4N1pkeTJuNkgyVGhHdXFBbWJwcTVHdWQxM3Rtb3NwRmhnc3o4bkpNTGVoOTVWX01mM0hieHBmYktzSkN0T0drZ9IBe0FVX3lxTE12R3NXMHdYQXMtZUZVZW5ueTlWeHF0T0hIeFppZ09pOUF4R2cySTVqa0pVVndoQTNYWTIzSEZYdGtuTWFHTUZaWm9jbE9aeVRScDN6SXBrYklybkJHeWY0WVYzT3RCMGlPZUlnMVpXMGJRYUdBWjhpZXAzSQ?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 07:16",
-     "aid": "bf748992c48c"
-    },
-    {
-     "title": "네이버클라우드 공공용 NKS 뚫렸다…관리자 정보 유출에 경로 규명 주목",
-     "publisher": "파이낸셜포스트",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51aGNacGxqdE5IWmM5OHYyUm5EZDdhSHZDblI1YjVmRVhtS0doUjdLaXZ1WVVvekc1MmJOclJPNnpQRTNLQ1kzVDA5a0hrbXFMZjdaZ2JhNFV2UElqN1hGWFRiMDVsYmIxTThEY2lXRWVYNFhx?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 03:10",
-     "aid": "40d5214f22cd"
-    },
-    {
-     "title": "네이버클라우드 해킹…민간·금융·공공 전체 고객 임시 인증키 무효화",
-     "publisher": "디일렉",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zMnFScWJlaGROcC1BalVLd3BEamxfdGFrMlQ5R3FoeWFSU0xRWXJkV2J3dFlPRWdKNHREZHZkLUJhVWp2WmpYeGJlLTVYb3lyS0QxLW5UUzF0WTh5R0FZS3pmM3hOUQ?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 01:39",
-     "aid": "917c176ab05c"
-    },
-    {
-     "title": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출",
-     "publisher": "한겨레",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyUTNqU2NjMDhEeGRUQlMwQl9lWGNqZm9XTmxOTjM0N2c4czN4bGd6TVVtU0JaSWJ4eDdXeS1kOWh6VTJqQzN5VG5EMmtQWDhYLXFaMDBhX0p0bDNLcEFVTA?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 01:35",
-     "aid": "486d4f932d16"
-    },
-    {
-     "title": "네이버클라우드 해킹 공격",
-     "publisher": "bnt뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vZVZ0ZmVzbjdadlJ0blVnZHRmSS1tUHNrU1lMTlJOVjgteXFjaUkweVBUeGI0aGE2aGJHMFpCd1NKWTZYRVhrdlFsb2xZblM5Q2RldWxfQnJnQVdOb1J4cDBGUzY?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 00:11",
-     "aid": "1184342c0e87"
-    },
-    {
-     "title": "네이버클라우드 해킹 피해…공공기관 관리자 이메일·전화번호 유출",
-     "publisher": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sR2xDZGhzeVczSDNCTHNrM1lhRUdNX19ZNkRYN3NSS3Z5czM5cWswRjVnR1d0NWtwcW03RE1LeUdNbTMxdXA2YWt0T3hfUQ?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 00:06",
-     "aid": "b730a4a47c0e"
-    },
-    {
-     "title": "네이버클라우드 해킹 정황…정보 유출 규모?",
-     "publisher": "톱스타뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxaFY1S2FnRVRKNW9venh4S1VqYUNfYmc2NkRmSlg3YUl4TjJfQ1liN2paUUMzSkkwR3VhWkJrbHVwbGJHV0VPVU5NeVNtOG1RRVZKU2VTSUFTUGN6SXU1cFZQdmVmNllwRWVKU0E0WkJEUQ?oc=5",
-     "published_date": "2026-12-25",
-     "published_at": "2026-12-25 23:57",
-     "aid": "d3c1bea68d9b"
-    },
-    {
-     "title": "네이버클라우드 해킹, 관리자 정보 유출…NHN클라우드 이어 보안 비상",
-     "publisher": "톱스타뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJbkJXYkZJQ3BEN1lHbzFkc3FvTWFQRUtIZzNwVENIVkRoTktuM2hkVzRhUXdkOTJJdkRwT2t2aE5XZjllemxVTjB2MTFwMDBtQVRqdDdBb3U5cW93bTVzRWUwRjV3UHZjaG1oNExtWVFVUQ?oc=5",
-     "published_date": "2026-12-25",
-     "published_at": "2026-12-25 23:31",
-     "aid": "da6945ff0f0d"
-    },
-    {
-     "title": "네이버클라우드도 정보 유출..공공기관용 서비스 해킹",
-     "publisher": "뉴스에듀신문",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XZ0hYMm8teWRVRW1VZV9lUlNhNkFsZGFXLU9IVkMwT1FVejlwcXBrdlhEaTIzeTh0TU9tUVBUcmhEMTMzZnlIY3Z6Mk9xcWRTV2R5a3ZPbU1UV1lGVnd5a3ladjQtMlJfZFRKedIBcEFVX3lxTFBHUVp2bFVEN2ZEdkZnaHlURG9HS0gtX3VXVFJheFhBY0RUQ0IxTU9hWHI1TTNrS0tSLWFHZm8wekZLMk1sc2dEWmYweVJFYnpCck9JNDVVSk12SzNEM29BUUlIbk00Qnp2ckJHZjVKWW8?oc=5",
-     "published_date": "2026-12-25",
-     "published_at": "2026-12-25 23:24",
-     "aid": "cfda3c380725"
-    },
-    {
-     "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
-     "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zNVRkaXpHTkllOEdGOXVwbjlvRmxxTV9sVjBESXE5ZzB6QTB0Y1FpeklFSGkyNkFraVFXQnpESm9JZnBwZ2hLTF9faW5jb0x2VnlIVDk2eEprZktkNVpjd0ozNVZpYmxsYlpB?oc=5",
-     "published_date": "2026-12-25",
-     "published_at": "2026-12-25 22:41",
-     "aid": "5118da8618bf"
-    },
-    {
-     "title": "네이버클라우드 공공기관 서비스 해킹... 관리자 이메일·전화번호 유출",
-     "publisher": "한국일보",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pc09FOFZzWDhJa1VnZEVMNHdYc1JWTjd0cW1KSENIY1RDaklQNmJWQ0lvT1dkdzVyZzZjdGxFbFN1VWdoZm1Pdk5lQzF2bHplQm1XZ2ljVzdEcWVKZHd0a1c4cm1WWWV2WkZnQnBGbnlGMzjSAXNBVV95cUxPaXNPRThWc1g4SWtVZ2RFTDR3WHNSVk43dHFtSkhDSGNUQ2pJUDZiVkNJb09XZHc1cmc2Y3RsRWxTdVVnaGZtT3ZOZUMxdmx6ZUJtV2dpY1c3RHFlSmR3dGtXOHJtVllldlpGZ0JwRm55RjM4?oc=5",
-     "published_date": "2026-12-25",
-     "published_at": "2026-12-25 22:40",
-     "aid": "a9b4d5883f70"
-    },
-    {
-     "title": "네이버클라우드 해킹…고객사 관리자 정보 유출",
-     "publisher": "IT조선",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52RUZuQ2pFbGw3MExJZXRyNVUzRFhma2FuOWQyN0c0M3E5LU9YUnpqdnFXX1pZVG05NHRKQUpUbzVRUW9pcTFHMlYwbV9SZTBSdFdaQ29LRExXZUVhV19XQWlZMlhCSDFvRHh0LTBVd2rSAXRBVV95cUxNWnM4dnNOTmNKTmpBMEZ2aUUtV2JGTExYT05ZZTBJSURod21SZjNJZHhwYmdrb0MwX0hBTUt2cC04elJyMF9XZ1RnYnIzQjExNEVpQm1WOEJ5QThtLTFsODE3aFpHREZONzJmNHZBU3dMNFFGSg?oc=5",
-     "published_date": "2026-12-25",
-     "published_at": "2026-12-25 22:29",
-     "aid": "d7355eb3592c"
-    },
-    {
-     "title": "네이버클라우드 공공기관 서비스 해킹… 관리자 정보 유출",
-     "publisher": "천지일보",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oeVhRb0V1ZVBiTC00ZWVYSEJGNTFsVmItUXhxTHJ5ODk2TFpsU3BCSjluc283OEZnWm0tZldXZC1MRWV3VE11OE9KeHBCb3dreFpqSVFJSjNIUzcybE9XaGVrZ1czMkl6Z3c?oc=5",
-     "published_date": "2026-12-25",
-     "published_at": "2026-12-25 22:29",
-     "aid": "e2a04a766b55"
-    },
-    {
-     "title": "네이버클라우드도 해킹 당해…공공기관용 서비스 관리자 정보 유출",
-     "publisher": "동아일보",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZTWN4SHp1Nld6WmdnNUFIY0p2X2ZVZmxKNlVjOEpvdE1OcjlqQzVCVk1xM3NOV1RYbXlha3V3Y2I5SmZpYUpId0pFN1FEcVNNQzBhdlRIQXY1RjFRRE5XeWs5SklYckZyZ01TZlEza1RJMndrenfSAWZBVV95cUxPUEN3SDI1Z1NnZVRDdi1ONVZGeUcwMW9xNlY1UnJBSWtRbEttbUN6bjdxQUNJdm1zWUdGN3gtN3pidDNDQnlXVFBiRlJGT1lleGZOQ0dsYXFHdnRZZW1oLXJNQ2prUHc?oc=5",
-     "published_date": "2026-12-25",
-     "published_at": "2026-12-25 21:05",
-     "aid": "21d463f72c78"
-    },
-    {
-     "title": "네이버클라우드 해킹…공공기관용 서비스 정보 유출",
-     "publisher": "대전일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jOGRaYW9samh5RHJpYXdhMzlhNWluem4zeVRLYVo2N24xSmgxR1l5SEQxV2RMUXpHTUU2c1FwQWhDblpmSTJmd2g0T2hGMEFQQWI1NjhWYlNYVDZJSVZFSU1SVUpjNUptLWhyOW1mVdIBc0FVX3lxTE9LWWh6anp1Z0Q5ZEFvTE5NbWgwb2hjXzRFWm05eW4tRzZWaG1rR1dzX3ltYjZLTWlOcVhhYmI4ZWJUeHp3RVAxdUpMZ28yaG5rTVVJWk1fRXQwNHRIZVZQWWV1M3dUeDh1TnA3MmhQdTA1YjQ?oc=5",
-     "published_date": "2026-12-25",
-     "published_at": "2026-12-25 21:04",
-     "aid": "87a42bf18adf"
-    },
-    {
-     "title": "네이버 너마저…클라우드 해킹으로 이메일·전화번호 정보 유출",
-     "publisher": "MTN 머니투데이방송",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pUkdLdmlwZW5tUnkwY3JtRnRBM040UXp3a2RUaV9mNl82cWRHNEhQN0U2aE0xTDZEN09sLVdKa1M0V3RGNW9TeTZPbndQTEtCVE1KT18tczBnNVE0dWVJ?oc=5",
-     "published_date": "2026-12-25",
-     "published_at": "2026-12-25 21:01",
-     "aid": "7fc9d6396c8f"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-25",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-25",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "‘NHN 570만·네이버 200곳·카카오·RISS 55만’…클라우드 해킹 연쇄, 정부 긴급소집",
-   "description": "구글 뉴스에서 자동 수집한 보도 46건을 하나의 사고로 묶었습니다. 최신 보도: “‘NHN 570만·네이버 200곳·카카오·RISS 55만’…클라우드 해킹 연쇄, 정부 긴급소집” (얼리어답터뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-29"
   },
   {
@@ -18954,42 +19398,6 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-29"
   },
   {
-   "id": "auto-2026-12-29-55ae0762",
-   "org_name": "리테일테크",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29 00:50",
-   "sources": [
-    {
-     "title": "리테일테크, 랜섬웨어 감염···이름·휴대전화·이메일·주소 노출 우려",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83Z0dDY3RiNEJxYmNwcWZ3MTZQaTJiYWR1RjVyZVJyYjRkR296OG5Ha19XN293ZUtOaEV5MEhNV0ZaMWlWYS1Fd1lsYTZBR2hsRFdTUGkzSVpndUtyY0NNaWFTdEs2STBVUkdz?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 00:50",
-     "aid": "46649fd5d2ac"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "ransomware",
-   "pii": "possible",
-   "occurred_date": "2026-12-29",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-29",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "리테일테크, 랜섬웨어 감염···이름·휴대전화·이메일·주소 노출 우려",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “리테일테크, 랜섬웨어 감염···이름·휴대전화·이메일·주소 노출 우려” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-29"
-  },
-  {
    "id": "auto-2026-12-28-b8d092bf",
    "org_name": "양자컴퓨터",
    "org_subsector": null,
@@ -19398,6 +19806,14 @@ window.SIT_AUTO = {
      "aid": "50339046a05f"
     },
     {
+     "title": "연세대 정보 유출로 은행 계좌 정보 노출",
+     "publisher": "remio",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYmRuS2F2YjdrdVRDUHlzY28tUzdwenR2Tk5samsyWGJxQk9ZRk1WMHF1QkpFMkNfVGxjV0ZCMnRtYnBBNlBCN2RhS3Q1MXdOOVlEZlgxejF0bkkySUZ1cmVPU1hJTFU1VjNXa1BPNmlNcl9HWmMxLUZmYzdMOWI0NElmRXM?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 17:00",
+     "aid": "1fa659b5c0e3"
+    },
+    {
      "title": "연세대, 해킹 정황 있더니 결국 개인정보 유출... 2달 새 또 유출사고",
      "publisher": "보안뉴스",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYUmFrdFdub1ZaMG9GOVdjYXhjX19JZElScEtYUkNqTTY1N2tnd1l6b2dTZm1wbDhoVjVOTi1JQ2hpZjJJeDUtYlNTRUZ0VGxPSUVnQnFFZ1RvMXFlbzc4SThNYXRaYmZFUWZz?oc=5",
@@ -19566,7 +19982,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "연세대학교 홈페이지·포털서 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 22건을 하나의 사고로 묶었습니다. 최신 보도: “연세대학교 홈페이지·포털서 개인정보 유출” (재경일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 23건을 하나의 사고로 묶었습니다. 최신 보도: “연세대학교 홈페이지·포털서 개인정보 유출” (재경일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-28"
   },
   {
