@@ -1,7 +1,167 @@
 /* 자동 수집된 '검토 대기' 후보 (관리자 화면용). scripts/collect.py 가 생성 */
 window.SIT_CANDIDATES = {
- "generated_at": "2027-01-01T02:50:06+09:00",
+ "generated_at": "2027-01-01T08:27:00+09:00",
  "items": [
+  {
+   "id": "c872cc03b809",
+   "title": "AI 해킹에 뚫린 싱가포르…공항·금융 고객 정보 연쇄 유출 - 지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BVW5ONGoxNnFCOXhIeU5oSlVHbnNQTWdfd2R1NlpZclFrQjNwa1BGZHlJT0ZSN0tvdWtXTm90MWRHdUt0bkFiV0kybTdhVFA3c0dvcFBR?oc=5",
+   "source": "지디넷코리아",
+   "published": "2027-01-01 07:40",
+   "keywords": [
+    "유출",
+    "해킹",
+    "금융"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
+   "id": "053192945ebb",
+   "title": "금융권 덮친 AI 해킹…회사자금 탈취·정보 유출 확산 - 재경일보",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FRzhkRUhHV0luTEV3RFlmTTk1NmlkaTBzZWVDT0FhVkhnUXZJVXdPOXFoSlh1d0N2d0tUdnpWNFBNQnEyM2NPNXNBbw?oc=5",
+   "source": "재경일보",
+   "published": "2027-01-01 07:32",
+   "keywords": [
+    "유출",
+    "해킹",
+    "금융"
+   ],
+   "query": "저축은행 해킹"
+  },
+  {
+   "id": "f8705198e6bd",
+   "title": "[뚫는AI 막는AI] ① 제조업 해킹 공포…반도체 공장 멈추면 시간당 1천억대 손실 - 매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PRWNpbW45YlhDTVZqLTNyY2o5dmtLX016RjdUZ0Y1WHJqckxqVHlQbzlYOVZwOC1BYjJuakdHY3RGeWJhX2x4eFpKbUJaUmJTMGc?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2027-01-01 07:13",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "랜섬웨어 공격 피해"
+  },
+  {
+   "id": "80f42bbcef25",
+   "title": "[뚫는AI 막는AI] ⑤ AI 해커는 AI로 잡는다…사이버 방어 대전환 - 매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxeFNsNm9nNExfRDFNSWNrOXJEeGhyRDFaRGxmcm5VXzFGdlp1SHNCSnZ2QkEtdE9LaGNUWXk0SFpSdjd2RDVjcXE3NjYyMm5EbEE?oc=5",
+   "source": "매일경제 마켓",
+   "published": "2027-01-01 07:13",
+   "keywords": [],
+   "query": "랜섬웨어 공격 피해"
+  },
+  {
+   "id": "a09fcf23ae14",
+   "title": "의협 “외부인, 무단 관리자 계정 생성 정보 유출” - 데일리메디",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5aVEtTUxOVGIzWXdWWWNycnpOQ1BlOXNmd0JKRDBHTzRRc1phdGw3SUltZFAzeFNSTHB0Q01TeEFMUnhXTzhZUExOWFdQY2ptdUF2MFZzdk1oQ2xSV0tXN1FmRQ?oc=5",
+   "source": "데일리메디",
+   "published": "2027-01-01 06:39",
+   "keywords": [
+    "유출"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
+   "id": "8cc439aefcd2",
+   "title": "해커와 손잡고 랜섬웨어 피해자 영업…데이터 복구업체 대표 징역 3년 - 뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOWVVPTFVnS1c4N2dYQUZ2YWhMbEJuMGFGNHlzbGdMXzczWkJmX1p3UVZCdVp5Uk1LenFwRERIaUduWF9WTDB0N0RQbzA3ajEyaVY2eExGR1ByUnlzU1FZcy1obTc?oc=5",
+   "source": "뉴스1",
+   "published": "2027-01-01 06:00",
+   "keywords": [
+    "랜섬웨어"
+   ],
+   "query": "랜섬웨어 감염"
+  },
+  {
+   "id": "a8d5673671b8",
+   "title": "데이터복구업체 대표, 해커와 결탁해 '복구비' 26억 갈취…2심도 실형 - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fTldCYXFHSi0zNnJTSkhNYVJXcGpMS3hFLU5CeTFfYkk5X3VCYXJMbWhEaTVtRENidklVM1RmMURwR2ktYWU0SGVmb2x5cVZnVXBpOXpRQldhN29qVGFBYtIBeEFVX3lxTE5KSHd3NXFwNW1VcGNlcXRpS1NYcXlnTUhNX2JzRDFxRV9IVnlvMFNCbDdWT1dDWUlid051RE5QNjNxZTZmc2JSbElHbmZRRXNJSjItcDNmTHlIZkN3aFJFMkRZdXAtTzJiZmMyeFh0Q0FmbHI4OWtkbQ?oc=5",
+   "source": "뉴시스",
+   "published": "2027-01-01 06:00",
+   "keywords": [],
+   "query": "랜섬웨어 감염"
+  },
+  {
+   "id": "f94a0dc24e9a",
+   "title": "[신년사] 박종복 은행연합회장, 해킹·보이스피싱 막고 기업 자금공급 확대 - 서울타임즈뉴스",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTbEV5ek1CdzQ3TG5yVnNPNlZHa2x0UE9naUs1cDNxR0diM3JRQXliVzRORFVLTFIxd0VZOWFWdFdTRnRyTS1aZm1aNkh0ZEotZm80eFZpOUh0UDN1YXRWSnZkajVxUmt3ZnNN?oc=5",
+   "source": "서울타임즈뉴스",
+   "published": "2027-01-01 06:00",
+   "keywords": [
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
+   "id": "68e6aed04cee",
+   "title": "의협, 회원정보 해킹 유출 관련 경찰 고소장 접수ㆍ사고 대응 TF 가동 - 의약뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qM2U2M21uLUlRSl9tQjZtYUdMZnpOc0hCblZhR3o0ZEJsdFRNRS0wV3RtVmNId3E5X05uQWZwVlNvX2tzOVQxQVBDbGdsTzBzYWhwU1FZcWs4YVJka3pmcXFMa3VEZHUx?oc=5",
+   "source": "의약뉴스",
+   "published": "2027-01-01 05:55",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "회원정보 유출"
+  },
+  {
+   "id": "a470dd5e8314",
+   "title": "해킹에 떨었던 은행들, 'AI'로 무장하고 '포용' 앞장선다 - 노컷뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05TmE0UkdhV1hoR0RRZHJKYTQ3TUlONGo4eWdfeVQ1TEFjLWRwTkpUSmVSSm8tRE1FblRWazZGLVVXTjhYa2tfWU9MM2lQNnZzUzAwaQ?oc=5",
+   "source": "노컷뉴스",
+   "published": "2027-01-01 05:00",
+   "keywords": [
+    "해킹",
+    "은행"
+   ],
+   "query": "침해사고 신고"
+  },
+  {
+   "id": "73f89808a2e9",
+   "title": "네덜란드 은행들 해킹 우려에 비상…신규 가입 중단 및 서비스 제한 - Dosya Haber",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xYk9YUzZHa055S1c1QnNSakNtTlBwdk5CT1ZiQzY0SGpJVjZncjE4ZEtwT1l5eWpkY196TzBfeEtBamtMal9PalpoNHJFOF83T0VfYXgzRWZKaGhVcENRbGxPWG0?oc=5",
+   "source": "Dosya Haber",
+   "published": "2027-01-01 03:55",
+   "keywords": [
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
+   "id": "1fb1106da1ea",
+   "title": "네덜란드 은행들 해킹 우려에 잇단 서비스 중단 - KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mNC1fSnZLRmRYWnV1cnI3RzNzNWh6TTk4dWVmc2xIYnFTbS11NHFIUWRMb2pwTkhQUzljM0FlMlFKQVZlSTZmNzFBeVQyM1FFQzVVeWVXLUhKRjA?oc=5",
+   "source": "KBS 뉴스",
+   "published": "2027-01-01 03:24",
+   "keywords": [
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
+   "id": "ba2fa2d36e70",
+   "title": "네덜란드 은행들도 해킹 우려에 비상…서비스 제한 잇따라 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfeHc1RlR0NUlmQ2RNSDdoSEZaVzRVazNNWXVGSXpPcGJPd2xwRkR5bWZOWWpOeTlTNnl0c2NrRUJnYTVwUU0tUXdqU2tLMjFtQ21mLUU3UTJQMXPSAWBBVV95cUxNTVFEYTdOaF9lOGVJWEkzQXJQa2l3bHBKb1VVVjJVMldJb3B2WXBNRF9sbEczbTgwbXdDU2RsTF9yVktVOEpKZ3RzZUl0bEFWNWN3NUFkd1FqeWI5bi1Jc0s?oc=5",
+   "source": "연합뉴스",
+   "published": "2027-01-01 02:57",
+   "keywords": [
+    "해킹",
+    "은행"
+   ],
+   "query": "은행 해킹"
+  },
+  {
+   "id": "a13e9e1df43b",
+   "title": "“AI 악용한 해킹 대비 보안 역량 강화를” - 동아일보",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05bDgtVWpUalItMEY4dmFPOVhYMFNKb0tBMjNrRklmUWJtdGh0OVlMdVVEMDR3Z1BITGFTVVdKTjhHREw4WFotVnJmWjc2Y09OQnRRejhlYk5PM21MWE94Tk9ieWtRYTZ5TGk1RkprVkVvTVdhT2fSAWZBVV95cUxQUEZUWWpHc0R4UnltSlpoMG83UHVuVldRQXA3NTY1RXJVZ09jQnc5VmlxeWljQThKS1NqMjlGNnBxa05RQUU0aEFPVGhGaXVIMnItUFROcmlCcWhVQVZrdmo3Z3hDNnc?oc=5",
+   "source": "동아일보",
+   "published": "2027-01-01 00:30",
+   "keywords": [
+    "해킹"
+   ],
+   "query": "손해보험 해킹 유출"
+  },
   {
    "id": "8747826ddd5e",
    "title": "강남구, 2020년 육아종합지원센터 개인정보 3만여 건 유출 경위 공개 - 포인트데일리",
@@ -25,6 +185,18 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "개인정보 유출"
+  },
+  {
+   "id": "bff5dc1b3471",
+   "title": "캐나다 | 세이브온푸즈 고객 개인정보 유출... 피싱 우려 확산 - 밴쿠버 중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUUFWcmE3bG9rckgxa01LU2paNjNaV1hycC1QTG1fT1BqWFB6d3FtQlJocHNaaWV6NHVyaUNFSjFkWnl2c0FuLWVKeVVBUklYRTBfdHNQWEE0UU5JRVhvM19qRmlBMVlYQ1g3U1YxNk13LVlPYkhXSkU4TS10dlM2eDBn?oc=5",
+   "source": "밴쿠버 중앙일보",
+   "published": "2026-12-31 21:53",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "회원정보 유출"
   },
   {
    "id": "e6667fe2ef7c",
@@ -134,6 +306,18 @@ window.SIT_CANDIDATES = {
     "해킹"
    ],
    "query": "해킹 정보 유출"
+  },
+  {
+   "id": "bfb62d03b051",
+   "title": "[단독]볼보차코리아 해킹에 뚫렸다…고객 이름·연락처 유출 가능성 - 머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIZDlXSnROd2U2YjA2dmpuX2R2OGVWMUdLZERvZkZTNGxPWDJnUFRrbExvS3BEZVRFTWlTNm9xeXlDcGsybHhUN2Rpd2Vza0VHdUp3bVRuR2RfZjRmM0lzX2ZZa2l2YUoyX1lIM9IBckFVX3lxTE9pNFdjemlZdmh2aFBUZlRudmNyWTJzYW5fUWQ0ZFFqQWlVRW9tczhaUUwxMVhmRUZmNHR5UndYdE0yN2d1YW95NjIxeGRJSFJ1d1VJczJwRXRxMm50SDhETEJRZ19NTHdsdDVXVndKQTZCdw?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-31 20:00",
+   "keywords": [
+    "유출",
+    "해킹"
+   ],
+   "query": "해킹 피해 고객"
   },
   {
    "id": "db442862e8bc",
@@ -1240,6 +1424,19 @@ window.SIT_CANDIDATES = {
    "query": "개인정보 유출"
   },
   {
+   "id": "fc17f846331a",
+   "title": "볼보자동차코리아, 딜러관리시스템 해킹…고객 개인정보 유출 가능성 - 카매거진 CAR MAGAZINE",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sVDV5SFJfQUN4WTdIeG13N19VZ3l0Ml82emFLSWRiakxLeUs5R2ZqRzgzWGN1cXFvYVV4OHVkZG9zRnpUN0tCTThiUm5BRXJubXk2bzRwUEViNFlQbEJTYy1MUHYxdw?oc=5",
+   "source": "카매거진 CAR MAGAZINE",
+   "published": "2026-12-30 17:00",
+   "keywords": [
+    "유출",
+    "해킹",
+    "개인정보"
+   ],
+   "query": "고객정보 유출"
+  },
+  {
    "id": "6c398e93d577",
    "title": "KISA, 중소기업 개인정보 유출 예방 지원 - 디일렉",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvV09hazNXQmdyZDBJWkRXaVhveFQ5elFTV2ROV2ZuRjN5UHVobENINEtWWHpPU2UxOW1KSElTc3dId1dnVk1wTEZ3S2FnUEx1UlpmWnhzREY0SGJPYVZjcmU4T19ZZw?oc=5",
@@ -2150,6 +2347,18 @@ window.SIT_CANDIDATES = {
    "query": "보험사 해킹 유출"
   },
   {
+   "id": "bc887d0f69aa",
+   "title": "합의금 '35억' 줬다고?…'개인정보 유출 소송' 어려운 이유 [이슈+] - 한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQSFpYSUxBUG9ONHE3UmtndlExaGxvQ1pHWE85NzJXQ3pzWlFTVTNTaXZKOWJWYlEwd0phTGcyVnFSdVgxSkVzSmM5cGRjQl9tQXVyQXBSYlVFdw?oc=5",
+   "source": "한국경제",
+   "published": "2026-12-30 09:32",
+   "keywords": [
+    "유출",
+    "개인정보"
+   ],
+   "query": "개인정보 유출"
+  },
+  {
    "id": "b36427570100",
    "title": "네오위즈 '피망' 이용자 개인정보 유출…탈퇴 회원도 포함 가능성 - 디지털투데이",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3ZHpCNW5SR0pWOUZRall1SkNIVkpnQzFwc1VXbkc4aEZZQmc1cjdqYy1GUVg3UFdaTXZXZ0ZaSXkzcUMtUnpXXzc2bDdwcEZRVkJJZFAtbEpqM0l4YlV3NHlHVVdlZVZsdWIyalhWUjFDTkU?oc=5",
@@ -2184,220 +2393,6 @@ window.SIT_CANDIDATES = {
     "개인정보"
    ],
    "query": "고객정보 유출 금융감독원 보고"
-  },
-  {
-   "id": "3c99714907e9",
-   "title": "토스증권도 해킹 피해…개인정보 997명 유출 - 한스경제",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzRV9XTE9uVjY4Z3RsbmpoR1ZkN2gzVkJMLTR6dk55ZGNWQnFZb2trYU9WOXNhMlhRbnZLdzVNdUFlaURqeDk0WHo3VmxWdHhHNGw5Y0dNaWNpX0JxNEF1SHBiOFlYamRXWlFr0gFvQVVfeXFMT3FfLW1wNTZuZDBmWGxfNHlhU0hZSWZYaUE1RlFOWmtuVFo1VGNsby1rdmRIWnBHRjNxaDhpN2E4cnhOazBhcmNQTkJYZGcxemhjdmpLNFJJU3N5Y2xONk1meUhYbFp0SG9QNmt6Z0tZ?oc=5",
-   "source": "한스경제",
-   "published": "2026-12-30 09:04",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "cf48a903e273",
-   "title": "탈퇴 회원 정보도 유출 가능성…게임포털 피망, 해킹 차단 18일 만에 공지 - 콕스뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xWHp1ODh0SXlDelFXSlFaSFdFV3UzMERKZlhYN2NoOXVlT3dhNWhNMF82M21WSVU2eTFkSWcteVpya2hlWnBvUkNYVThlRzNWRlI1cjdaZEUzZFJlekJwX0pPaExmcW54dXc?oc=5",
-   "source": "콕스뉴스",
-   "published": "2026-12-30 09:02",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "588fdbbaa012",
-   "title": "네오위즈 '피망' 회원번호·연계정보 등 유출…신고 18일뒤 공지 - 매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mY25kWTdHMDRQc1dSNm1SWlZoUHhIVzVxNThadXI2NUEzOXpMalBBbjBVVl9fQ1lMb0l0VjJ2dzdhT0c3c01uX1BzNEtCajRCdWc?oc=5",
-   "source": "매일경제 마켓",
-   "published": "2026-12-30 09:01",
-   "keywords": [
-    "유출"
-   ],
-   "query": "개인정보보호위원회 유출 신고"
-  },
-  {
-   "id": "12d360b43d43",
-   "title": "탈퇴 회원 정보까지 털렸다... 네오위즈 ‘피망’ 개인정보 유출 - 인사이트",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KSXdnNVhrc19ySWUtMHA4eXRMUWhwRXFoU3NaQ1JsOGJFamRETTFEY0VxS1ZtV0o3ZGwxTHVBZy0tOVFCZ29SWW5MWEg3Zw?oc=5",
-   "source": "인사이트",
-   "published": "2026-12-30 08:53",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "2a52eda125cf",
-   "title": "의사 개인정보 잇단 유출…대한의사협회·메디스태프 해킹 - 재경일보",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fWGEtVm8xOEZULUJqZFRfSTZTSXRHekNYZDdkbGxvRDczZnBwY1MtMlBCMVo1MUpPVHBIX09UWVZvaHAyTlIxRE8yVQ?oc=5",
-   "source": "재경일보",
-   "published": "2026-12-30 08:52",
-   "keywords": [
-    "유출",
-    "해킹",
-    "개인정보"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "c5302a83571f",
-   "title": "[현장]네이버·카카오·NHN ‘클라우드 3사’ 보안망 줄줄이 뚫렸다…고객사 연쇄 피해 비상 - 알파경제",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zeTNGd0N0V05FU0VvLXpBZmxXbjJtdWNkdWZyZU5ScS10X3BGUnJyNTBYUUp0X3ZDOS1VLVlyU0RjdE5VeHJxbFpMb1FXWmFmSTJheFJXaF92UTRTdVU4QXptSUltdU5sZXB6Uk9R?oc=5",
-   "source": "알파경제",
-   "published": "2026-12-30 08:24",
-   "keywords": [],
-   "query": "침해사고 신고"
-  },
-  {
-   "id": "9daf559c965f",
-   "title": "네오위즈 '피망' 개인정보 유출…접근 차단 18일 만에 공지 - 파이낸셜포스트",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjdy1WZXFVSGtXZmN1R2ZoRFVrOEE5ZTdCb05HbWVJSnRlUkN0TzJ4RkU3Y2s3N3YxOXhQMkhGQ3hRNWdmS3VYX3ZQYUd5S1FTRVBlTWp2LTFjVHlpTDRMS3Rmc0JrNDZuQTZxM21VME55eHk0?oc=5",
-   "source": "파이낸셜포스트",
-   "published": "2026-12-30 08:21",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "68c0a55f1152",
-   "title": "식품업계 덮친 개인정보 유출 … 위탁업체 보안 '비상' - 세이프타임즈",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03aXNLalRMRjM5REJMTUNiSGNxWV84YlFtREN0M1paekVVVUltNDducll6YUtrc05lX2RrOVU0dmJEVHp4VkxpSE52VEdDRGNpbEJfNjdVNk9aWHk3OE51TUxOUUhhbDdmbXhuWVdTY9IBc0FVX3lxTE1kaUdaMFNXZ3BwOW0zeUJCWTdHWFhyYnM1TFk5cmE3T1VzZXlxR0VXTWdGcmJqUVVDeDFRLVkwcFVIaXZmRGlabFhhSFQyUkRtRTlFQmdJRG9qU1JaODFOR3dwclpfQURmR1dxLUFpZjNIZEE?oc=5",
-   "source": "세이프타임즈",
-   "published": "2026-12-30 08:20",
-   "keywords": [
-    "유출",
-    "개인정보"
-   ],
-   "query": "개인정보 유출"
-  },
-  {
-   "id": "9ee80a6534b1",
-   "title": "어드밴텍, 3개월 새 두 차례 해킹 표적…韓 고객정보 유출에 늑장 대응까지 - 테크월드",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QUEQwRUhPTXhNSHZ2WDN2cXJENkFHZDhsYjdDemZGVlByN1pmNFRIbU5Ba2pWSU41X0JId0dSRzhrNUNpZkEwVVNiLXVfWjI1anBIdmRRYzVDRC1FM1Iwc0drdWN1YlBk?oc=5",
-   "source": "테크월드",
-   "published": "2026-12-30 08:00",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "고객정보 유출"
-  },
-  {
-   "id": "b69d3cf14558",
-   "title": "푸드케어 이유식 ‘클레’ 배송시스템 해킹… 배송지·공동현관 비번 추정정보 유출 - 베이비뉴스",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2ZURyUjJaUVFoQm5QNkhIeFNfeFpBRFpzZUgzUHp6VGptOWhyay04UGlhazBfU1ZSZ3I3eWFqb3VsUzVnclY4NVFwWUxnZ0RlbFFRenRUV2NfQVI1OHliWkhkdkkzRk5TakUwVA?oc=5",
-   "source": "베이비뉴스",
-   "published": "2026-12-30 07:39",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "손해보험 해킹 유출"
-  },
-  {
-   "id": "377a8970136d",
-   "title": "뉴욕증시, 국채금리 상승·제미나이 코드 해킹에 연이틀 하락 - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGt6Skw4bG9tOE02UlhvalRMWEtXd3ZaelBiTF8yZkNvVTMtaUJPa0pjTWN1WDkwMzZkdzhZRzJ3UzQzSEJRTVFuTmhLWGZXY2VaU2JDWW9SVEdsOVdQSlhIZWhpMzUzRzNTaVlhdjFSek5FYS1yVjVoanVqTTFfYU85VDlVbVpCa2U0WTdjNEVrdEU1Tm9TVEpzLTQxQdIBsgFBVV95cUxOS3lTTWlka2pGaTE5di1HVnlvSk52MW9jTjhFcHZ1R2RGM3BkYXNnVnJESndJRnI2WURKODdEamUwQk1iVDRISXVxNlRmUDdYUlh4Y2pyUExvcGwxSUFQQ2JfYkRaaTk2blZ2VWx2ZVpLYXJxZzlfa2FheHpmNjEyN1J3LVRkakt5RkNUX1JKcHd6eUV3cFh2ZTZYY0NQQ29xNnQyNjNYUHk2Z1Brb2JYR1Bn?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-30 07:15",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "사이버 공격 서비스 장애 해킹"
-  },
-  {
-   "id": "834cf6c8e697",
-   "title": "[금융, 안전지대는 없다] ③'이상 없다'던 우리은행, 두 달 만에 뚫렸다 - 뷰어스",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JY0VSSmd4MjhXVTY4X3dOZXJ0QjRKMjR2MkkxbFdibXpqY0dhWVB0Uy1IQ0x2SVdzQmQ0VlNHV0RMWTl1b1V3NGlPSFdRVGp6QnVVQk1CUmk?oc=5",
-   "source": "뷰어스",
-   "published": "2026-12-30 07:01",
-   "keywords": [
-    "금융",
-    "은행"
-   ],
-   "query": "생명 해킹 개인정보 유출"
-  },
-  {
-   "id": "6a2363a60ddc",
-   "title": "뉴욕증시, 국채금리 상승·구글 해킹에 하락 마감...나스닥 0.6%↓ - 증권일보",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1USXFaajhHYmtRSWFlcHkwbi1pVzlkemdrWjNnSDIxNEFSMlBCUjVpSFRZc1dxOTU2UVlTMm41bjJxNEJuSms1Vjg1MVRfSUZGaDNjSzZKRWpESjJRc3dxTw?oc=5",
-   "source": "증권일보",
-   "published": "2026-12-30 06:59",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "사이버 공격 서비스 장애 해킹"
-  },
-  {
-   "id": "cdfc1b4e578a",
-   "title": "[속보] 이억원 \"금융권 침해 사고, AI 활용 해킹공격 가능성 배제 못해\" - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxZy1PQmZqYm9SZU5FNHZFQm9YUVFRTEdENGI4Qk1qLV9NWjlBNE9NX3MwMEVzMzRTbzZjTVkxZ1VIdXdfbjFFaU5VanA4bW1NZWtvbnE5UWlPRmhLVnZ3S1lNdkFvLVZa?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-30 06:57",
-   "keywords": [
-    "해킹",
-    "침해",
-    "금융"
-   ],
-   "query": "저축은행 해킹"
-  },
-  {
-   "id": "25576b18602d",
-   "title": "금융권 개인정보 유출 도미노…보안 관리 허점 도마 - ER 이코노믹리뷰",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FWlZzbnVobFVPNnBUbEdxWVZhS0JRS042ZEVyRjFPRGZteXhEbXV2dVBTWDRyLVVmR1AzSDFkNnhVZ05IazZIaTFtWVd6V3dyVHp3bllMODI1cURQT3NvU3UtMHh5ako1dDVPNQ?oc=5",
-   "source": "ER 이코노믹리뷰",
-   "published": "2026-12-30 06:31",
-   "keywords": [
-    "유출",
-    "금융",
-    "개인정보"
-   ],
-   "query": "증권사 해킹 유출"
-  },
-  {
-   "id": "6c1a3f92214e",
-   "title": "[금융의 미래 ③] AI 해킹發 뱅크런 올까…방어벽 높이는 은행들 - 뉴스워치",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DN1ZuTF9qWmRNeWRycWRuTE1nTXZZN0RwaXF5Sk1KdzB6aHNKclpwS1VNS011Q3AyTXVMakNFSVRaa0puWHNwMUMtWWdBSEhvc09pQ3h0Q1ZBTTEyWnM5emdJbUNmQk9Z?oc=5",
-   "source": "뉴스워치",
-   "published": "2026-12-30 06:00",
-   "keywords": [
-    "해킹",
-    "금융",
-    "은행"
-   ],
-   "query": "은행 해킹"
-  },
-  {
-   "id": "b516496a9f96",
-   "title": "의협 홈페이지도 해킹… 의사 면허 정보까지 유출 - 트루스데일리",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Zb0ltQ0xVU1ZheUpXNnh0emFtSGhqZ0FVVVQyX0hRdWpmcUpKT2c0aHdGY0NodEVQN3k5RGFDV3hJakFWRzFOOU51djQ1NHBLdXVaNFZNYzdhaDZhTXhIN1Q3T3JHb0Z2dE1zTzNB?oc=5",
-   "source": "트루스데일리",
-   "published": "2026-12-30 05:53",
-   "keywords": [
-    "유출",
-    "해킹"
-   ],
-   "query": "회원정보 유출"
-  },
-  {
-   "id": "e9d141dbeb4b",
-   "title": "해킹 기업엔 호통치더니…대책 논의 외면한 野의 책임[기자의 눈] - 뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55bV9weEJWckxnZFRvcVJvaHhwOUxPSy1OYmJKLVI3YTROVnpjWDRpWlJGbzJJY2tmVTFqWFZGeUhWWmc4OWd5TWRSUmJFSHhHS2hVcW9vc3JzZlJaVl9zeDQ1UlRXUEE?oc=5",
-   "source": "뉴스1",
-   "published": "2026-12-30 05:30",
-   "keywords": [
-    "해킹"
-   ],
-   "query": "저축은행 해킹"
   }
  ]
 };

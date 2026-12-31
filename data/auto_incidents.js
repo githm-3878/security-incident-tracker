@@ -1,6 +1,6 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2027-01-01T02:50:06+09:00",
+ "generated_at": "2027-01-01T08:27:00+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
   {
@@ -1884,6 +1884,14 @@ window.SIT_AUTO = {
      "aid": "045b02765dac"
     },
     {
+     "title": "토스증권도 개인정보 유출···임직원·거래처 관계자 997명 피해",
+     "publisher": "뉴스웨이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MaGtNWkdXazFyVTRNbWJjcWtkbFZkdGVKODQ1dmJ4RFI0cVNxTUZJLUxBM1lFU3pXVHVBMDI2RWdnN0tmdzdad002V2g1RzZoV3hRdEFTN0hQN2NpaFZScGp6S2g5VnhxR1E?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 15:52",
+     "aid": "4cccc62b3677"
+    },
+    {
      "title": "토스증권, 임직원 등 997명 정보 유출…두 달 새 증권사 8곳째 피해",
      "publisher": "신아일보",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5UlFFT1ozaHF3OUtVR0JKVzFsekozOTFQaGNod1hLZ2tTTE1IR3ZWbkVzSUxQODNra3NmWUZkYjNBV0QzdEc2NjNYYXBHbHBraWE1TWdvTDhLdXI0OWV0WTVOWDNJWXhzT05lbV9RVXY?oc=5",
@@ -1948,7 +1956,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "증권가 덮친 해킹 공포…교보 이어 토스증권도 개인정보 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 13건을 하나의 사고로 묶었습니다. 최신 보도: “증권가 덮친 해킹 공포…교보 이어 토스증권도 개인정보 유출” (금융경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 14건을 하나의 사고로 묶었습니다. 최신 보도: “증권가 덮친 해킹 공포…교보 이어 토스증권도 개인정보 유출” (금융경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-30"
   },
   {
@@ -17250,6 +17258,174 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2026-12-28-840f6702",
+   "org_name": "의협",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-28",
+   "last_seen": "2027-01-01 06:39",
+   "sources": [
+    {
+     "title": "의협 “외부인, 무단 관리자 계정 생성 정보 유출”",
+     "publisher": "데일리메디",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5aVEtTUxOVGIzWXdWWWNycnpOQ1BlOXNmd0JKRDBHTzRRc1phdGw3SUltZFAzeFNSTHB0Q01TeEFMUnhXTzhZUExOWFdQY2ptdUF2MFZzdk1oQ2xSV0tXN1FmRQ?oc=5",
+     "published_date": "2027-01-01",
+     "published_at": "2027-01-01 06:39",
+     "aid": "a09fcf23ae14"
+    },
+    {
+     "title": "의협, 회원정보 해킹 유출 관련 경찰 고소장 접수ㆍ사고 대응 TF 가동",
+     "publisher": "의약뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qM2U2M21uLUlRSl9tQjZtYUdMZnpOc0hCblZhR3o0ZEJsdFRNRS0wV3RtVmNId3E5X05uQWZwVlNvX2tzOVQxQVBDbGdsTzBzYWhwU1FZcWs4YVJka3pmcXFMa3VEZHUx?oc=5",
+     "published_date": "2027-01-01",
+     "published_at": "2027-01-01 05:55",
+     "aid": "68e6aed04cee"
+    },
+    {
+     "title": "의협, 회원 개인정보 유출 고소장 접수…\"원인 끝까지 규명\"",
+     "publisher": "의협신문",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03djlhNFFPcExLMEdTenFzZGo2SmhRWFNGbWxRdUhYN0ZveERnTEh4LVliRGUzbjhLczlVU0VMMVZNelpNMWl5Q0w5TXFtSm9CLWR4NENHMTIzRVYzNjNZRjdnV2xWVkFFRkYyYi1zVU9BZw?oc=5",
+     "published_date": "2026-12-31",
+     "published_at": "2026-12-31 17:32",
+     "aid": "01da5f94a2f0"
+    },
+    {
+     "title": "의협 홈페이지도 해킹… 의사 면허 정보까지 유출",
+     "publisher": "트루스데일리",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Zb0ltQ0xVU1ZheUpXNnh0emFtSGhqZ0FVVVQyX0hRdWpmcUpKT2c0aHdGY0NodEVQN3k5RGFDV3hJakFWRzFOOU51djQ1NHBLdXVaNFZNYzdhaDZhTXhIN1Q3T3JHb0Z2dE1zTzNB?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 05:53",
+     "aid": "b516496a9f96"
+    },
+    {
+     "title": "의협·의료 플랫폼 3곳 해킹 회원정보 유출 의료계 '비상'",
+     "publisher": "전남일보|진일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13Rkd4WFRqbDEzbHNlX01PX1RyS0QyUWN5TWk5T3J4blU4QUM1OVhqeEhkdENZeW9KQnRaUGRydnpsQWFaN191cXJqSWc3VEczWVZMYks1TkVWVkJiT1lsbktYUG94dkoxZkVDM3BUOA?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 21:33",
+     "aid": "f9f0a235985f"
+    },
+    {
+     "title": "의협 홈페이지 해킹… 회원 개인정보 유출",
+     "publisher": "대전일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PR1VBOUUzVXNUZnVDT3Z6THd0VXRPaUdqU0t1eWFCcFJKRkthLVVjbExBd1AyQVBURmJaYThiaXY4b2tjbWNiN1hPbDNvNUtsY0JuRDlKTE9KR3BPTExUNExwLUtNb2VHbHJONkFKRdIBc0FVX3lxTE4yaDdlTjFQQjZGQjl0bHpJOU1vd2JfNWpvV0E2d2RscWNZdzZfV2ZRelRmMzBiQURmRW1tMWIyV3ZtMnoxOUE2MEpNZE8tR3JLdEJQSTFfaldNanlYSk14WW42T1htRGU4QTVJQnZJbWh5U0E?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 20:27",
+     "aid": "b985e421601b"
+    },
+    {
+     "title": "의협 홈페이지 해킹으로 의사 개인정보 유출…면허번호·근무처도 포함",
+     "publisher": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQekVGVDFTVGRRcXFna3dCUVV5WXQzdDZTVUthamRxbVk3dDhpN1J5TUM0Y1B1WFdPbDJZVVhxdGh6dm9PWXh1X3dUQTdOcXVXUHNxMzhqc1AwQmVMX1E0ckVUMWtaMldGSC04dEdNSENxZkNfVk9JSGtNMk1ubWc2TkVIbS1pWE10WkHSAZ4BQVVfeXFMTmhfM3NLRnp1akxtX29KdC15U2NaRFFpdmVoWkl6TE9la3lqcW9zeGlrYU1IRFlBWVBFSnY2TzR1azZ3ZlpRV1dWM1k3SS1tVGJhODdCXzJ5VmtUNkVLdnR1UEtYUDVSc213aUxpMmlTSHZKYzVxVHBEaTlHYUZNZGVheVFvamlBNkhPdHJiYlRPb3dhVko1bXJYeHZuSnc?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 20:22",
+     "aid": "5e9e91ce265b"
+    },
+    {
+     "title": "의협 홈페이지 해킹 면허번호 등 유출",
+     "publisher": "의약일보",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40U05FUGFnbWxUQTdFR0p6ZlQzdTJYZktJdGpqTzFLbm9jX1M3RXQ2MjZlUXJnckdOVHJaczVTWXVoaHJscXdoN2pkT3Zjd0JFeW44Tw?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 20:00",
+     "aid": "46c41d97fe9b"
+    },
+    {
+     "title": "의협, 홈페이지 해킹에 협회원 개인정보 유출",
+     "publisher": "보안뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HME13VGUtUUFIQk5jYXRvTy1oemJKeXhOb3hMSUthM0k4elFLeHdYRXlRV0xsdVFRc3oyWi1NTXVSTmR4Q3ZSZUlMV1RONXZQeDl5ak45aUlnUmtoRjZKVnhUVWpNY0Y5ZXdZ?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 14:28",
+     "aid": "fa375907c307"
+    },
+    {
+     "title": "의협·메디스태프 잇단 해킹…의사 개인정보 보호 '비상'",
+     "publisher": "청년의사",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QWkN4VDhQM19QbGpxaUVTb0JKQ1ZVbndPVXFLZzM2Ulk0UjI3eW9LVDY3VktHcEdpU1pfaGh5WDZGa1VtbTBpSkxadkdOWDNKRG9tYzQtcW9iOExoZGE3d1VzQmR5bURJRFVTT25RVkTSAXRBVV95cUxQeGpObGRPRUZqSXRvaEFTQks1S19Fa3AyUjRzY0x5dXJ4a0FyS3doZEhRcmNjSUdKdFVGRWZHNkExR05BZVlpRTNsTHdaOTRuYm1nSUQ1WFE0Z2ZFd0N4ekNRWFdtQzFCRkhnV2F2RWxNYzBWaw?oc=5",
+     "published_date": "2026-12-29",
+     "published_at": "2026-12-29 11:09",
+     "aid": "21ecb03f100f"
+    },
+    {
+     "title": "의협 홈페이지 해킹…근무처·출신 의대 등 개인정보 유출",
+     "publisher": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aVlh5b05yMFpnNklyMmdJdnZwWnBrWnVySmRsdGJTcDNxZFp6TEx5bFFacWpFUlJBMzVweGRUbm0yTlVSVHFQazkwZllTZkNTX0RseDRfYUtHQQ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 22:52",
+     "aid": "09b7922d2557"
+    },
+    {
+     "title": "의협 홈페이지, 사이버 공격으로 개인정보 유출",
+     "publisher": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04QzVRU0tIcGZUSFA0NFNzOWdWUHlfYXcwaFBheHlHVDQ3c3FVY096YTZFV3JuTHhhOWZFODlCUEZVUWZnOEEyRWdXcGdveTd3NkhHM2tuWTRvZnFMajEtTE1RblBMNEZYVWw00gFwQVVfeXFMTnVXM0VXb1pqcXd0NWZ4T0E5YXdTcDZuVGZQNWk0ak4ya094SFA0Mm9LSmNJVGQwVHMyUURKaDRCbDRLVmJEQTFTVFZDM1RfSW9tYk43emtvNWpzU2E4UnNlOWpTRzN3WDlnWTg5RzhfLQ?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 22:20",
+     "aid": "62096a0d12e7"
+    },
+    {
+     "title": "의협, 해킹으로 회원정보 유출…성명·연락처·출신의대 털려",
+     "publisher": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoMktxYWFlaGJvRVQteDFWak1PcTdFblB4U1ljRE54UjFKcVB5VnJyMnZsS2JDZTVqMnpzNHFhQVBGRm40TEhpN09uVW1FVjZ0dE1Ca3g5VmVtNDlO?oc=5",
+     "published_date": "2026-12-28",
+     "published_at": "2026-12-28 20:17",
+     "aid": "9d105267b1da"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-28",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-28",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "의협 “외부인, 무단 관리자 계정 생성 정보 유출”",
+   "description": "구글 뉴스에서 자동 수집한 보도 13건을 하나의 사고로 묶었습니다. 최신 보도: “의협 “외부인, 무단 관리자 계정 생성 정보 유출”” (데일리메디). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2027-01-01"
+  },
+  {
+   "id": "auto-2026-12-31-55045089",
+   "org_name": "캐나다",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31 21:53",
+   "sources": [
+    {
+     "title": "캐나다 | 세이브온푸즈 고객 개인정보 유출... 피싱 우려 확산",
+     "publisher": "밴쿠버 중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUUFWcmE3bG9rckgxa01LU2paNjNaV1hycC1QTG1fT1BqWFB6d3FtQlJocHNaaWV6NHVyaUNFSjFkWnl2c0FuLWVKeVVBUklYRTBfdHNQWEE0UU5JRVhvM19qRmlBMVlYQ1g3U1YxNk13LVlPYkhXSkU4TS10dlM2eDBn?oc=5",
+     "published_date": "2026-12-31",
+     "published_at": "2026-12-31 21:53",
+     "aid": "bff5dc1b3471"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-31",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-31",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "캐나다 | 세이브온푸즈 고객 개인정보 유출... 피싱 우려 확산",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “캐나다 | 세이브온푸즈 고객 개인정보 유출... 피싱 우려 확산” (밴쿠버 중앙일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-31"
+  },
+  {
    "id": "auto-2026-12-14-4c2122fb",
    "org_name": "네이버",
    "org_subsector": null,
@@ -17360,6 +17536,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-27",
      "published_at": "2026-12-27 20:26",
      "aid": "695646bf2c41"
+    },
+    {
+     "title": "네이버클라우드 해킹에 공공기관 고객 200여곳 영향",
+     "publisher": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16b1NfLXFzdk91RDNLdk5NZURNd0NEcFppOFNXbTN2dVk4UThrMWpIa3FDSHNsSGM3S0J1cVNYcXRpcFFBT2pHSUprREppQkNqNzBVU1M5NXNGQWcwMjMtbUxtMDhWZVpTNnJF?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 18:42",
+     "aid": "e36403845639"
     },
     {
      "title": "네이버클라우드 해킹에 고객사 정보 유출… 공공기관용 서비스 200여곳 영향권",
@@ -17568,14 +17752,6 @@ window.SIT_AUTO = {
      "published_date": "2026-12-25",
      "published_at": "2026-12-25 23:24",
      "aid": "cfda3c380725"
-    },
-    {
-     "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
-     "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zNVRkaXpHTkllOEdGOXVwbjlvRmxxTV9sVjBESXE5ZzB6QTB0Y1FpeklFSGkyNkFraVFXQnpESm9JZnBwZ2hLTF9faW5jb0x2VnlIVDk2eEprZktkNVpjd0ozNVZpYmxsYlpB?oc=5",
-     "published_date": "2026-12-25",
-     "published_at": "2026-12-25 22:41",
-     "aid": "5118da8618bf"
     }
    ],
    "org_sector": "enterprise",
@@ -17594,7 +17770,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "경기 ‘장애인기회소득’ 참여자 개인정보 유출…용역업체 네이버클라우드 침해",
-   "description": "구글 뉴스에서 자동 수집한 보도 47건을 하나의 사고로 묶었습니다. 최신 보도: “경기 ‘장애인기회소득’ 참여자 개인정보 유출…용역업체 네이버클라우드 침해” (경기신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 49건을 하나의 사고로 묶었습니다. 최신 보도: “경기 ‘장애인기회소득’ 참여자 개인정보 유출…용역업체 네이버클라우드 침해” (경기신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-31"
   },
   {
@@ -17782,6 +17958,42 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-31"
   },
   {
+   "id": "auto-2026-12-31-df64d922",
+   "org_name": "볼보차코리아",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31 20:00",
+   "sources": [
+    {
+     "title": "[단독]볼보차코리아 해킹에 뚫렸다…고객 이름·연락처 유출 가능성",
+     "publisher": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIZDlXSnROd2U2YjA2dmpuX2R2OGVWMUdLZERvZkZTNGxPWDJnUFRrbExvS3BEZVRFTWlTNm9xeXlDcGsybHhUN2Rpd2Vza0VHdUp3bVRuR2RfZjRmM0lzX2ZZa2l2YUoyX1lIM9IBckFVX3lxTE9pNFdjemlZdmh2aFBUZlRudmNyWTJzYW5fUWQ0ZFFqQWlVRW9tczhaUUwxMVhmRUZmNHR5UndYdE0yN2d1YW95NjIxeGRJSFJ1d1VJczJwRXRxMm50SDhETEJRZ19NTHdsdDVXVndKQTZCdw?oc=5",
+     "published_date": "2026-12-31",
+     "published_at": "2026-12-31 20:00",
+     "aid": "bfb62d03b051"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-31",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-31",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "[단독]볼보차코리아 해킹에 뚫렸다…고객 이름·연락처 유출 가능성",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[단독]볼보차코리아 해킹에 뚫렸다…고객 이름·연락처 유출 가능성” (머니투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-31"
+  },
+  {
    "id": "auto-2026-12-31-78f0d883",
    "org_name": "소노호텔앤리조트",
    "org_subsector": null,
@@ -17910,122 +18122,6 @@ window.SIT_AUTO = {
    "last_verified": "2026-12-31"
   },
   {
-   "id": "auto-2026-12-28-840f6702",
-   "org_name": "의협",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-28",
-   "last_seen": "2026-12-31 17:32",
-   "sources": [
-    {
-     "title": "의협, 회원 개인정보 유출 고소장 접수…\"원인 끝까지 규명\"",
-     "publisher": "의협신문",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03djlhNFFPcExLMEdTenFzZGo2SmhRWFNGbWxRdUhYN0ZveERnTEh4LVliRGUzbjhLczlVU0VMMVZNelpNMWl5Q0w5TXFtSm9CLWR4NENHMTIzRVYzNjNZRjdnV2xWVkFFRkYyYi1zVU9BZw?oc=5",
-     "published_date": "2026-12-31",
-     "published_at": "2026-12-31 17:32",
-     "aid": "01da5f94a2f0"
-    },
-    {
-     "title": "의협 홈페이지도 해킹… 의사 면허 정보까지 유출",
-     "publisher": "트루스데일리",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Zb0ltQ0xVU1ZheUpXNnh0emFtSGhqZ0FVVVQyX0hRdWpmcUpKT2c0aHdGY0NodEVQN3k5RGFDV3hJakFWRzFOOU51djQ1NHBLdXVaNFZNYzdhaDZhTXhIN1Q3T3JHb0Z2dE1zTzNB?oc=5",
-     "published_date": "2026-12-30",
-     "published_at": "2026-12-30 05:53",
-     "aid": "b516496a9f96"
-    },
-    {
-     "title": "의협·의료 플랫폼 3곳 해킹 회원정보 유출 의료계 '비상'",
-     "publisher": "전남일보|진일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13Rkd4WFRqbDEzbHNlX01PX1RyS0QyUWN5TWk5T3J4blU4QUM1OVhqeEhkdENZeW9KQnRaUGRydnpsQWFaN191cXJqSWc3VEczWVZMYks1TkVWVkJiT1lsbktYUG94dkoxZkVDM3BUOA?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 21:33",
-     "aid": "f9f0a235985f"
-    },
-    {
-     "title": "의협 홈페이지 해킹… 회원 개인정보 유출",
-     "publisher": "대전일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PR1VBOUUzVXNUZnVDT3Z6THd0VXRPaUdqU0t1eWFCcFJKRkthLVVjbExBd1AyQVBURmJaYThiaXY4b2tjbWNiN1hPbDNvNUtsY0JuRDlKTE9KR3BPTExUNExwLUtNb2VHbHJONkFKRdIBc0FVX3lxTE4yaDdlTjFQQjZGQjl0bHpJOU1vd2JfNWpvV0E2d2RscWNZdzZfV2ZRelRmMzBiQURmRW1tMWIyV3ZtMnoxOUE2MEpNZE8tR3JLdEJQSTFfaldNanlYSk14WW42T1htRGU4QTVJQnZJbWh5U0E?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 20:27",
-     "aid": "b985e421601b"
-    },
-    {
-     "title": "의협 홈페이지 해킹으로 의사 개인정보 유출…면허번호·근무처도 포함",
-     "publisher": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQekVGVDFTVGRRcXFna3dCUVV5WXQzdDZTVUthamRxbVk3dDhpN1J5TUM0Y1B1WFdPbDJZVVhxdGh6dm9PWXh1X3dUQTdOcXVXUHNxMzhqc1AwQmVMX1E0ckVUMWtaMldGSC04dEdNSENxZkNfVk9JSGtNMk1ubWc2TkVIbS1pWE10WkHSAZ4BQVVfeXFMTmhfM3NLRnp1akxtX29KdC15U2NaRFFpdmVoWkl6TE9la3lqcW9zeGlrYU1IRFlBWVBFSnY2TzR1azZ3ZlpRV1dWM1k3SS1tVGJhODdCXzJ5VmtUNkVLdnR1UEtYUDVSc213aUxpMmlTSHZKYzVxVHBEaTlHYUZNZGVheVFvamlBNkhPdHJiYlRPb3dhVko1bXJYeHZuSnc?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 20:22",
-     "aid": "5e9e91ce265b"
-    },
-    {
-     "title": "의협 홈페이지 해킹 면허번호 등 유출",
-     "publisher": "의약일보",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40U05FUGFnbWxUQTdFR0p6ZlQzdTJYZktJdGpqTzFLbm9jX1M3RXQ2MjZlUXJnckdOVHJaczVTWXVoaHJscXdoN2pkT3Zjd0JFeW44Tw?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 20:00",
-     "aid": "46c41d97fe9b"
-    },
-    {
-     "title": "의협, 홈페이지 해킹에 협회원 개인정보 유출",
-     "publisher": "보안뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HME13VGUtUUFIQk5jYXRvTy1oemJKeXhOb3hMSUthM0k4elFLeHdYRXlRV0xsdVFRc3oyWi1NTXVSTmR4Q3ZSZUlMV1RONXZQeDl5ak45aUlnUmtoRjZKVnhUVWpNY0Y5ZXdZ?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 14:28",
-     "aid": "fa375907c307"
-    },
-    {
-     "title": "의협·메디스태프 잇단 해킹…의사 개인정보 보호 '비상'",
-     "publisher": "청년의사",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QWkN4VDhQM19QbGpxaUVTb0JKQ1ZVbndPVXFLZzM2Ulk0UjI3eW9LVDY3VktHcEdpU1pfaGh5WDZGa1VtbTBpSkxadkdOWDNKRG9tYzQtcW9iOExoZGE3d1VzQmR5bURJRFVTT25RVkTSAXRBVV95cUxQeGpObGRPRUZqSXRvaEFTQks1S19Fa3AyUjRzY0x5dXJ4a0FyS3doZEhRcmNjSUdKdFVGRWZHNkExR05BZVlpRTNsTHdaOTRuYm1nSUQ1WFE0Z2ZFd0N4ekNRWFdtQzFCRkhnV2F2RWxNYzBWaw?oc=5",
-     "published_date": "2026-12-29",
-     "published_at": "2026-12-29 11:09",
-     "aid": "21ecb03f100f"
-    },
-    {
-     "title": "의협 홈페이지 해킹…근무처·출신 의대 등 개인정보 유출",
-     "publisher": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aVlh5b05yMFpnNklyMmdJdnZwWnBrWnVySmRsdGJTcDNxZFp6TEx5bFFacWpFUlJBMzVweGRUbm0yTlVSVHFQazkwZllTZkNTX0RseDRfYUtHQQ?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 22:52",
-     "aid": "09b7922d2557"
-    },
-    {
-     "title": "의협 홈페이지, 사이버 공격으로 개인정보 유출",
-     "publisher": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04QzVRU0tIcGZUSFA0NFNzOWdWUHlfYXcwaFBheHlHVDQ3c3FVY096YTZFV3JuTHhhOWZFODlCUEZVUWZnOEEyRWdXcGdveTd3NkhHM2tuWTRvZnFMajEtTE1RblBMNEZYVWw00gFwQVVfeXFMTnVXM0VXb1pqcXd0NWZ4T0E5YXdTcDZuVGZQNWk0ak4ya094SFA0Mm9LSmNJVGQwVHMyUURKaDRCbDRLVmJEQTFTVFZDM1RfSW9tYk43emtvNWpzU2E4UnNlOWpTRzN3WDlnWTg5RzhfLQ?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 22:20",
-     "aid": "62096a0d12e7"
-    },
-    {
-     "title": "의협, 해킹으로 회원정보 유출…성명·연락처·출신의대 털려",
-     "publisher": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoMktxYWFlaGJvRVQteDFWak1PcTdFblB4U1ljRE54UjFKcVB5VnJyMnZsS2JDZTVqMnpzNHFhQVBGRm40TEhpN09uVW1FVjZ0dE1Ca3g5VmVtNDlO?oc=5",
-     "published_date": "2026-12-28",
-     "published_at": "2026-12-28 20:17",
-     "aid": "9d105267b1da"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-28",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-28",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "의협, 회원 개인정보 유출 고소장 접수…\"원인 끝까지 규명\"",
-   "description": "구글 뉴스에서 자동 수집한 보도 11건을 하나의 사고로 묶었습니다. 최신 보도: “의협, 회원 개인정보 유출 고소장 접수…\"원인 끝까지 규명\"” (의협신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2026-12-31"
-  },
-  {
    "id": "auto-2026-12-12-8fb02f3d",
    "org_name": "자동차",
    "org_subsector": null,
@@ -18048,6 +18144,14 @@ window.SIT_AUTO = {
      "published_date": "2026-12-30",
      "published_at": "2026-12-30 22:44",
      "aid": "be60054d82f3"
+    },
+    {
+     "title": "볼보자동차코리아, 딜러관리시스템 해킹…고객 개인정보 유출 가능성",
+     "publisher": "카매거진 CAR MAGAZINE",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sVDV5SFJfQUN4WTdIeG13N19VZ3l0Ml82emFLSWRiakxLeUs5R2ZqRzgzWGN1cXFvYVV4OHVkZG9zRnpUN0tCTThiUm5BRXJubXk2bzRwUEViNFlQbEJTYy1MUHYxdw?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 17:00",
+     "aid": "fc17f846331a"
     },
     {
      "title": "자동차 해킹·백도어 막는다…조인철, '자동차 사이버보안 강화 패키지법' 발의",
@@ -18076,7 +18180,7 @@ window.SIT_AUTO = {
    ],
    "org_sector": "enterprise",
    "incident_type": "hacking",
-   "pii": "none",
+   "pii": "possible",
    "occurred_date": "2026-12-12",
    "date_basis": "reported",
    "detected_date": null,
@@ -18090,7 +18194,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "실손·자동차보험 개편, 카드사 고금리 충격...금융권 덮친 해킹 사태 [2026 보험·카드 10대 뉴스]",
-   "description": "구글 뉴스에서 자동 수집한 보도 5건을 하나의 사고로 묶었습니다. 최신 보도: “실손·자동차보험 개편, 카드사 고금리 충격...금융권 덮친 해킹 사태 [2026 보험·카드 10대 뉴스]” (조세일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 6건을 하나의 사고로 묶었습니다. 최신 보도: “실손·자동차보험 개편, 카드사 고금리 충격...금융권 덮친 해킹 사태 [2026 보험·카드 10대 뉴스]” (조세일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-31"
   },
   {
@@ -21668,15 +21772,23 @@ window.SIT_AUTO = {
      "published_date": "2026-12-28",
      "published_at": "2026-12-28 13:12",
      "aid": "476faf3db533"
+    },
+    {
+     "title": "[단독] 24일 해킹당한 연세대, 다크웹 피해 명단에 등장…옵소프트 “420GB 데이터 탈취” 주장",
+     "publisher": "데일리시큐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKdTdtZDlLZGF6T3JabW5WbUJ3Vk5YZ29UY2JTNkRZWXJEYTFiTmhXNm1rZlJyVlRlMXpTdzBiNFRjNXU5anlJRHJjUmVhZmI1dGZJQk5FeWZXUVZZMERPb3RBb1dDM09Ea2M0ZA?oc=5",
+     "published_date": "2026-12-27",
+     "published_at": "2026-12-27 09:35",
+     "aid": "f38d4ae6e1a4"
     }
    ],
    "org_sector": "enterprise",
    "incident_type": "ransomware",
    "pii": "none",
-   "occurred_date": "2026-12-28",
+   "occurred_date": "2026-12-27",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-28",
+   "disclosed_date": "2026-12-27",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": null,
@@ -21686,7 +21798,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "랜섬웨어 옵소프트 “연세대 구성원 361만건 기록 탈취했다” 주장",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “랜섬웨어 옵소프트 “연세대 구성원 361만건 기록 탈취했다” 주장” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “랜섬웨어 옵소프트 “연세대 구성원 361만건 기록 탈취했다” 주장” (보안뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-28"
   },
   {
@@ -45109,6 +45221,14 @@ window.SIT_AUTO = {
   ],
   "2026-11-kepco-kepcoon-srm": [
    {
+    "title": "한국전력 해킹에 공군 군사 도면 6건 샜다…152만 명 정보도 유출",
+    "publisher": "센머니",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13MGtyamd4Mi0tejFPUGZhaHJyc2p3Q05qR3ltQWlnLVJ4eGZMWHNfLWhBel9mSzFFcDVZT3BuX29KeDVQYTNuaVlvZ2hLQUE?oc=5",
+    "published_date": "2026-12-29",
+    "published_at": "2026-12-29 19:06",
+    "aid": "6d9872821c07"
+   },
+   {
     "title": "관세청·한전·한국은행까지…공공부문 개인정보 유출 확산",
     "publisher": "데이터넷",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IV29MaW10dWRqa3Y4QWhYT3pJSm9SeFNqcXpWeWpieEgzcmVCOXhRMGxvSHRYVkZyMjNTUG9IVktxX1V0dXh2V0VhaHVzX2o5N1lneloweUZ1QTlRMWR4UlcycGI1U2RaZUU1Nw?oc=5",
@@ -45419,14 +45539,6 @@ window.SIT_AUTO = {
     "published_date": "2026-11-25",
     "published_at": "2026-11-25 23:30",
     "aid": "62b412c3a834"
-   },
-   {
-    "title": "[국감AS] 한전 ‘152만명 정보 유출’에 “보상보험 제공”…정보통신 사업 ‘내부통제’ 실태는",
-    "publisher": "주간한국",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MS2RQV0ZUb2xaYmJra0NvTXhYVHJocVBXMDd0cTlQMTVkREhYd0pjM1Q5TDdKMFdKSEtNX09mcVlrdlhDYl9qNjJhdHJnQ0dkazNTbXNxSEhKMWtBRDgyUU5IaFdSVURqWkgyTE10OFnSAXRBVV95cUxQUS02TVNKZEUwcXI3WlR1ODgwbjR1a3dickNENl9ubDZKWEN6UjJNYVgxU01nQnJzQ1o5M1ItSXg3MnJfM2ZuV1U2Sk81amk0N3hhWW5oRHM2dENkU21zWjRfLUh4eUNuMFdOTEw5N005bFpnQQ?oc=5",
-    "published_date": "2026-11-25",
-    "published_at": "2026-11-25 22:58",
-    "aid": "5f8a5103d1b2"
    }
   ],
   "2026-11-samsung-securities": [

@@ -1,6 +1,6 @@
 /* 작년·올해 월별 보안사고 추이 (언론 보도 기준). scripts/build_trend.py 가 생성 */
 window.SIT_TREND = {
- "generated_at": "2027-01-01T02:51:29+09:00",
+ "generated_at": "2027-01-01T08:28:22+09:00",
  "method": "구글 뉴스 보도 기준 · 기관별 1건 · 60일 내 재보도는 같은 사고로 처리",
  "kisa": {
   "2024": {
@@ -4026,7 +4026,7 @@ window.SIT_TREND = {
      "org": "우체국",
      "date": "2026-12-01",
      "type": "hacking",
-     "pii": "none",
+     "pii": "confirmed",
      "title": "우체국 해킹 2차 피해 우려…피싱 범죄 주의보",
      "dup": true
     },
@@ -4219,7 +4219,7 @@ window.SIT_TREND = {
      "date": "2026-12-12",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합)",
+     "title": "풀무원, 고객 개인정보 유출... ‘공동현관 비밀번호’도",
      "dup": false
     },
     {
@@ -4327,6 +4327,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "인천국제공항보안",
+     "date": "2026-12-16",
+     "type": "ransomware",
+     "pii": "confirmed",
+     "title": "인천국제공항보안 랜섬웨어 감염...임직원 개인정보 유출 우려",
+     "dup": false
+    },
+    {
      "org": "상상인플러스저축은행",
      "date": "2026-12-16",
      "type": "hacking",
@@ -4337,7 +4345,7 @@ window.SIT_TREND = {
     {
      "org": "스마일게이트",
      "date": "2026-12-16",
-     "type": "hacking",
+     "type": "privacy_leak",
      "pii": "confirmed",
      "title": "스마일게이트,이용자 개인정보 6935건 유출... 내부 시스템 비정상 접근",
      "dup": false
@@ -4349,6 +4357,14 @@ window.SIT_TREND = {
      "pii": "none",
      "title": "JTBC 보도에 인천공항공사 \"자회사 랜섬웨어 감염 후속대책 점검\"",
      "dup": true
+    },
+    {
+     "org": "본죽",
+     "date": "2026-12-16",
+     "type": "ransomware",
+     "pii": "possible",
+     "title": "본죽, 랜섬웨어 공격에 임직원 개인정보 유출 우려…주민번호도 포함",
+     "dup": false
     },
     {
      "org": "은행카드",
@@ -4375,11 +4391,27 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "시큐어링크",
+     "date": "2026-12-17",
+     "type": "privacy_leak",
+     "pii": "confirmed",
+     "title": "시큐어링크, 개인정보 유출 사각지대 잡는다…'SL-Guard' GS인증 1등급 획득",
+     "dup": false
+    },
+    {
      "org": "LG전자",
      "date": "2026-12-17",
      "type": "ransomware",
      "pii": "none",
      "title": "LG전자, 랜섬웨어에 복구용 백업까지 감염 정황…계열사 클라우드PC 전파 경로 지목",
+     "dup": false
+    },
+    {
+     "org": "원주시장애인종합복지관",
+     "date": "2026-12-17",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "원주시장애인종합복지관, 랜섬웨어 피해 복구 총력",
      "dup": false
     },
     {
@@ -4423,6 +4455,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "한컴위드",
+     "date": "2026-12-19",
+     "type": "hacking",
+     "pii": "confirmed",
+     "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
+     "dup": false
+    },
+    {
      "org": "골프업계",
      "date": "2026-12-20",
      "type": "hacking",
@@ -4444,6 +4484,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "possible",
      "title": "한수원, 직원 정보 일부 유출…\"원전 제어망은 해킹 불가\"(종합)",
+     "dup": false
+    },
+    {
+     "org": "대기업",
+     "date": "2026-12-21",
+     "type": "hacking",
+     "pii": "none",
+     "title": "대기업조차 침해사고 10배 가까이 폭증, 털린 곳 더 있었다...황정아, ‘AI 화이트해커 제도화법’ 추진",
      "dup": false
     },
     {
@@ -4487,14 +4535,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "대기업",
-     "date": "2026-12-22",
-     "type": "hacking",
-     "pii": "none",
-     "title": "대기업 해킹 신고 9.7배 급증…황정아 의원, ‘AI 화이트해커 제도화법’ 대표발의",
-     "dup": false
-    },
-    {
      "org": "이케아",
      "date": "2026-12-22",
      "type": "privacy_leak",
@@ -4508,14 +4548,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "[밴쿠버 조선일보]앨버타주, 사이버 공격으로 수십만 명 개인 정보 유출 | 밴쿠버 뉴스",
-     "dup": false
-    },
-    {
-     "org": "캔자스주",
-     "date": "2026-12-23",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "캔자스주, AI發 사이버공격에 실업급여 시스템 뚫려… 비상사태 선포",
      "dup": false
     },
     {
@@ -4551,14 +4583,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "시큐브",
-     "date": "2026-12-23",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "시큐브, '알그리핀 3.0' 보안기능확인서 획득… AI 기반 랜섬웨어 대응 기술 적용",
-     "dup": false
-    },
-    {
      "org": "홈플러스",
      "date": "2026-12-23",
      "type": "hacking",
@@ -4567,11 +4591,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "에버노드",
-     "date": "2026-12-24",
+     "org": "캔자스",
+     "date": "2026-12-23",
      "type": "hacking",
-     "pii": "none",
-     "title": "에버노드 해킹에 2049개 계정 피해…EVR 31% 급락",
+     "pii": "confirmed",
+     "title": "캔자스, AI 사이버공격에 재난사태 선포…실업수당 신청자 정보 유출",
      "dup": false
     },
     {
@@ -4687,14 +4711,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "여행자",
-     "date": "2026-12-25",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "여행자·승무원 86만명 개인정보 유출…관세청 세관신고 웹 해킹",
-     "dup": false
-    },
-    {
      "org": "네이버클라우드",
      "date": "2026-12-25",
      "type": "hacking",
@@ -4735,6 +4751,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "옵소프트",
+     "date": "2026-12-27",
+     "type": "ransomware",
+     "pii": "none",
+     "title": "[단독] 24일 해킹당한 연세대, 다크웹 피해 명단에 등장…옵소프트 “420GB 데이터 탈취” 주장",
+     "dup": false
+    },
+    {
      "org": "부산도시철",
      "date": "2026-12-27",
      "type": "misconfig",
@@ -4755,7 +4779,7 @@ window.SIT_TREND = {
      "date": "2026-12-27",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "보안 솔루션 업체 해킹에 토스도 '불똥'…임직원 개인정보 유출",
+     "title": "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
      "dup": true
     },
     {
@@ -4783,22 +4807,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "옵소프트",
-     "date": "2026-12-28",
-     "type": "ransomware",
-     "pii": "none",
-     "title": "랜섬웨어 옵소프트 “연세대 구성원 361만건 기록 탈취했다” 주장",
-     "dup": false
-    },
-    {
-     "org": "프렌들리AI",
-     "date": "2026-12-28",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "프렌들리AI도 해킹 피해...고객 정보 유출, 긴급 차단 조치",
-     "dup": false
-    },
-    {
      "org": "고용노동부",
      "date": "2026-12-28",
      "type": "privacy_leak",
@@ -4820,6 +4828,14 @@ window.SIT_TREND = {
      "type": "ransomware",
      "pii": "none",
      "title": "GC녹십자도 사이버 공격 피해…일부 내부 업무 문서 유출",
+     "dup": false
+    },
+    {
+     "org": "지니언스",
+     "date": "2026-12-28",
+     "type": "hacking",
+     "pii": "none",
+     "title": "지니언스 “내년 AI 자율형 해킹 확산…산업시설 피해 우려”",
      "dup": false
     },
     {
@@ -4871,14 +4887,6 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "해커",
-     "date": "2026-12-29",
-     "type": "hacking",
-     "pii": "possible",
-     "title": "해커, 협력사 통해 삼성 클라우드 시스템 침투…직원 데이터 유출",
-     "dup": false
-    },
-    {
      "org": "리테일테크",
      "date": "2026-12-29",
      "type": "ransomware",
@@ -4887,11 +4895,11 @@ window.SIT_TREND = {
      "dup": false
     },
     {
-     "org": "RISS",
+     "org": "오뚜기",
      "date": "2026-12-29",
      "type": "hacking",
      "pii": "confirmed",
-     "title": "RISS, 홈페이지 해킹으로 회원정보 유출...24시간 모니터링",
+     "title": "오뚜기, 콜센터 협력사 해킹으로 개인정보 유출",
      "dup": false
     },
     {
@@ -4900,14 +4908,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "식품업계 고객 정보 2만 4천 건 줄줄이 유출…콜센터 운영업체 해킹",
-     "dup": false
-    },
-    {
-     "org": "오뚜기",
-     "date": "2026-12-29",
-     "type": "hacking",
-     "pii": "confirmed",
-     "title": "오뚜기, 콜센터 운영사 서버 해킹 피해…전화번호 등 1621건 유출",
      "dup": false
     },
     {
@@ -4956,14 +4956,6 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "none",
      "title": "과방위 사이버 침해사고 단독 회의 파행…국힘 \"점검이 아니라 뒷북\"",
-     "dup": false
-    },
-    {
-     "org": "하이코리아",
-     "date": "2026-12-29",
-     "type": "privacy_leak",
-     "pii": "confirmed",
-     "title": "[단독]여권번호에 체류자격까지 탈탈···외국인 종합포털 ‘하이코리아’ 또 개인정보 유출",
      "dup": false
     },
     {
@@ -5031,6 +5023,14 @@ window.SIT_TREND = {
      "dup": false
     },
     {
+     "org": "삼성",
+     "date": "2026-12-30",
+     "type": "hacking",
+     "pii": "possible",
+     "title": "삼성, 사이버 공격으로 데이터 유출… \"직원 정보도\"",
+     "dup": true
+    },
+    {
      "org": "노란우산",
      "date": "2026-12-30",
      "type": "hacking",
@@ -5068,6 +5068,14 @@ window.SIT_TREND = {
      "type": "hacking",
      "pii": "confirmed",
      "title": "출입국 홈페이지 사이버공격…개인정보 39만8천건 유출 추정",
+     "dup": false
+    },
+    {
+     "org": "와이오밍주",
+     "date": "2026-12-30",
+     "type": "hacking",
+     "pii": "none",
+     "title": "와이오밍주, AI 지원 사이버공격 잇따라… 비상사태 선포",
      "dup": false
     },
     {
@@ -5152,7 +5160,7 @@ window.SIT_TREND = {
     }
    ],
    "count": 132,
-   "pii": 89
+   "pii": 88
   },
   "2027-01": {
    "orgs": [],
