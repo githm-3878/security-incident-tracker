@@ -1,96 +1,24 @@
 /* 구글 뉴스 자동 수집 사고 (미검증, 대시보드에 '자동 수집' 배지로 표시). scripts/collect.py 가 1시간마다 생성 */
 window.SIT_AUTO = {
- "generated_at": "2027-01-02T00:44:41+09:00",
+ "generated_at": "2027-01-02T07:09:54+09:00",
  "criteria": "leak_count_reported",
  "incidents": [
-  {
-   "id": "auto-2027-01-02-8cf2df39",
-   "org_name": "동아대학교",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2027-01-02",
-   "last_seen": "2027-01-02 00:18",
-   "sources": [
-    {
-     "title": "동아대학교, 2018년 마라톤 1,443명 정보 유출···타 기관 서버서 발견",
-     "publisher": "내외경제TV",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91SWNIck5PcjVZeWxJOEMzOElMeVhremVOWDR4WW1sZ05uN09jcnlPMlFkQ1U3WWsyR0VwSmFqOUtGb3laUGxRTWUxcGhyOGhCZHpSamtOVW51dmpOajY0aHJuWGRCSG1ZaDd3?oc=5",
-     "published_date": "2027-01-02",
-     "published_at": "2027-01-02 00:18",
-     "aid": "41b596546b66"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "privacy_leak",
-   "pii": "confirmed",
-   "occurred_date": "2027-01-02",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2027-01-02",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 1443,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (내외경제TV 2027-01-02). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "동아대학교, 2018년 마라톤 1,443명 정보 유출···타 기관 서버서 발견",
-   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “동아대학교, 2018년 마라톤 1,443명 정보 유출···타 기관 서버서 발견” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2027-01-02"
-  },
-  {
-   "id": "auto-2026-12-26-c5ea38e6",
-   "org_name": "KFC재팬",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-26",
-   "last_seen": "2027-01-01 18:48",
-   "sources": [
-    {
-     "title": "KFC·hy·소노 하루 만에 개인정보 유출…급여·계좌번호까지 샜다",
-     "publisher": "이뉴스코리아",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oaERsTXpFUGxMYkk2SmRReDdDcHlPT1N0QV9GQ25lZGFqcTVYY1BEbm40VjlEVkF4WEpDbmd3bG9LQlNyVWRGdFI5WXZnTDg?oc=5",
-     "published_date": "2027-01-01",
-     "published_at": "2027-01-01 18:48",
-     "aid": "d268ca1e4da8"
-    },
-    {
-     "title": "KFC재팬, 외부 클라우드 업체 해킹에 고객정보 최대 1,745만 건 유출 우려",
-     "publisher": "CEO Economy",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVV3cXJSdElaQ1U4ZkxmN1dpR2lFZ21RWVhHWnhDOUdoZVZaSjd0NllNR2MteHUwY1NwTHF5MHZCM1FKdkRLUkNlVDNscUlMcWZudDBOYTh0cmxzR3o5UmgxUjI0Z3ZHd1hQbjdlLUE3a181LU1LTTZzYjJnaUNRRnV1cjB2ZnpYbm9uSWF4N3pCSkhxNmJtSUx3aF9pb3hWWHpaVUFoa0M4eEE?oc=5",
-     "published_date": "2026-12-26",
-     "published_at": "2026-12-26 03:38",
-     "aid": "7370b158ee61"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "confirmed",
-   "occurred_date": "2026-12-26",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-26",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": 17450000,
-   "leak_unit": "건",
-   "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (CEO Economy 2026-12-26). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "KFC·hy·소노 하루 만에 개인정보 유출…급여·계좌번호까지 샜다",
-   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “KFC·hy·소노 하루 만에 개인정보 유출…급여·계좌번호까지 샜다” (이뉴스코리아). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2027-01-01"
-  },
   {
    "id": "auto-2026-12-24-a0209fb6",
    "org_name": "서울대병원",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01 18:44",
+   "last_seen": "2027-01-02 02:17",
    "sources": [
+    {
+     "title": "서울대 개인정보 유출 잇따라…학생 1974명 정보 23개월간 무방비 노출",
+     "publisher": "현대경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05U2ZLX2c1bi1RNkk3TklnTnVoWEZRbExPWWE4Vm52ODZMX0FnUE5mZEd5N3Q1UldJZVhPSTJoR3k0c1BoUlZBTDhOaVlPRVJqY2gwTEVPclRmVUhpS2tLeEJjNXBBY19ZcWhJ?oc=5",
+     "published_date": "2027-01-02",
+     "published_at": "2027-01-02 02:17",
+     "aid": "6fdd8a6b38e9"
+    },
     {
      "title": "서울대, 한 달 만에 또 개인정보 유출…메일 업체 해킹",
      "publisher": "이투데이",
@@ -341,14 +269,94 @@ window.SIT_AUTO = {
    "disclosed_date": "2026-12-24",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
-   "leak_count": 2960000,
+   "leak_count": 1974,
    "leak_unit": "명",
    "leak_estimate": false,
-   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (뉴스스페이스 2027-01-01). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (현대경제 2027-01-02). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "서울대, 한 달 만에 또 개인정보 유출…메일 업체 해킹",
-   "description": "구글 뉴스에서 자동 수집한 보도 30건을 하나의 사고로 묶었습니다. 최신 보도: “서울대, 한 달 만에 또 개인정보 유출…메일 업체 해킹” (이투데이). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "서울대 개인정보 유출 잇따라…학생 1974명 정보 23개월간 무방비 노출",
+   "description": "구글 뉴스에서 자동 수집한 보도 31건을 하나의 사고로 묶었습니다. 최신 보도: “서울대 개인정보 유출 잇따라…학생 1974명 정보 23개월간 무방비 노출” (현대경제). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2027-01-02"
+  },
+  {
+   "id": "auto-2027-01-02-8cf2df39",
+   "org_name": "동아대학교",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02 00:18",
+   "sources": [
+    {
+     "title": "동아대학교, 2018년 마라톤 1,443명 정보 유출···타 기관 서버서 발견",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91SWNIck5PcjVZeWxJOEMzOElMeVhremVOWDR4WW1sZ05uN09jcnlPMlFkQ1U3WWsyR0VwSmFqOUtGb3laUGxRTWUxcGhyOGhCZHpSamtOVW51dmpOajY0aHJuWGRCSG1ZaDd3?oc=5",
+     "published_date": "2027-01-02",
+     "published_at": "2027-01-02 00:18",
+     "aid": "41b596546b66"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2027-01-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2027-01-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 1443,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (내외경제TV 2027-01-02). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "동아대학교, 2018년 마라톤 1,443명 정보 유출···타 기관 서버서 발견",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “동아대학교, 2018년 마라톤 1,443명 정보 유출···타 기관 서버서 발견” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2027-01-02"
+  },
+  {
+   "id": "auto-2026-12-26-c5ea38e6",
+   "org_name": "KFC재팬",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2027-01-01 18:48",
+   "sources": [
+    {
+     "title": "KFC·hy·소노 하루 만에 개인정보 유출…급여·계좌번호까지 샜다",
+     "publisher": "이뉴스코리아",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oaERsTXpFUGxMYkk2SmRReDdDcHlPT1N0QV9GQ25lZGFqcTVYY1BEbm40VjlEVkF4WEpDbmd3bG9LQlNyVWRGdFI5WXZnTDg?oc=5",
+     "published_date": "2027-01-01",
+     "published_at": "2027-01-01 18:48",
+     "aid": "d268ca1e4da8"
+    },
+    {
+     "title": "KFC재팬, 외부 클라우드 업체 해킹에 고객정보 최대 1,745만 건 유출 우려",
+     "publisher": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVV3cXJSdElaQ1U4ZkxmN1dpR2lFZ21RWVhHWnhDOUdoZVZaSjd0NllNR2MteHUwY1NwTHF5MHZCM1FKdkRLUkNlVDNscUlMcWZudDBOYTh0cmxzR3o5UmgxUjI0Z3ZHd1hQbjdlLUE3a181LU1LTTZzYjJnaUNRRnV1cjB2ZnpYbm9uSWF4N3pCSkhxNmJtSUx3aF9pb3hWWHpaVUFoa0M4eEE?oc=5",
+     "published_date": "2026-12-26",
+     "published_at": "2026-12-26 03:38",
+     "aid": "7370b158ee61"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2026-12-26",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-26",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": 17450000,
+   "leak_unit": "건",
+   "leak_estimate": false,
+   "leak_note": "최신 보도 제목에서 자동 추출한 수치입니다 (CEO Economy 2026-12-26). 공식 발표로 확인되기 전까지 바뀔 수 있습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "KFC·hy·소노 하루 만에 개인정보 유출…급여·계좌번호까지 샜다",
+   "description": "구글 뉴스에서 자동 수집한 보도 2건을 하나의 사고로 묶었습니다. 최신 보도: “KFC·hy·소노 하루 만에 개인정보 유출…급여·계좌번호까지 샜다” (이뉴스코리아). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2027-01-01"
   },
   {
@@ -1011,10 +1019,10 @@ window.SIT_AUTO = {
    "org_sector": "enterprise",
    "incident_type": "hacking",
    "pii": "confirmed",
-   "occurred_date": "2026-12-27",
+   "occurred_date": "2026-12-26",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-27",
+   "disclosed_date": "2026-12-26",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": 1625,
@@ -1024,7 +1032,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "삼성전자 협력사 인증서 털렸다…DS 임직원 정보 1625건 유출",
-   "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “삼성전자 협력사 인증서 털렸다…DS 임직원 정보 1625건 유출” (센머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 41건을 하나의 사고로 묶었습니다. 최신 보도: “삼성전자 협력사 인증서 털렸다…DS 임직원 정보 1625건 유출” (센머니). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-31"
   },
   {
@@ -17710,6 +17718,206 @@ window.SIT_AUTO = {
  ],
  "pending": [
   {
+   "id": "auto-2027-01-02-9e4aa4cc",
+   "org_name": "⑤보안센터",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02 07:01",
+   "sources": [
+    {
+     "title": "[금융, 안전지대는 없다] ⑤보안센터 세운 KB금융, 핵심망 밖이 뚫렸다",
+     "publisher": "뷰어스",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PN1ZCZVhvZXZOWlVTS3puaXMyamdJY2lKX1ljRDVWX2k5c1FVLTRQLTRPUEw0a2dWQTVkaFVhLXRBWkF1X202NnJNU3dqdGRVal80dDgzUWE?oc=5",
+     "published_date": "2027-01-02",
+     "published_at": "2027-01-02 07:01",
+     "aid": "2324a1192617"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2027-01-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2027-01-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "[금융, 안전지대는 없다] ⑤보안센터 세운 KB금융, 핵심망 밖이 뚫렸다",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “[금융, 안전지대는 없다] ⑤보안센터 세운 KB금융, 핵심망 밖이 뚫렸다” (뷰어스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2027-01-02"
+  },
+  {
+   "id": "auto-2027-01-02-bc72610e",
+   "org_name": "중앙도서관",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02 06:59",
+   "sources": [
+    {
+     "title": "서울대서 또 개인정보 유출… 중앙도서관 해킹 한 달 만",
+     "publisher": "문화일보",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zajJadklnNUl4dmRFajNvdHF3SHJBTmJRNm5SclMzZXZ3cmc2QVpmNlIzVloxMlIxT3JMSEEzcW03TmJjQm94cWtOZFBEWjhZ?oc=5",
+     "published_date": "2027-01-02",
+     "published_at": "2027-01-02 06:59",
+     "aid": "e50b270e01b8"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2027-01-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2027-01-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "서울대서 또 개인정보 유출… 중앙도서관 해킹 한 달 만",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “서울대서 또 개인정보 유출… 중앙도서관 해킹 한 달 만” (문화일보). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2027-01-02"
+  },
+  {
+   "id": "auto-2027-01-02-2b212d9b",
+   "org_name": "GS엠비즈",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02 01:14",
+   "sources": [
+    {
+     "title": "GS엠비즈, 전·현직 임직원 정보 유출···LG CNS 여파 계속",
+     "publisher": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPY3hGT0hOa2tpSHcwMXJzVnVoWnBjLU01ZHhfdkthc19VMUNLRmZGTG9sNkJJRVU1b3BMc2poR2N2YkExOHp6cWVyQ2lGVnNMcmpVWWI4ekFLRkN2OWZTVnNKMVNJWWxSOFY4?oc=5",
+     "published_date": "2027-01-02",
+     "published_at": "2027-01-02 01:14",
+     "aid": "f612a24658ff"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "privacy_leak",
+   "pii": "confirmed",
+   "occurred_date": "2027-01-02",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2027-01-02",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "GS엠비즈, 전·현직 임직원 정보 유출···LG CNS 여파 계속",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “GS엠비즈, 전·현직 임직원 정보 유출···LG CNS 여파 계속” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2027-01-02"
+  },
+  {
+   "id": "auto-2026-12-31-34bd8262",
+   "org_name": "볼보코리아",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-31",
+   "last_seen": "2027-01-02 00:20",
+   "sources": [
+    {
+     "title": "볼보코리아 딜러관리시스템 해킹…고객 개인정보 유출 가능성 조사",
+     "publisher": "CBC뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LcVBaS01HRE9CaG9lTVNTVXp5RzhiY3JwMVctRTE3UjhRRDdxMFptRXFRNWlQV0M2ZDZHZ0txaXZYajE0ZmVqdmg2ZUdlOWM5ZldJSWVpLWpaV0hHamJ1ZnlaSjdnU2No?oc=5",
+     "published_date": "2027-01-02",
+     "published_at": "2027-01-02 00:20",
+     "aid": "43bab51cda28"
+    },
+    {
+     "title": "볼보코리아 고객정보 유출 가능성, 해킹 사고에 피해 범위 조사 착수",
+     "publisher": "미디어파인",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JeTdncEY4a2JkUTZ0OFRqX0VpQzUxWk5kbXJNc29VLVoxMkwwSjl3Q0JPWGZGVXFZZHlkSEFNckRGS09BWEZJbzVETXJxZzRUd011VWJ1bm1NRGEyRVlUM0V6dERYcDA1Z0FlbEp3?oc=5",
+     "published_date": "2027-01-01",
+     "published_at": "2027-01-01 20:46",
+     "aid": "e0a3fc66c751"
+    },
+    {
+     "title": "볼보코리아, 딜러관리시스템 해킹… “고객 개인정보 유출 조사 중”",
+     "publisher": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FbHBFTkpkOTdFbkh4SXRVcmtES2tpX2swRmdRc20yX3N4ZlZESERXNi0wc2NxM0lpZlNfWXhUNi1nYUVEeDZENGw3YmJsbmNBYXRwTW1saXdzY0p0X1JDZWFaLTJUV2VxRXcwOVZnNndMVnZ3dUtwTFhqSGtqczTSAZMBQVVfeXFMTjBvYXVHQl9MYjRHaUJxYXhvZDBUT2JtY1hOS1FjbjlOSnVhQ2dzbWlOcm5qVDRLZGlXQzJ4ekxRcTJkMDVQSHdwRUkxamZWQjNOVjRiRWg1V2hLVU1faUhMX3lXdlJiNlA5LU1sVmFXT00xWmhQNmJ1YUxiVk15NmN0Vk5GSE1vc2VRVks2OEp4R0xv?oc=5",
+     "published_date": "2027-01-01",
+     "published_at": "2027-01-01 20:41",
+     "aid": "3833019ac05f"
+    },
+    {
+     "title": "볼보코리아, 고객정보 유출 가능성…딜러관리시스템 해킹 발생",
+     "publisher": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBILUVOR0Y5UjZnY0VCR1RDQlpsM3ByUE9nT1ZLRVZSZnJ5bFVwS19aUm40UDB3LW1nU0VLWVZLRUlHRGJGUDN2RjI0M3pnamJ1dlJwaQ?oc=5",
+     "published_date": "2027-01-01",
+     "published_at": "2027-01-01 19:59",
+     "aid": "6315301c0697"
+    },
+    {
+     "title": "볼보코리아 딜러관리시스템 해킹…고객정보 유출 가능성",
+     "publisher": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsSjYzMXlXX3lRSjQ4NmpoT1lWN0dpM1lqZzdGY1ZYWWdWWHVCdkY5VzI5cm5QWlpmWWh0TmYxUGlhdV9fb1F6Y0RVWkVlOEhQUjk5MFI4RWpnQQ?oc=5",
+     "published_date": "2027-01-01",
+     "published_at": "2027-01-01 19:42",
+     "aid": "c86c50516994"
+    },
+    {
+     "title": "볼보코리아 고객 개인정보 해킹 유출 가능성‥\"유출 여부·피해 규모 조사 중\"",
+     "publisher": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rUU1jMzYyTlBOU0IzdVcyZlBsTVdKWHM2bkxPSFQzSU9WWXdZTVJweHh1d21EYjZrc0JRTFo3VmcwdnM2VnliWWo4Tk9VRG50Wmx1Q2xaVWZxaXdwLXZPa0VzaV8yNGhSQm11MldXVDRJNXRhbnfSAXZBVV95cUxNZUxfdUFEVEdvZ2xfdkVkdm9qbVFOVFBtaHQzVFo5QmNSeDhKUlR2X1dtbS1lUXZMYmpZYkszRGxuSWd3R0VzSlBEUktIUThIMERjdHhnbExScy1iNHdJTDh0Z2dlTVJQLWlKWFh5RlZfMms0ZnVR?oc=5",
+     "published_date": "2027-01-01",
+     "published_at": "2027-01-01 19:40",
+     "aid": "607c56af7e4f"
+    },
+    {
+     "title": "볼보코리아 고객 개인정보 해킹 유출 가능성…\"진심으로 사과\"",
+     "publisher": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GTUVETGhKdzdBTVlacnhlX3g0M2hFQmQ4bzUzdGFzMkI3VnliSGMyM0ZKMllQLWFTUThtSGxnLXluenB5ZjBraFpOQXA5MThZUV9DY3diSFNSUTjSAWBBVV95cUxOdnVwaGo2QzBNZDBYREZGUEJoZGtDcmNZbWZ4ZXB6djZtMTlESFNsSXNVWjZBSTZFV2Q3cHdvaGVaZFJ6NnNMaG8zTW9aelplOEhZUlZMRDlEZGZpUzd2NnM?oc=5",
+     "published_date": "2027-01-01",
+     "published_at": "2027-01-01 19:24",
+     "aid": "20587c66c171"
+    },
+    {
+     "title": "볼보코리아 딜러시스템 해킹…고객정보 유출 우려",
+     "publisher": "포쓰저널",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwNlN3cWp1SnJ6VmM1amkxWWVVdnd4ck5WRE8tdWdvaWYzZmJRNk5BMm5HclRnaDZzR2FPMTNIUFZKb1lNa2xKZmZxaF9vcFZvYmN2MkQxb2VaNTc3WHNzRXloSF8?oc=5",
+     "published_date": "2026-12-31",
+     "published_at": "2026-12-31 20:37",
+     "aid": "a3655431371e"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "possible",
+   "occurred_date": "2026-12-31",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-31",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "볼보코리아 딜러관리시스템 해킹…고객 개인정보 유출 가능성 조사",
+   "description": "구글 뉴스에서 자동 수집한 보도 8건을 하나의 사고로 묶었습니다. 최신 보도: “볼보코리아 딜러관리시스템 해킹…고객 개인정보 유출 가능성 조사” (CBC뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2027-01-02"
+  },
+  {
    "id": "auto-2027-01-02-ff91b75a",
    "org_name": "메인비즈협회",
    "org_subsector": null,
@@ -17818,97 +18026,21 @@ window.SIT_AUTO = {
    "last_verified": "2027-01-01"
   },
   {
-   "id": "auto-2026-12-31-34bd8262",
-   "org_name": "볼보코리아",
-   "org_subsector": null,
-   "auto": true,
-   "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01 20:46",
-   "sources": [
-    {
-     "title": "볼보코리아 고객정보 유출 가능성, 해킹 사고에 피해 범위 조사 착수",
-     "publisher": "미디어파인",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JeTdncEY4a2JkUTZ0OFRqX0VpQzUxWk5kbXJNc29VLVoxMkwwSjl3Q0JPWGZGVXFZZHlkSEFNckRGS09BWEZJbzVETXJxZzRUd011VWJ1bm1NRGEyRVlUM0V6dERYcDA1Z0FlbEp3?oc=5",
-     "published_date": "2027-01-01",
-     "published_at": "2027-01-01 20:46",
-     "aid": "e0a3fc66c751"
-    },
-    {
-     "title": "볼보코리아, 딜러관리시스템 해킹… “고객 개인정보 유출 조사 중”",
-     "publisher": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FbHBFTkpkOTdFbkh4SXRVcmtES2tpX2swRmdRc20yX3N4ZlZESERXNi0wc2NxM0lpZlNfWXhUNi1nYUVEeDZENGw3YmJsbmNBYXRwTW1saXdzY0p0X1JDZWFaLTJUV2VxRXcwOVZnNndMVnZ3dUtwTFhqSGtqczTSAZMBQVVfeXFMTjBvYXVHQl9MYjRHaUJxYXhvZDBUT2JtY1hOS1FjbjlOSnVhQ2dzbWlOcm5qVDRLZGlXQzJ4ekxRcTJkMDVQSHdwRUkxamZWQjNOVjRiRWg1V2hLVU1faUhMX3lXdlJiNlA5LU1sVmFXT00xWmhQNmJ1YUxiVk15NmN0Vk5GSE1vc2VRVks2OEp4R0xv?oc=5",
-     "published_date": "2027-01-01",
-     "published_at": "2027-01-01 20:41",
-     "aid": "3833019ac05f"
-    },
-    {
-     "title": "볼보코리아, 고객정보 유출 가능성…딜러관리시스템 해킹 발생",
-     "publisher": "이투데이",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBILUVOR0Y5UjZnY0VCR1RDQlpsM3ByUE9nT1ZLRVZSZnJ5bFVwS19aUm40UDB3LW1nU0VLWVZLRUlHRGJGUDN2RjI0M3pnamJ1dlJwaQ?oc=5",
-     "published_date": "2027-01-01",
-     "published_at": "2027-01-01 19:59",
-     "aid": "6315301c0697"
-    },
-    {
-     "title": "볼보코리아 딜러관리시스템 해킹…고객정보 유출 가능성",
-     "publisher": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsSjYzMXlXX3lRSjQ4NmpoT1lWN0dpM1lqZzdGY1ZYWWdWWHVCdkY5VzI5cm5QWlpmWWh0TmYxUGlhdV9fb1F6Y0RVWkVlOEhQUjk5MFI4RWpnQQ?oc=5",
-     "published_date": "2027-01-01",
-     "published_at": "2027-01-01 19:42",
-     "aid": "c86c50516994"
-    },
-    {
-     "title": "볼보코리아 고객 개인정보 해킹 유출 가능성‥\"유출 여부·피해 규모 조사 중\"",
-     "publisher": "MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rUU1jMzYyTlBOU0IzdVcyZlBsTVdKWHM2bkxPSFQzSU9WWXdZTVJweHh1d21EYjZrc0JRTFo3VmcwdnM2VnliWWo4Tk9VRG50Wmx1Q2xaVWZxaXdwLXZPa0VzaV8yNGhSQm11MldXVDRJNXRhbnfSAXZBVV95cUxNZUxfdUFEVEdvZ2xfdkVkdm9qbVFOVFBtaHQzVFo5QmNSeDhKUlR2X1dtbS1lUXZMYmpZYkszRGxuSWd3R0VzSlBEUktIUThIMERjdHhnbExScy1iNHdJTDh0Z2dlTVJQLWlKWFh5RlZfMms0ZnVR?oc=5",
-     "published_date": "2027-01-01",
-     "published_at": "2027-01-01 19:40",
-     "aid": "607c56af7e4f"
-    },
-    {
-     "title": "볼보코리아 고객 개인정보 해킹 유출 가능성…\"진심으로 사과\"",
-     "publisher": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GTUVETGhKdzdBTVlacnhlX3g0M2hFQmQ4bzUzdGFzMkI3VnliSGMyM0ZKMllQLWFTUThtSGxnLXluenB5ZjBraFpOQXA5MThZUV9DY3diSFNSUTjSAWBBVV95cUxOdnVwaGo2QzBNZDBYREZGUEJoZGtDcmNZbWZ4ZXB6djZtMTlESFNsSXNVWjZBSTZFV2Q3cHdvaGVaZFJ6NnNMaG8zTW9aelplOEhZUlZMRDlEZGZpUzd2NnM?oc=5",
-     "published_date": "2027-01-01",
-     "published_at": "2027-01-01 19:24",
-     "aid": "20587c66c171"
-    },
-    {
-     "title": "볼보코리아 딜러시스템 해킹…고객정보 유출 우려",
-     "publisher": "포쓰저널",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwNlN3cWp1SnJ6VmM1amkxWWVVdnd4ck5WRE8tdWdvaWYzZmJRNk5BMm5HclRnaDZzR2FPMTNIUFZKb1lNa2xKZmZxaF9vcFZvYmN2MkQxb2VaNTc3WHNzRXloSF8?oc=5",
-     "published_date": "2026-12-31",
-     "published_at": "2026-12-31 20:37",
-     "aid": "a3655431371e"
-    }
-   ],
-   "org_sector": "enterprise",
-   "incident_type": "hacking",
-   "pii": "possible",
-   "occurred_date": "2026-12-31",
-   "date_basis": "reported",
-   "detected_date": null,
-   "disclosed_date": "2026-12-31",
-   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
-   "cause_status": "investigating",
-   "leak_count": null,
-   "leak_unit": "명",
-   "leak_estimate": false,
-   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
-   "leaked_items": [],
-   "verification": "auto",
-   "summary": "볼보코리아 고객정보 유출 가능성, 해킹 사고에 피해 범위 조사 착수",
-   "description": "구글 뉴스에서 자동 수집한 보도 7건을 하나의 사고로 묶었습니다. 최신 보도: “볼보코리아 고객정보 유출 가능성, 해킹 사고에 피해 범위 조사 착수” (미디어파인). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
-   "last_verified": "2027-01-01"
-  },
-  {
    "id": "auto-2026-12-12-8fb02f3d",
    "org_name": "자동차",
    "org_subsector": null,
    "auto": true,
    "first_seen": "2026-12-12",
-   "last_seen": "2027-01-01 20:28",
+   "last_seen": "2027-01-01 20:58",
    "sources": [
+    {
+     "title": "볼보자동차코리아, 딜러관리시스템 해킹…고객 개인정보 유출 우려",
+     "publisher": "데일리환경",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GdC1EYlB0QXc1VGpZdVVJU2lQSThTbGgteGtoSEUxOU9VSnJXeXhLNmFYZjFpVkRyQWFFQmRGWkExbjAtY3FiY2JJeDJIWUhoNzAxbDhNMEVCQWZXMlZyNDJjUQ?oc=5",
+     "published_date": "2027-01-01",
+     "published_at": "2027-01-01 20:58",
+     "aid": "3f609d36a41b"
+    },
     {
      "title": "볼보자동차코리아, 개인정보 유출 가능성…“외부서 비인가 접근”",
      "publisher": "에너지경제신문",
@@ -18005,8 +18137,44 @@ window.SIT_AUTO = {
    "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
    "leaked_items": [],
    "verification": "auto",
-   "summary": "볼보자동차코리아, 개인정보 유출 가능성…“외부서 비인가 접근”",
-   "description": "구글 뉴스에서 자동 수집한 보도 10건을 하나의 사고로 묶었습니다. 최신 보도: “볼보자동차코리아, 개인정보 유출 가능성…“외부서 비인가 접근”” (에너지경제신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "summary": "볼보자동차코리아, 딜러관리시스템 해킹…고객 개인정보 유출 우려",
+   "description": "구글 뉴스에서 자동 수집한 보도 11건을 하나의 사고로 묶었습니다. 최신 보도: “볼보자동차코리아, 딜러관리시스템 해킹…고객 개인정보 유출 우려” (데일리환경). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2027-01-01"
+  },
+  {
+   "id": "auto-2027-01-01-66a4239a",
+   "org_name": "대학가",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01 18:14",
+   "sources": [
+    {
+     "title": "대학가 해킹 쓰나미…서울대·연세대 등 연쇄 개인정보 유출",
+     "publisher": "법치뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6eXpDdUE3MDJFdU1DX2dZOHRiRVVYOU9ZdmdXMVVQMGU2QzRmNGFPNUJNV2Z5QUp6NmVfdTVkazZSRTlWWmxGRnVYUm5oYVR2N3RaaVU2Q3RaMEdzSVR4TXJ0VUPSAWhBVV95cUxQbkFNM0NERFFhRE4xSTRMUHNzWWhMUzJIelFvbV9sVGpXZ3lSUy1EUXZrY2xYdVo1QzNvRHR3bTNqRGRrSFBZYmZGUE8yUDlPLUlCT2ZseFFuMFJPSjJhXzQyUWdpYkxocA?oc=5",
+     "published_date": "2027-01-01",
+     "published_at": "2027-01-01 18:14",
+     "aid": "de9ab05c8044"
+    }
+   ],
+   "org_sector": "enterprise",
+   "incident_type": "hacking",
+   "pii": "confirmed",
+   "occurred_date": "2027-01-01",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2027-01-01",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "대학가 해킹 쓰나미…서울대·연세대 등 연쇄 개인정보 유출",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “대학가 해킹 쓰나미…서울대·연세대 등 연쇄 개인정보 유출” (법치뉴스). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2027-01-01"
   },
   {
@@ -18769,10 +18937,10 @@ window.SIT_AUTO = {
    "org_sector": "enterprise",
    "incident_type": "hacking",
    "pii": "confirmed",
-   "occurred_date": "2026-12-25",
+   "occurred_date": "2026-12-26",
    "date_basis": "reported",
    "detected_date": null,
-   "disclosed_date": "2026-12-25",
+   "disclosed_date": "2026-12-26",
    "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
    "cause_status": "investigating",
    "leak_count": null,
@@ -18782,7 +18950,7 @@ window.SIT_AUTO = {
    "leaked_items": [],
    "verification": "auto",
    "summary": "경기 ‘장애인기회소득’ 참여자 개인정보 유출…용역업체 네이버클라우드 침해",
-   "description": "구글 뉴스에서 자동 수집한 보도 42건을 하나의 사고로 묶었습니다. 최신 보도: “경기 ‘장애인기회소득’ 참여자 개인정보 유출…용역업체 네이버클라우드 침해” (경기신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "description": "구글 뉴스에서 자동 수집한 보도 40건을 하나의 사고로 묶었습니다. 최신 보도: “경기 ‘장애인기회소득’ 참여자 개인정보 유출…용역업체 네이버클라우드 침해” (경기신문). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-31"
   },
   {
@@ -19771,6 +19939,42 @@ window.SIT_AUTO = {
    "verification": "auto",
    "summary": "마인드로직 \"대학 멀티LLM 개인정보 유출 無, 별도 DB 분리\"",
    "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “마인드로직 \"대학 멀티LLM 개인정보 유출 無, 별도 DB 분리\"” (내외경제TV). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
+   "last_verified": "2026-12-30"
+  },
+  {
+   "id": "auto-2026-12-30-a06e5601",
+   "org_name": "경북교육청",
+   "org_subsector": null,
+   "auto": true,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30 17:29",
+   "sources": [
+    {
+     "title": "경북교육청 AI 악용 사이버 공격 대응 보안 체계 강화",
+     "publisher": "경북매일",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Wd1hZRXhBeEhhUzNGTThBS2Z1TVRqRWhzc0pES3FlTy14YVF4SmpITExfbXo3aFlHbGdlRE80VWFlcFJqdGdvdFFJMzJwWVJTVUZkSXdZWHBIZw?oc=5",
+     "published_date": "2026-12-30",
+     "published_at": "2026-12-30 17:29",
+     "aid": "600492862f63"
+    }
+   ],
+   "org_sector": "public",
+   "incident_type": "hacking",
+   "pii": "none",
+   "occurred_date": "2026-12-30",
+   "date_basis": "reported",
+   "detected_date": null,
+   "disclosed_date": "2026-12-30",
+   "cause": "언론 보도 기반 자동 분류 — 원인·경위 미확인",
+   "cause_status": "investigating",
+   "leak_count": null,
+   "leak_unit": "명",
+   "leak_estimate": false,
+   "leak_note": "유출 규모가 아직 보도되지 않았습니다.",
+   "leaked_items": [],
+   "verification": "auto",
+   "summary": "경북교육청 AI 악용 사이버 공격 대응 보안 체계 강화",
+   "description": "구글 뉴스에서 자동 수집한 보도 1건을 하나의 사고로 묶었습니다. 최신 보도: “경북교육청 AI 악용 사이버 공격 대응 보안 체계 강화” (경북매일). 관리자 검증 전 항목이므로 세부 사실은 아래 출처 기사에서 확인하세요.",
    "last_verified": "2026-12-30"
   },
   {
